@@ -11252,7 +11252,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "113 年第一次　醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11364,7 +11364,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "112 年第一次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -11378,7 +11378,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（三）",
   "label": "112 年第一次　醫學（三）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11532,7 +11532,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "111 年第一次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -11560,7 +11560,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "111 年第一次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11602,7 +11602,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（一）",
   "label": "111 年第二次　醫學（一）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -11644,7 +11644,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "111 年第二次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11728,7 +11728,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "110 年第一次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11798,7 +11798,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（三）",
   "label": "110 年第二次　醫學（三）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -11868,7 +11868,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "109 年第一次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -12022,7 +12022,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（一）",
   "label": "108 年第一次　醫學（一）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -12190,7 +12190,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（一）",
   "label": "107 年第一次　醫學（一）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -12204,7 +12204,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "107 年第一次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -12232,7 +12232,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "107 年第一次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -12288,7 +12288,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "107 年第二次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 98,
   "mins": 120
  },
  {
@@ -12316,7 +12316,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "107 年第二次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -12358,7 +12358,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（一）",
   "label": "106 年　醫學（一）",
   "n": 100,
-  "exp": 100,
+  "exp": 98,
   "mins": 120
  },
  {
@@ -12540,7 +12540,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "105 年第一次　醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 100
  },
  {
@@ -12820,7 +12820,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "103 年第二次　醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {

@@ -419,7 +419,11 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "足底外側動脈（lateral plantar artery）"
    ],
    "a": 3,
-   "exp": "✅ (D) 足底深弓由「足底外側動脈」的深支與足背動脈的足底深穿枝吻合而成——足底外側動脈是它的主要來源，這條深弓再發出蹠動脈供應足趾。\n❌ (A) 弓狀動脈位於足「背」，供應第二到第四蹠骨背側。\n❌ (B) 足背動脈提供的是穿通到足底的「深穿枝」，與足底外側動脈會合，但主體來源仍是後者。\n❌ (C) 足底內側動脈較細，主要供應足底內側與拇趾內側緣。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Lower Limb（Arteries of the sole）。"
+   "note": "⚠ 官方公布答案是 (D) 足底外側動脈，但題目所附英文名稱指的血管，解剖學上是 (B) 足背動脈的分支。\n英文 deep plantar artery（足底深動脈）由足背動脈分出，從第一蹠骨間隙穿到足底，與足底外側動脈會合成足底深弓。\n足底深弓主要由足底外側動脈延續而成；若題目問的是「弓」，答案才是 (D)。題目把兩個名稱混在一起，作答記官方答案。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery （足背動脈的終末分支為第一蹠背動脈與足底深動脈）"
   },
   {
    "n": 30,
@@ -1274,7 +1278,11 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "受體活化後會與DNA上hormone response elements（HREs）結合，幫助基因表現"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一項：熱休克蛋白（HSP90）結合的是受體上「遮住 DNA 結合區」的部位，讓受體停在細胞質中不活化；它並不是佔住類固醇結合區（否則激素就無法結合了）。\n❌ (B) 類固醇受體屬細胞內（細胞質或核內）受體，不在細胞膜上。\n❌ (C) 激素結合後受體構型改變、與熱休克蛋白解離而活化並形成二聚體。\n❌ (D) 活化的受體進入細胞核結合荷爾蒙反應元件，調控標的基因轉錄。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosignaling（Nuclear hormone receptors）。"
+   "note": "⚠ 官方公布答案是 (A)，但 (A) 的敘述有研究支持，四個選項其實都說得通。\n未結合激素時，熱休克蛋白結合在受體的激素結合區，讓受體維持不活化；激素結合後構型改變、熱休克蛋白解離，受體才能結合到 DNA 上的反應元件。\n官方可能是認為熱休克蛋白不是佔住激素要結合的那個位置，否則激素無法進入。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/1995612/ （hsp90 的結合位置在糖皮質素受體的激素結合區內） ；https://pubmed.ncbi.nlm.nih.gov/16610357/"
   },
   {
    "n": 91,

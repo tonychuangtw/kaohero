@@ -125,7 +125,11 @@ window.APP_EXAM_PAPERS['doc-105-1-med6'] = {
     "paroxysmal supra-ventricular tachycardia"
    ],
    "a": 3,
-   "exp": "✅ (D) adenosine 阻斷房室結後，QRS 波暫時消失而「P 波毫不受影響、繼續以每分鐘 160 下規律出現」——這證明心律的來源在心房，而且房室結是折返環路的必要一環（阻斷後心搏過速隨即恢復），符合房室結折返性陣發性上心室頻脈。\n❌ (A) 心室頻脈是寬 QRS 波，且對 adenosine 無反應。\n❌ (B) 心房顫動的心室反應「不規則」，也看不到規則的 P 波。\n❌ (C) 心房頻脈在 adenosine 阻斷房室結後，心房活動雖也會持續，但它不依賴房室結，通常不會在藥效退去後「立刻」恢復成完全相同的窄波頻脈型態；本題的表現最符合折返性上心室頻脈。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Supraventricular Tachyarrhythmias（Adenosine as diagnostic tool）。"
+   "note": "⚠ 官方公布答案是 (D)，但題目描述的反應比較符合 (C) 心房頻脈。\n注射後 QRS 波暫時消失，P 波卻仍以每分鐘 160 下規則出現，表示房室結被擋住時心房照樣在跳，頻脈的來源在心房、不靠房室結維持。\n常見的陣發性上心室頻脈要靠房室結形成迴路，房室結一被阻斷，頻脈通常就會終止，不會 P 波不斷又馬上恢復原樣。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/7731878/ （心房頻脈 17 人中 10 人給 adenosine 後出現房室阻斷，但頻脈週期不變）"
   },
   {
    "n": 9,
@@ -702,7 +706,11 @@ window.APP_EXAM_PAPERS['doc-105-1-med6'] = {
     "子宮偶發性收縮"
    ],
    "a": 1,
-   "exp": "✅ (B) 前置胎盤出血時，最常見的宮縮型態是「規則收縮」——約有兩成病人合併子宮收縮（收縮使子宮下段拉伸、胎盤與子宮壁錯位而出血），這也是與胎盤早期剝離鑑別時容易混淆之處。\n❌ (A) 持續性強直收縮是胎盤早期剝離的特徵。\n❌ (C) 完全無收縮並非最常見的情況。\n❌ (D) 偶發性收縮不是此情境最典型的紀錄。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Obstetrical Hemorrhage。"
+   "note": "⚠ 官方公布答案是 (B) 子宮規則收縮，但 (C) 子宮無收縮也有依據。\n本題組是前置胎盤大出血。教科書的典型描述是無痛性出血，只有部分病人合併宮縮，照這個說法會選 (C)。\n但用監測器觀察的研究發現，前置胎盤病人出現規則宮縮的比例，子宮頸較短者達 69%、較長者 21%，可以支持 (B)。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/20733440/ （前置胎盤出現規則宮縮：短子宮頸 69%、較長者 21%） ；https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa （多為無痛性出血，部分病人合併宮縮）"
   },
   {
    "n": 50,
@@ -744,7 +752,11 @@ window.APP_EXAM_PAPERS['doc-105-1-med6'] = {
     "小穎下胎發生妊娠糖尿病的機會比起一般孕婦高30～50%"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：曾有妊娠糖尿病的婦女，下一胎再發生的機率高達「三分之一到三分之二」（約 40–70%），而不是只比一般孕婦高 30–50%——這個數字大幅低估了再發風險。\n❌ (A) 正確：控制不良的空腹高血糖與孕晚期不明原因胎死腹中相關。\n❌ (B) 正確：巨嬰與肩難產的風險明顯增加。\n❌ (C) 正確：母親高血糖使胎兒胰島素代償性升高，出生後母體葡萄糖供應中斷即出現新生兒低血糖。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Diabetes Mellitus（Maternal and fetal effects; recurrence）。"
+   "note": "⚠ 官方公布答案是 (D)，但 (C) 的敘述也有錯。\n新生兒低血糖的原因是媽媽血糖過高，葡萄糖通過胎盤，使「胎兒自己」分泌過多胰島素，出生後糖分來源中斷就低血糖；(C) 寫成媽媽本身胰島素過高，並不正確。\n(D) 的 30～50% 也與部分研究不符，有研究的再發率高達 70%。考試選 (D)，但不要把 (C) 當成正確觀念。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Gestational_diabetes （新生兒低血糖是胎兒胰島素分泌過多所致） ；https://pubmed.ncbi.nlm.nih.gov/9890214/ （117 人中 82 人再發，70%）"
   },
   {
    "n": 53,

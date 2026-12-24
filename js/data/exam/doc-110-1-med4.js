@@ -873,7 +873,11 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "carbamazepine使用與胎兒發生神經管異常有關"
    ],
    "a": 1,
-   "exp": "✅ (B) 這一句錯了：valproic acid 最主要的致畸胎風險是「神經管缺損」（脊柱裂，約 1～2%）以及認知發育遲緩與自閉症風險上升，而不是心臟畸形；因此育齡女性應盡量避免。\n❌ (A) 這一句是對的：鋰鹽與 Ebstein 三尖瓣異常相關（雖然絕對風險比早期估計低）。\n❌ (C) 這一句是對的：早期研究報告 lamotrigine 可能與唇腭裂有關（後續大型登錄研究風險不高，但仍列為注意事項）。\n❌ (D) 這一句是對的：carbamazepine 同樣會增加神經管缺損風險。\n📚 出處：ACOG《Practice Bulletin: Use of Psychiatric Medications During Pregnancy and Lactation》；Meador KJ, et al. NEAD study. N Engl J Med 2009;360:1597。"
+   "note": "⚠ 官方公布答案是 (B)，但 (B) 的敘述有研究支持，並不是錯的。\nvalproic acid 最有名的致畸作用是神經管缺損，不過研究也發現懷孕初期使用後，胎兒心房中膈缺損的勝算比為 2.5，心臟畸形的風險確實增加。\n官方應是要考「valproic acid 對應神經管缺損」。考試記官方答案，臨床上不要當成對心臟沒有影響。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/20558369/ （懷孕初期使用 valproic acid，心房中膈缺損勝算比 2.5） ；https://pubmed.ncbi.nlm.nih.gov/38203562/"
   },
   {
    "n": 62,

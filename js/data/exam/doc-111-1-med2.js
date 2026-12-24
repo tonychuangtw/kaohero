@@ -181,7 +181,11 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
     "NA"
    ],
    "a": 0,
-   "exp": "✅ (A) PB2：baloxavir 抑制的是流感病毒聚合酶複合體中 PA 次單元的「帽依賴性核酸內切酶」，其功能是從宿主信使核糖核酸奪取帽結構（搶帽），而 PB2 正是負責辨識並結合宿主帽結構的次單元；此藥因而阻斷病毒轉錄的起始，只需單次口服。\n❌ (B) M2：是 amantadine 類的標的（離子通道抑制劑），現今流感病毒已普遍抗藥。\n❌ (C) 血球凝集素：是疫苗與部分單株抗體的標的，非本藥作用點。\n❌ (D) 神經胺酸酶：是 oseltamivir、zanamivir 的標的。\n📚 出處：食品藥物管理署 baloxavir 藥品仿單；Mandell《Principles and Practice of Infectious Diseases》第 9 版。"
+   "note": "⚠ 官方公布答案是 (A) PB2，但這個藥抑制的其實是 PA 次單元，四個選項都沒有。\n流感病毒的聚合酶由 PA、PB1、PB2 三個次單元組成；PB2 負責抓住宿主 mRNA 的帽狀結構，PA 負責切下來。baloxavir 抑制的是 PA 的核酸內切酶。\n選項中只有 PB2 屬於聚合酶複合體，官方應是因此選 (A)。考試記官方答案，觀念要記 PA。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210854s000lbl.pdf （仿單：抑制聚合酶 PA 次單元的核酸內切酶）"
   },
   {
    "n": 13,

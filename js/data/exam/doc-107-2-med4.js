@@ -391,7 +391,11 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "會診小兒心臟外科醫師評估手術治療介入時機"
    ],
    "a": 2,
-   "exp": "✅ (C) 不恰當：這是發紺型心臟病的「缺氧發作」，機轉是右心室出口痙攣與體循環阻力下降造成右向左分流增加；腎上腺素會加強心肌收縮與出口痙攣、並提高心率，反而讓分流更嚴重（正確用藥是 morphine、輸液、乙型阻斷劑 propranolol 或升高體循環阻力的 phenylephrine）。\n❌ (A) 膝胸姿勢提高體循環阻力、減少右向左分流，是第一線的物理處置。\n❌ (B) 嚴重代謝性酸中毒會加重肺血管收縮，給碳酸氫鈉矯正是合理的。\n❌ (D) 反覆缺氧發作代表需要提早手術介入（分流手術或矯正手術）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cyanotic Congenital Heart Disease（Hypercyanotic spells）。"
+   "note": "⚠ 官方公布答案是 (C)，但這名病童的心跳只有每分鐘 40 下，照兒童急救流程 epinephrine 是該用的藥。\n官方的想法應是「缺氧發作」：處理以膝胸臥位、氧氣、矯正酸中毒為主，強心藥可能加重右心室出口狹窄。\n但兒童心跳低於 60 下且灌流不良，給氧通氣後仍不改善就要壓胸，持續不改善則給 epinephrine。考試記官方答案，臨床上不能因此不急救。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://acls-algorithms.com/pediatric-advanced-life-support/pals-bradycardia-algorithm/ （心搏過緩合併心肺功能受損，急救後仍持續則給 epinephrine） ；https://www.merckmanuals.com/professional/critical-care-medicine/cardiac-arrest-and-cpr/cardiopulmonary-resuscitation-cpr-in-infants-and-children"
   },
   {
    "n": 28,

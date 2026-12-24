@@ -461,7 +461,11 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "包蟲症（hydatid disease）"
    ],
    "a": 2,
-   "exp": "✅ (C) 最不可能：肺吸蟲的感染來自生食或醃食「淡水蟹、蝲蛄」（囊幼寄生其中），與豬肉完全無關。\n❌ (A) 旋毛蟲的幼蟲包囊就寄生在豬的肌肉中，生食豬肉是經典感染途徑。\n❌ (B) 豬肉中的囊尾幼蟲被吃下後在腸道長成豬肉絛蟲成蟲，成蟲帶原者再經糞口自體感染即造成囊蟲症，與豬肉這條鏈相關。\n❌ (D) 包蟲症的直接感染源是犬科動物糞便中的蟲卵，但豬與羊是它的中間宿主，仍屬「豬相關」的寄生蟲鏈；相較之下肺吸蟲與豬完全無關。\n📚 出處：Markell and Voge's Medical Parasitology, 9th ed.（Foodborne parasites）。"
+   "note": "⚠ 官方公布答案是 (C) 肺吸蟲症，但 (D) 包蟲症更不可能由吃豬肉得到。\n包蟲症是吞入犬科動物糞便中的蟲卵才感染；豬只是中間宿主，吃到豬體內的包囊不會讓人得病。\n肺吸蟲主要由生食淡水蟹、蝲蛄感染，但吃未熟的野豬肉也有感染報告。官方應是以「肺吸蟲靠蟹類傳染」命題，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://www.cdc.gov/dpdx/echinococcosis/index.html （人因吞入蟲卵而感染） ；https://pubmed.ncbi.nlm.nih.gov/31295431/ （生食野豬、鹿肉等保幼宿主可感染肺吸蟲）"
   },
   {
    "n": 33,
@@ -643,7 +647,11 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "3"
    ],
    "a": 2,
-   "exp": "✅ (C) 第 2B 類「可能（possibly）對人類致癌」——用於人類流行病學證據不足、且動物實驗證據也僅屬有限的物質。\n❌ (A) 第 1 類是「確定」對人類致癌（人類證據充分）。\n❌ (B) 第 2A 類是「極可能（probably）」致癌：人類證據有限但動物證據充分。\n❌ (D) 第 3 類是證據不足、「無法歸類」。\n📚 出處：IARC Monographs Preamble（Classification of carcinogenic hazards）。"
+   "note": "⚠ 官方公布答案是 (C) 2B，但題目寫的證據組合比較符合 (D) 第 3 類。\n國際癌症研究機構的規則是：人類證據有限、動物證據未達充分，或人類證據不足但動物證據「充分」，才列 2B；人類證據不足、動物證據只有「有限」時，通常列第 3 類「無法分類」。\n題目用了「可能致癌物」這個 2B 的名稱，官方應是據此給分。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://monographs.iarc.who.int/wp-content/uploads/2018/06/CurrentPreamble.pdf （第 2B 類與第 3 類的證據條件）"
   },
   {
    "n": 46,

@@ -643,7 +643,11 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
     "無法歸類（not classifiable）之人類致癌物質"
    ],
    "a": 1,
-   "exp": "✅ (B) 國際癌症研究機構把紫外線輻射（UVA、UVB、UVC）列為第 2A 類「極可能」的人類致癌物；而「太陽輻射」與「紫外線日曬機」則被列為第 1 類確定致癌物。\n❌ (A) 第 1 類是已知人類致癌物（如石綿、菸草、太陽輻射本身）。\n❌ (C) 第 2B 類才是「可能」致癌物。\n❌ (D) 第 3 類是證據不足、無法歸類者。\n📚 出處：IARC Monographs, Volume 100D（Solar and Ultraviolet Radiation）。"
+   "note": "⚠ 官方公布答案是 (B) 極可能致癌，這是較早的分類；現在應是 (A) 已知人類致癌物質。\n國際癌症研究機構早年把 UVA、UVB、UVC 分別列為 2A，也就是「極可能」；後來已把紫外線改列第 1 類，太陽輻射與日曬機同樣在第 1 類。\n遇到新題要答第 1 類「已知」，本題則以當年公布的答案計分。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation （紫外線對人類致癌） ；https://en.wikipedia.org/wiki/IARC_group_1 （第 1 類清單列有 UVA、UVB、UVC）"
   },
   {
    "n": 46,
