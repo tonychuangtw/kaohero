@@ -439,6 +439,9 @@ def webnum(x, src, block):
     qs = ' '.join(s['quote'] + ''.join(f' 第{n}條' for n in re.findall(r'^https://law\.moj\.gov\.tw/\S*[?&]flno=([\d-]+)', s['url'], re.I)) for s in src); qs += ' ' + ' '.join(str(EN[t]) for t in re.findall('[a-z]+', qs.lower()) if t in EN)
     nn = newnum(x['old'], x['exp'], block + ' ' + re.sub(r'(?<=\d),(?=\d{3})', '', qs))
     qs = re.sub(r'(?<=\d):(?=\d)', '', qs); return [t for t in nn if not re.search(rf'(?<![\d.]){re.escape(t)}(?![\d]|\.\d)', qs)]   # HLA-B*13:01＝1301、naloxone-3- 的 3
+def heavy():
+    """重級、兩次盲評都判錯的存疑題（條件同 tools/exp-doubt-live.js）"""
+    return {(x['pid'], x['n']) for x in jload(DOUBTS, []) if x.get('sev') == '重' and [j.get('old') for j in x.get('judge') or []] == ['err', 'err']}
 def doubts(pids):
     """這幾卷可以送查證的存疑：至少一次盲評說舊的錯、題庫還是舊的、沒查過。"""
     seen = {(x['pid'], x['n']) for f in os.listdir(ST + '/verify') if f.endswith('.json') for x in (jload(f'{ST}/verify/{f}') or {}).get('rows', [])}; o = []
@@ -596,6 +599,7 @@ def _apply(mode, recs):
             for c in (('tools/build-index.js', '--write'), *([('tools/build-pages.js', '--only', ','.join(live), '--write')] if live else []), ('test/test.js',)):
                 r = run('node', *c)
                 if r.returncode: back(c[0] + '：' + r.stdout + r.stderr); return []
+        hv0 = heavy()
         jsave(DOUBTS, mergedoubt(jload(DOUBTS, []), db, gone if mode != 'review' else set(), {(r['pid'], f['n']) for r in recs for f in r['findings'] if f['take']} if mode == 'review' else set(), nowexp({r['pid'] for r in recs}) if mode == 'review' else {}))
         with open(HIST, 'a', encoding='utf-8') as h:
           for rec in recs:
@@ -605,6 +609,10 @@ def _apply(mode, recs):
                                 'cats': collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take']),
                                 'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
         paths = [DOUBTS, HIST, *(own if pids or sks else [])]
+        if heavy() != hv0:   # 重級存疑變了，站上「還在查證」的標示（noexp.js 的 dbt）與靜態頁跟著重產（2026-12-25 夜檢）
+            r = run('node', 'tools/build-index.js', '--write')
+            if r.returncode: log('🔴 存疑標示重產失敗：' + (r.stdout + r.stderr)[-250:])
+            paths += [*GEN, *sorted({'exam/' + p for p, _ in heavy() ^ hv0 if os.path.isdir('exam/' + p)})]
         r = run('bash', 'tools/gadd.sh', *paths)
         tn = sum(x['n'] for x in recs); what = f'詳解複查 {recs[0]["title"]}{" 等 %d 卷" % len(recs) if len(recs) > 1 else ""}：{tn} 題改 {len(ex)} 題' if mode == 'review' else f'存疑上網查證 {tn} 題：改 {len(ex)} 題、舊的沒錯移出 {sum(r["end"] in ("old", "both") for r in rs)} 題' if mode == 'verify' else f'空白題補寫 {name}（{tn} 題）：詳解 {len(ex)}、勘誤 {len(nt)}、跳過 {len(sks)}'
         c = run('git', 'commit', '-q', '-m', f'[kaohero/claude] {what}，存疑 {len(db)}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')

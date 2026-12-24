@@ -272,9 +272,10 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
 {
   global.window.APP_NOEXP = undefined;
   require(path.join(ROOT, 'js/data/noexp.js'));
-  const rev = (window.APP_NOEXP || {}).lawrev || {}, want = {};
+  const rev = (window.APP_NOEXP || {}).lawrev || {}, dbt = (window.APP_NOEXP || {}).dbt || {}, want = {};
   for (const p in rev) want[p] = Object.keys(rev[p]).length;
-  const r = require('child_process').spawnSync('grep', ['-rc', '--include=index.html', 'class="kexp-law"', 'exam'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  for (const p in dbt) want[p] = new Set([...Object.keys(rev[p] || {}).map(Number), ...dbt[p]]).size;   // 一題一行，兩種標示同題只算一行
+  const r = require('child_process').spawnSync('grep', ['-rc', '--include=index.html', 'class="kexp-law', 'exam'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
   const got = {};
   (r.stdout || '').split('\n').forEach(l => { const m = l.match(/^exam\/([^/]+)\/index\.html:(\d+)$/); if (m && +m[2]) got[m[1]] = +m[2]; });
   const live = new Set(EXAMS.map(e => e.id));

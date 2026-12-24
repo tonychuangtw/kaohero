@@ -43,7 +43,7 @@ def drops(rows):
         const i=src.indexOf("window.APP_EXAM_PAPERS['"+pid+"']");if(i<0)throw Error(pid+" 檔頭認不出來");
         fs.writeFileSync(f,src.slice(0,i)+"window.APP_EXAM_PAPERS['"+pid+"'] = "+JSON.stringify(p,null,1)+";\n")}
       const ind=/^\{\n {2}/.test(raw)?2:/^\{\n /.test(raw)?1:0;fs.writeFileSync(S,JSON.stringify(sk,null,ind)+(raw.endsWith("\n")?"\n":""))''', f)
-wr = sorted({p['pid'] for k in ('exp', 'note', 'drop') for p in G[k]}); live = [p for p in wr if os.path.isdir('exam/' + p)]
+wr = sorted({p['pid'] for k in ('exp', 'note', 'drop', 'ok') for p in G[k]}); live = [p for p in wr if os.path.isdir('exam/' + p)]
 own = [f'js/data/exam/{p}.js' for p in wr] + [f'exam/{p}' for p in live] + ['js/data', 'sitemap.xml', 'tools/exp-skips.json', 'tools/exp-rejudge.json', 'index.html', 'llms.txt']
 with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
     fcntl.flock(lk, fcntl.LOCK_EX)

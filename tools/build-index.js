@@ -88,12 +88,18 @@ sk.lawrev = {};
   });
 }
 
+// 詳解可能有錯、還在查證（2026-12-25 夜檢）：兩次盲評都判錯、標「重」、錯句還在的已上架題，條件在 tools/exp-doubt-live.js
+{
+  const live = new Set(exams.map(e => e.id));
+  sk.dbt = require('./exp-doubt-live').pick(ROOT, (p, n) => live.has(p) && papers[p] ? papers[p].qs.find(q => q.n === n) : null)['重'];
+}
+
 if (process.argv.includes('--write')) {
   // 待複核標示改了的卷，靜態頁跟著重產（12/11 noexp 變了靜態頁沒跟上，test.js 現在會擋）
-  let oldRev = {};
-  try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); oldRev = w.APP_NOEXP.lawrev || {}; } catch (e) {}
-  const revChanged = [...new Set([...Object.keys(oldRev), ...Object.keys(sk.lawrev)])]
-    .filter(p => JSON.stringify(oldRev[p] || {}) !== JSON.stringify(sk.lawrev[p] || {}) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
+  let oldRev = {}, oldDbt = {};
+  try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); oldRev = w.APP_NOEXP.lawrev || {}; oldDbt = w.APP_NOEXP.dbt || {}; } catch (e) {}
+  const revChanged = [...new Set([...Object.keys(oldRev), ...Object.keys(sk.lawrev), ...Object.keys(oldDbt), ...Object.keys(sk.dbt)])]
+    .filter(p => (JSON.stringify(oldRev[p] || {}) !== JSON.stringify(sk.lawrev[p] || {}) || JSON.stringify(oldDbt[p] || []) !== JSON.stringify(sk.dbt[p] || [])) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
   // 寫完 noexp.js 之後同步重產、看回傳碼，失敗就整支 exit 1（2026-12-13 夜檢：舊版在 exit 時跑、stdio ignore，失敗照樣回 0）
   const regenPages = () => {
     if (!revChanged.length) return;

@@ -118,6 +118,11 @@ function qHtml(q, paperLabel, idx) {
 
 /* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
 function lawRev(q) {
+  // 兩次複查都判詳解有錯、還沒查完的題（APP_NOEXP.dbt，2026-12-25 夜檢）
+  const d = ((window.APP_NOEXP.dbt || {})[q.pid] || []).includes(q.n) ? '<p class="kexp-law kexp-dbt">⚠ 這題的詳解複查時發現可能有錯，還在查證；答案請以考選部公告為準。</p>' : '';
+  return d + lawAmend(q);
+}
+function lawAmend(q) {
   const l = ((window.APP_NOEXP.lawrev || {})[q.pid] || {})[q.n];
   if (!l) return '';
   // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）

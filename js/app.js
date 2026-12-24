@@ -1094,6 +1094,8 @@
         // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
         var lw = el('div', 'fb-law'); fb.appendChild(lw);
         loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
+          // 兩次複查都判詳解有錯、還沒查完的題（2026-12-25）
+          if ((((window.APP_NOEXP || {}).dbt || {})[m.pid || quiz.pid] || []).indexOf(q.n) >= 0) lw.appendChild(el('p', 'x-l', T('⚠ 這題的詳解複查時發現可能有錯，還在查證；答案請以考選部公告為準。')));
           var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
           if (L[q.n]) {
             // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
