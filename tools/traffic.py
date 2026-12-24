@@ -8,7 +8,10 @@
 平均固定取昨天往前 7 天（12/13 開始記，之前的不算），沒人來的日子以 0 計入分母。
 「看 2 頁以上」＝當天瀏覽 2 頁以上的訪客，當作真正讀過內容的人數。
 「疑似爬蟲」＝當天只有一筆、電腦、沒有來源、落在靜態頁（不是首頁或站內 #/ 頁）的代號。12/23 一夜 84 個、每個看不同頁，
-平常一天 0～9 個。Anki 牌組卡背的連結帶 #/anki，這種只看一頁也算真人，不扣，另外單列人數（12/24）；推廣判定看「扣掉疑似爬蟲」那組平均，不然會被灌到達標（可能誤扣少數直接開網址的真人）。"""
+平常一天 0～9 個。Anki 牌組卡背的連結帶 #/anki，這種只看一頁也算真人，不扣，另外單列人數（12/24）；推廣判定看「扣掉疑似爬蟲」那組平均，不然會被灌到達標（可能誤扣少數直接開網址的真人）。
+「重開分頁」＝電腦、沒有來源、當天只有一筆，而且同一個站內頁（/#/…）在期間內有 6 個以上這種代號、分在 3 天以上：
+同一台瀏覽器每天重開舊分頁，代號每天、每次連線會變，看起來像很多人（12/25 查 #/paper/pt-115-2-pt3：6 天 21 個代號，
+Clarity 是 1 個使用者；brain、runner、scout 的瀏覽紀錄都沒有這頁）。跟疑似爬蟲一起扣。"""
 import sqlite3, sys, os, re
 from collections import Counter
 DB = os.path.expanduser('~/TelegramClaude/claude-shared/projects/LanExamMock/backend/progress.db')
@@ -35,6 +38,14 @@ bot = {}
 for (d, v), h in per_v.items():
     p, e, ref, m = h[0]
     if len(h) == 1 and not e and not ref and not m and p != '/' and not p.startswith('/#') and '#/anki' not in p: bot.setdefault(d, set()).add(v)
+one = {}
+for (d, v), h in per_v.items():
+    p, e, ref, m = h[0]
+    if len(h) == 1 and not e and not ref and not m and p.startswith('/#/') and '#/anki' not in p: one.setdefault(p, []).append((d, v))
+tab = {}
+for p, x in one.items():
+    if len(x) >= 6 and len({d for d, _ in x}) >= 3:
+        for d, v in x: tab.setdefault(d, set()).add(v)
 by = {}
 for d, v, p, e, ref, m in rows:
     x = by.setdefault(d, [set(), 0, set(), Counter()]); x[0].add(v); x[1] += 0 if e else 1
@@ -44,13 +55,13 @@ tot = 0
 for d in sorted(x for x in by if x >= since):
     u, pv, mob, per = by[d]; tot += len(u)
     deep = sum(1 for v in per.values() if v >= 2)
-    print(f'  {d}  訪客 {len(u):4d}（手機 {len(mob)}、看 2 頁以上 {deep}、藥師 {len(pha.get(d, ()))}、從 Anki 來 {len(anki.get(d, ()))}、疑似爬蟲 {len(bot.get(d, ()))}）  瀏覽 {pv}')
+    print(f'  {d}  訪客 {len(u):4d}（手機 {len(mob)}、看 2 頁以上 {deep}、藥師 {len(pha.get(d, ()))}、從 Anki 來 {len(anki.get(d, ()))}、疑似爬蟲 {len(bot.get(d, ()))}、重開分頁 {len(tab.get(d, ()))}）  瀏覽 {pv}')
 print(f'每日訪客加總 {tot}')
 rows = [r for r in rows if r[0] >= since]   # 底下的入口、來源、事件只看指定天數
 if win: print(f"7 天平均（{win[0]}～{win[-1]}，{len(win)} 天，沒人來的日子算 0）：每日訪客 {sum(len(by.get(d, [()])[0]) for d in win) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, ())) for d in win) / len(win):.1f}")
 if win:
-    b = lambda d: bot.get(d, set())
-    print(f"  扣掉疑似爬蟲：每日訪客 {sum(len(by[d][0] - b(d)) for d in win if d in by) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, set()) - b(d)) for d in win) / len(win):.1f}（推廣判定看這組）")
+    b = lambda d: bot.get(d, set()) | tab.get(d, set())
+    print(f"  扣掉疑似爬蟲與重開分頁：每日訪客 {sum(len(by[d][0] - b(d)) for d in win if d in by) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, set()) - b(d)) for d in win) / len(win):.1f}（推廣判定看這組）")
 land = {}
 for d, v, p, e, ref, m in rows:
     if not e: land.setdefault((d, v), p)
