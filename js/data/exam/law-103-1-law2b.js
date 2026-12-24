@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
     "robbery"
    ],
    "a": 1,
-   "exp": "✅ (B) fraud（詐欺）——scalping（先行買進後公開推薦再高價賣出）的不法性，在於投資顧問隱匿其自身利益衝突而為推薦，使投資人誤信該建議係基於客觀專業判斷，構成對其信賴關係的欺罔；美國法即以 SEC Rule 10b-5 的反詐欺條款相繩（SEC v. Capital Gains Research Bureau 案）。\n❌ (A) 錯誤：bribery（賄賂）以對有職務之人交付不正利益為要件，與此無涉。\n❌ (C) 錯誤：mistake（錯誤）是意思表示瑕疵，非不法行為的類型。\n❌ (D) 錯誤：robbery（強盜）須有強暴脅迫，顯不相當。\n📚 出處：證券交易法第 20、155、157-1 條；證券投資顧問事業管理規則；SEC v. Capital Gains Research Bureau, 375 U.S. 180 (1963)。"
+   "exp": "✅ (B) fraud（詐欺）——scalping（先行買進後公開推薦再高價賣出）的不法性，在於投資顧問隱匿其自身利益衝突而為推薦，使投資人誤信該建議係基於客觀專業判斷，構成對其信賴關係的欺罔；美國法即以 1940 年投資顧問法（Investment Advisers Act of 1940）的反詐欺條款相繩（SEC v. Capital Gains Research Bureau 案）。\n❌ (A) 錯誤：bribery（賄賂）以對有職務之人交付不正利益為要件，與此無涉。\n❌ (C) 錯誤：mistake（錯誤）是意思表示瑕疵，非不法行為的類型。\n❌ (D) 錯誤：robbery（強盜）須有強暴脅迫，顯不相當。\n📚 出處：證券交易法第 20、155、157-1 條；證券投資顧問事業管理規則；SEC v. Capital Gains Research Bureau, 375 U.S. 180 (1963)。"
   },
   {
    "n": 63,
