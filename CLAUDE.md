@@ -481,7 +481,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   查詢失敗只告警、不存檔；2027-01-13 起收錄 ≥ 10 頁算有效，0 頁停下回報、不擴大
 - **考後答案頁 `answer/<id>/`（2026-12-18，推廣 H4）**：設定 `tools/answers/watch.json`（新增一次考試＝加一筆）、抓答案 `tools/answer-fetch.py`、版型 `tools/answer-pages.js`（build-pages 全量時一起產）。
   `kaohero-answer-watch.timer` 每小時跑 `tools/answer-watch.sh`，監看期內考選部一公布就自動上架並通知（0 token，紀錄 `~/.claude/answer-watch.log`，`--dry` 看今天查不查）。只上答案，題本轉檔照舊先問 Tony。改完跑 `python3 test/answer-test.py`
-- **公開 Anki 牌組**：`bash tools/anki-shared.sh ph1 "<牌組名>" <輸出.apkg>`（整科、圖包進檔案、可分享頁尾）；成品與用真 Anki 匯入的驗證腳本在 `~/.cache/kaohero/work/anki/`（`venv/bin/python verify.py`）
+- **公開 Anki 牌組**：`bash tools/anki-shared.sh ph1 "<牌組名>" <輸出.apkg>`（整科、圖包進檔案、可分享頁尾）；成品與用真 Anki 匯入的驗證腳本在 `~/.cache/kaohero/work/anki/`（`venv/bin/python verify.py`）。更新已公開的牌組：`pub/update.py`（會刪掉新版拿掉的卡）→ `pub/sync.py` → `pub/share.py 一 --go`、`二 --go`，看公開頁張數對了才算；⚠ 更新後 AnkiWeb 會下架 24 小時重審，考前一週不要更新；⛔ 不跑 `pub/build.py`
 - IndexNow：金鑰檔是根目錄的 32 位十六進位 `.txt`（公開的，不是秘密），部署後跑 `node tools/indexnow-ping.mjs`（sitemap.xml 全送；sitemap-essay.xml 12/16 起不產，抓到 404 自動跳過）或帶路徑只送幾頁
 - ⚠ Search Console 查成效別只看 `gsc.py query`（依關鍵字分組）：匿名查詢會整批被丟掉，10/09 因此把 1,227 次曝光講成 16 次。全站數字用不分組總計；單一關鍵字的「排名」要附曝光數，個位數就是樣本太少
 
@@ -528,6 +528,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - 警察偵查犯罪手冊的點號幾乎全錯（12/23 第 92 份：移送寫第 84 點，那點其實是案情研判）：手冊是行政規則，全國法規整包沒有，模型沒原文可對。
     `tools/handbook.json` 存 108 年版與 115 年修正的現行版，`hbook()` 會自動附給引到手冊的題；兩版點號不同，要寫明哪一版。其他要點、手冊沒有原文的，只留名稱、不寫點號
   - 正解照命題當時的規定沒問題，但錯選項把已改掉的制度寫成現在式（同一份：直轄市議會「得逕向司法院聲請解釋」）也算錯，要寫「命題當時…現行…」
+  - 查不到的規定名稱被十幾題互抄，次數一多就騙過 `rare()`（12/24 第 107 份「刑案現場勘察與採證作業程序」14 題）：確認查無就加進 `NOTREAL`
   - 編出來的行政規則名稱、講錯大法官解釋（12/23 第 98 份：「失蹤人口查訪搜尋處理作業規定」查無，真名是失蹤人口查尋作業要點；釋字 613 是「停止職務」，詳解寫「免職」）：
     查名稱的程式原本只看出處行、只認條例辦法等字尾，模型也沒有解釋原文。現在 `rare()` 會列出查無又少見的要點／規定／作業程序名稱，`juds()` 附解釋原文；查一號解釋用 `python3 tools/jud.py 613`（813 號抓不到）
   - 說法跟規定原文相反、出處指錯部（12/23 第 104 份：報案三聯單寫「不得開立」，原文是「得以書函核實答覆」；兵役證明寫「依命題當時施行細則」，其實在核發辦法第 8 條）：
