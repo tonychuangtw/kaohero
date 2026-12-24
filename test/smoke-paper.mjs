@@ -43,6 +43,10 @@ try {
     ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), '加了卷名沒有橫向溢出');
     await btn('跳過這一題').click();
     ok(await at(2), '沒作答也能跳到下一題');
+    await btn('上一題').click();
+    ok(await at(1) && await page.locator('#main .opt:not([disabled])').count() === 4, '跳過的題能按「上一題」回來作答');
+    ok(await btn('上一題').count() === 0, '第 1 題沒有「上一題」');
+    await btn('跳過這一題').click(); await at(2);
     await page.locator('#main .opt').first().click();
     await btn('下一題').waitFor();
     ok(await btn('跳過這一題').count() === 0, '作答後不再出現「跳過這一題」');

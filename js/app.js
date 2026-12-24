@@ -1151,6 +1151,7 @@
     }
     var row = el('div', 'btnrow'); row.style.marginTop = '12px';
     // 不會的題可以先跳過，不必亂猜（猜錯會進錯題本）
+    if (quiz.i > 0) row.appendChild(btn(T('← 上一題'), 'o', function () { vt(function () { quiz.i--; render(); }); }));
     if (picked == null) row.appendChild(btn(T('跳過這一題'), 'o', function () { vt(function () { quiz.i++; render(); }); }));
     row.appendChild(btn(T('結束並看成績'), 'o', function () { quiz.done = true; render(); }));
     main.appendChild(row);
