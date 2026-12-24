@@ -84,6 +84,7 @@ os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW
 f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 'err', 'new': 'ok', 'src': s}] * 2}
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')
+gw = lambda w: m.verdict({**f('②④免沖銷'), 'why': w}, '')[0]; ok(not gw('③④的區分是依原則並配合正解項數推得，未取得逐項列舉的原文'), '照正解湊出來的理由不能套用'); ok(gw('由一般原則推得通則，與正解無關'), '正常理由照樣套用')
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
 # 只寫法規名、名稱寫錯的也要附條文（12/23 夜檢 X4：藥師法規題就是這樣漏掉的）
 lw = m.laws([('擬訂會議多久召開一次？ | 每季一次', '✅ (C) x\n📚 出處：全民健康保險藥物給付項目及支付標準共同擬訂會議設置辦法，藥事法規')])

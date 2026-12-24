@@ -317,10 +317,12 @@ def fresh(text, src):
     b = re.sub(r'(?m)^📚.*$', '', text); yr = lambda x: re.fullmatch(r'(?:19|20)\d\d', x)
     al = [x for x in newnum('', b, src) if not yr(x)]
     return al, sorted({x for s in re.split(r'[。；\n]', b) if STUDY.search(s) for x in newnum('', s, src) if not yr(x)})
+GUESS = re.compile(r'(?:配合|依|由|照|按)(?:公布|官方)?(?:正解|答案)[^。；]{0,8}(?:推得|推定|反推|回推)')
 def verdict(f, src):
     """回 (套不套用, 不套用的原因)。"""
     j = f.get('judge') or []
     if len(j) != 2 or not all(x['old'] == 'err' and x['new'] == 'ok' for x in j): return False, ''
+    if GUESS.search(f.get('why') or ''): return False, '理由寫明是照正解湊出來的，沒有原文可對'   # 12/24 第 119 份：國營銀行貸款被說成免沖銷
     ss = [x.get('src', '') for x in j]
     if any(x not in ('law', 'calc', 'core') for x in ss): return False, '兩次盲評都說有錯，但要翻書或指引才能確定，沒有原文可對'
     nn = [] if ss == ['calc', 'calc'] else newnum(f['old'], f['exp'], src)
