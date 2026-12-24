@@ -549,9 +549,9 @@ window.APP_EXAM_PAPERS['nut-103-2-nut5'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但對照聯合國兒童基金會的營養架構，較像錯誤敘述的是 (D)。\n這個架構把底層原因分成三群：家庭取得糧食、婦幼照護、健康服務與環境衛生。\n照護包含餵食，會同時影響食物攝取和健康狀況，所以 (A) 說得通；環境衛生主要是透過疾病影響健康，不是食物攝取的直接原因。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "指引",
-   "src": "https://www.wphna.org/htdocs/downloadsnov2011/UNICEF%20conceptual%20framework.pdf"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428483/ （UNICEF 架構的底層原因：家庭糧食安全、照護與餵食、健康服務、健康的環境；直接原因是攝取不足與疾病）"
   },
   {
    "n": 39,

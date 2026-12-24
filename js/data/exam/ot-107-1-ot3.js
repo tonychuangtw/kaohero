@@ -855,9 +855,9 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)，把「外斜視可用稜鏡矯正」當成錯誤的敘述，但稜鏡確實是外斜視的處理方式之一。\n稜鏡把影像移到兩眼能融合的位置，可以減輕外斜視造成的複視。\n它改善的是影像對位，不會治好斜視本身；若把「矯正」解成根治，才能說 (B) 有誤。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "研究",
-   "src": "https://pubmed.ncbi.nlm.nih.gov/37399233/ ；https://en.wikipedia.org/wiki/Exotropia （稜鏡可減輕或幫助控制外斜視）"
+   "checked": "2026-12-25",
+   "basis": "教科書",
+   "src": "https://eyewiki.org/Exotropia （美國眼科醫學會 EyeWiki：基底向內的稜鏡眼鏡可減輕複視）"
   },
   {
    "n": 61,
