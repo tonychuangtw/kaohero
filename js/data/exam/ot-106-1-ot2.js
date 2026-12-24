@@ -253,9 +253,9 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 價值論，但題幹講的是「人是什麼」，屬於本體論。\n本體論研究存在的本質，把人看成與環境合一的整體，就是對人的本質的主張。\n價值論討論的是什麼有價值、什麼是善與美，題幹沒有談到。依定義 (A) 較合；考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Ontology （本體論研究存有的本質） ；https://en.wikipedia.org/wiki/Axiology （價值論研究價值）"
+   "src": "https://openstax.org/books/introduction-philosophy/pages/6-1-substance"
   },
   {
    "n": 18,

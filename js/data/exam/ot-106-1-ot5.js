@@ -323,9 +323,9 @@ window.APP_EXAM_PAPERS['ot-106-1-ot5'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 負增強，但用忽略來減少行為叫「消弱」，選項裡沒有。\n負增強是拿掉不喜歡的刺激，結果是讓行為增加；題幹的目的是讓撞牆減少，方向相反。\n消弱是不再給原本維持這個行為的關注，行為才逐漸減少。考試以官方答案為準，讀書時請分清楚這兩個詞。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Extinction_(psychology) （消弱：不再提供原本維持該行為的增強）"
+   "src": "https://dictionary.apa.org/extinction ；https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
   },
   {
    "n": 23,

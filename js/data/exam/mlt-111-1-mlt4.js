@@ -85,9 +85,9 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但 (D) 才符合 VDJ 重組的機制。\n重組發生在骨髓中發育的 B 細胞，屬於體細胞的基因重排；生殖細胞系指的是「尚未重排」的狀態，所以 (A) 不成立。\n重組由 RAG1／RAG2 辨識 RSS 並切斷，不是 TdT；接著 DNA-PK 結合斷端、召集 Artemis 打開髮夾並接合，也就是 (D)。TdT 則是在接合處加入 N 核苷酸。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/V(D)J_recombination （DNA-PK 結合斷端並召集 Artemis 等蛋白）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/11955432/ ；https://pubmed.ncbi.nlm.nih.gov/37082620/"
   },
   {
    "n": 6,

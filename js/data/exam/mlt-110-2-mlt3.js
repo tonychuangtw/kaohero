@@ -1057,9 +1057,9 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) ADH 分泌減少，但溶質利尿的成因不是 ADH 變少。\n尿糖超過再吸收上限時，留在腎小管內的葡萄糖把水一起留住，尿量才增加，這是滲透壓的作用。\n失水後血液濃縮、血容量下降，反而會刺激 ADH 分泌。ADH 減少造成的是尿崩症那種水利尿，尿很稀。四個選項都不是真正原因，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Diuresis （滲透性利尿：近曲小管內的溶質使尿量增加）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
   },
   {
    "n": 75,

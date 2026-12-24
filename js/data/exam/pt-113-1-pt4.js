@@ -521,9 +521,9 @@ window.APP_EXAM_PAPERS['pt-113-1-pt4'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 心律降低，但心跳變慢正是顱內壓升高的典型徵象。\n庫欣反射的三個表現是血壓上升與脈壓變大、心跳變慢、呼吸不規則，出現時代表顱內壓已經很高。\n意識變差、視神經乳頭水腫、呼吸不規律也都會出現，四個選項其實都是伴隨徵象。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Cushing_reflex （血壓與脈壓上升、心率變慢、呼吸不規則）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13294152/"
   },
   {
    "n": 37,

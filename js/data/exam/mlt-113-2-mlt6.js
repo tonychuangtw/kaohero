@@ -589,9 +589,9 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) 產生 H₂S，但這種培養基變黑的主要原因是 (B) 水解 esculin 的產物。\nBBE 培養基含膽鹽、esculin 與鐵鹽。Bacteroides fragilis 群耐膽鹽，又能水解 esculin，產物與鐵離子結合成黑色複合物，使菌落與周圍變黑。\nH₂S 與鐵離子也會生成黑色沉澱，但那是 TSI 等培養基的判讀原理，不是 BBE 的設計。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Bile_esculin_agar （七葉苷水解產物與鐵離子結合成黑色複合物）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/659574/"
   },
   {
    "n": 42,

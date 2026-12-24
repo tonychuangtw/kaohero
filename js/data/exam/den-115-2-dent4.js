@@ -1017,9 +1017,9 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "fig": "img/q/115090_304_0304_71.webp",
    "note": "⚠ 官方公布答案是 (C) 錐形骨折，但附圖比較符合 (A) 顴骨骨折。\n錐形骨折就是 Le Fort II 型，骨折線越過鼻樑中線，兩側都會受影響。\n附圖的冠狀切面只有一側異常：該側上顎竇變白、上顎竇外側壁與眶底中斷、顴骨往外移，另一側看起來完整，這是單側顴骨複合體骨折的樣子。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Le_Fort_fracture_of_skull （Le Fort II 型骨折線會越過中線） ；https://en.wikipedia.org/wiki/Zygomaticomaxillary_complex_fracture"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387832/ ；https://pmc.ncbi.nlm.nih.gov/articles/PMC12444714/"
   },
   {
    "n": 72,

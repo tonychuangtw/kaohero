@@ -141,9 +141,9 @@ window.APP_EXAM_PAPERS['ot-105-2-ot1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，把「蛛網膜不具血管」當成錯誤的敘述，但蛛網膜本來就沒有血管。\n脊髓的硬腦膜只有腦膜層、沒有骨膜層，外面有硬腦膜上腔，軟腦膜向兩側伸出齒狀韌帶，(A)(B)(C) 也都對。\n四個選項都是正確的敘述，沒有可選的錯誤項。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Arachnoid_mater （蛛網膜沒有血管）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11568633/"
   },
   {
    "n": 10,

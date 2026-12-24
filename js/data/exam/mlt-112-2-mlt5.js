@@ -339,9 +339,9 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt5'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 膽固醇比值，但 (C) 膽紅素比值同樣不在 Light 準則內。\nLight 準則只有三項：積液與血清的總蛋白比值大於 0.5、乳酸脫氫酶比值大於 0.6、積液乳酸脫氫酶超過血清正常上限的三分之二。\n膽固醇與膽紅素比值都是後來另外提出的輔助指標。另外，這套準則原本是用於胸水。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Pleural_effusion （Light 準則：蛋白比 >0.5、LDH 比 >0.6、LDH 超過血清正常上限的 2/3）"
+   "src": "https://www.aafp.org/pubs/afp/issues/2006/0401/p1211.html"
   },
   {
    "n": 24,

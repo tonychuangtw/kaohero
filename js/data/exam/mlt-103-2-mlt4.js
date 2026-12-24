@@ -477,9 +477,9 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) ①②③，但 (C) ②③④ 的每一項也都正確。\n沙賓疫苗是口服的活性減毒疫苗，會誘發腸道分泌性 IgA，也需要多次施打（三劑後 95% 以上的人對三型都有抗體），所以 ①②③④ 都對；只有 ⑤ 錯，疫苗株有可能突變回復致病力。\n四個選項沒有「①②③④」，(A) 與 (C) 都說得通，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Polio_vaccine （口服活性減毒疫苗接種三劑，95% 以上產生三型抗體）"
+   "src": "https://openstax.org/books/microbiology/pages/26-3-acellular-diseases-of-the-nervous-system ；https://pmc.ncbi.nlm.nih.gov/articles/PMC13486970/"
   },
   {
    "n": 34,

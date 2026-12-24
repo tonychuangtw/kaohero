@@ -1007,9 +1007,9 @@ window.APP_EXAM_PAPERS['ot-111-2-ot6'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)，但利用家中交流電線路傳送控制訊號，是早就有的做法。\n有一種家庭自動化標準就是把控制訊號加在屋內的電力線上，遙控器發出指令後，由電線傳到各個電器。\n(A)(B)(D) 也都是這類輔具的正確描述，四項都說得通。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/X10_(industry_standard) （主要利用家中電力線傳送控制訊號）"
+   "src": "https://www.resna.org/sites/default/files/conference/2018/ATP-Fundamentals/EADL.pdf （X10 利用家中既有電線傳送訊號）"
   },
   {
    "n": 71,

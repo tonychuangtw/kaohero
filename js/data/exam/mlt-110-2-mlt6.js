@@ -785,9 +785,9 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) Clotrimazole，但 (C) Griseofulvin 同樣不是多烯類。\n多烯類是 Amphotericin B 與 Nystatin，與麥角固醇結合、破壞真菌細胞膜。\nClotrimazole 屬於咪唑類，抑制麥角固醇合成；Griseofulvin 則與微管蛋白結合、阻斷有絲分裂。(C)、(D) 都符合題目所問，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Griseofulvin ；https://en.wikipedia.org/wiki/Clotrimazole"
+   "src": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs"
   },
   {
    "n": 56,

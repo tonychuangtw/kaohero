@@ -841,9 +841,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)，但 (D) 照字面看也成立。\n最大速率是載體全部被占滿時的極限值，由細胞膜上運輸蛋白的數量決定，所以 (C) 正確。\n胞外濃度改變的是「目前的速率」，不會改變「最大速率」，因此 (D) 說最大速率不受濃度影響也沒有錯。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics （最大速率是濃度飽和時逼近的極限值，與載體或酵素的總量成正比）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption"
   },
   {
    "n": 60,

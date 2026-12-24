@@ -310,9 +310,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)，但抗利尿激素不適當分泌症候群的低血鈉，正是水分滯留造成的稀釋。\n四個選項的低血鈉都與水分相對過多有關：肝硬化、心衰竭、腎病症候群是水與鈉都滯留、水更多，會有水腫；(C) 則是只滯留水，外觀沒有水腫。\n題目想分的可能是「有沒有水腫、體液是否明顯過多」，用「與血液稀釋無關」來問並不精確。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Hyponatremia （肝硬化、心衰竭、腎病症候群與抗利尿激素不適當分泌都是水分相對過多的低血鈉）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance ；https://pmc.ncbi.nlm.nih.gov/articles/PMC13862398/"
   },
   {
    "n": 22,

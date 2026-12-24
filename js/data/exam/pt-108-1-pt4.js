@@ -99,9 +99,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt4'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 右眼先縮、左眼接著縮，但正常反應是兩眼同時縮小。\n光照一眼時，訊號傳到中腦後會同時送往兩側的動眼神經副交感核，被照的一眼是直接反射，另一眼是間接反射。\n臨床檢查就是看兩眼有沒有同時、同程度縮小，觀念上要記 (C)，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Pupillary_light_reflex （只照一眼時，兩眼瞳孔同時縮小是正常反應）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
   },
   {
    "n": 7,

@@ -199,9 +199,9 @@ window.APP_EXAM_PAPERS['pt-111-1-pt6'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)，這項確實錯，但 (A)「吸氣期」正壓也不對。\n圓唇式吐氣靠嘴唇的阻力，在「吐氣期」讓氣道內維持背壓，把小氣道撐開；自然吸氣時氣道內是負壓。\n(C) 小氣道不提早關閉，閉鎖體積不會因此增加。(A)、(C) 都是錯誤敘述，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Pursed-lip_breathing （噘嘴吐氣在氣道內製造背壓，把氣道撐開）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565644/"
   },
   {
    "n": 14,

@@ -714,9 +714,9 @@ window.APP_EXAM_PAPERS['vet-106-1-vet6'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，但具有溶解酵素作用的是蛋白中的溶菌酶（lysozyme），不是卵白蛋白（ovalbumin）。\n四個選項其實各對應蛋白裡的另一種蛋白質：(A) 抑制胰蛋白酶是卵類黏蛋白（ovomucoid）、(B) 抑制病毒凝集紅血球是卵黏蛋白（ovomucin）、(C) 與鐵螯合抑菌是卵運鐵蛋白（ovotransferrin）、(D) 是溶菌酶。\n題幹若指 ovalbumin，四項都不對；若泛指蛋白中的蛋白質，四項又都成立，兩種讀法都得不出唯一答案。\n考生請記住上面的配對；遇到這題原題時，官方計分為 (D)。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Egg_white"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407204/ ；https://pmc.ncbi.nlm.nih.gov/articles/PMC7135710/"
   },
   {
    "n": 51,

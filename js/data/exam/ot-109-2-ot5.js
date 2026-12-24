@@ -617,9 +617,9 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 肯定句，但這句話是在說「我該怎麼做」，符合指示句的定義。\n指示句用正向的說法提出建議的反應，例如「我會……」「我可以……」。\n肯定句是用來強化前一句的意思，常表達大家共同的看法，例如「這樣很好」。依定義 (B) 較合；考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Social_Stories （指示句：以正向說法提出建議的反應；肯定句：強化前文意義，常表達共同的價值或看法）"
+   "src": "https://asdnetwork.unl.edu/virtual-strategies/social-stories"
   },
   {
    "n": 44,

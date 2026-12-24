@@ -258,9 +258,9 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) ①②③，但 ② 治療師無條件接受孩童不是獲得參考架構的假設。\n無條件接納是個人中心治療的核心條件。獲得參考架構以學習理論為底，看重環境塑造行為、技能逐項學會與類化。\n依這個內容應選 ①③④，即 (C)。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Person-centered_therapy （無條件積極關懷是個人中心治療的條件：治療師不加評斷地接納個案）"
+   "src": "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment"
   },
   {
    "n": 18,

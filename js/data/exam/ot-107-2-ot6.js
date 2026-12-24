@@ -983,9 +983,9 @@ window.APP_EXAM_PAPERS['ot-107-2-ot6'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) ③②①⑤④，但塔克曼的順序是形成、激盪、規範、表現，最後才是解散或重整。\n換成題目的編號是 ③①②⑤④，四個選項都沒有這個順序；(B) 把激盪和規範對調了。\n團體先經過衝突，才建立共同的規範。考試以官方答案為準，讀書時請記原本的順序。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development （形成、激盪、規範、表現，後來再加上解散）"
+   "src": "https://openstax.org/books/organizational-behavior/pages/9-1-work-groups-basic-considerations ；https://openstax.org/books/organizational-behavior/pages/10-2-team-development-over-time"
   },
   {
    "n": 70,

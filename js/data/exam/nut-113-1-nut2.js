@@ -449,9 +449,9 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C) transthyretin，但 (B) prealbumin 是同一種蛋白的舊名。\n這個蛋白原本叫 prealbumin，後來因為同時運送甲狀腺素與視網醇，改稱 transthyretin。\n血液中的維生素 A 先與視網醇結合蛋白結合，再與它形成複合體。(B)(C) 指同一物，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Transthyretin （TTR 原名 prealbumin）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/40398971/"
   },
   {
    "n": 32,

@@ -113,9 +113,9 @@ window.APP_EXAM_PAPERS['nur-106-2-nur2'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)，但 (C)、(D) 照定義也說得通。\n徵象是別人看得到、量得到的客觀發現，症狀是病人自己感受到、說出來的不適。血壓、心跳、呼吸急促、臉色蒼白、閉眼皺眉都屬客觀發現，只有頭暈是主觀症狀。\n所以能確定錯的只有把血壓當主觀症狀的 (A)。作答照官方選 (B)，觀念記「主訴＝症狀，測量或觀察＝徵象」。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Signs_and_symptoms"
+   "src": "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
   },
   {
    "n": 8,

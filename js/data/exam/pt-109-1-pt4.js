@@ -898,9 +898,9 @@ window.APP_EXAM_PAPERS['pt-109-1-pt4'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C) ①③，但 ②「頭部向右側彎」也會刺激耳石。\n橢圓囊負責偵測直線加速度與頭部傾斜，頭往側邊彎時，耳石受重力拉動，就會刺激感覺受器。\n③ 搭電梯是垂直加速，刺激球囊；① 等速開車時沒有加速度，加減速才有刺激；④ 轉頭刺激的是半規管。照內容 ②③ 也說得通，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Utricle_(ear) （橢圓囊偵測直線加速度與頭部傾斜）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
   },
   {
    "n": 64,

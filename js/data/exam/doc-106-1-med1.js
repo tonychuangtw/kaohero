@@ -421,9 +421,9 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 足底外側動脈，但題目所附英文名稱指的血管，解剖學上是 (B) 足背動脈的分支。\n英文 deep plantar artery（足底深動脈）由足背動脈分出，從第一蹠骨間隙穿到足底，與足底外側動脈會合成足底深弓。\n足底深弓主要由足底外側動脈延續而成；若題目問的是「弓」，答案才是 (D)。題目把兩個名稱混在一起，作答記官方答案。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Dorsalis_pedis_artery （足背動脈的終末分支為第一蹠背動脈與足底深動脈）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11107308/ ；https://pmc.ncbi.nlm.nih.gov/articles/PMC13305263/"
   },
   {
    "n": 30,

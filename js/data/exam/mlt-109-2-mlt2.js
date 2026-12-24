@@ -297,9 +297,9 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) 細胞質 CD3，但依 T 細胞的發育順序，應該是 (C) CD8。\nCD3 最早就出現在前胸腺細胞的細胞質，之後才移到細胞膜；CD7 與 CD45 也在很早期就有。\n最早期的胸腺細胞 CD4、CD8 都是陰性，進入皮質階段才同時表現 CD4 與 CD8，所以「早期沒有、皮質胸腺細胞才出現」的是 CD8。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/CD3_(immunology) ；https://en.wikipedia.org/wiki/Thymocyte"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/7688021/ （最早期胸腺細胞沒有 CD8） ；https://pubmed.ncbi.nlm.nih.gov/2783327/ （前胸腺細胞已有細胞質 CD3）"
   },
   {
    "n": 21,

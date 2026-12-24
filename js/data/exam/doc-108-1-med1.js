@@ -183,9 +183,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 杏仁核，但杏仁核是邊緣系統的核心構造之一，負責恐懼等情緒反應。\n齒狀迴屬於海馬迴構造，穹束連接海馬迴與乳頭體，三者都在記憶迴路上；杏仁核不在這條迴路上，但仍屬邊緣系統。\n四個選項都與邊緣系統有關，沒有「最不相關」的。官方可能只以記憶迴路來判斷，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Limbic_system （海馬迴構造、穹窿、乳頭體、杏仁核都列為邊緣系統）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
   },
   {
    "n": 13,

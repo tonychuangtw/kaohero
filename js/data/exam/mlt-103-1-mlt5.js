@@ -858,9 +858,9 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) 0.001，但題目數值推不出這個結果。\n唐氏症的典型型態是 AFP 與 uE3 偏低、hCG 偏高；本題 AFP 為 2 倍、hCG 0.95、uE3 為 1，並不是這種型態，風險不會比原始機率 1/1800（約 0.00056）高，0.001 反而高了將近一倍。\n題目也沒有給似然比，無法真的算出數字。作答記官方答案，觀念記「AFP 低、uE3 低、hCG 高才像唐氏症」。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Triple_test （Interpretation：唐氏症為 AFP 低、uE3 低、hCG 高）"
+   "src": "https://www.aafp.org/pubs/afp/issues/2009/0115/p117.html"
   },
   {
    "n": 61,

@@ -885,9 +885,9 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)，但依氯轉移的方向，肺泡微血管內紅血球的碳酸氫根應該比較低。\n在周邊組織，二氧化碳進入紅血球生成碳酸氫根，濃度升高後換出去，氯離子換進來；到了肺泡，碳酸氫根回到紅血球內變成二氧化碳呼出，濃度下降。\n因此周邊組織端的紅血球氯離子較高、pH 較低，(C)、(D) 也不對。考試以官方答案為準，方向要記清楚。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Chloride_shift （組織端碳酸氫根離開紅血球、氯離子進入；肺端相反）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
   },
   {
    "n": 63,

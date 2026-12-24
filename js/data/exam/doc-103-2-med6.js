@@ -1033,11 +1033,11 @@ window.APP_EXAM_PAPERS['doc-103-2-med6'] = {
     "偏頭痛（migraine）"
    ],
    "a": 1,
-   "note": "⚠ 官方公布答案是 (B) 良性陣發性眩暈，但題目描述的症狀比較像 (A) 迷路炎。\n良性陣發性眩暈由頭位改變誘發，每次通常不到 1 分鐘，也不會有耳鳴；題目是突然發作、持續頭暈嘔吐，還有耳鳴與水平眼振，迷路炎才會眩暈與耳鳴一起出現。\n「轉頭會更暈」在兩種病都看得到，不能只靠這句判斷。作答記官方答案，觀念要分清楚。",
+   "note": "⚠ 官方公布答案是 (B) 良性陣發性眩暈，但題目描述的症狀比較像 (A) 迷路炎。\n良性陣發性眩暈由頭位改變誘發，每次很短、不到 2 分鐘，也不會有耳鳴；題目是突然發作、持續頭暈嘔吐，還有耳鳴與水平眼振，迷路炎才會眩暈與耳鳴一起出現。\n「轉頭會更暈」在兩種病都看得到，不能只靠這句判斷。作答記官方答案，觀念要分清楚。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Benign_paroxysmal_positional_vertigo （每次發作通常不到 1 分鐘） ；https://en.wikipedia.org/wiki/Labyrinthitis （眩暈，可合併聽力下降或耳鳴）"
+   "src": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/approach-to-the-patient-with-ear-problems/dizziness-and-vertigo"
   },
   {
    "n": 73,

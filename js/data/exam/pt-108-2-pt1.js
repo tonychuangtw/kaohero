@@ -225,9 +225,9 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 肺靜脈、支氣管、肺動脈，但解剖學的順序不是這樣。\n肺門由前往後是肺靜脈、肺動脈、支氣管，兩側都一樣，支氣管在最後面。\n四個選項都沒有這個順序，(B) 只有「肺靜脈在最前」是對的。考試以官方答案為準，觀念上要記支氣管在最後。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Root_of_the_lung （上肺靜脈在前、肺動脈在中間、支氣管與支氣管血管在後）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579097/"
   },
   {
    "n": 16,

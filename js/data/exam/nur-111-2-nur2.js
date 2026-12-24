@@ -103,9 +103,9 @@ window.APP_EXAM_PAPERS['nur-111-2-nur2'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)，但四個選項照定義都是徵象，不是症狀。\n症狀是病人自己感受到、說出來的主觀不適，例如疼痛、噁心；徵象是別人看得到、量得到的客觀發現。傷口發紅、有異味是護理師觀察到的，也屬於徵象。\n官方應是把 (A)(C)(D) 當成測量或檢查數據，剩下的 (B) 才選為答案。考古題記官方答案，觀念以主觀、客觀區分。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Signs_and_symptoms"
+   "src": "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
   },
   {
    "n": 7,

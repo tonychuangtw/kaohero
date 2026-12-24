@@ -493,9 +493,9 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但分嚴重度用的是 (B) 的指標。\n第一秒用力吐氣量與用力呼氣肺活量的比例，用來判斷「有沒有」阻塞；確定有阻塞後，再看第一秒用力吐氣量占預測值的百分比分輕重。\n分級是 80% 以上輕度、50～79% 中度、30～49% 重度、低於 30% 極重度。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "指引",
-   "src": "https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease （慢性阻塞性肺病全球倡議的分級表：依第一秒用力吐氣量占預測值百分比分輕、中、重、極重度）"
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729760/"
   },
   {
    "n": 35,

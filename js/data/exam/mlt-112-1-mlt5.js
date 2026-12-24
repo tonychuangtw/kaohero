@@ -1015,9 +1015,9 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt5'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但腸球菌抗萬古黴素的關鍵酵素是 (D) D-alanyl-D-lactate ligase。\n萬古黴素結合細胞壁前驅物末端的 D-Ala-D-Ala。抗藥菌的 VanA、VanB 會把末端改接成 D-Ala-D-Lac，少一個氫鍵，藥物親和力大減。\n(A) 是一般細菌本來就有的酵素，做出來的正是萬古黴素能結合的末端，不會造成抗藥。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Vancomycin-resistant_Enterococcus （D-alanyl-D-lactate 變異使萬古黴素少一個氫鍵）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/32277698/ ；https://openstax.org/books/microbiology/pages/14-5-drug-resistance"
   },
   {
    "n": 72,

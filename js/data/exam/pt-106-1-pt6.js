@@ -905,9 +905,9 @@ window.APP_EXAM_PAPERS['pt-106-1-pt6'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 漏斗胸，但資料上和兒童氣喘控制不良有關的是鴿胸。\n長期呼吸費力、胸廓過度充氣時，胸骨容易向前突出，形成鴿胸；漏斗胸則多半是先天的胸骨凹陷。\n依此 (A) 較合。考試以官方答案為準，讀書時請分清楚兩種畸形的方向。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Pectus_carinatum （控制不良的氣喘兒童可能出現鴿胸）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7094267/"
   },
   {
    "n": 64,

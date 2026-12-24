@@ -499,9 +499,9 @@ window.APP_EXAM_PAPERS['aud-107-2-aud3'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，但 (B) SFOAE 同樣是在刺激音呈現時同時記錄。\nSFOAE（刺激頻率耳聲傳射）是在持續播放純音時，記錄與刺激音同頻率的反應，再用向量相減等方法把它和刺激音分開；DPOAE 則是在兩個純音播放時，記錄不同頻率的變頻產物。兩者都與刺激同時記錄，只看記錄時機無法排除 (B)。\n考生請記住：SOAE 不需刺激，TEOAE 在短暫刺激結束後記錄，SFOAE 與 DPOAE 都在刺激期間記錄。DPOAE 因頻率與刺激音不同、容易分離，是臨床常用的一種，遇到本題原題時公布答案為 (D)。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Otoacoustic_emission"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/8445127/ （以持續純音為刺激，記錄 SFOAE） ；https://pubmed.ncbi.nlm.nih.gov/1774412/"
   },
   {
    "n": 35,

@@ -593,9 +593,9 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C) ①③④⑤，這四項都對，但 (A) ①②③④ 也全部正確。\n胸鎖關節讓鎖骨能上舉下壓、前突後縮，還能沿長軸旋轉，② 寫 3 維度是對的。\n只有 ⑥ 錯：橈腕關節是屈伸與橈尺偏，2 維度。(A) 和 (C) 都沒有 ⑥，兩個選項都成立，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Sternoclavicular_joint （胸鎖關節讓鎖骨在三個平面上活動）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12522086/ ；https://pmc.ncbi.nlm.nih.gov/articles/PMC5633822/"
   },
   {
    "n": 42,
@@ -839,9 +839,9 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)，這項確實不對，但 (A) 的定義也不正確。\n(C)：鵝掌肌附著在脛骨內側，不接到髕骨，不能直接把髕骨往內拉；往內拉髕骨的是股內側肌。\n(A)：Q 角是「前上髂棘到髕骨中心」與「髕骨中心到脛骨粗隆」兩條線的夾角，不是兩根骨幹的夾角。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Q_angle （前上髂棘到髕骨中心的連線，與髕骨中心到脛骨粗隆的連線所夾的角）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/7610093/ （量 Q 角的三點：前上髂棘、髕骨中心、脛骨粗隆）"
   },
   {
    "n": 59,

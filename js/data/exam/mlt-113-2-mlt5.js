@@ -719,9 +719,9 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "fig": "img/q/113090_308_33_50.webp",
    "note": "⚠ 官方公布答案是 (D) A、B、C 曲線，但從圖上看，異型合子只有 B 曲線。\nA 與 C 都是平滑的單段下降，解離溫度一高一低，分別是兩種同型合子；C/G 配對多一個氫鍵，所以較高溫的 A 是 C/C，較低溫的 C 是 T/T。\nB 在中間出現轉折、分兩段下降，表示同時有兩種序列，才是 C/T 異型合子。選項沒有「僅 B」，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/High_Resolution_Melt （異型合子的特徵是解離曲線形狀改變）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/15229148/"
   },
   {
    "n": 51,

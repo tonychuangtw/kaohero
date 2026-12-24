@@ -211,9 +211,9 @@ window.APP_EXAM_PAPERS['nur-104-2-nur4'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 枕下前囟徑，但 (A) 雙頂徑的長度和它一樣。\n常用的數值是雙頂徑與枕下前囟徑都約 9.5 公分，枕額徑與枕頦徑則比較長。\n枕下前囟徑是前後方向各徑線中最短的，出題者應是取這個意思。照數值 (A)(D) 並列，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Fetal_head （雙頂徑與枕下前囟徑都是 9.5 公分）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13024969/"
   },
   {
    "n": 15,

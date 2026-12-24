@@ -706,9 +706,9 @@ window.APP_EXAM_PAPERS['pt-114-1-pt4'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 運動失調，這項正確，但 (B) 也說得通。\n脊髓後柱傳的是本體感覺、震動覺與精細觸覺，受損後病灶以下就會喪失，運動覺也是本體感覺的一部分。\n走路不穩的運動失調，正是因為少了這些感覺回饋。(B) 是原因、(D) 是結果，兩者都成立，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Posterior_cord_syndrome （病灶以下喪失本體感覺、精細觸覺、壓覺與震動覺）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552138/"
   },
   {
    "n": 50,

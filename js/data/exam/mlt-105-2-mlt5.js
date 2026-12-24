@@ -29,9 +29,9 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt5'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，但 (B) 的敘述也正確。\n複式顯微鏡的物鏡先把檢體放大成實像，目鏡再把它放大成虛像，最後由眼球在視網膜上成實像，(B) 寫的正是這個過程。\n(D) 的油鏡原理也對：浸油的折射率接近玻璃，減少光線在玻片與空氣間折射、反射的損失，解析度較好。兩個選項都對，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Optical_microscope （物鏡在鏡筒內成實像，目鏡再放大成倒立虛像）"
+   "src": "https://openstax.org/books/university-physics-volume-3/pages/2-8-microscopes-and-telescopes ；https://openstax.org/books/microbiology/pages/2-3-instruments-of-microscopy"
   },
   {
    "n": 2,

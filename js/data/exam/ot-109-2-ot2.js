@@ -57,9 +57,9 @@ window.APP_EXAM_PAPERS['ot-109-2-ot2'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，但 (C) 的年代也有問題。\n藝術及手工藝運動約在 1880 年代就於英國興起，屬於十九世紀後期，二十世紀初才傳到各地，並影響了早期的職能治療。\n(C) 說起源於二十世紀初期並不準確。考試以官方答案為準，讀書時請記十九世紀後期。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement （起於 1880 年代的英國）"
+   "src": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction （V&A 博物館：十九世紀後期誕生於英國）"
   },
   {
    "n": 4,

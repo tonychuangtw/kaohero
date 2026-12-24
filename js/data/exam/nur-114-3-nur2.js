@@ -561,9 +561,9 @@ window.APP_EXAM_PAPERS['nur-114-3-nur2'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 高聳式結構，但分權式組織對應的是扁平式結構。\n分權是把決定權往下放，管理層級少、員工參與多；高聳式層級多，決定權集中在上層。\n(C)(D) 雖寫扁平式，後半說自主性低、不易留任又不對，因此四項都不理想。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Flat_organization （扁平式組織以分權決策讓員工更多參與）"
+   "src": "https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design"
   },
   {
    "n": 40,

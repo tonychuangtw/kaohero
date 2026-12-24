@@ -827,9 +827,9 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 蛋白質激酶 C，但 (B) 鳥糞嘌呤基環化酶一般也不是由 G 蛋白直接啟動。\n可溶型由一氧化氮活化，膜上型本身就是心房利鈉肽的受器，結合後直接作用。\n蛋白質激酶 C 由鈣離子與二醯甘油活化，在磷脂酶 C 的下游，(D) 也成立。考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
-   "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Soluble_guanylyl_cyclase （由一氧化氮活化） ；https://en.wikipedia.org/wiki/Atrial_natriuretic_peptide_receptor （受器本身帶有鳥糞嘌呤基環化酶）"
+   "checked": "2026-12-25",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/36254980/"
   },
   {
    "n": 59,
@@ -859,9 +859,9 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)，但 (A) 說此現象稱為受器活化也不對。\n荷爾蒙濃度過高、受器數量反而減少，叫做受器的向下調節；「活化」是指荷爾蒙與受器結合後啟動反應，兩回事。\n向下調節會使細胞對荷爾蒙的反應減弱，所以 (D) 確實錯誤。(A)(D) 都有錯，考試以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "basis": "教科書",
-   "src": "https://en.wikipedia.org/wiki/Downregulation_and_upregulation （受器因荷爾蒙增加而減少稱為向下調節，使細胞的敏感度降低）"
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones"
   },
   {
    "n": 61,
