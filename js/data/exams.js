@@ -32784,7 +32784,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法學（一）憲法組",
   "label": "115 年　綜合法學（一）憲法組",
   "n": 75,
-  "exp": 75,
+  "exp": 74,
   "mins": 180
  },
  {
@@ -32896,7 +32896,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法學（一）憲法組",
   "label": "113 年　綜合法學（一）憲法組",
   "n": 75,
-  "exp": 75,
+  "exp": 74,
   "mins": 180
  },
  {
@@ -33316,7 +33316,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法學（二）民法組",
   "label": "106 年　綜合法學（二）民法組",
   "n": 62,
-  "exp": 62,
+  "exp": 61,
   "mins": 180
  },
  {
@@ -33372,7 +33372,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法學（二）民法組",
   "label": "105 年　綜合法學（二）民法組",
   "n": 62,
-  "exp": 62,
+  "exp": 61,
   "mins": 180
  },
  {
@@ -34016,7 +34016,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "115 年　普通考試　民法概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -34450,7 +34450,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規（財稅法務組）",
   "label": "114 年　高考三級　稅務法規（財稅法務組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -34618,7 +34618,7 @@ window.APP_EXAMS = [
   "subjName": "國籍與戶政法規概要",
   "label": "114 年　普通考試　國籍與戶政法規概要",
   "n": 25,
-  "exp": 24,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -34646,7 +34646,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "114 年　普通考試　稅務法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -34912,7 +34912,7 @@ window.APP_EXAMS = [
   "subjName": "民法（財稅行政組）",
   "label": "113 年　高考三級　民法（財稅行政組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -35430,7 +35430,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "112 年　高考三級　法學知識與英文",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -37544,7 +37544,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "109 年　高考三級　會計學",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -37558,7 +37558,7 @@ window.APP_EXAMS = [
   "subjName": "中級會計學",
   "label": "109 年　高考三級　中級會計學",
   "n": 20,
-  "exp": 18,
+  "exp": 17,
   "mins": 60
  },
  {
@@ -38034,7 +38034,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "108 年　高考三級　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -38426,7 +38426,7 @@ window.APP_EXAMS = [
   "subjName": "國籍與戶政法規概要",
   "label": "108 年　普通考試　國籍與戶政法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -38454,7 +38454,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "108 年　普通考試　民法概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -39532,7 +39532,7 @@ window.APP_EXAMS = [
   "subjName": "會計審計法規",
   "label": "106 年　高考三級　會計審計法規",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -39994,7 +39994,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "105 年　普通考試　法學知識與英文",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -79446,7 +79446,7 @@ window.APP_EXAMS = [
   "subjName": "不動產經紀相關法規概要",
   "label": "115 年　不動產經紀人　不動產經紀相關法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
