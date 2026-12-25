@@ -3,15 +3,15 @@
 #   迷你 repo＋假部署、假網站：部署成功才通知、部署失敗不誤報、下一小時重驗成功才補通知
 set -u
 SRC=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d) || exit 1; trap 'rm -rf "$T"' EXIT
-R="$T/repo"; mkdir -p "$R"/{tools/answers,answer/p1,exam/pharm,test,js/data,mock} "$T"/{bin,live,cache,home}; cd "$R" || exit 1
+R="$T/repo"; mkdir -p "$R"/{tools/answers,answer/p1,exam/pharm,exam/other,test,js/data,mock} "$T"/{bin,live,cache,home}; cd "$R" || exit 1
 git init -q . && git config user.name t && git config user.email t@t
 cp "$SRC"/tools/{answer-watch.sh,gadd.sh} tools/
 echo '{"p1":{"from":"2000-01-01","to":"2999-01-01"}}' > tools/answers/watch.json
 page() { printf '<h1>x</h1>\n<ol class="ag" id="g">%s</ol>\n' "$1"; }
-page 舊 > answer/p1/index.html; cp answer/p1/index.html "$T/live/"; touch sitemap.xml index.html llms.txt exam/pharm/index.html
+page 舊 > answer/p1/index.html; cp answer/p1/index.html "$T/live/"; touch sitemap.xml index.html llms.txt exam/pharm/index.html exam/other/index.html mock/index.html
 echo "import os;p='$T/news';print(open(p).read(),end='') if os.path.exists(p) else None" > tools/answer-fetch.py   # 有 news 檔＝有新答案
-echo "const fs=require('fs');if(fs.existsSync('$T/news')){fs.copyFileSync('$T/new.html','answer/p1/index.html');fs.unlinkSync('$T/news')}" > tools/build-pages.js
-echo > test/test.js; echo "require('fs').appendFileSync('$T/ping','x\n')" > tools/indexnow-ping.mjs; sed -i 's/require(.fs.)/(await import("fs"))/' tools/indexnow-ping.mjs
+echo "const fs=require('fs');if(fs.existsSync('$T/news')){fs.copyFileSync('$T/new.html','answer/p1/index.html');fs.unlinkSync('$T/news');for(const f of ['exam/other/index.html','mock/index.html','index.html','llms.txt','exam/new-'+Date.now()+'.html'])fs.appendFileSync(f,'改\\n')}" > tools/build-pages.js
+echo "process.exit(require('fs').existsSync('$T/bad')?1:0)" > test/test.js; echo "require('fs').appendFileSync('$T/ping','x\n')" > tools/indexnow-ping.mjs; sed -i 's/require(.fs.)/(await import("fs"))/' tools/indexnow-ping.mjs
 echo "[ -e '$T/down' ] && exit 1; cp answer/p1/index.html '$T/live/'" > tools/cf-deploy.sh
 printf '#!/bin/sh\n[ -e "%s/off" ] && exit 22\ncat "%s/live/index.html"\n' "$T" "$T" > "$T/bin/curl"; chmod +x "$T/bin/curl"
 echo "cat >> '$T/sent'" > "$T/tg.sh"
@@ -30,4 +30,8 @@ run > /dev/null; t "$(n sent 已更新) $(n sent 線上還是舊的)" "1 1" "下
 touch "$T/off"; rm "$T/down"; bash tools/cf-deploy.sh; run > /dev/null; t "$(n sent 已更新)" 1 "網站連不上不算數"
 rm "$T/off"; t "$(run)" 0 "對上後離開碼 0"; t "$(n sent 已更新) $(n ping) $(n sent 乙科公布)" "2 2 1" "線上變新後補通知"
 run > /dev/null; t "$(n sent 已更新)" 2 "通知過就劃掉"
+clean() { git status --porcelain | wc -l; }
+t "$(clean)" 0 "全量重產動到的其他頁都有提交，沒留髒檔"
+touch "$T/bad"; news 新三 "丙科公布"; t "$(run) $(clean)" "1 0" "測試沒過：其他頁一起退回，不擋下一小時"
+rm "$T/bad"; news 新三 "丙科公布"; t "$(run) $(n sent 丙科公布) $(clean)" "0 1 0" "下一小時照常上架"
 exit $F

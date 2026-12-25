@@ -576,8 +576,8 @@
     '本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 ': 'This site uses Microsoft Clarity to record anonymous interaction data such as clicks and scrolling, to help us improve the site. See ',
     'Microsoft 隱私權聲明': 'Microsoft Privacy Statement',
     '。登入信箱、付款與後台頁面不在記錄範圍，輸入欄位的文字一律遮蔽。': '. Sign-in, payment and admin pages are excluded, and text typed into input fields is always masked.',
-    '不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳，換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。':
-      'Without signing in, your answers, wrong-answer book and statistics live only in this device’s browser and are not uploaded; switch device or clear your browser data and they are gone. Sign in and they sync to the cloud, so you can carry on from another device.',
+    '不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。':
+      'Without signing in, your answers, wrong-answer book and statistics live only in this device’s browser and are not uploaded. The one exception is exporting an Anki deck (.apkg): the question numbers and your nickname are sent to our server to build the file, then deleted. Switch device or clear your browser data and they are gone. Sign in and they sync to the cloud, so you can carry on from another device.',
     '常見問題': 'FAQ',
     'Q：要收費嗎？': 'Q: Does it cost anything?',
     'A：題目與詳解永久免費，也沒有廣告。': 'A: Questions and explanations are free forever, and there is no advertising.',
@@ -585,8 +585,8 @@
     'A：標準答案完全採用考選部公布的版本；若該題有公布更正答案，本站以更正後的為準。':
       'A: The answer keys are exactly those published by the Ministry of Examination; where a correction was published, we follow it.',
     'Q：我的作答紀錄會不見嗎？': 'Q: Can my records disappear?',
-    'A：紀錄存在你自己的瀏覽器裡（localStorage），不會上傳。清除瀏覽器資料或換裝置就會不見。':
-      'A: They are stored in your own browser (localStorage) and never uploaded. Clearing browser data or changing device will lose them.',
+    'A：不登入時，紀錄只存在你自己的瀏覽器裡（localStorage），不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。清除瀏覽器資料或換裝置就會不見。登入之後會同步到雲端，換手機也看得到，並且隨時可以匯出帶走。':
+      'A: Without signing in, they are stored only in your own browser (localStorage) and are not uploaded. The one exception is exporting an Anki deck (.apkg): the question numbers and your nickname are sent to our server to build the file, then deleted. Clearing browser data or changing device will lose them. Once you sign in they sync to the cloud, so another phone shows them too, and you can export them at any time.',
     '版本紀錄': 'Changelog',
 
     /* --- 頁首頁尾（靜態 HTML） --- */

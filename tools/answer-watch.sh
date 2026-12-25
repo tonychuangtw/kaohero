@@ -45,14 +45,15 @@ verify 1
 [ -n "$ACTIVE" ] || exit 0
 exec 8> "$CACHE/kaohero-exp-commit.lock"
 flock -w 900 8 || { sayonce lock "🔴 考後答案頁：等題庫的鎖 15 分鐘拿不到，下一小時再試。"; exit 1; }
-P=(tools/answers answer exam/pharm sitemap.xml)
-DIRTY=$(git status --porcelain -- js/data exam mock answer tools/answers sitemap.xml index.html llms.txt | head -3)
+# 產頁是全量重產，別的頁也可能跟著變：提交、退回都要涵蓋它會寫的全部路徑，漏掉就留下髒檔、下一小時停查（2026-12-26 夜檢）
+P=(tools/answers answer exam mock sitemap.xml index.html llms.txt)
+DIRTY=$(git status --porcelain -- js/data "${P[@]}" | head -3)
 [ -z "$DIRTY" ] || { sayonce dirty "🔴 考後答案頁：有沒提交的檔，這次沒查。先提交或退回：
 $DIRTY"; exit 1; }
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 NEWS=$(timeout 600 python3 tools/answer-fetch.py 2> "$T/err"); RC=$?
 [ $RC = 0 ] || sayonce fetch "🔴 考後答案頁：查考選部答案有問題，下一小時會再試。$(tail -3 "$T/err")"
-back() { git reset -q -- "${P[@]}"; git checkout -q -- "${P[@]}"; git clean -fdq -- tools/answers answer; }
+back() { git reset -q -- "${P[@]}"; git checkout -q -- "${P[@]}"; git clean -fdq -- tools/answers answer exam mock; }
 [ -n "$NEWS" ] || { back; log "沒有新答案"; exit $RC; }
 if ! node tools/build-pages.js --write > "$T/out" 2>&1 || ! node test/test.js > "$T/out" 2>&1; then
   back; sayonce test "🔴 考後答案頁：考選部有新答案，但產頁或測試沒過，已退回，要人看。$(tail -3 "$T/out")"; exit 1

@@ -1,10 +1,12 @@
 /* 匿名流量計數（2026-12-13 推廣企劃 D1）
    每頁送一次、SPA 換路由再送一次；window.khHit('事件名') 記事件（交卷、匯出…）。
-   不用 cookie、不存 localStorage；後端不存 IP（每日換鹽的雜湊）。只在正式網域送，
+   不用 cookie、不存 localStorage（自家測試的 ?nohit 記號只在 sessionStorage）；後端不存 IP（每日換鹽的雜湊）。只在正式網域送，
    本機測試與 smoke 不會灌數字。後端 /api/kgh/hit（claude-shared/.../backend/kaohero.js）。 */
 (function () {
   var H = location.hostname;
   var live = /(^|\.)kaohero\.com$/.test(H);
+  // 自家逛站測試：網址帶 ?nohit 開一次，這個分頁就不送計數，關掉分頁就恢復（2026-12-26 夜檢；兩次逛站被算成藥師訪客）
+  try { if (/[?&]nohit\b/i.test(location.search)) sessionStorage.setItem('kh-nohit', '1'); if (sessionStorage.getItem('kh-nohit')) live = false; } catch (e) {}
   var A = ((window.KH_CONFIG && window.KH_CONFIG.API_BASE) || 'https://api.kaohero.com') + '/api/kgh/hit';
   function send(o) {
     if (!live) return;

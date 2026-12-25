@@ -9,9 +9,12 @@
 「看 2 頁以上」＝當天瀏覽 2 頁以上的訪客，當作真正讀過內容的人數。
 「疑似爬蟲」＝當天只有一筆、電腦、沒有來源、落在靜態頁（不是首頁或站內 #/ 頁）的代號。12/23 一夜 84 個、每個看不同頁，
 平常一天 0～9 個。Anki 牌組卡背的連結帶 #/anki，這種只看一頁也算真人，不扣，另外單列人數（12/24）；推廣判定看「扣掉疑似爬蟲」那組平均，不然會被灌到達標（可能誤扣少數直接開網址的真人）。
-「重開分頁」＝電腦、沒有來源、當天只有一筆，而且同一個站內頁（/#/…）在期間內有 6 個以上這種代號、分在 3 天以上：
+「重開分頁」＝電腦、沒有來源、當天只有一筆，而且同一個站內頁（/#/…）在昨天往前 7 天內有 6 個以上這種代號、分在 3 天以上：
 同一台瀏覽器每天重開舊分頁，代號每天、每次連線會變，看起來像很多人（12/25 查 #/paper/pt-115-2-pt3：6 天 21 個代號，
-Clarity 是 1 個使用者；brain、runner、scout 的瀏覽紀錄都沒有這頁）。跟疑似爬蟲一起扣。"""
+Clarity 是 1 個使用者；brain、runner、scout 的瀏覽紀錄都沒有這頁）。跟疑似爬蟲一起扣。
+固定看昨天往前 7 天（2026-12-26 夜檢：以前看整個查詢期間，查的天數不同、扣的頁就不同），被扣的頁會印出來。
+自家逛站：12/24 19:38 與 12/25 09:34 兩筆各 20 次瀏覽，對得上兩次逛站時間（修正在同晚 20:51、當天 10:44 上線），列在 OWN 排除；
+以後逛站開 https://kaohero.com/?nohit，整個分頁都不計數（js/hit.js）。"""
 import sqlite3, sys, os, re
 from collections import Counter
 DB = os.path.expanduser('~/TelegramClaude/claude-shared/projects/LanExamMock/backend/progress.db')
@@ -24,7 +27,10 @@ q0 = min([since] + win[:1])
 rows = c.execute('select day,vid,path,ev,ref,mob from kgh_hits where day>=? order by ts', (q0,)).fetchall()
 LOCAL = ('127.0.0.1', 'localhost', '[::1]')
 drop = {r[1] for r in rows if r[4] and any(h in r[4] for h in LOCAL)}   # 整個代號都排除：同一位測試者後續的頁面沒有 ref
-rows = [r for r in rows if r[1] not in drop]
+OWN = (('2026-12-24', 'c345218f'), ('2026-12-25', 'ffb64ae7'))   # 自家逛站（時間對過），代號前 8 碼
+own = {(r[0], r[1]) for r in rows if (r[0], r[1][:8]) in OWN}
+rows = [r for r in rows if r[1] not in drop and (r[0], r[1]) not in own]
+if own: print(f'（排除自家逛站：{len(own)} 個訪客代號）')
 if drop: print(f'（排除本機測試流量：{len(drop)} 個訪客代號）')
 print(f'近 {days} 天（台北 {since} 起）：瀏覽 {sum(1 for r in rows if not r[3] and r[0] >= since)}、事件 {sum(1 for r in rows if r[3] and r[0] >= since)}')
 PHA = re.compile(r'/(exam|answer|paper)/pha-|/(exam|mock)/pharm(/|$)')
@@ -43,9 +49,11 @@ for (d, v), h in per_v.items():
     p, e, ref, m = h[0]
     if len(h) == 1 and not e and not ref and not m and p.startswith('/#/') and '#/anki' not in p: one.setdefault(p, []).append((d, v))
 tab = {}
-for p, x in one.items():
-    if len(x) >= 6 and len({d for d, _ in x}) >= 3:
+for p, x in sorted(one.items()):
+    w = [(d, v) for d, v in x if d in win]
+    if len(w) >= 6 and len({d for d, _ in w}) >= 3:
         for d, v in x: tab.setdefault(d, set()).add(v)
+        print(f'（重開分頁：{p}，7 天 {len(w)} 個代號、{len({d for d, _ in w})} 天，已扣）')
 by = {}
 for d, v, p, e, ref, m in rows:
     x = by.setdefault(d, [set(), 0, set(), Counter()]); x[0].add(v); x[1] += 0 if e else 1

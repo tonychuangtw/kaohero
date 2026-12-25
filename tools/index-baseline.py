@@ -17,6 +17,10 @@ OUT = os.path.join(HERE, 'index-baseline.json')
 SAMPLE = os.path.join(HERE, 'index-sample.json')
 # 考後答案頁（H4）另外列，不混入上面 30 頁的判定
 ANSWERS = ['https://kaohero.com/answer/pha-115-2/', 'https://kaohero.com/answer/pha-116-1/']
+# 線在 Search Console 按過「要求建立索引」的 14 頁（12/20 按 5 頁、12/24 按 9 頁），另外列。
+# 這組是人工送審的，被收只能說「開始被收」，不能算 H1 瘦身的成效；兩個答案頁兩邊都會出現（2026-12-26 夜檢）
+B = 'https://kaohero.com/'
+MANUAL = [B, B + 'exam/pharm/', B + 'mock/pharm/', *ANSWERS] + [B + f'exam/pha-115-2-ph{n}/' for n in (1, 2, 3, 4, 6)] + [B + f'exam/pha-115-1-ph{n}/' for n in (1, 2, 3, 4)]
 START, JUDGE = datetime.date(2026, 12, 16), datetime.date(2027, 1, 13)
 
 
@@ -92,6 +96,12 @@ def answer_line(res):
     return out
 
 
+def manual_line(res):
+    n = sum(1 for v in res.values() if v[0] == 'indexed'); e = sum(1 for v in res.values() if v[0] == 'error'); home = res.get(B, ('',))[0] == 'indexed'
+    return (f"手動送審 {len(res)} 頁（另計，不算 H1 成效）：" + ('首頁早就有收；其餘 ' if home else '') + f"{len(res) - home} 頁" + (f"有 {n - home} 頁開始被收" if n > home else '還沒開始被收')
+            + (f"，{e} 頁這次查不到" if e else '') + '。')
+
+
 def main():
     watch = '--watch' in sys.argv
     urls = [a for a in sys.argv[1:] if a.startswith('http')] or json.load(open(SAMPLE))
@@ -105,15 +115,20 @@ def main():
     today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date()
     good, msg = report(res, today)
     if good and tok: msg += sitemap_line(tok)
-    ans = {}
+    ans, man = {}, {}
     if good and tok and len(sys.argv) == 1 + watch:   # 指定網址時不另查
         ans = {u: inspect(u, tok) for u in ANSWERS}
         for u, (k, c) in ans.items(): print(f'  {k:8s} {c:44s} {u}')
         msg += answer_line(ans)
+        with ThreadPoolExecutor(max_workers=5) as ex:
+            man = dict(zip(MANUAL, ex.map(lambda u: ans.get(u) or inspect(u, tok), MANUAL)))
+        for u, (k, c) in man.items():
+            if u not in ans: print(f'  {k:8s} {c:44s} {u}')
+        msg += manual_line(man)
     if watch and good:
         all_ = [x for x in json.load(open(OUT)) if x['day'] != str(today)]
         all_.append({'day': str(today), 'checked': len(res), 'indexed': sum(1 for v in res.values() if v[0] == 'indexed'),
-                     'pages': {u: v[1] for u, v in res.items()}, 'answers': {u: v[0] for u, v in ans.items()}})
+                     'pages': {u: v[1] for u, v in res.items()}, 'answers': {u: v[0] for u, v in ans.items()}, 'manual': {u: v[0] for u, v in man.items()}})
         json.dump(all_, open(OUT, 'w'), ensure_ascii=False, indent=1)
     print('MSG:' + msg)
     sys.exit(0 if good else 1)

@@ -505,6 +505,19 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   }
 }
 
+// 「不會上傳」都要講明例外：匯出 Anki 會送題號與暱稱（2026-12-25 夜檢，匯出頁改過、首頁與說明頁漏改）；中英文鍵要對得上
+{
+  const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+  for (const f of ['index.html', 'llms.txt', 'js/app.js', 'js/i18n.js']) {
+    for (const m of rd(f).matchAll(/不會上傳(?!；只有匯出 Anki 牌組)|(?:not|never) uploaded(?!\. The one exception is exporting an Anki)/g))
+      ok(false, `${f} 說「${m[0]}」卻沒寫匯出 Anki 的例外：${rd(f).slice(m.index - 20, m.index + 30)}`);
+  }
+  const app = rd('js/app.js').replace(/'\s*\n\s*\+ '/g, ''), dict = rd('js/i18n.js');
+  const ks = [...app.matchAll(/T\('([^']*不會上傳[^']*)'\)/g)].map(m => m[1]);
+  ok(ks.length === 2, `app.js 應有兩處「不會上傳」，實得 ${ks.length}`);
+  ks.forEach(k => ok(dict.includes(`'${k}':`), `i18n.js 沒有這句的英文：${k.slice(0, 40)}`));
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

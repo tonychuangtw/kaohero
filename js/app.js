@@ -235,7 +235,10 @@
     if (now === authWas) return;
     authWas = now;
     boardCache = {};                 // 榜上的「我」跟著帳號走，換帳號要重抓
-    if (AUTH_VIEWS[(location.hash.replace(/^#\/?/, '').split('/')[0] || 'home')]) render();
+    // 模考成績頁（交卷後）：這時才登入也要上榜、英雄榜要重畫（2026-12-26 夜檢）；作答中的不動
+    var graded = quiz && quiz.graded && (pageName() === 'quiz' || pageName() === 'paper');
+    if (graded && now) sendScore();
+    if (graded || AUTH_VIEWS[pageName()]) render();
   });
 
   document.getElementById('burger').onclick = function () {
@@ -1925,6 +1928,24 @@
     main.appendChild(s);
   }
 
+  /* 交卷時登入中就送；交卷後才登入，由 kh-auth 補送。一份只送一次。 */
+  function sendScore() {
+    if (!signedIn() || !quiz.graded || quiz.sent) return;
+    quiz.sent = 1;
+    kghApi('POST', '/score', {
+      sid: quiz.sid, spec: quiz.spec || 'full', nick: state.nick || undefined,
+      score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length,
+    }, function () { boardCache = {}; render(); });
+    // 排名賽另外交一份到固定題組那張表，回來的就是百分位與分數分布（2026-09-23）
+    if (quiz.ranked && quiz.setid && window.KHRank) {
+      window.KHRank.submit(rankApi(), {
+        sid: quiz.sid, spec: quiz.spec || 'full', setid: quiz.setid,
+        nick: state.nick || undefined,
+        score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length, secs: quiz.secs,
+      }, function (err, d) { rankData = err ? null : d; render(); });
+    }
+  }
+
   function gradeMock(timeUp) {
     stopMockTimer();
     quiz.ok = 0;
@@ -1944,20 +1965,7 @@
       date: new Date().toISOString().slice(0, 10) });
     state.mocks = state.mocks.slice(0, 30);
     save();
-    if (signedIn()) {
-      kghApi('POST', '/score', {
-        sid: quiz.sid, spec: quiz.spec || 'full', nick: state.nick || undefined,
-        score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length,
-      }, function () { boardCache = {}; render(); });
-      // 排名賽另外交一份到固定題組那張表，回來的就是百分位與分數分布（2026-09-23）
-      if (quiz.ranked && quiz.setid && window.KHRank) {
-        window.KHRank.submit(rankApi(), {
-          sid: quiz.sid, spec: quiz.spec || 'full', setid: quiz.setid,
-          nick: state.nick || undefined,
-          score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length, secs: quiz.secs,
-        }, function (err, d) { rankData = err ? null : d; render(); });
-      }
-    }
+    sendScore();
     buildNav(); markNav(); render();
   }
 
@@ -2338,7 +2346,7 @@
     c.appendChild(el('h3', 'ph', T('Q：答案是誰訂的？')));
     c.appendChild(el('p', null, T('A：標準答案完全採用考選部公布的版本；若該題有公布更正答案，本站以更正後的為準。')));
     c.appendChild(el('h3', 'ph', T('Q：我的作答紀錄會不見嗎？')));
-    c.appendChild(el('p', null, T('A：不登入時，紀錄只存在你自己的瀏覽器裡（localStorage），不會上傳；'
+    c.appendChild(el('p', null, T('A：不登入時，紀錄只存在你自己的瀏覽器裡（localStorage），不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。'
       + '清除瀏覽器資料或換裝置就會不見。登入之後會同步到雲端，換手機也看得到，並且隨時可以匯出帶走。')));
     c.appendChild(el('h3', 'ph', T('Q：要收費嗎？')));
     c.appendChild(el('p', null, T('A：題目與詳解永久免費，也沒有廣告。')));
@@ -2356,7 +2364,7 @@
       T('試題與標準答案取自考選部「考畢試題查詢平臺」公開之考畢試題與測驗式試題標準答案（政府資訊公開資料）。')
       + T('若標準答案有公布更正，本站以更正後的答案為準。站上的詳解與所有文案皆為本站自行撰寫。')));
     c.appendChild(el('h3', 'ph', T('資料存在哪裡')));
-    c.appendChild(el('p', null, T('不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳，換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。')));
+    c.appendChild(el('p', null, T('不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。')));
     var cl = el('p', 'muted', T('本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 '));
     var cla = el('a', null, T('Microsoft 隱私權聲明'));
     cla.href = 'https://privacy.microsoft.com/privacystatement'; cla.target = '_blank'; cla.rel = 'noopener';

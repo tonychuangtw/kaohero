@@ -139,7 +139,7 @@ def tryok(*a):
 put(full[1:]); ok(not tryok('看過了') and not tryok(ev), '手改單沒附證據、少一題都不能簽')
 put([{'q': hs[0], 'src': '民法 1', 'quote': '民事，條文沒有這樣寫的'}] + full[1:]); ok(not tryok(ev), '原句不在條文裡不能簽')
 put([{'q': hs[0], 'src': '民法 1', 'quote': '民事，法律所未規定者，依習慣'}] + full[1:]); ok(tryok(ev, 'x') and m.jload(m.CHECK)['list'][-1]['status'] == 'ok', '證據齊全可以簽')
-m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單'); m.check(['ok', str(n0 + 1), 'x'])
+m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單')
 xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
 c = m.collections.Counter((x[2]['waskind'], x[2]['way']) for x in m.strat(xs)); ok(len(c) == 4 and min(c.values()) >= 2 and 18 <= sum(c.values()) <= 26, f'空白題抽驗要分層：{c}')
 # 5b. 寫進題庫的順序與還原：假的 git／node，在暫存目錄裡跑

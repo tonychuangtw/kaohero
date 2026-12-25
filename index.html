@@ -33,7 +33,7 @@
 {"@type":"Question","name":"收錄哪些國家考試？","acceptedAnswer":{"@type":"Answer","text":"目前收錄公職考試（高普考、地方特考、初等考試、警察特考、移民特考、退除役軍人轉任公務人員考試、國安特考、司法特考、關務／身障／國稅特考）、醫事人員考試（醫師、牙醫師、中醫師、藥師、護理師、醫事檢驗師、物理治療師、職能治療師、營養師、醫事放射師、呼吸治療師、獸醫師、助產師、驗光師、語言治療師、聽力師、牙體技術師、心理師、公共衛生師）、導遊領隊考試、教師資格考、社會工作師、不動產經紀人與記帳士、律師一試、消防設備人員，共 5,053 卷、249,661 題。"}},
 {"@type":"Question","name":"國考考古題解答在哪裡看？","acceptedAnswer":{"@type":"Answer","text":"每一卷都有自己的頁面，列出全部題目與考選部公布的標準答案（有更正時以更正後為準）。線上作答時每題答完就顯示解答與逐題詳解，不必自己對答案。"}},
 {"@type":"Question","name":"可以線上模擬考嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。整卷模擬考照該科實際題數倒數計時，作答中不揭曉答案，交卷後整卷批改並列出弱點主題。另有每週排名賽，同一週同一科的人拿到同一份題組，交卷後可看自己贏過多少人。"}},
-{"@type":"Question","name":"練習紀錄存在哪裡？換手機會不見嗎？","acceptedAnswer":{"@type":"Answer","text":"預設存在你這台裝置的瀏覽器裡，不會上傳。若使用 Google 帳號登入，練習紀錄與錯題本會同步到雲端，換裝置可以接續。"}},
+{"@type":"Question","name":"練習紀錄存在哪裡？換手機會不見嗎？","acceptedAnswer":{"@type":"Answer","text":"預設存在你這台裝置的瀏覽器裡，不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。若使用 Google 帳號登入，練習紀錄與錯題本會同步到雲端，換裝置可以接續。"}},
 {"@type":"Question","name":"怎麼用最有效率？","acceptedAnswer":{"@type":"Answer","text":"建議先用整卷測驗抓出弱點，再用錯題本反覆練答錯的題目，最後看弱點統計確認哪一科、哪個主題還沒穩。每題作答後都會立刻顯示詳解。"}},
 {"@type":"Question","name":"國考考古題可以下載嗎？需要安裝 App 嗎？","acceptedAnswer":{"@type":"Answer","text":"原卷 PDF 可到考選部考畢試題查詢平臺下載，但下載後要自己對答案。考英雄是直接線上作答、即時顯示解答與詳解；答錯的題可以匯出成可列印的 PDF 講義或 Anki 卡片。手機瀏覽器打開就能用，不必安裝 App。"}}
 ]}
@@ -127,7 +127,7 @@ if(o.lang==='en')r.setAttribute('lang','en');}catch(e){}})(document.documentElem
 <h3>可以線上模擬考嗎？</h3>
 <p>可以。整卷模擬考照該科實際題數倒數計時，作答中不揭曉答案，交卷後整卷批改並列出弱點主題。另有每週排名賽，同一週同一科的人拿到同一份題組，交卷後看得到自己贏過多少人。</p>
 <h3>練習紀錄存在哪裡？換手機會不見嗎？</h3>
-<p>預設存在你這台裝置的瀏覽器裡，不會上傳。登入之後紀錄與錯題本會同步到雲端，換裝置可以接續。</p>
+<p>預設存在你這台裝置的瀏覽器裡，不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。登入之後紀錄與錯題本會同步到雲端，換裝置可以接續。</p>
 <h3>怎麼用最有效率？</h3>
 <p>先整卷測驗抓弱點，再用錯題本練答錯的題，最後看弱點統計確認哪個主題還沒穩。每題作答後都會立刻顯示詳解。</p>
 <h3>國考考古題可以下載嗎？需要安裝 App 嗎？</h3>
@@ -177,7 +177,7 @@ if(o.lang==='en')r.setAttribute('lang','en');}catch(e){}})(document.documentElem
      單層的話請求會搶在首次繪製前發出，Lighthouse 就把 LCP 算成依賴這些腳本（實測 8 次中 4 次 LCP 4 s）。
      兩層 rAF 仍會偶發搶先（首格可能沒有「內容繪製」），所以支援 PerformanceObserver 的瀏覽器改成
      「收到 first-contentful-paint 才載」，不支援的才退回兩層 rAF；背景分頁不繪製，另有 1.5 秒保底。 -->
-<script>(function(){var L=['js/config.js?v=69abbcec62','js/i18n.js?v=2ba221e805','js/prev.js?v=7c6c4f10a3','js/data/exams.js?v=5f591a62ad','js/versions.js?v=335b821eec','js/dialog.js?v=f9fc27acb1','js/report.js?v=c5751c4ec8','js/admin.js?v=3670ebe64e','js/pay.js?v=862babd141','js/diagnose.js?v=d2f8a66008','js/rank.js?v=c8629bf88c','js/export.js?v=d3690f6a86','js/motion.js?v=4a97cdb4a9','js/app.js?v=abdd4f5667','js/sync.js?v=8f5462361e','js/hit.js?v=751568ff84','js/clarity.js?v=19f050e383'],done=0;
+<script>(function(){var L=['js/config.js?v=69abbcec62','js/i18n.js?v=f5341d9edd','js/prev.js?v=7c6c4f10a3','js/data/exams.js?v=5f591a62ad','js/versions.js?v=335b821eec','js/dialog.js?v=f9fc27acb1','js/report.js?v=c5751c4ec8','js/admin.js?v=3670ebe64e','js/pay.js?v=862babd141','js/diagnose.js?v=d2f8a66008','js/rank.js?v=c8629bf88c','js/export.js?v=d3690f6a86','js/motion.js?v=4a97cdb4a9','js/app.js?v=9be30a3bce','js/sync.js?v=8f5462361e','js/hit.js?v=fe91e77a35','js/clarity.js?v=19f050e383'],done=0;
 function go(){if(done++)return;L.forEach(function(s){var e=document.createElement('script');e.src=s;e.async=false;document.body.appendChild(e);});}
 var po=0;try{new PerformanceObserver(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(go,0);}}).observe({type:'paint',buffered:true});po=1;}catch(e){}
 if(!po&&window.requestAnimationFrame)requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(go,0);});});setTimeout(go,1500);})();</script>

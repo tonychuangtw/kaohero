@@ -739,6 +739,22 @@ ok((await ev(`document.querySelector('#main').textContent`)).includes('及格標
 ok(await ev(`(JSON.parse(localStorage.getItem('kaohero.v1')||'{}').mocks||[]).length === 1`),
    '模擬考成績寫入紀錄');
 ok(await ev(`!document.querySelector('#main .mk-clock')`), '交卷後倒數停止');
+// --- 交卷後才登入：成績補送一次、英雄榜重畫（2026-12-26 夜檢）---
+{
+  const need = () => ev(`document.querySelector('#main').textContent.includes('要讓自己的成績上榜')`);
+  ok(await need(), '沒登入的成績頁提示登入才上榜');
+  await ev(`(()=>{window.__o={X:XMLHttpRequest,K:window.KHSync};window.__q=[];
+    window.XMLHttpRequest=function(){this.setRequestHeader=()=>{};this.open=(m,u)=>{this.k=m+' '+u.replace(/^.*\\/api\\/kgh/,'').split('?')[0]};
+      this.send=()=>{window.__q.push(this.k);setTimeout(()=>{this.status=200;this.responseText=this.k.includes('/board')?'{"rows":[{"nick":"真人甲","score":100}]}':'{}';this.onload&&this.onload()},10)}};
+    window.KHSync={signedIn:()=>({email:'x@y.z'}),token:()=>'t'};
+    for(let i=0;i<2;i++)window.dispatchEvent(new CustomEvent('kh-auth',{detail:{email:'x@y.z'}}))})()`);
+  await sleep(500);
+  ok(!(await need()), '登入後成績頁重畫，不再叫人登入');
+  ok(await ev(`window.__q.filter(x=>x==='POST /score').length === 1`), '交卷後才登入，成績補送剛好一次：' + await ev(`window.__q.join(',')`));
+  ok(await ev(`document.querySelector('#main .bd-list').textContent.includes('真人甲')`), '登入後英雄榜換成後端的榜');
+  await ev(`(()=>{window.XMLHttpRequest=window.__o.X;window.KHSync=window.__o.K;window.dispatchEvent(new CustomEvent('kh-auth',{detail:null}))})()`);
+  await sleep(200); ok(await need(), '登出後成績頁也跟著變回未登入');
+}
 
 // --- 模考後的弱點診斷與補弱題單（2026-09-21）---
 ok((await ev(`document.querySelector('#main').textContent`)).includes('弱點診斷'), '結算頁有弱點診斷');
