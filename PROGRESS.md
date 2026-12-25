@@ -1,12 +1,12 @@
 STATUS: blocked
 OBJECTIVE: 【暫停，Tony 說再做才接】詳解總複查大批（Tony TG 5602 選 B；回收單 1222-2156-xp、1222-2157-89）：已上架卷重查一遍，再查待上架卷，順序見 tools/exp-review-all.sh。全站選擇題詳解已寫完；題數一律跑 `node tools/exp-stats.js`，待上架卷引到修過法條的題數跑 `node tools/release-next.js --law`（上架當週查）。每天 07:00 自動上架 2 組照常。寫作由本線當班的引擎寫、走訂閱。
 NEXT_ACTION: 沒有要自己接的工作；詳解總複查暫停中，⛔ 不開、不問 Tony 要不要接、不提醒（他 12/24 18:11 TG 5730 選「換週後先停」）。【停在哪】12/24 19:35 週額度到 90% 自動收工（回收單 1224-1740-rh）。這次做 320 份 12,385 題、改 2,880 題。合計做完 3,279 份 181,824 題、改 16,426 題：pha 168、jan 1,784 做完，blank 跑完，law 1,259／1,260（剩的 1 份沒有要看的題），rest 68／1,825、剩 1,757 份，held 0／2,180。沒有審到一半的卷；法規段的上網查證已跑完，rest 段存疑還有 19 題沒上網查（12/26 用 exp-review.py 的 doubts() 重算，舊寫的 28 作廢；清單在 tools/exp-review-doubts.json，verify --stage rest 會自動挑出來）。抽驗第 1～122 份都簽過。份數重算：python3 ~/.cache/kaohero/work/stage-left.py。【怎麼接】Tony 說再做、講了上限後才動：改 exp-review.py 的 CAP、FROM、RESET 三個值，跑 python3 test/exp-review-test.py，再照 tools/exp-review-all.sh 檔頭那行開跑（會從沒做完的接）。停止用的計時器已經不在，復工先重建（見【復工待辦】第一項）。自動叫醒的日期見 BLOCKERS。正解存疑看 docs/answer-doubt.md（分「還沒查」「已手查、沒找到可靠出處」兩段，題數由腳本產生；只有「還沒查」要處理）。兩次盲評都判錯的詳解：重級已在站上掛「還在查證」，題數看 exp-stats 的「詳解存疑」，其餘等總複查復工時先做，不催。復工後另有兩項待辦，見下方【復工待辦】。
-【每天】手改「重級」存疑詳解 20 題（夜檢 12/25；不開批次、不算總複查重啟，本線醒著時就做）：1 月考科（醫事各科、初等考）的法條題與計算題先做，再做其他 1 月考科；清單 node tools/exp-doubt-live.js 的判法、tools/exp-review-doubts.json；逐題對條文或教科書後用 python3 tools/hand-fix.py 寫入；Claude 週額度到 80% 當天不做；做完在 explanations 案子頁記剩餘題數（12/26 做 42 題，剩 548）。滿 40 題自動開抽驗單，簽核要附證據 json（python3 tools/exp-review.py check ok N 證據.json "備註"）。
+【每天】手改「重級」存疑詳解 20 題（夜檢 12/25；不開批次、不算總複查重啟；每天收到【每晚檢視】派工時一起做，那天沒派工就在下次醒來時補）：1 月考科（醫事各科、初等考）的法條題與計算題先做，再做其他 1 月考科；清單 node tools/exp-doubt-live.js 的判法、tools/exp-review-doubts.json；逐題對條文或教科書後用 python3 tools/hand-fix.py 寫入；Claude 週額度到 80% 當天不做；做完在 explanations 案子頁記剩餘題數（12/26 做 42 題，剩 548）。滿 40 題自動開抽驗單，簽核要附證據 json（python3 tools/exp-review.py check ok N 證據.json "備註"）。
 【例行】（週日 09:30 由 kaohero-weekly-review.timer 叫醒；只做這裡列的，暫停中不開 AI 批次）① 未來 7 天要上架的卷引到的修過法條：python3 tools/law-review.py --week，逐條核。② node tools/exp-stats.js：站上「詳解待複核」「勘誤待看」不是 0 就清（python3 tools/law-review.py --live --count；node tools/note-targets.js --only-live --list）。③ python3 tools/blockers-check.py 全過。④ 01/03 修法月檢後：法規改名補 law.ALIAS、施行日 ask 的人工看；就業保險法、性別平等工作法 12/02 的修正施行日還沒定，定了才改詳解；請假規則、留職停薪 7 題 1/1 施行後補一句新制。⑤ 部署檔數看 ~/.claude/cf-deploy.log，到 17,000 就處理搬 R2（#DE4Q，見 daily-update 案子頁；19,500 會停止部署）。
 VALIDATION: node test/test.js 全過、node test/lint.js 沒有輸出、bash test/release-test.sh 10 情境全過、python3 test/essay-grade-test.py、bash test/essay-resume-test.sh、python3 test/answer-test.py、bash test/answer-watch-test.sh、python3 test/index-watch-test.py、python3 tools/blockers-check.py、python3 test/exp-review-test.py（自己拿提交鎖，不可在持鎖中跑）、node test/clarity-leak.mjs（改 app.js 換頁或 clarity.js 時）；每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js 的輸出，不在這裡寫死（test.js 會擋）。
-BLOCKERS: 【詳解總複查】暫停，Tony 說再做才接（自 12/24），不催。等 Tony 的一件一個代號，寫法同案子頁「待確認」（python3 tools/blockers-check.py 會比對，Tony 回了或頁上改寫就同步改這行）。【金流】先緩（Tony 12/23 回 B）：扣掉疑似爬蟲與重開分頁後，全站 7 天平均到 50 位、藥師頁 3 位時，再問 monetization 頁「到時要問的四題」；在那之前不催。【其他】#DE4Q 邊緣快取的 Cache Rule：A 交一把有 Zone Rulesets 權限的 token／B 你自己到後台加（自 12/19）；#B57H 題目頁「依舊法出題」標示；#262Q LINE 社群 A′ 1/16 開藥師群／B′ 暫停到 1/25／C 結案（建議 A′；自 12/11）；#X7R7 外部連結四平台帳號 A 交帳密／B 砍到剩方格子＋Medium／C 都先不做（建議 B；自 12/20）。日期型（不用等人）：12/31 道路交通管理處罰條例第 35 條第 6、15 項與第 92-2 條施行（第 35 條其餘各項 10/31 已施行，54 題 12/23 核完）→ 當天手動 python3 tools/law-watch.py，只核引到這幾項的已上架題；2027-02-16 民法第 1223 條施行照同樣做法；12/27（週日）09:30 做【例行】；2027-01-01 請假規則、留職停薪辦法新制施行（1/3 月檢一起看）；01-13 09:00 推廣成效判定（kaohero-once-promo0113）；01-22 Anki 下載數；01-25 09:00 答案頁曝光（kaohero-once-answer0125）。
+BLOCKERS: 【詳解總複查】暫停，Tony 說再做才接（自 12/24），不催。等 Tony 的一件一個代號，寫法同案子頁「待確認」（python3 tools/blockers-check.py 會比對，Tony 回了或頁上改寫就同步改這行）。【金流】先緩（Tony 12/23 回 B）：扣掉疑似爬蟲與重開分頁後，全站 7 天平均到 50 位、藥師頁 3 位時，再問 monetization 頁「到時要問的四題」；在那之前不催。【其他】#DE4Q 邊緣快取的 Cache Rule：A 交一把有 Zone Rulesets 權限的 token／B 你自己到後台加（自 12/19）；#B57H 題目頁「依舊法出題」標示；#BSJK 模考英雄榜下加一句「部分名次為系統產生的練習對手」：A 加／B 不加（建議 A；自 12/26；名單本身照 TG 2255 不動）；#5EPX 公開的兩副藥師 Anki 有 5 題舊的錯詳解：A 1/8 前重傳、下架約 24 小時／B 考後再換（建議 A；自 12/26；他回 A 才重傳）；#262Q LINE 社群 A′ 1/16 開藥師群／B′ 暫停到 1/25／C 結案（建議 A′；自 12/11）；#X7R7 外部連結四平台帳號 A 交帳密／B 砍到剩方格子＋Medium／C 都先不做（建議 B；自 12/20）。日期型（不用等人）：12/31 道路交通管理處罰條例第 35 條第 6、15 項與第 92-2 條施行（第 35 條其餘各項 10/31 已施行，54 題 12/23 核完）→ 當天手動 python3 tools/law-watch.py，只核引到這幾項的已上架題；2027-02-16 民法第 1223 條施行照同樣做法；12/27（週日）09:30 做【例行】；2027-01-01 請假規則、留職停薪辦法新制施行（1/3 月檢一起看）；01-13 09:00 推廣成效判定（kaohero-once-promo0113）；01-22 Anki 下載數；01-25 09:00 答案頁曝光（kaohero-once-answer0125）。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh） ；付費與金流 https://tony-plans.pages.dev/kaohero/monetization 、SEO 與首頁效能 https://tony-plans.pages.dev/kaohero/seo （首頁數字 tools/home-stats.js；12/13 #4SEP 歸推廣） 、推廣企劃（蜘蛛網試點）https://tony-plans.pages.dev/kaohero/promotion （12/13 Tony 選 A；第 1 輪 #FVSY 已回；拷問第 2 輪 12/16 回「好」→ H1 12/16 上線，sitemap 現為 175 筆（藥師 168 卷＋考試頁、模考頁、答案頁等）、其餘卷頁與申論 noindex；成效 kaohero-index-watch.timer 每週日 09:00，判定日 2027-01-13；程式在本 repo 與後端 claude-shared/projects/LanExamMock/backend/kaohero.js） ；修法月檢 tools/law-watch.sh；申論恢復提醒 tools/essay-ref-resume-check.sh
-UPDATED: 2026-12-26 06:20 (台北，每晚檢視 12/25 的 20 條處理中，回收單 1226-0532-kc；模考英雄榜名單照 Tony TG 2255 復原，不要再拿掉；更早的紀錄在 git log)
+UPDATED: 2026-12-26 06:20 (台北，每晚檢視 12/25 的 20 條處理完：18 條做掉、2 條列待確認 #BSJK #5EPX，回收單 1226-0532-kc；模考英雄榜名單照 Tony TG 2255 復原，不要再拿掉；更早的紀錄在 git log)
 
 ## 【復工待辦】（總複查復工後才做；12/24 整理表頭時誤刪，12/25 補回）
 
@@ -227,13 +227,13 @@ brain 的 DNS 查詢 Cloudflare 隧道節點失敗，cloudflared 退出後自動
 存檔時間（台北）：2026-10-16 00:45
 
 ---
-OBJECTIVE: Tony 2026-09-23「全都做」指定的四件，依序 1→2→3→4：
+【9～10 月舊紀錄，已不適用】OBJECTIVE：Tony 2026-09-23「全都做」指定的四件，依序 1→2→3→4：
 　**① 補圖救回「有題目沒圖」的題 ② 官方答案與現行法衝突的題寫勘誤提醒
 　③ 詳解出處歸不出考點的修掉 ④ 模考排名（固定題組＋分數分布＋百分位）**
 　③④ 已完成上線；① 的圖全部補完，剩「補詳解」這條長尾在跑；② 批次進行中。
 　（變現工程仍卡在 Tony 那三件事，見下方「等 Tony 的三件事」；付費牆是關的，功能照常免費。）
 
-NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 已清 0（12/11 07:20 完成）；④ 抽 30 則勘誤對條文，錯 2 則以上整批複查；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
+【9～10 月舊紀錄，已不適用】NEXT_ACTION：② 勘誤第 109 批起；③ 待上架卷 law-impact 已清 0（12/11 07:20 完成）；④ 抽 30 則勘誤對條文，錯 2 則以上整批複查；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
 　沒在跑就照下面兩行重開（先 systemctl --user reset-failed）：
 　　systemd-run --user --unit essay-ref-pua -p WorkingDirectory=$PWD -E PATH="$PATH" -E HOME="$HOME" -E ESSAY_WARN_OK=fig,math,pua -E ESSAY_SHARD=0/2 -E ESSAY_TAG=pua /usr/bin/bash tools/essay-ref-batch.sh 12 0
 　　同一行換 essay-ref-fig／ESSAY_SHARD=1/2／ESSAY_TAG=fig
@@ -329,13 +329,13 @@ NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 已清 0（1
 　　 09/27 10:22 Tony 問為什麼這麼慢 → 12:40 起分兩支：Claude 只寫法律科（`ESSAY_SCOPE=law … 12 0`，在跑），
 　　 其他科改 Gemini flash，13:05 Tony OK 後全速在跑（`REF_ENGINE=agy ESSAY_SCOPE=nolaw bash tools/essay-ref-batch.sh 20 0`）；兩支沒在跑就各自重跑同一行
 　　 23:35 Tony 同意改順序：先寫全部科目 110 年起（約 1.8 萬題、約一週），再回頭寫舊年度（`ESSAY_RECENT` 可調）沒在跑就重跑同一行；撞額度會自己停
-VALIDATION: 前端 `node test/test.js`（62,417 項）、`node test/smoke.mjs`、`node test/rank-test.js`（9 項）全綠；
+【9～10 月舊紀錄，已不適用】VALIDATION：前端 `node test/test.js`（62,417 項）、`node test/smoke.mjs`、`node test/rank-test.js`（9 項）全綠；
 　後端 `node test/kgh-rank-test.js`（15 項）、`kgh-pay-test.js`（32 項）、`kgh-export-test.js`、`kgh-board-test.js` 全綠。
 　補圖抽查：Read 開 webp 確認圖表完整（102 年初等經濟學大意 #15 的表格）。
 　對照表 `figmap.py --check` 拿 1,026 卷既有圖檔驗證，0 不一致。
 　主題歸類 `topic-audit`：135 好／164 普通／0 差（改之前 135／156／8）。
 　後端已 `sudo systemctl restart lanexammock-backend`，`/api/kgh/rank` 回 401（有路由、要登入）而非 404。
-BLOCKERS: 申論批改等 Tony 開 Anthropic API 帳號儲值＋決定開付費牆；變現等 Tony 三件事（綠界正式金鑰、後端搬家、價格拍板），見下方。
+【9～10 月舊紀錄，已不適用】BLOCKERS：申論批改等 Tony 開 Anthropic API 帳號儲值＋決定開付費牆；變現等 Tony 三件事（綠界正式金鑰、後端搬家、價格拍板），見下方。
 
 ## 雲端 session 試點（2026-09-29 Tony 在 main 線同意，main 線開的）
 
