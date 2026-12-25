@@ -476,7 +476,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - 2026-10-10 加各考試頁 `exam/<考試>/`（gao、doctor、lawyer…16 頁，依年度列卷，h2 `高普考考古題 115 年`），卷頁麵包屑改指向它與 `/exam/`（原本指 hash 路由，Google 當成首頁）。
   考試頁與 `/exam/`、sitemap.xml 只在**全量** `node tools/build-pages.js --write` 時重產（worker 的 `--only` 不會動）；新增考試或年度後要全量跑一次
 - **靜態頁的頁首與樣式共用**（2026-11-05 Tony「這UI為什麼沒和全站一致」）：三種靜態頁的頁首都由 `tools/static-shell.js` 產，樣式 `css/paper.css` 照 v2.css 抄色票（預設金榜深色＋站內選的主題／字級）。v2.css 改色或主站導覽改了要跟著改；改 CSS 後在 static-shell.js 換版本號，再全量重跑 build-pages 與 build-essay-pages
-- **H1 收錄瘦身（2026-12-16 Tony 回「好」）**：Google 幾乎沒收這個站（12/16 抽 51 頁只有首頁），所以只留首頁、`/exam/`、`/mock/` 與**藥師**那一支（考試頁、模考頁、168 卷卷頁）共 173 筆在 sitemap，
+- **H1 收錄瘦身（2026-12-16 Tony 回「好」）**：Google 幾乎沒收這個站（12/16 抽 51 頁只有首頁），所以只留首頁、`/exam/`、`/mock/` 與**藥師**那一支（考試頁、模考頁、168 卷卷頁）＋答案頁共 175 筆在 sitemap，
   其餘卷頁、考試頁與 1,507 頁申論放 **googlebot 專用** noindex（12/17 起；⛔ 不要用 `name="robots"`，會連 Bing 與 AI 搜尋一起擋）；站內照常看得到、照常能作答。
   設定正本 `tools/index-keep.js`（申論放回去時 robots.txt 要補回 `Sitemap: …/sitemap-essay.xml`）；改完要**全量**重產兩種頁，並用 `node tools/indexnow-ping.mjs --rest` 送只擋 Google 的頁。`test/index-check.js` 會擋範圍錯誤。
   成效追蹤：`kaohero-index-watch.timer` 每週日台北 09:00 跑 `tools/index-watch.sh`（0 token，固定 30 頁藥師卷頁 `tools/index-sample.json`，紀錄 `~/.claude/index-watch.log`）。
@@ -535,7 +535,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
     查名稱的程式原本只看出處行、只認條例辦法等字尾，模型也沒有解釋原文。現在 `rare()` 會列出查無又少見的要點／規定／作業程序名稱，`juds()` 附解釋原文；查一號解釋用 `python3 tools/jud.py 613`（813 號抓不到）
   - 說法跟規定原文相反、出處指錯部（12/23 第 104 份：報案三聯單寫「不得開立」，原文是「得以書函核實答覆」；兵役證明寫「依命題當時施行細則」，其實在核發辦法第 8 條）：
     模型沒有那部規定的原文。`tools/police-rules.json` 存受理報案、單一窗口、警勤區規定，`prules()` 自動附；已廢止的法規由 `laws()` 在標題標「⚠ 已於…廢止」。行政規則原文多半在 6laws.net/6law/law3/<名稱>.htm
-  - 抽驗單要用 `check ok|bad N` 簽，沒簽的卷 `release-next.js` 不讓上架；`check open` 是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
+  - 抽驗單要用 `check ok|bad N` 簽（手改單要附證據：`check ok N 證據.json "備註"`，每題一筆 q／src／quote），沒簽的卷 `release-next.js` 不讓上架；`check open` 是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
   - 訊息有「safeguards flagged」：換 Opus 5.5 試一次，再擋就進 `blocked.json`、不重送、問 Tony。⛔ 不改寫題目或提示詞去閃
   - 改 index.html、app.js 這些站台檔也要先拿 `~/.cache/kaohero-exp-commit.lock`：12/23 沒拿，批次看到沒提交的檔，約 60 份當輪沒套用
   - log「沒寫齊：success… safeguards flagged this message」（獸醫病原、毒物類的卷會遇到）＝模型安全過濾誤擋；處理照上一條

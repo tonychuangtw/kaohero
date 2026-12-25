@@ -138,14 +138,14 @@ if (args.includes('--summary')) {
   let now = 0;
   try { now = +(fs.readFileSync(path.join(require('os').homedir(), '.claude/cf-deploy.log'), 'utf8').match(/（(\d+) 檔）/g) || ['0']).pop().replace(/\D/g, ''); } catch {}
   const n = gs => gs.reduce((a, g) => a + g.pids.length, 0);
-  const STOP = 19500, files = now + 2 * n(Q.queue) + 2 * n(Q.preparing || []);
+  const STOP = 19500, WARN = 17000, files = now + 2 * n(Q.queue) + 2 * n(Q.preparing || []);
   const high = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids)
     .map(pid => { const b = blanks([pid]); return { pid, k: (skips[pid] || []).length, total: b.total }; })
     .filter(x => x.k / x.total > 0.15).sort((a, b) => b.k / b.total - a.k / a.total);
   const week = Q.queue.slice(0, Math.min(ready, perDay * 7)).map(g => g.name);
   console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${lastDay(Math.ceil(ready / perDay))} 放完）；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組。`);
   console.log('這週會放：' + (week.join('、') || '沒有'));
-  if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (STOP - files < 1500 ? '，⚠️ 太近了，要先把東西搬到 R2。' : '。'));
+  if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (files >= WARN ? `，⚠️ 超過 ${WARN}，要先把東西搬到 R2。` : '。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
     high.slice(0, 5).map(x => `${x.pid}（${x.k}／${x.total}）`).join('、') + '。');
   console.log(workLeft());

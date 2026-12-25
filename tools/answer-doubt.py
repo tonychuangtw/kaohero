@@ -24,4 +24,4 @@ if '--write' in sys.argv:
     def tab(rs, last): return f'| 題 | 輕重 | 上架 | 官方答案 | 疑點 |{" 查到哪裡 |" if last else ""}\n|---|---|---|---|---|{"---|" if last else ""}\n' + ''.join(f'| {r["pid"]}#{r["n"]} | {r["sev"]} | {"是" if r["up"] else ""} | {r["a"]} | {r["why"][:160].replace("|", "／")} |' + (f' {r["ck"]}：{r["ckw"][:160].replace("|", "／")} |' if last else '') + '\n' for r in rs)
     with open('docs/answer-doubt.md', 'w') as f:
         f.write('# 正解存疑的題\n\n`python3 tools/answer-doubt.py --write` 產生，勿手改。這些是模型判的疑點，不能直接照改；官方更正檔已對過。\n\n')
-        f.write(f'## 還沒查（{len(new)} 題）\n\n' + (tab(new, False) if new else '無。\n') + f'\n## 已手查、沒找到可靠出處（{len(old)} 題）\n\n不要再重查同一條路；有新出處再開。站上仍是照官方答案寫的詳解。\n\n' + (tab(old, True) if old else '無。\n'))
+        f.write(f'## 還沒查（{len(new)} 題）\n\n' + (tab(new, False) if new else '無。\n') + f'\n## 已手查、沒找到可靠出處（{len(old)} 題）\n\n不要再重查同一條路；有新出處再開。站上詳解照官方答案寫，並已掛「官方答案有疑義」標示。查到哪裡是實際查過的來源或檢索詞；沒留下紀錄的照實寫。\n\n' + (tab(old, True) if old else '無。\n'))

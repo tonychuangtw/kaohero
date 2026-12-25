@@ -5,7 +5,7 @@
 規則：每件待確認的代號（build.py 算的 #XXXX）都要出現在 BLOCKERS；BLOCKERS 裡的代號也都要還在等。
 用法：python3 tools/blockers-check.py   （純腳本 0 token；不一致離開碼 1，印出要補或要刪的條目）
 --summary 只比 explanations、kaohero-site 兩頁的總數（exp-review 批次每次報進度時跑，不符只在訊息裡提一句）"""
-import json, os, re, subprocess, sys
+import datetime, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
 if not os.path.exists(os.path.join(PLANS, 'build.py')):
@@ -52,7 +52,31 @@ if not ONLY and re.search(r'^STATUS:\s*(blocked|paused)', txt) and re.search(r'^
         for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續)', head):
             bad = True
             print(f'❌ 案子頁 {page} 寫總複查還在跑，但 PROGRESS 是暫停：「{x.group(0)}」→ 改成停在哪、剩幾份')
+# 交接檔表頭：提到的計時器要真的存在、排定的日期不能已經過了（2026-12-25 夜檢：不存在的 stop1225 寫成「留著當保險」、做完的上架還列著）
+if not ONLY:
+    head = txt.split('\n## ')[0]
+    ls = subprocess.run(['systemctl', '--user', 'list-unit-files', '--type=timer', '--no-legend', '--plain'], capture_output=True, text=True)
+    lt = subprocess.run(['systemctl', '--user', 'list-timers', '--all', '--no-legend', '--plain'], capture_output=True, text=True)
+    timers = set(re.findall(r'([\w@.-]+)\.timer', ls.stdout + lt.stdout))
+    if ls.returncode or lt.returncode or not timers:
+        print('（跳過計時器檢查：systemctl --user 讀不到）')
+    else:
+        for t in sorted(set(re.findall(r'([a-z][\w@-]+)\.timer', head)) | set(re.findall(r'(kaohero-once-\w+)', head))):
+            if t not in timers:
+                bad = True; print(f'❌ PROGRESS 表頭提到 {t}.timer，但系統裡沒有 → 刪掉那句，或重建計時器')
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
+    up = re.search(r'^UPDATED:\s*(\d{4})', txt, re.M); y = int(up.group(1)) if up else now.year
+    # 日期型的待辦寫在【已排定…】或「日期型」後面；沒寫年份的照 UPDATED 那年，差半年以上算跨年
+    for seg in re.findall(r'(?:【已排定[^】]*】|日期型[^：\n]*：)([^【\n]*)', head):
+        for m2 in re.finditer(r'(?:^|[；。：]\s*)(?:(20\d\d)[-/])?(\d{1,2})[-/](\d{1,2})(?!\d)', seg):
+            try:
+                dt = datetime.date(int(m2.group(1) or y), int(m2.group(2)), int(m2.group(3)))
+            except ValueError:
+                continue
+            if not m2.group(1) and (now.date() - dt).days > 180: dt = dt.replace(year=dt.year + 1)
+            if dt < now.date():
+                bad = True; print(f'❌ PROGRESS 表頭還排著已經過去的 {dt:%m/%d}：「{seg[m2.start():m2.start() + 40].strip("；。： ")}」→ 做完就刪，沒做就改期')
 if miss or gone:
     print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
 if bad and not (miss or gone): sys.exit(1)
-print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值，沒有頁把暫停寫成在跑')
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值，沒有頁把暫停寫成在跑，表頭的計時器都在、沒有過期日期')
