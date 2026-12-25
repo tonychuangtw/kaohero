@@ -225,9 +225,31 @@ EXAMS.forEach(e => {
 // 版本說明是給考生看的，不寫內部過程（2026-12-25：線上出現「Tony 從三個提案選了 A」，是 Duet 逛站抓到的）
 {
   require(path.join(ROOT, 'js/versions.js'));
-  const INNER = /Tony|提案|\/preview|後台|站長|夜檢|派工|codex|commit|worker/i;
+  const INNER = /Tony|提案|\/preview|後台|站長|夜檢|派工|codex|commit|worker|\d\s*px|骨架|爆版|改結構|觸控目標|hero(?!\.com)|版位|豆腐/i;
   window.APP_VERSIONS.forEach(v => v.items.forEach(t => ok(!INNER.test(t),
     `versions.js ${v.v} 有寫給自己人看的字「${(t.match(INNER) || [''])[0]}」，改成考生看得懂的說法`)));
+}
+
+// 同一套用語也查使用說明頁其他文字；成績頁與首頁的按鈕都叫「再做一次」（2026-12-25 逛站：一邊「再來一輪」）
+{
+  const src = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  const about = (src.match(/function viewAbout[\s\S]*?\n  \}\n/) || [''])[0].match(/T\('[^']*'\)/g) || [];
+  const bad = about.filter(t => /\d\s*px|骨架|爆版|改結構|觸控目標/i.test(t));
+  ok(about.length > 5 && !bad.length, `使用說明頁沒有工程師用語（${bad.join(' ') || '無'}；改寫成考生得到什麼）`);
+  ok(!/再來一輪/.test(src), '重做按鈕一律叫「再做一次」，不要另外叫「再來一輪」');
+}
+
+// 科目名的疊字與缺字（2026-12-25：線上有「輪機組組」「特殊教評量與輔導」）。只查科目名與卷名，內文的「基因組組成」是對的
+{
+  const OKDUP = /中醫醫學|成分分析|中藥藥物|電機機械/g;
+  const bad = new Set(), look = s => { const t = String(s || '').replace(OKDUP, '');
+    const m = t.match(/([\u4e00-\u9fff]{1,4})\1/) || t.match(/特殊教(?!育|師)/); if (m) bad.add(`${s}（${m[0]}）`); };
+  ['輪機組組', '特殊教評量'].forEach(look); ok(bad.size === 2, '科目名疊字檢查本身抓得到'); bad.clear();
+  Object.values(SUBJ).forEach(s => { look(s.name); look(s.note); });
+  EXAMS.forEach(e => look(e.label));
+  fs.readdirSync(path.join(ROOT, 'tools')).filter(f => /-subjects\.json$/.test(f)).forEach(f =>
+    Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', f), 'utf8'))).forEach(v => look(v.name)));
+  ok(!bad.size, `科目名沒有疊字或缺字：${[...bad].slice(0, 6).join('、') || '無'}（對原卷封面；錯了改 tools/gen_*.py 的科目名再重產，真的有疊字的名稱加進 OKDUP）`);
 }
 
 // 付費方案頁的科目選單：考試・等別｜科目 不能有兩個一樣（2026-12-25：光「國文」就 12 個）

@@ -297,6 +297,11 @@ def collisions(rows):
     return dup
 
 
+def with_group(name, grp):
+    """科目名後面加註組別；類科名本身就以「組」結尾時不再補一個（2026-12-25：站上出現「輪機組組」）。"""
+    return '%s（%s）' % (name, grp if grp.endswith('組') else grp + '組')
+
+
 def primary(trs, lvl):
     """這份卷的「主類科」＝平臺列出來的第一個類科（順序穩定，跨年份不會亂跳）。"""
     for t in trs:
@@ -346,10 +351,10 @@ def main():
                 ts = [track_name(t, lvl) for t in trs if lvl_of(t) == lvl]
                 lab = next((label for kw, label in marks
                             if ts and all(t.startswith(kw) for t in ts)), '')
-                if lab: name = '%s（%s組）' % (name, lab)
+                if lab: name = with_group(name, lab)
             else:
                 pr = primary(trs, lvl)
-                if pr: name = '%s（%s組）' % (name, pr)
+                if pr: name = with_group(name, pr)
         key = key_of(reg, lvl, name)
         notes[key].add(sn)
         for t in trs:

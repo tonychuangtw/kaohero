@@ -166,7 +166,7 @@ def subject_key(spec_name, rows):
         lvl = C.lvl_of(cn); name = C.canon(sn)
         if (lvl, name) in dup:
             pr = C.primary(trs, lvl)
-            if pr: name = '%s（%s組）' % (name, pr)
+            if pr: name = C.with_group(name, pr)
         out[(roc, code, s)] = ('%s%d-%s' % (exam, lvl, name), name, lvl)
     return out
 

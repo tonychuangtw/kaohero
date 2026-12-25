@@ -1269,7 +1269,7 @@
       main.appendChild(wc);
     }
     var row = el('div', 'btnrow'); row.style.marginTop = '16px';
-    row.appendChild(btn(T('再來一輪'), '', function () {
+    row.appendChild(btn(T('再做一次'), '', function () {
       if (quiz.mode === 'paper') { quiz.done = false; startPaper(quiz.pid); }
       else if (quiz.mode === 'drill') startDrill(quiz.sid);
       else startWrong(quiz.sid);

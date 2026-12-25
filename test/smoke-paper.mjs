@@ -55,7 +55,7 @@ try {
     await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
     ok(await page.evaluate(() => scrollY > 0), '（前提）按結束前頁面有往下捲');
     await btn('結束並看成績').click();
-    await btn('再來一輪').waitFor();
+    await btn('再做一次').waitFor();
     ok(await page.evaluate(() => scrollY === 0), '結束後直接回到最上面看分數');
     // 登入狀態晚到的重畫不能把人拉回頂端
     await page.evaluate(() => { scrollTo(0, 200); window.dispatchEvent(new Event('kh-pay')); });

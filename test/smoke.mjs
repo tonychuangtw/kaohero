@@ -199,8 +199,8 @@ ok(await ev(`document.querySelector('#main .spon-strip a.btn')?.getBoundingClien
    '贊助按鈕觸控目標 ≥44px');
 
 // --- 做一半離開，再進來要能接續（2026-09-11） ---
-// 結算頁的 hash 就是 #/paper/<pid>，再導一次還是看到成績；用「再來一輪」重新開卷
-await ev(`[...document.querySelectorAll('#main .btn')].find(b=>b.textContent.includes('再來一輪')).click()`);
+// 結算頁的 hash 就是 #/paper/<pid>，再導一次還是看到成績；用「再做一次」重新開卷
+await ev(`[...document.querySelectorAll('#main .btn')].find(b=>b.textContent.includes('再做一次')).click()`);
 for (let i = 0; i < 60 && !(await ev('!!document.querySelector("#main .opt")')); i++) await sleep(100);
 await ev(`document.querySelectorAll('#main .opt')[0].click()`); await sleep(250);
 await ev(`[...document.querySelectorAll('#main .btn')].find(b=>/下一題|看結果/.test(b.textContent)).click()`);

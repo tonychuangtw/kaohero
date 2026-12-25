@@ -30,9 +30,14 @@ STAGE_NAME = {1: '共同科目（全類科）', 2: '幼兒園師資類科', 3: '
 SPED = {'21': '身心障礙組', '22': '資賦優異組'}
 
 
+# 教育部查詢頁的科目名有缺字，以試題本封面為準（2026-12-25 對過 96～109 年 12 卷）
+FIXNAME = {'特殊教評量與輔導': '特殊教育學生評量與輔導'}
+
+
 def canon(sn):
     s = sn.replace(' ', '').replace('　', '')
-    return re.sub(r'[（(][^（()）]*[）)]', '', s).strip() or sn.strip()
+    s = re.sub(r'[（(][^（()）]*[）)]', '', s).strip() or sn.strip()
+    return FIXNAME.get(s, s)
 
 
 def load_reg():

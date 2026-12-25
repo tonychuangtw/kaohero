@@ -157,7 +157,7 @@
     '跳過這一題': 'Skip this question',
     '看結果': 'See results',
     '結束並看成績': 'Finish and see score',
-    '再來一輪': 'Another round',
+    '再做一次': 'Do again',
     '回首頁': 'Back to home',
     '答錯的題目（': 'Questions you missed (',
 
@@ -453,8 +453,8 @@
     /* --- 錯題匯出（2026-09-21） --- */
     '錯題匯出': 'Export wrong answers',
     '匯出 PDF／Anki': 'Export PDF / Anki',
-    '把錯題本整理成可以列印的講義（存成 PDF）或 Anki 卡片。整個過程都在你的瀏覽器裡完成，作答紀錄不會上傳。':
-      'Turn your wrong-answer book into a printable handout (save as PDF) or Anki cards. Everything is generated in your browser; your answer history is never uploaded.',
+    '把錯題本整理成可以列印的講義（存成 PDF）或 Anki 卡片。PDF 直接在你的瀏覽器裡產生；Anki 牌組要由伺服器製作，會送出題號與你的暱稱（登入時是信箱），做完就刪除。':
+      'Turn your wrong-answer book into a printable handout (save as PDF) or Anki cards. PDFs are made in your browser. Anki decks are built on our server from the question numbers and your nickname (your email if signed in), and deleted right after.',
     '錯題本目前是空的。答錯的題目會自動收進錯題本，之後就能匯出成講義或 Anki 卡片。':
       'Your wrong-answer book is empty. Questions you get wrong are collected here, and then you can export them.',
     '選擇要匯出的範圍': 'Choose what to export',
