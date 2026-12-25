@@ -419,6 +419,9 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   for (const f of ['js/app.js', 'js/rank.js'])
     fs.readFileSync(path.join(ROOT, f), 'utf8').split("'panel bd-list'").slice(1).forEach(t =>
       ok(/data-clarity-mask/.test(t.slice(0, 160)), f + ' 的榜單（bd-list）建好就要設 data-clarity-mask：榜上是真人暱稱，插進畫面後才加無效。改完跑 node test/clarity-leak.mjs'));
+  ok(!/BOARD_SEED|SEED_POOL|seedNick|seedPool|calibrateSeeds|NICK_[AB]\b|kind: 'seed'/.test(app),
+    'js/app.js 的排行榜又出現程式產生的假名單：Tony 2026-12-25 定案只准放真實成績，人少照實顯示。把產生名單的程式刪掉');
+  ok(/if \(!signedIn\(\)\) \{[^}]*登入後看排行榜/.test(app), 'js/app.js 的 viewBoard 在沒登入時只能顯示「登入後看排行榜」加登入鈕（Tony 2026-12-25）');
   ok(/clarity\.js/.test(shell) && /CLARITY/.test(shell), 'tools/static-shell.js 要帶 js/clarity.js（卷頁、申論頁、答案頁才有熱點圖）');
   const bp = fs.readFileSync(path.join(ROOT, 'tools/build-pages.js'), 'utf8');
   const be = fs.readFileSync(path.join(ROOT, 'tools/build-essay-pages.js'), 'utf8');

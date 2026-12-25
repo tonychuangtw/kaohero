@@ -159,10 +159,10 @@ T.push(async () => {                      // 模考頁：真人榜列、更改�
   ok(re && !pii(all).length, `#/mock：送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
   ok(old === ME && tip && !pii(tip).length, `設定視窗帶入舊暱稱、點過輸入框；提示「${tip}」不帶暱稱`);
   ok(c.length >= 5 && !pii(c.join('')).length, `#/mock：${c.length} 次點擊的文字都不帶暱稱（漏 ${pii(c.join('')).join('、') || '無'}）`);
-  ok(c.some(e => e.includes('半卷')) && all.includes('名英雄榜') && all.includes('及格基準線」是分數'), '#/mock：其他按鈕的點擊文字與頁面文字照錄');
+  ok(c.some(e => e.includes('半卷')) && all.includes('排行榜') && all.includes('及格基準線」是分數'), '#/mock：其他按鈕的點擊文字與頁面文字照錄');
   await o.close();
 });
-T.push(async () => {                      // 排名賽交卷後的成績頁：排名榜＋英雄榜
+T.push(async () => {                      // 排名賽交卷後的成績頁：排名榜＋排行榜
   const o = await open('#/mock', 0, true); await rec(o);
   await o.page.locator('#main button', { hasText: '20 題速刷' }).click();
   await o.page.locator('#main button', { hasText: '本週排名賽' }).click();
@@ -172,7 +172,7 @@ T.push(async () => {                      // 排名賽交卷後的成績頁：�
   for (const n of [NICKS[2], NICKS[1]]) await o.page.locator('#main .bd-nk', { hasText: n }).click();
   await sent(o, 5);
   const c = clicks(o), all = o.all();
-  ok(seen && !pii(all).length, `模考成績頁：排名榜、英雄榜都有真人，送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
+  ok(seen && !pii(all).length, `模考成績頁：排名榜、排行榜都有真人，送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
   ok(c.length >= 5 && !pii(c.join('')).length && all.includes('橫軸是分數'), `模考成績頁：共送出 ${o.body.length} 批、${c.length} 次點擊的文字不帶暱稱、其他文字照錄`);
   await o.close();
 });

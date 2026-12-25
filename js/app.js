@@ -226,7 +226,7 @@
 
   /* 登入狀態晚一步才知道（2026-09-11 Tony 回報「有登入但還是叫我登入」）：
      sync.js 排在 app.js 後面，app.js 最底下的 render() 跑的時候 window.KHSync 還不存在，
-     所以看登入與否的頁面（好友、模考英雄榜）第一次畫出來一律是「請先登入」。
+     所以看登入與否的頁面（好友、模考排行榜）第一次畫出來一律是「請先登入」。
      sync.js 備妥後會派 kh-auth，這裡收到就把這些頁重畫一次；答題中的頁面不動，免得作答被洗掉。 */
   var AUTH_VIEWS = { friends: 1, mock: 1, result: 1 };
   var authWas = null;
@@ -234,6 +234,8 @@
     var now = !!(e && e.detail);
     if (now === authWas) return;
     authWas = now;
+    boardCache = {};                 // 榜上的「我」跟著帳號走
+    if (quiz && quiz.done && { quiz: 1, paper: 1 }[pageName()]) return render();   // 結算頁下面也有排行榜
     if (AUTH_VIEWS[(location.hash.replace(/^#\/?/, '').split('/')[0] || 'home')]) render();
   });
 
@@ -1329,41 +1331,17 @@
     main.appendChild(c);
   }
 
-  /* ============ 模擬考英雄榜 ============
-     榜單由兩種來源組成，依分數排序後取前 BOARD_N 名：
-       1. 基準線：不是人，是對照用的分數線（及格 60），以特別顏色標示
-       2. 真人：登入後的跨使用者真實成績；沒登入時只有本機使用者自己的最佳成績
-       3. 種子名次：程式產生的假名次，用來讓初期的榜單不致空白
+  /* ============ 模擬考排行榜 ============
+     榜上只有兩種東西：
+       1. 真人：登入後的跨使用者真實成績，加上自己還沒傳上去的那一筆
+       2. 基準線：及格 60，是對照用的分數線、不是人，以特別顏色標示；榜上沒人時不畫
+     沒登入就只有一句「登入後看排行榜」加登入鈕，不顯示任何名字和分數。
 
-     ⚠️ BOARD_SEED 的歷程（改動前先看完，不要又繞回去）：
-       2026-09-11 Tony 決定保留（避免初期榜單空白）
-       2026-09-20 上午 依 docs/monetization-plan.md「賣排名之前不能混假資料」關掉
-       2026-09-20 中午 Tony 看到後要求「一樣先改成有，但加入規則讓它定時會跳動，
-                       有真人分數上去時都再檢視一次然後盡量做真一點」→ 改成下面這套
-     要整個關掉仍然只要把 BOARD_SEED 設成 false。
+     ⛔ 不要補假人（Tony 2026-12-25）：人少就照實顯示，沒人就寫沒人。
+        以前為了不讓榜單空白，會用程式產生 50 個假名次，已整段刪除；test/test.js 與 test/smoke.mjs 會擋。
+     ⛔ 也不要放「歷年上榜水準」這類線：沒有可查證的出處，各考試錄取標準又差很多。 */
+  var BOARD_N = 50;
 
-     ⚠️ 原本還有一條「歷年上榜水準 78」基準線，2026-09-20 移除且不要加回來：
-     78 這個數字沒有出處，而且各考試錄取標準差很多（錄取制看排名不看絕對分數），
-     寫成一條線會誤導。要放回來就要先有可查證的來源（考選部各類科錄取分數）。
-
-     ───── 種子名次的三條規則（2026-09-20）─────
-     1. 人是穩定的、分數會慢慢動。每 SEED_EPOCH_H 小時換一個「期」，同一期內不管重整幾次
-        都完全一樣（原本的要求：不要每次重整就換一批人）；跨期時每個人的分數小幅漂移
-        ±0~3 分，偶爾有人「重考進步」跳 4~10 分。
-     2. 名單會慢慢換血。種子池有 SEED_POOL 個人，每個人有自己的出現期與停留長度，
-        所以每隔一段時間會有人上榜、有人不見，而不是某一天整批 50 人全換掉。
-     3. 有真人成績就以真人為準校準。真人越多，(a) 種子數量越少（每 1 個真人擠掉 2 個種子，
-        約 25 人之後種子歸零自動退場）、(b) 種子的分數分布往真人的平均與離散度靠攏、
-        (c) 種子分數不會離真人的最高分太遠。校準在每次拿到後端榜時重跑（Tony：「有真人
-        分數上去時都再檢視一次」）。 */
-  var BOARD_N = 50, BOARD_SEED = true;
-  var SEED_EPOCH_H = 24;      // 幾小時算一期（同一期內榜單完全固定）
-  var SEED_POOL = 110;        // 種子池人數，比 BOARD_N 多才有換血空間
-  var SEED_CYCLE = 180;       // 換血週期（期）；每個人在週期裡只出現 SEED_LIFE 那段
-  var SEED_LIFE = [45, 150];  // 一個種子在榜上停留幾期（隨機落在這個區間）
-
-  /* 後端榜（2026-09-11）：登入後成績會交到 /api/kgh，大家看同一張榜。
-     沒登入就只看得到基準線與種子資料，並提示要登入——Tony：「要強制有登入才能進排行榜」。 */
   function kghApi(method, path, body, cb) {
     var base = (window.KH_CONFIG || {}).API_BASE;
     var tk = window.KHSync && window.KHSync.token && window.KHSync.token();
@@ -1388,154 +1366,34 @@
   var SPECS = [['full', '全真'], ['half', '半卷'], ['quick', '20 題']];
   function specName(s) { for (var i = 0; i < SPECS.length; i++) if (SPECS[i][0] === s) return T(SPECS[i][1]); return s; }
 
-  function rng32(seed) {                       // mulberry32：小而穩定的種子亂數
-    var a = seed >>> 0;
-    return function () {
-      a = (a + 0x6D2B79F5) >>> 0;
-      var t = a;
-      t = Math.imul(t ^ (t >>> 15), t | 1);
-      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-  function hashStr(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
-
-  var NICK_A = ['考前', '半夜', '通勤', '圖書館', '補習班', '離島', '轉職', '二戰', '三戰', '兼職',
-    '早八', '咖啡因', '零基礎', '在職', '應屆', '重考', '南部', '東部', '陪考', '裸考'];
-  var NICK_B = ['小廢物', '衝刺犬', '刷題狂', '筆記控', '夜貓', '苦主', '戰神', '學霸', '肝王', '鹹魚',
-    '倖存者', '練習生', '老兵', '新手', '狙擊手', '拖延症', '複習機', '錯題王', '救世主', '路人'];
-  var NICK_EN = ['Ken', 'Mia', 'Leo', 'Vicky', 'Ray', 'Jimmy', 'Nina', 'Oscar', 'Zoe', 'Hank',
-    'PassOrDie', 'nightowl', 'coffee_only', 'justonemore', 'QQ', 'lucky7', 'no_sleep_club',
-    'ExamSurvivor', 'Mr.Wrong', 'plzpass'];
-  var NICK_SOLO = ['阿明', '小魚', '陳同學', '想上榜', '拜託給過', '今年一定', '我只想睡覺', '報名費很貴',
-    '第三次了', '媽我在這', '不要問我', '考完就辭職', '正在放棄', '還沒讀完', '明天再說'];
-  function seedNick(r) {
-    var k = r();
-    if (k < 0.30) return NICK_SOLO[Math.floor(r() * NICK_SOLO.length)];
-    if (k < 0.55) return NICK_EN[Math.floor(r() * NICK_EN.length)];
-    var n = NICK_A[Math.floor(r() * NICK_A.length)] + NICK_B[Math.floor(r() * NICK_B.length)];
-    if (r() < 0.25) n += String(Math.floor(r() * 90) + 10);
-    return n;
-  }
-  /* 分數分布：多數落在 45～85，少數高分。用三個亂數取平均做出中間厚、兩端薄的形狀。 */
-  function seedScore(r) {
-    var v = (r() + r() + r()) / 3;             // 近似常態
-    return Math.max(18, Math.min(98, Math.round(32 + v * 62)));
-  }
-
-  /* 現在是第幾期。localStorage 的 kaohero.boardEpoch 可以指定期數，
-     smoke test 靠它驗「同一期固定、跨期會跳動」（重新載入後仍然有效）。 */
-  function seedEpoch() {
-    try {
-      var o = localStorage.getItem('kaohero.boardEpoch');
-      if (o !== null && o !== '' && isFinite(+o)) return parseInt(o, 10);
-    } catch (e) {}
-    return Math.floor(Date.now() / (SEED_EPOCH_H * 3600 * 1000));
-  }
-
-  /* 種子池：一張榜固定的一群「人」。每個人的暱稱、底分、出現期、停留長度都只由
-     (sid, spec, 池內編號) 決定，所以跨期、跨裝置、跨重整都是同一批人。 */
-  function seedPool(sid, spec) {
-    var r = rng32(hashStr('kh|' + sid + '|' + spec)), used = {}, pool = [];
-    for (var i = 0; i < SEED_POOL; i++) {
-      var nk = seedNick(r), guard = 0;
-      while (used[nk] && guard++ < 12) nk = seedNick(r);
-      if (used[nk]) continue;                  // 撞名撞不開就少一個人，不要重複暱稱
-      used[nk] = 1;
-      pool.push({
-        nick: nk,
-        base: seedScore(r),
-        enter: Math.floor(r() * SEED_CYCLE),   // 在換血週期裡從第幾期開始出現
-        life: SEED_LIFE[0] + Math.floor(r() * (SEED_LIFE[1] - SEED_LIFE[0]))
-      });
-    }
-    return pool;
-  }
-
-  /* 這一期這個人的分數：底分 + 小幅漂移，偶爾一次「重考進步」。 */
-  function seedScoreAt(p, sid, spec, epoch) {
-    var r = rng32(hashStr(p.nick + '|' + sid + '|' + spec + '|' + epoch));
-    var v = Math.round((r() * 2 - 1) * 3);                  // −3 ~ +3 的日常起伏
-    if (r() < 0.06) v += 4 + Math.floor(r() * 7);           // 6% 的人這期進步 4~10 分
-    return Math.max(18, Math.min(98, p.base + v));
-  }
-
-  /* 依真人成績校準種子（Tony 2026-09-20：「有真人分數上去時都再檢視一次，盡量做真一點」）。
-     真人 0 個時原樣輸出；真人越多，種子的平均與離散度越靠近真人，最高分也被真人的最高分壓住。 */
-  function calibrateSeeds(seeds, real) {
-    if (!real.length || !seeds.length) return seeds;
-    var w = Math.min(1, real.length / 30);                  // 真人滿 30 個就完全以真人為準
-    var mr = real.reduce(function (a, b) { return a + b; }, 0) / real.length;
-    var ms = seeds.reduce(function (a, b) { return a + b.score; }, 0) / seeds.length;
-    var sd = function (xs, m) {
-      if (xs.length < 2) return 0;
-      return Math.sqrt(xs.reduce(function (a, x) { return a + (x - m) * (x - m); }, 0) / (xs.length - 1));
-    };
-    var sr = sd(real, mr), ss = sd(seeds.map(function (x) { return x.score; }), ms);
-    var k = (ss > 0.5 && sr > 0.5) ? (1 - w) + w * (sr / ss) : 1;
-    var cap = real.length >= 5 ? Math.max(70, Math.max.apply(null, real) + 6) : 100;
-    seeds.forEach(function (x) {
-      var v = (ms + (x.score - ms) * k) * (1 - w) + (mr + (x.score - ms) * k) * w;
-      x.score = Math.max(18, Math.min(cap, Math.round(v)));
-    });
-    return seeds;
-  }
-
   function boardRows(sid, spec) {
-    var rows = [];
-    rows.push({ kind: 'mark', nick: T('及格基準線'), score: 60 });
-    var srvEarly = boardCache[sid + '|' + spec + '|' + boardScope];
-    var realScores = (srvEarly && srvEarly.rows ? srvEarly.rows : []).map(function (x) { return x.score; });
-    if (BOARD_SEED && boardScope !== 'friends') {          // 好友榜只放真人，放種子會很奇怪
-      // 真人越多、種子越少：每 1 個真人擠掉 2 個種子，約 25 人之後種子自動退場
-      var want = Math.max(0, BOARD_N - realScores.length * 2);
-      if (want > 0) {
-        var ep = seedEpoch();
-        var live = seedPool(sid, spec).filter(function (p) {
-          var d = ((ep - p.enter) % SEED_CYCLE + SEED_CYCLE) % SEED_CYCLE;
-          return d < p.life;                                // 只有在自己那段期間才在榜上
-        });
-        var seeds = live.map(function (p) {
-          return { kind: 'seed', nick: p.nick, score: seedScoreAt(p, sid, spec, ep) };
-        });
-        calibrateSeeds(seeds, realScores);
-        seeds.sort(function (a, b) { return b.score - a.score; });
-        seeds.slice(0, want).forEach(function (x) { rows.push(x); });
-      }
-    }
-    var srv = boardCache[sid + '|' + spec + '|' + boardScope];
-    if (srv && srv.rows) {
-      // 有後端資料就用真人榜；種子只是把空位補滿，真人一律排在自己的分數位置
-      srv.rows.forEach(function (r) {
-        rows.push({ kind: r.me ? 'me' : 'real', nick: r.nick, score: r.score });
-      });
-    }
-    (state.mocks || []).forEach(function (m) {
-      if (m.sid !== sid || (m.spec || 'full') !== spec) return;
-      if (srv && srv.rows && srv.rows.some(function (r) { return r.me; })) return;  // 後端已有自己的成績
-      rows.push({ kind: 'me', nick: state.nick || T('我'), score: Math.round(m.ok * 100 / m.total), date: m.date });
+    var srv = boardCache[sid + '|' + spec + '|' + boardScope] || {}, out = [], mine = null;
+    (srv.rows || []).forEach(function (r) {
+      var x = { kind: r.me ? 'me' : 'real', nick: r.nick, score: r.score };
+      if (r.me) mine = x;
+      out.push(x);
     });
-    // 同一個人只留最佳成績
-    var best = null, out = [];
-    rows.forEach(function (x) { if (x.kind !== 'me') return; if (!best || x.score > best.score) best = x; });
-    rows.forEach(function (x) { if (x.kind === 'me' && x !== best) return; out.push(x); });
+    if (!mine && srv.my) {                                  // 掉出前 50：名次由後端算，照樣讓自己看得到
+      mine = { kind: 'me', nick: state.nick || T('我'), score: srv.my.score, rank: srv.my.rank };
+      out.push(mine);
+    }
+    if (!mine) {                                            // 後端還沒有自己的成績：用這台裝置的最佳成績
+      (state.mocks || []).forEach(function (m) {
+        if (m.sid !== sid || (m.spec || 'full') !== spec) return;
+        var sc = Math.round(m.ok * 100 / m.total);
+        if (!mine || sc > mine.score) mine = { kind: 'me', nick: state.nick || T('我'), score: sc };
+      });
+      if (mine) out.push(mine);
+    }
+    if (!out.length) return out;
+    out.push({ kind: 'mark', nick: T('及格基準線'), score: 60 });
     out.sort(function (a, b) {
       if (b.score !== a.score) return b.score - a.score;
-      return a.kind === 'me' ? -1 : (b.kind === 'me' ? 1 : 0);   // 同分時真人在前
+      return (a.kind === 'mark') - (b.kind === 'mark') || (b.kind === 'me') - (a.kind === 'me');
     });
-    // 名次只算人，基準線不占位
-    var rank = 0;
-    out.forEach(function (x) { if (x.kind !== 'mark') x.rank = ++rank; });
-    // 取前 BOARD_N 名「人」；兩條基準線只是對照線，不占名額
-    // （2026-09-11 Tony：「排名現在是 48 人，不含那兩個標準線要 50 人」）
-    var top = [], people = 0, mine = null;
-    out.forEach(function (x) {
-      if (x.kind === 'mark') { top.push(x); return; }
-      if (people < BOARD_N) { top.push(x); people++; }
-    });
-    out.forEach(function (x) { if (x.kind === 'me') mine = x; });
-    if (mine && top.indexOf(mine) < 0) top.push(mine);   // 掉出前 50 也要讓自己看得到名次
-    return top;
+    var rank = 0;                                           // 名次只算人，基準線不占位
+    out.forEach(function (x) { if (x.kind !== 'mark') { rank++; x.rank = x.rank || rank; } });
+    return out;
   }
 
   function loadBoard(sid, spec, cb) {
@@ -1543,7 +1401,7 @@
     if (boardCache[key] || !signedIn()) return cb();
     kghApi('GET', '/board?sid=' + encodeURIComponent(sid) + '&spec=' + spec
       + '&scope=' + boardScope + '&limit=' + BOARD_N, null, function (err, d) {
-        boardCache[key] = err ? { rows: [] } : (d || { rows: [] });
+        boardCache[key] = err ? { rows: [], err: err } : (d || { rows: [] });
         cb();
       });
   }
@@ -1551,7 +1409,17 @@
   function viewBoard(main, sid, spec) {
     var s = el('section', 'sec'); s.style.marginTop = '18px';
     s.appendChild(sectionHead(((SUBJ[sid] && SUBJ[sid].name) || sid) + '　' + specName(spec)
-      + T('　前 ') + BOARD_N + T(' 名英雄榜')));
+      + T('　排行榜')));
+    if (!signedIn()) {                 // 沒登入：不顯示任何名字和分數（Tony 2026-12-25）
+      var lg = el('div', 'panel bd-login');
+      lg.appendChild(el('p', null, T('登入後看排行榜')));
+      var slot = el('div', 'bd-login-btn');
+      lg.appendChild(slot);
+      s.appendChild(lg);
+      main.appendChild(s);
+      if (window.KHSync && window.KHSync.loginInto) window.KHSync.loginInto(slot);
+      return;
+    }
     var tabs = el('div', 'chips');
     SPECS.forEach(function (sp) {
       var b = el('button', sp[0] === spec ? 'on' : null, T(sp[1]));
@@ -1568,34 +1436,29 @@
     s.appendChild(scopes);
     // 沒有快取就先抓一次，回來再重繪（render 會再走一遍這裡，屆時快取已在）
     var key = sid + '|' + spec + '|' + boardScope;
-    if (signedIn() && !boardCache[key]) loadBoard(sid, spec, function () { render(); });
+    if (!boardCache[key]) loadBoard(sid, spec, function () { render(); });
     var p = el('div', 'panel bd-list');
     p.setAttribute('data-clarity-mask', 'true');   // 真人暱稱不送 Clarity；要在插進畫面前加
-    var rows = boardRows(sid, spec), people = 0;
+    var got = boardCache[key], rows = got && !got.err ? boardRows(sid, spec) : [];
     rows.forEach(function (x) {
-      if (x.kind !== 'mark') people++;
       var row = el('div', 'bd-row' + (x.kind === 'mark' ? ' mark' : '') + (x.kind === 'me' ? ' me' : ''));
       row.appendChild(el('span', 'bd-no', x.kind === 'mark' ? '—' : String(x.rank)));
       row.appendChild(el('span', 'bd-nk', x.nick));
       row.appendChild(el('span', 'bd-sc', x.score + T(' 分')));
       p.appendChild(row);
     });
-    s.appendChild(p);
-    // 榜上一個人都沒有（只看好友、或 BOARD_SEED 關掉時會發生）就照實說，不要留一張空表。
-    if (!people) {
-      s.appendChild(el('div', 'warnbox', T('這張榜還沒有人留下成績——你考完就是第 1 名。')));
-    }
-    s.appendChild(el('p', 'lead',
+    if (rows.length) s.appendChild(p);
+    // 還在讀、讀不到、真的沒人，三種要分開講，不留空表也不把讀取失敗說成沒人
+    if (!got) s.appendChild(el('p', 'lead', T('讀取中…')));
+    else if (got.err) s.appendChild(el('div', 'warnbox', T('讀取失敗，請稍後再試。')));
+    else if (!rows.length) s.appendChild(el('div', 'warnbox', T('這張榜還沒有人留下成績——你考完就是第 1 名。')));
+    if (rows.length) s.appendChild(el('p', 'lead',
       T('榜上「及格基準線」是分數對照線，不是人。你的成績會以暱稱顯示，沒設暱稱時顯示「我」。')));
-    if (!signedIn()) {
-      s.appendChild(el('div', 'warnbox',
-        T('要讓自己的成績上榜、看到其他人的真實成績，請先登入（右上角「登入」）。')));
-    }
     var br = el('div', 'btnrow');
     var nb = btn(state.nick ? T('更改暱稱（目前：') + state.nick + T('）') : T('設定我的暱稱'), 'o', askNick);
     nb.setAttribute('data-clarity-mask', 'true');
     br.appendChild(nb);
-    if (signedIn()) br.appendChild(btn(T('好友'), 'o', null, '#/friends'));
+    br.appendChild(btn(T('好友'), 'o', null, '#/friends'));
     s.appendChild(br);
     main.appendChild(s);
   }
@@ -1604,7 +1467,7 @@
   function viewFriends(main) {
     main.appendChild(el('h1', 'pg-h', T('好友')));
     main.appendChild(el('p', 'lead',
-      T('把自己的好友碼給對方、再把對方的碼加進來，雙方都加了才算朋友，模考英雄榜的「只看好友」才會看到彼此。')));
+      T('把自己的好友碼給對方、再把對方的碼加進來，雙方都加了才算朋友，模考排行榜的「只看好友」才會看到彼此。')));
     if (!signedIn()) {
       main.appendChild(el('div', 'warnbox', T('請先登入（右上角「登入」）。')));
       return;

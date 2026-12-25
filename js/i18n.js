@@ -219,9 +219,7 @@
     '全站': 'Everyone',
     '只看好友': 'Friends only',
     '好友': 'Friends',
-    '要讓自己的成績上榜、看到其他人的真實成績，請先登入（右上角「登入」）。':
-      'Sign in (top right) to put your score on the board and see other people\u2019s real results. Without signing in you only see the reference lines and sample entries.',
-    '把自己的好友碼給對方、再把對方的碼加進來，雙方都加了才算朋友，模考英雄榜的「只看好友」才會看到彼此。':
+    '把自己的好友碼給對方、再把對方的碼加進來，雙方都加了才算朋友，模考排行榜的「只看好友」才會看到彼此。':
       'Share your friend code and add theirs. You become friends only when both sides have added each other; only then do you appear on each other\u2019s "Friends only" board.',
     '請先登入（右上角「登入」）。': 'Please sign in first (top right).',
     '讀取中…': 'Loading…',
@@ -236,10 +234,10 @@
     '還沒有加任何人。': 'You have not added anyone yet.',
     '互為好友': 'Friends',
     '等對方也加你': 'Waiting for them to add you',
-    /* --- 模考英雄榜（2026-09-11） --- */
-    '模考英雄榜': 'Mock exam leaderboard',
-    '　前 ': ' \u2014 Top ',
-    ' 名英雄榜': ' leaderboard',
+    /* --- 模考排行榜（2026-09-11） --- */
+    '　排行榜': ' leaderboard',
+    '登入後看排行榜': 'Sign in to see the leaderboard',
+    '登入': 'Sign in',
     '全真': 'Full',
     '半卷': 'Half',
     '20 題': '20 Q',
