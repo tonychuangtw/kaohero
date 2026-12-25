@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
     "48"
    ],
    "a": 3,
-   "exp": "✅ (D) 依發生時間分類，潛伏性（延遲性）不良反應指給藥 48 小時以後才出現者。\n❌ (A) 6 小時內屬急性反應。\n❌ (B) 12 小時仍屬急性範圍。\n❌ (C) 24 小時內屬亞急性反應。\n📚 出處：Pharmacovigilance—ADR Classification"
+   "exp": "✅ (D) 依發生時間分類，潛伏性（延遲性）不良反應指給藥 48 小時以後才出現者。\n❌ (A) 6 小時屬亞急性反應（1～24 小時）；急性反應指給藥後 60 分鐘內發生者。\n❌ (B) 12 小時同樣落在亞急性範圍。\n❌ (C) 24 小時內屬亞急性反應。\n📚 出處：Pharmacovigilance—ADR Classification"
   },
   {
    "n": 30,

@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "H–O"
    ],
    "a": 3,
-   "exp": "✅ (D) O–H 的力常數大且氫質量小，伸縮吸收約 3,600 cm⁻¹，波長最短。\n❌ (A) C–C 伸縮約 1,200 cm⁻¹。\n❌ (B) C–H 約 3,000 cm⁻¹，略低於 O–H。\n❌ (C) C＝N 約 2,250 cm⁻¹。\n📚 出處：Spectroscopy—Infrared Absorption"
+   "exp": "✅ (D) O–H 的力常數大且氫質量小，伸縮吸收約 3,600 cm⁻¹，波長最短。\n❌ (A) C–C 伸縮約 1,200 cm⁻¹。\n❌ (B) C–H 約 3,000 cm⁻¹，略低於 O–H。\n❌ (C) C＝N 約 1,650 cm⁻¹。\n📚 出處：Spectroscopy—Infrared Absorption"
   },
   {
    "n": 24,

@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
     "C=N"
    ],
    "a": 2,
-   "exp": "✅ (C) O−H 的伸縮振動波數最大（約 3,600 cm⁻¹），對應的波長最短。\n❌ (A) C−C 的波數最小（指紋區）。\n❌ (B) C−H 約 3,000 cm⁻¹，低於 O−H。\n❌ (D) C=N 約 2,250 cm⁻¹。\n📚 出處：Silverstein, Infrared Spectrometry"
+   "exp": "✅ (C) O−H 的伸縮振動波數最大（約 3,600 cm⁻¹），對應的波長最短。\n❌ (A) C−C 的波數最小（指紋區）。\n❌ (B) C−H 約 3,000 cm⁻¹，低於 O−H。\n❌ (D) C=N 約 1,640～1,690 cm⁻¹（約 2,250 cm⁻¹ 的是 C≡N 三鍵）。\n📚 出處：Silverstein, Infrared Spectrometry"
   },
   {
    "n": 30,

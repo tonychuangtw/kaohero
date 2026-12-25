@@ -940,7 +940,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
     "trazodone"
    ],
    "a": 1,
-   "exp": "✅ (B) methylprednisolone 在肥胖者的清除率明顯增加，但分布體積變化不大，因此半衰期縮短。\n❌ (A) gentamicin 為水溶性藥物，肥胖主要改變的是分布體積（須用校正體重）。\n❌ (C) carbamazepine 為脂溶性，肥胖時分布體積增加。\n❌ (D) trazodone 同為脂溶性藥物，分布體積受肥胖影響。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，肥胖病人劑量調整"
+   "exp": "✅ (B) methylprednisolone 在肥胖者的清除率下降，但分布體積變化不大，因此半衰期延長（t1/2＝0.693 × Vd ÷ CL）。\n❌ (A) gentamicin 為水溶性藥物，肥胖主要改變的是分布體積（須用校正體重）。\n❌ (C) carbamazepine 為脂溶性，肥胖時分布體積增加。\n❌ (D) trazodone 同為脂溶性藥物，分布體積受肥胖影響。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，肥胖病人劑量調整；PMID 1827621（methylprednisolone 於肥胖者之藥動學）"
   },
   {
    "n": 67,
