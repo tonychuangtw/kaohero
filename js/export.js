@@ -57,7 +57,7 @@
     var ws = picked();
     var ids = [];
     ws.forEach(function (w) { if (ids.indexOf(w.pid) < 0) ids.push(w.pid); });
-    A.loadMany(ids, function () {
+    A.loadMany(ids, function () { A.loadNoexp(function () {
       var out = [];
       ws.forEach(function (w) {
         var p = A.papers[w.pid];
@@ -67,7 +67,7 @@
         if (!q) return;
         var e = A.examOf(w.pid);
         out.push({
-          pid: w.pid, n: w.n, q: q, box: boxOf(w), due: w.due || '', exam: e,
+          pid: w.pid, n: w.n, q: q, warn: q.exp ? A.doubtMsg(w.pid, w.n) : '', box: boxOf(w), due: w.due || '', exam: e,
           subj: e ? e.subj : '', label: (e && e.label) || (p && p.title) || w.pid
         });
       });
@@ -78,7 +78,7 @@
         return a.n - b.n;
       });
       cb(out);
-    });
+    }); });
   }
 
   /* ============ 共用的題目零件 ============ */
@@ -96,13 +96,15 @@
   }
   /* 詳解逐行。沒有詳解但有勘誤提醒（q.note，官方答案與現行法衝突的題）時改印提醒，
      不要只印「詳解還沒寫」——那些題本來就不會有一般詳解（2026-09-23）。 */
-  function expLines(q) {
+  function expLines(q, warn) {
     var ls = ((q.exp || (q.nosrc ? '' : q.note) || '') + '').split('\n').filter(function (l) { return !!l; });
     if (q.exp && q.alt && q.alt.length && !q.void) ls.push(T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
       .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、')));
+    if (warn) ls.unshift(warn);   // 詳解有誤或官方答案有疑義：警語放最前面（2026-12-26 夜檢）
     return ls;
   }
   function lineCls(line) {
+    if (line.indexOf('⚠') === 0) return 'warn';
     if (line.indexOf('✅') === 0) return 'ok';
     if (line.indexOf('📚') === 0) return 'src';
     if (line.indexOf('❌') === 0) return 'bad';
@@ -227,7 +229,7 @@
       ans.appendChild(el('b', null, T('正解：')));
       ans.appendChild(document.createTextNode(answerText(q)));
       box.appendChild(ans);
-      var lines = expLines(q);
+      var lines = expLines(q, it.warn);
       if (lines.length) {
         var xw = el('div', 'px-exp');
         lines.forEach(function (l) { xw.appendChild(el('p', 'px-' + (lineCls(l) || 'l'), l)); });
@@ -311,7 +313,7 @@
   function ankiBack(it) {
     var q = it.q, h = [];
     h.push('<div class=kh-ans>' + esc(T('正解：') + answerText(q)) + '</div>');
-    var lines = expLines(q);
+    var lines = expLines(q, it.warn);
     if (lines.length) {
       h.push('<div class=kh-exp>' + lines.map(function (l) {
         var c = lineCls(l);

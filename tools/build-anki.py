@@ -170,7 +170,7 @@ def main():
             decks[name] = genanki.Deck(did, name)
         deck = decks[name]
         qs = p['qs'] if a.all else [q for q in p['qs'] if q.get('exp')]
-        if a.public: qs = [q for q in qs if not q.get('void')]
+        if a.public: qs = [q for q in qs if not q.get('void') and q.get('doubt') != 'dbt']   # 詳解判定有誤、還沒改寫的不放進公開牌組
         if a.limit:
             qs = qs[:a.limit]
         for q in qs:
@@ -180,6 +180,7 @@ def main():
             ans = ans_of(q)
             src = f"{m['label']}　第 {q['n']} 題"
             exp = paint_exp(q['exp']) if q.get('exp') else '（這一題的詳解還沒寫，會分批補上。）'
+            if q.get('exp') and q.get('warn'): exp = f'<div class="no">{esc(q["warn"])}</div>' + exp
             if q.get('exp') and q.get('alt') and not q.get('void'):
                 exp += f"<div>※ 這份詳解以 {LAB[q['a']]} 為正解來說明；考選部公告選 {'、'.join(LAB[k] for k in q['alt'])} 也給分。</div>"
             deck.add_note(genanki.Note(

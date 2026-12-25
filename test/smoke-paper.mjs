@@ -69,16 +69,16 @@ try {
     const t = await page.locator('.mk-sel option').evaluateAll(a => a.map(o => o.textContent.split('　已練')[0]));
     const n = await page.evaluate(() => new Set(window.APP_EXAMS.map(e => e.subj)).size);
     ok(t.length === n && new Set(t).size === n, `付費方案頁 ${t.length} 個科目沒有同名`);
-    // 兩次複查都判詳解有錯的題，作答後要看得到「還在查證」（2026-12-25）；挑題號最小的那題，少按幾次跳過
-    const dbt = JSON.parse(readFileSync(ROOT + '/js/data/noexp.js', 'utf8').match(/window\.APP_NOEXP = ([\s\S]*);\s*$/)[1]).dbt || {};
+    // 兩次複查都判詳解有錯的題，作答後要在詳解上方看得到警語（2026-12-26）；挑題號最小的那題，少按幾次跳過
+    const NX = JSON.parse(readFileSync(ROOT + '/js/data/noexp.js', 'utf8').match(/window\.APP_NOEXP = ([\s\S]*);\s*$/)[1]), dbt = NX.dbt || {};
     const dp = Object.entries(dbt).sort((x, y) => x[1][0] - y[1][0])[0];
     if (dp) {
       await page.evaluate(p => { location.hash = '#/paper/' + p; }, dp[0]);
       await at(1);
       for (let i = 1; i < dp[1][0]; i++) { await btn('跳過這一題').click(); await at(i + 1); }
       await page.locator('#main .opt').first().click();
-      ok(await page.locator('.fb-law', { hasText: '還在查證' }).waitFor().then(() => true, () => false), `存疑的詳解有標「還在查證」（${dp[0]}#${dp[1][0]}）`);
-      if (process.env.SHOT) await page.locator('.fb-law').scrollIntoViewIfNeeded().then(() => page.screenshot({ path: process.env.SHOT + '-' + w + '.png' }));
+      ok(await page.locator('.fb-law.fb-dbt + .fb-exp').waitFor().then(() => page.locator('.fb-dbt', { hasText: NX.msg.dbt }).waitFor()).then(() => true, () => false), `存疑的詳解上方有警語（${dp[0]}#${dp[1][0]}）`);
+      if (process.env.SHOT) await page.locator('.fb-dbt').scrollIntoViewIfNeeded().then(() => page.screenshot({ path: process.env.SHOT + '-' + w + '.png' }));
     }
     ok(!errs.length, '沒有程式錯誤' + (errs[0] ? '：' + errs[0] : ''));
     await ctx.close();

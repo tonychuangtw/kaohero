@@ -19,6 +19,10 @@ global.window = {};
 require(path.join(ROOT, 'js', 'data', 'exams.js'));
 const EXAMS = window.APP_EXAMS;
 const SUBJ = window.APP_SUBJECTS || {};
+// 詳解有誤（dbt）或官方答案有疑義（adbt）的題附上 warn，build-anki.py 印在詳解最前面；公開牌組直接略過 dbt（2026-12-26 夜檢）
+require(path.join(ROOT, 'js', 'data', 'noexp.js'));
+const NX = window.APP_NOEXP || {};
+const mark = (pid, q) => { const k = q.exp && ['dbt', 'adbt'].find((k) => ((NX[k] || {})[pid] || []).includes(q.n)); return k ? { warn: NX.msg[k], doubt: k } : {}; };
 const BY_ID = new Map(EXAMS.map((e) => [e.id, e]));
 
 const [, , src, dst] = process.argv;
@@ -59,7 +63,7 @@ for (const pid of pids) {
   if (!p) { miss++; continue; }
   const ns = want.get(pid);
   const qs = p.qs.filter((q) => ns.has(q.n)).sort((a, b) => a.n - b.n)
-    .map((q) => { const prev = KHPrev(p.qs, q); return prev.length ? Object.assign({}, q, { prev }) : q; });
+    .map((q) => { const prev = KHPrev(p.qs, q); return Object.assign({}, q, prev.length ? { prev } : {}, mark(pid, q)); });
   if (!qs.length) { miss++; continue; }
   const meta = BY_ID.get(pid);
   papers.push({ meta: Object.assign({}, meta, { subjName: (SUBJ[meta.subj] || {}).name || meta.subj }), qs });

@@ -686,6 +686,12 @@
   /* 類科頁列出「最近一年要考、但本站沒有」的科目（js/data/essay.js，tools/essay-map.py 產生）。
      只有類科頁用得到，所以進來才載，不塞進首頁的 loader。 */
   var jsWait = {};
+  /* 這題的存疑警語，沒有就回空字串。措辭在 tools/exp-doubt-live.js，作答頁與匯出共用；要先載入 noexp.js */
+  function doubtMsg(pid, n) {
+    var X = window.APP_NOEXP || {}, k = ['dbt', 'adbt'].filter(function (k) { return ((X[k] || {})[pid] || []).indexOf(n) >= 0; })[0];
+    return k ? T(X.msg[k]) : '';
+  }
+  function loadNoexp(cb) { loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), cb); }
   function loadJs(src, cb) {
     var w = jsWait[src];
     if (w === true) return cb();
@@ -1080,6 +1086,8 @@
       if (q.exp) {
         // 詳解逐行拆開：✅ 正解那行放大加粗（那是答案本身），❌ 三行維持原級當佐證，
         // 📚 出處另起一段。整段黏成一坨最難讀，這是 Tony 2026-09-08 提的。
+        // 詳解有誤（dbt）或官方答案有疑義（adbt）的警語，放在詳解上方先看到（2026-12-26 夜檢）；載到 noexp.js 才填
+        var dw = el('div', 'fb-law fb-dbt'); fb.appendChild(dw);
         var xw = el('div', 'fb-exp');
         q.exp.split('\n').forEach(function (line) {
           if (!line) return;
@@ -1094,9 +1102,9 @@
         fb.appendChild(xw);
         // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
         var lw = el('div', 'fb-law'); fb.appendChild(lw);
-        loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
-          // 兩次複查都判詳解有錯、還沒查完的題（2026-12-25）
-          if ((((window.APP_NOEXP || {}).dbt || {})[m.pid || quiz.pid] || []).indexOf(q.n) >= 0) lw.appendChild(el('p', 'x-l', T('⚠ 這題的詳解複查時發現可能有錯，還在查證；答案請以考選部公告為準。')));
+        loadNoexp(function () {
+          var dm = window.APP_NOEXP && doubtMsg(m.pid || quiz.pid, q.n);
+          if (dm) dw.appendChild(el('p', 'x-l', dm));
           var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
           if (L[q.n]) {
             // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
@@ -2086,7 +2094,7 @@
   function exportApi() {
     return {
       T: T, btn: btn, sectionHead: sectionHead, kpis: kpis, toast: toast,
-      SUBJ: SUBJ, examOf: examOf, loadMany: loadMany, papers: PAPERS,
+      SUBJ: SUBJ, examOf: examOf, loadMany: loadMany, papers: PAPERS, loadNoexp: loadNoexp, doubtMsg: doubtMsg,
       wrong: state.wrong.slice(), nick: state.nick
     };
   }

@@ -472,6 +472,16 @@ ok(await ev(`document.querySelector('#main .px-ck').getBoundingClientRect().heig
    '選項開關觸控目標 ≥44px');
 
 const anki = await ev(`new Promise(function(r){ KHExport.ankiText(function(t){ r(t); }); })`);
+// 詳解有誤的題匯出要先印警語（2026-12-26 夜檢）
+{
+  const X = await ev(`new Promise(function(r){ var o=JSON.parse(localStorage.getItem('kaohero.v1')||'{}'); var d=window.APP_NOEXP.dbt, p=Object.keys(d)[0]; r(JSON.stringify([p, d[p][0], window.APP_NOEXP.msg.dbt])); })`).then(JSON.parse);
+  const keep = await ev(`localStorage.getItem('kaohero.v1')`);
+  await ev(`(function(){var o=JSON.parse(localStorage.getItem('kaohero.v1'));o.wrong=[{pid:${JSON.stringify(X[0])},n:${X[1]},s:0}];localStorage.setItem('kaohero.v1',JSON.stringify(o));})()`);
+  await reload(); await hash('#/export'); await sleep(300);
+  const t = await ev(`new Promise(function(r){ KHExport.ankiText(function(t){ r(t); }); })`);
+  ok(t.includes(X[2]) && t.indexOf(X[2]) < t.indexOf('✅'), `匯出檔的詳解前面有警語（${X[0]}#${X[1]}）`);
+  await ev(`localStorage.setItem('kaohero.v1', ${JSON.stringify(keep)})`); await reload(); await hash('#/export'); await sleep(300);
+}
 ok(anki.split('\n')[0] === '#separator:tab', 'Anki 檔第一行是 #separator:tab');
 ok(anki.includes('#tags column:3'), 'Anki 檔標明標籤在第 3 欄');
 ok(anki.includes('#deck:考英雄::錯題本'), 'Anki 檔指定牌組');

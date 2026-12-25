@@ -101,10 +101,10 @@ function qHtml(q, paperLabel, idx) {
   else parts.push('<p class="kans">正解：<b>' + [q.a].concat(q.alt || []).map(i => '(' + L[i] + ')').join('、') + '</b>' +
     ((q.alt || []).length ? '（考選部公告均給分）' : '') + '</p>');
   if (q.exp && idx < PREVIEW) {
-    parts.push('<div class="kexp"><p class="ktag">逐題詳解（免費試讀）</p>' + expHtml(q.exp) +
-      ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + lawRev(q) + '</div>');
+    parts.push('<div class="kexp"><p class="ktag">逐題詳解（免費試讀）</p>' + doubt(q) + expHtml(q.exp) +
+      ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + lawAmend(q) + '</div>');
   } else if (q.exp) {
-    parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>' + lawRev(q));
+    parts.push(doubt(q) + '<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>' + lawAmend(q));
   } else if (q.note && !q.nosrc) {
     parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + expHtml(q.note) + '</div>');
   } else {
@@ -116,12 +116,12 @@ function qHtml(q, paperLabel, idx) {
   return parts.join('');
 }
 
-/* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
-function lawRev(q) {
-  // 兩次複查都判詳解有錯、還沒查完的題（APP_NOEXP.dbt，2026-12-25 夜檢）
-  const d = ((window.APP_NOEXP.dbt || {})[q.pid] || []).includes(q.n) ? '<p class="kexp-law kexp-dbt">⚠ 這題的詳解複查時發現可能有錯，還在查證；答案請以考選部公告為準。</p>' : '';
-  return d + lawAmend(q);
+/* 詳解有誤（dbt）或官方答案有疑義（adbt）的題：警語放在詳解前面，考生先看到再讀（2026-12-26 夜檢；test.js 驗位置） */
+function doubt(q) {
+  const X = window.APP_NOEXP, k = ['dbt', 'adbt'].find(k => ((X[k] || {})[q.pid] || []).includes(q.n));
+  return k ? '<p class="kexp-law kexp-dbt">' + esc(X.msg[k]) + '</p>' : '';
 }
+/* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
 function lawAmend(q) {
   const l = ((window.APP_NOEXP.lawrev || {})[q.pid] || {})[q.n];
   if (!l) return '';
