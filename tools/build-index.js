@@ -92,10 +92,13 @@ sk.lawrev = {};
 {
   const live = new Set(exams.map(e => e.id));
   const D = require('./exp-doubt-live'), getq = (p, n) => live.has(p) && papers[p] ? papers[p].qs.find(q => q.n === n) : null;
-  sk.dbt = D.pick(ROOT, getq)['重'];
-  // 官方答案本身有疑義的題（2026-12-26 夜檢）；同一題兩種都中就只講詳解有誤
+  const pk = D.pick(ROOT, getq);
+  sk.dbt = pk['重'];
+  // 官方答案本身有疑義的題、輕級（部分內容可能不準確）（2026-12-26 夜檢）；同一題中好幾種只掛排前面的
   sk.adbt = D.pickAns(ROOT, getq);
-  for (const p in sk.adbt) { sk.adbt[p] = sk.adbt[p].filter(n => !(sk.dbt[p] || []).includes(n)); if (!sk.adbt[p].length) delete sk.adbt[p]; }
+  sk.dlt = pk['輕'];
+  const drop = (a, ...bs) => { for (const p in a) { a[p] = a[p].filter(n => !bs.some(b => (b[p] || []).includes(n))); if (!a[p].length) delete a[p]; } };
+  drop(sk.adbt, sk.dbt); drop(sk.dlt, sk.dbt, sk.adbt);
   sk.msg = D.MSG;
 }
 
@@ -103,7 +106,7 @@ if (process.argv.includes('--write')) {
   // 待複核標示改了的卷，靜態頁跟著重產（12/11 noexp 變了靜態頁沒跟上，test.js 現在會擋）
   let old = {};
   try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); old = w.APP_NOEXP || {}; } catch (e) {}
-  const marks = ['lawrev', 'dbt', 'adbt'], sig = (o, p) => JSON.stringify(marks.map(k => [(o[k] || {})[p] || 0, k !== 'lawrev' && (o[k] || {})[p] ? (o.msg || {})[k] || 0 : 0]));   // 措辭改了也算有變
+  const marks = ['lawrev', 'dbt', 'adbt', 'dlt'], sig = (o, p) => JSON.stringify(marks.map(k => [(o[k] || {})[p] || 0, k !== 'lawrev' && (o[k] || {})[p] ? (o.msg || {})[k] || 0 : 0]));   // 措辭改了也算有變
   const revChanged = [...new Set([].concat(...marks.map(k => Object.keys(old[k] || {}).concat(Object.keys(sk[k])))))]
     .filter(p => sig(old, p) !== sig(sk, p) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
   // 寫完 noexp.js 之後同步重產、看回傳碼，失敗就整支 exit 1（2026-12-13 夜檢：舊版在 exit 時跑、stdio ignore，失敗照樣回 0）

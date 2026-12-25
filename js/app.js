@@ -691,7 +691,7 @@
   var jsWait = {};
   /* 這題的存疑警語，沒有就回空字串。措辭在 tools/exp-doubt-live.js，作答頁與匯出共用；要先載入 noexp.js */
   function doubtMsg(pid, n) {
-    var X = window.APP_NOEXP || {}, k = ['dbt', 'adbt'].filter(function (k) { return ((X[k] || {})[pid] || []).indexOf(n) >= 0; })[0];
+    var X = window.APP_NOEXP || {}, k = Object.keys(X.msg || {}).filter(function (k) { return ((X[k] || {})[pid] || []).indexOf(n) >= 0; })[0];
     return k ? T(X.msg[k]) : '';
   }
   function loadNoexp(cb) { loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), cb); }
@@ -1089,7 +1089,7 @@
       if (q.exp) {
         // 詳解逐行拆開：✅ 正解那行放大加粗（那是答案本身），❌ 三行維持原級當佐證，
         // 📚 出處另起一段。整段黏成一坨最難讀，這是 Tony 2026-09-08 提的。
-        // 詳解有誤（dbt）或官方答案有疑義（adbt）的警語，放在詳解上方先看到（2026-12-26 夜檢）；載到 noexp.js 才填
+        // 詳解有誤（dbt）、官方答案有疑義（adbt）、部分內容可能不準確（dlt）的警語，放在詳解上方先看到（2026-12-26 夜檢）；載到 noexp.js 才填
         var dw = el('div', 'fb-law fb-dbt'); fb.appendChild(dw);
         var xw = el('div', 'fb-exp');
         q.exp.split('\n').forEach(function (line) {

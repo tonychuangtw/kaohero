@@ -19,10 +19,10 @@ global.window = {};
 require(path.join(ROOT, 'js', 'data', 'exams.js'));
 const EXAMS = window.APP_EXAMS;
 const SUBJ = window.APP_SUBJECTS || {};
-// 詳解有誤（dbt）或官方答案有疑義（adbt）的題附上 warn，build-anki.py 印在詳解最前面；公開牌組直接略過 dbt（2026-12-26 夜檢）
+// 詳解有誤（dbt）、官方答案有疑義（adbt）、部分內容可能不準確（dlt）的題附上 warn，build-anki.py 印在詳解最前面；公開牌組直接略過 dbt（2026-12-26 夜檢）
 require(path.join(ROOT, 'js', 'data', 'noexp.js'));
 const NX = window.APP_NOEXP || {};
-const mark = (pid, q) => { const k = q.exp && ['dbt', 'adbt'].find((k) => ((NX[k] || {})[pid] || []).includes(q.n)); return k ? { warn: NX.msg[k], doubt: k } : {}; };
+const mark = (pid, q) => { const k = q.exp && Object.keys(NX.msg || {}).find((k) => ((NX[k] || {})[pid] || []).includes(q.n)); return k ? { warn: NX.msg[k], doubt: k } : {}; };
 const BY_ID = new Map(EXAMS.map((e) => [e.id, e]));
 
 const [, , src, dst] = process.argv;

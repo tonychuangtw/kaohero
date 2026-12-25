@@ -1,9 +1,11 @@
 /* exp-doubt-live.js — 「詳解可能有錯、還在查證」要掛在站上的題（2026-12-25 夜檢 12/24）。
    條件：exp-review-doubts.json 裡標「重」、兩次盲評都判舊詳解錯，而且那個錯句現在還在詳解裡（改寫過的自動不算）。
-   build-index 用它產 noexp.js 的 dbt；exp-stats 用 count() 報題數。手查 40 題抽樣 40 題都真的有錯，所以重級整批掛；輕級只計數不掛。 */
+   build-index 用它產 noexp.js 的 dbt；exp-stats 用 count() 報題數。手查 40 題抽樣 40 題都真的有錯，所以重級整批掛；輕級 12/26 手查 20 題，14 題確有錯，也整批掛（措辭較保留）。
+   警語的種類與先後就是 MSG 的順序，一題只掛排最前面的一種；各處都讀 noexp.js 的 msg，要加種類只改這裡、build-index 與 i18n。 */
 const MSG = {   // 站上唯一的措辭（build-index 寫進 noexp.js 的 msg；作答頁、靜態頁、匯出、Anki 都讀那裡；英文在 js/i18n.js）
   dbt: '⚠ 複查判定這題的詳解有誤，待改寫；正解以考選部公告為準。',
   adbt: '⚠ 這題的官方答案有疑義，目前還找不到可以引用的出處；詳解仍照官方答案說明。',
+  dlt: '⚠ 複查發現這題詳解的部分內容或出處可能不準確，待查證改寫；正解以考選部公告為準。',
 };
 const fs = require('fs'), path = require('path');
 const nz = s => String(s || '').replace(/\s/g, '');

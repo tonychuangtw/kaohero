@@ -116,9 +116,9 @@ function qHtml(q, paperLabel, idx) {
   return parts.join('');
 }
 
-/* 詳解有誤（dbt）或官方答案有疑義（adbt）的題：警語放在詳解前面，考生先看到再讀（2026-12-26 夜檢；test.js 驗位置） */
+/* 詳解有誤（dbt）、官方答案有疑義（adbt）、部分內容可能不準確（dlt）的題：警語放在詳解前面，考生先看到再讀（2026-12-26 夜檢；test.js 驗位置） */
 function doubt(q) {
-  const X = window.APP_NOEXP, k = ['dbt', 'adbt'].find(k => ((X[k] || {})[q.pid] || []).includes(q.n));
+  const X = window.APP_NOEXP, k = Object.keys(X.msg || {}).find(k => ((X[k] || {})[q.pid] || []).includes(q.n));
   return k ? '<p class="kexp-law kexp-dbt">' + esc(X.msg[k]) + '</p>' : '';
 }
 /* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */

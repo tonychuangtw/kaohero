@@ -294,9 +294,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
 {
   global.window.APP_NOEXP = undefined;
   require(path.join(ROOT, 'js/data/noexp.js'));
-  const rev = (window.APP_NOEXP || {}).lawrev || {}, dbt = (window.APP_NOEXP || {}).dbt || {}, adbt = (window.APP_NOEXP || {}).adbt || {}, msg = (window.APP_NOEXP || {}).msg || {}, want = {};
+  const rev = (window.APP_NOEXP || {}).lawrev || {}, dbt = (window.APP_NOEXP || {}).dbt || {}, adbt = (window.APP_NOEXP || {}).adbt || {}, dlt = (window.APP_NOEXP || {}).dlt || {}, msg = (window.APP_NOEXP || {}).msg || {}, want = {};
   for (const p in rev) want[p] = Object.keys(rev[p]).length;
-  for (const p of new Set([...Object.keys(dbt), ...Object.keys(adbt)])) want[p] = new Set([...Object.keys(rev[p] || {}).map(Number), ...(dbt[p] || []), ...(adbt[p] || [])]).size;   // 一題一行，同題多種標示只算一行
+  for (const p of new Set([...Object.keys(dbt), ...Object.keys(adbt), ...Object.keys(dlt)])) want[p] = new Set([...Object.keys(rev[p] || {}).map(Number), ...(dbt[p] || []), ...(adbt[p] || []), ...(dlt[p] || [])]).size;   // 一題一行，同題多種標示只算一行
   const r = require('child_process').spawnSync('grep', ['-rc', '--include=index.html', 'class="kexp-law', 'exam'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
   const got = {};
   (r.stdout || '').split('\n').forEach(l => { const m = l.match(/^exam\/([^/]+)\/index\.html:(\d+)$/); if (m && +m[2]) got[m[1]] = +m[2]; });
@@ -306,7 +306,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
 
   // 詳解有誤／官方答案有疑義的警語（2026-12-26 夜檢）：靜態頁要在詳解前面、措辭跟 noexp.js 的 msg 一致；存疑清單裡的題一題都不能漏掛
   const pos = [];
-  for (const [k, m] of [['dbt', dbt], ['adbt', adbt]]) for (const p in m) {
+  for (const [k, m] of [['dbt', dbt], ['adbt', adbt], ['dlt', dlt]]) for (const p in m) {
     const f = path.join(ROOT, 'exam', p, 'index.html'); if (!live.has(p) || !fs.existsSync(f)) continue;
     const rows = fs.readFileSync(f, 'utf8').split('\n').filter(l => l.includes('kexp-dbt') && l.includes(msg[k]));
     if (rows.length < m[p].length) pos.push(`${p} ${k} 應 ${m[p].length} 頁上 ${rows.length}`);
@@ -314,27 +314,27 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   }
   ok(!pos.length, `詳解警語不在詳解前面或漏了 ${pos.length} 處（${pos.slice(0, 5).join('、')}）。修法：看 build-pages.js 的 doubt()，再 node tools/build-pages.js --write --only <卷>`);
   const D = require('../tools/exp-doubt-live'), qOf = (p, n) => live.has(p) ? (window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) || null) : null;
-  const need = [...Object.entries(D.pick(ROOT, qOf)['重']).map(([p, a]) => ['詳解有誤', p, a]), ...Object.entries(D.pickAns(ROOT, qOf)).map(([p, a]) => ['官方答案有疑義', p, a])];
-  const missd = need.flatMap(([t, p, a]) => a.filter(n => !(dbt[p] || []).includes(n) && !(t !== '詳解有誤' && (adbt[p] || []).includes(n))).map(n => `${p}#${n} ${t}`));
+  const pk = D.pick(ROOT, qOf), need = [...Object.entries(pk['重']).map(([p, a]) => ['詳解有誤', p, a]), ...Object.entries(D.pickAns(ROOT, qOf)).map(([p, a]) => ['官方答案有疑義', p, a]), ...Object.entries(pk['輕']).map(([p, a]) => ['部分內容可能不準確', p, a])];
+  const missd = need.flatMap(([t, p, a]) => a.filter(n => !(dbt[p] || []).includes(n) && !(t !== '詳解有誤' && (adbt[p] || []).includes(n)) && !(t === '部分內容可能不準確' && (dlt[p] || []).includes(n))).map(n => `${p}#${n} ${t}`));
   ok(!missd.length, `存疑清單有 ${missd.length} 題沒掛標示（${missd.slice(0, 5).join('、')}）。修法：node tools/build-index.js --write`);
   const i18n = fs.readFileSync(path.join(ROOT, 'js/i18n.js'), 'utf8');
   for (const k in D.MSG) { ok(i18n.includes(`'${D.MSG[k]}':`), `js/i18n.js 沒有這句警語的英文：${D.MSG[k]}`); ok(msg[k] === D.MSG[k], 'noexp.js 的警語措辭過期。修法：node tools/build-index.js --write'); }
 
   // 匯出：pick-json 要帶警語；公開 Anki 牌組不收詳解有誤的題，個人匯出印在詳解最前面
-  const one = m => { const p = Object.keys(m)[0]; return p && { pid: p, n: m[p][0] }; }, x = one(dbt), y = one(adbt);
-  if (x || y) {
+  const one = m => { const p = Object.keys(m)[0]; return p && { pid: p, n: m[p][0] }; }, x = one(dbt), y = one(adbt), z = one(dlt);
+  if (x || y || z) {
     const td = fs.mkdtempSync(path.join(require('os').tmpdir(), 'kh-warn-')), cp = require('child_process');
     try {
-      fs.writeFileSync(td + '/i.json', JSON.stringify({ items: [x, y].filter(Boolean) }));
+      fs.writeFileSync(td + '/i.json', JSON.stringify({ items: [x, y, z].filter(Boolean) }));
       cp.execFileSync('node', [path.join(ROOT, 'tools/pick-json.js'), td + '/i.json', td + '/p.json'], { stdio: 'ignore' });
       const qs = JSON.parse(fs.readFileSync(td + '/p.json', 'utf8')).papers.flatMap(p => p.qs.map(q => [p.meta.id, q]));
-      for (const [o, k] of [[x, 'dbt'], [y, 'adbt']]) if (o) { const q = (qs.find(r => r[0] === o.pid && r[1].n === o.n) || [])[1] || {}; ok(q.warn === msg[k] && q.doubt === k, `pick-json 匯出的 ${o.pid}#${o.n} 沒帶警語`); }
+      for (const [o, k] of [[x, 'dbt'], [y, 'adbt'], [z, 'dlt']]) if (o) { const q = (qs.find(r => r[0] === o.pid && r[1].n === o.n) || [])[1] || {}; ok(q.warn === msg[k] && q.doubt === k, `pick-json 匯出的 ${o.pid}#${o.n} 沒帶警語`); }
       const py = path.join(require('os').homedir(), '.venvs/anki/bin/python');
       if (fs.existsSync(py)) {
         const run = extra => { cp.execFileSync(py, [path.join(ROOT, 'tools/build-anki.py'), td + '/p.json', td + '/o.apkg', '--deck', 't', ...extra], { stdio: 'ignore', timeout: 60000 });
           return JSON.parse(cp.execFileSync(py, ['-c', 'import sys,zipfile,sqlite3,json,tempfile,os\nd=tempfile.mkdtemp();zipfile.ZipFile(sys.argv[1]).extract("collection.anki2",d)\nprint(json.dumps([r[0].split(chr(31))[3] for r in sqlite3.connect(d+"/collection.anki2").execute("select flds from notes")]))\nimport shutil;shutil.rmtree(d)', td + '/o.apkg'], { encoding: 'utf8' })); };
         const a = run(['--all', '--flat']); ok(a.length === qs.length && a.every(e => /^<div class="no">⚠/.test(e)), 'Anki 個人匯出的詳解最前面沒有警語（tools/build-anki.py）');
-        const b = run(['--public']); ok(b.length === (y ? 1 : 0) && b.every(e => e.includes(msg.adbt)), '公開 Anki 牌組收了詳解有誤的題（tools/build-anki.py --public）');
+        const b = run(['--public']); ok(b.length === (y ? 1 : 0) + (z ? 1 : 0) && b.every(e => e.includes(msg.adbt) || e.includes(msg.dlt)), '公開 Anki 牌組收了詳解有誤的題（tools/build-anki.py --public）');
       }
     } finally { fs.rmSync(td, { recursive: true, force: true }); }
   }
