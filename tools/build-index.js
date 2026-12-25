@@ -110,9 +110,11 @@ if (process.argv.includes('--write')) {
   const regenPages = () => {
     if (!revChanged.length) return;
     const r = require('child_process').spawnSync('node', [path.join(__dirname, 'build-pages.js'), '--write', '--only', revChanged.join(',')], { encoding: 'utf8', maxBuffer: 64 << 20 });
-    if (r.status !== 0) { console.error('🔴 待複核標示有變，重產靜態頁失敗（' + revChanged.slice(0, 8).join(' ') + '）：' + (r.stderr || r.stdout).trim().split('\n').slice(-3).join(' / ')); process.exit(1); }
+    if (r.status !== 0) { console.error('🔴 待複核標示有變，重產靜態頁失敗（' + revChanged.slice(0, 8).join(' ') + '）：' + (r.stderr || r.stdout).trim().split('\n').slice(-3).join(' / ') + '；標示檔與靜態頁已退回原樣'); bak.forEach(([f, b]) => fs.writeFileSync(f, b)); process.exit(1); }
     console.log('待複核標示有變，已重產 ' + revChanged.length + ' 卷靜態頁：' + revChanged.slice(0, 8).join(' ') + (revChanged.length > 8 ? ' …' : ''));
   };
+  // 重產失敗要整個退回：標示檔是新的、靜態頁還是舊的，兩邊會講不同的話（2026-12-26 夜檢）
+  const bak = ['js/data/noexp.js', 'js/data/exams.js', 'index.html', ...revChanged.map(p => 'exam/' + p + '/index.html')].map(f => path.join(ROOT, f)).filter(f => fs.existsSync(f)).map(f => [f, fs.readFileSync(f)]);
   const noexp = '/* 沒有詳解的原因（node tools/build-index.js 產生，勿手改） */\n'
     + 'window.APP_NOEXP = ' + JSON.stringify(sk).replace(/\],/g, '],\n') + ';\n';
   fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), noexp);

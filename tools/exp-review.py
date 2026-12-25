@@ -319,15 +319,20 @@ def fresh(text, src):
     return al, sorted({x for s in re.split(r'[。；\n]', b) if STUDY.search(s) for x in newnum('', s, src) if not yr(x)})
 GUESS = re.compile(r'(?:配合|依|由|照|按|從)(?:公布|官方)?(?:的)?(?:正解|答案)[^。；]{0,8}(?:推得|推定|反推|回推|倒推|推回)|為(?:了)?(?:符合|配合)(?:公布|官方)?(?:的)?(?:正解|答案)')
 def nowexp(pids): return {(it['pid'], it['n']): it['exp'] for p in sorted(pids) for it in json.loads(run('node', 'tools/exp-review-dump.js', p).stdout or '[]')}
+def still(wrong, exp):
+    """被指為錯的句子還在不在現文：跟站上掛標示同一套（tools/exp-doubt-live.js 的 still，測試逐題比對兩邊）。
+    模型引的錯句常是「前半…後半」或只有開頭照抄，整段比會以為改掉了——12/26 查到這樣會誤刪 161 筆。沒有可比的句子回 None。"""
+    nz = lambda s: re.sub(r'\s', '', s or ''); ps = [p for p in map(nz, re.split(r'[／…；\n]', wrong or '')) if len(p) > 3]
+    return any(p[:12] in nz(exp) for p in ps) if ps else None
 def mergedoubt(old, db, gone, fixed, cur):
     """存疑清單併新的（2026-12-25 夜檢）：同題以新的為準，gone／fixed 移出；重核過的卷（cur 有那卷）沒再報的舊存疑，
     被指為錯的那句已經不在現文裡才移出，還在就留著——實測 68 題沒再報的，有好幾題是真的錯，不能因為這次沒報就當沒事。"""
-    new = {(y['pid'], y['n']) for y in db}; ck = {(x['pid'], x['n']): x for x in old if x.get('checked')}; ps = {p for p, _ in cur}; nz = lambda s: re.sub(r'\s', '', s or '')
+    new = {(y['pid'], y['n']) for y in db}; ck = {(x['pid'], x['n']): x for x in old if x.get('checked')}; ps = {p for p, _ in cur}
     def stay(x):
         k = (x['pid'], x['n'])
         if k in new or k in gone or k in fixed: return False
         if x['pid'] not in ps or x.get('cat') == 'blank' or x.get('checked'): return True
-        w = nz(x.get('wrong')); return not w or w in nz(cur.get(k))
+        return still(x.get('wrong'), cur.get(k)) is not False   # 沒有可比的句子就留著
     for y in db:                       # 手查過「找不到可靠出處」的標記不能被重核洗掉
         o = ck.get((y['pid'], y['n']))
         if o and o.get('cat') == y.get('cat'): y['checked'], y['checkedwhy'] = o['checked'], o.get('checkedwhy', '')
@@ -611,7 +616,8 @@ def _apply(mode, recs):
         paths = [DOUBTS, HIST, *(own if pids or sks else [])]
         if heavy() != hv0:   # 重級存疑變了，站上「還在查證」的標示（noexp.js 的 dbt）與靜態頁跟著重產（2026-12-25 夜檢）
             r = run('node', 'tools/build-index.js', '--write')
-            if r.returncode: log('🔴 存疑標示重產失敗：' + (r.stdout + r.stderr)[-250:])
+            if r.returncode:   # 清單改了、標示沒跟上會變成兩邊不一致，整批還原、下次再套（2026-12-26 夜檢）
+                run('git', 'checkout', '--', DOUBTS, HIST, *GEN, *sorted({'exam/' + p for p, _ in heavy() ^ hv0 if os.path.isdir('exam/' + p)})); back('存疑標示重產：' + r.stdout + r.stderr); return []
             paths += [*GEN, *sorted({'exam/' + p for p, _ in heavy() ^ hv0 if os.path.isdir('exam/' + p)})]
         r = run('bash', 'tools/gadd.sh', *paths)
         tn = sum(x['n'] for x in recs); what = f'詳解複查 {recs[0]["title"]}{" 等 %d 卷" % len(recs) if len(recs) > 1 else ""}：{tn} 題改 {len(ex)} 題' if mode == 'review' else f'存疑上網查證 {tn} 題：改 {len(ex)} 題、舊的沒錯移出 {sum(r["end"] in ("old", "both") for r in rs)} 題' if mode == 'verify' else f'空白題補寫 {name}（{tn} 題）：詳解 {len(ex)}、勘誤 {len(nt)}、跳過 {len(sks)}'
@@ -670,7 +676,18 @@ def handadd(items):
         t = q.get('exp') or q.get('note') or '（已撤回）'
         with _LK: ks = L[0].cited(d['block'] + '\n' + t + '\n' + '；'.join(q.get('ref') or []), L[1])
         out.append(f'\n===== {x} {"詳解" if q.get("exp") else "勘誤"}\n{d["block"]}\n正解={d["ans"]}\n{t}\n依據：{"；".join(q.get("ref") or [])} {q.get("src", "")}\n' + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
-    open(p, 'w', encoding='utf-8').write('\n'.join(out)); c = jload(CHECK); c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': ['hand'], 'changed': len(h), 'items': h, 'file': p}); jsave(CHECK, c); print(f'手改滿 {len(h)} 題，開了抽驗第 {i} 份 → {p}'); return 0
+    open(p, 'w', encoding='utf-8').write('\n'.join(out)); c = jload(CHECK); c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': ['hand'], 'changed': len(h), 'items': h, 'file': p}); jsave(CHECK, c); print(f'手改滿 {len(h)} 題，開了抽驗第 {i} 份 → {p}')
+    if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【手改抽驗第 {i} 份】讀 {p}，{len(h)} 題逐題重開出處（條文、教科書頁、算式重算），一題記一筆 {{"q":"pid#n","src":"出處","quote":"那裡的原句或算式"}} 存成 json → python3 tools/exp-review.py check ok {i} <那個 json> "備註"；有錯先用 hand-fix.py 改好再簽。')
+    return 0
+def evidence(x, f):
+    """手改單要簽 ok，每題都要有出處與原句（2026-12-26 夜檢：第 120、121 份開單 1–4 分鐘就簽、沒留證據）。
+    src 是「法規名 條號」的，直接拿條文原文比；其餘看有沒有寫。回問題清單。"""
+    E = {e.get('q'): e for e in jload(f) or []}; L = _law(); nz = lambda s: re.sub(r'\s', '', s or ''); bad = []
+    for q in x['items']:
+        e = E.get(q) or {}; m_ = re.match(r'^(\S+) ([\d-]+)$', (e.get('src') or '').strip())
+        if len(nz(e.get('src'))) < 2 or len(nz(e.get('quote'))) < 6: bad.append(f'{q} 沒寫出處或原句')
+        elif m_ and m_[1] in L[1] and nz(e['quote']) not in nz(L[1][m_[1]]['arts'].get(m_[2], '')): bad.append(f'{q} 原句不在 {e["src"]}')
+    return bad
 def check(a):
     c = jload(CHECK) or {'list': []}
     if not a:
@@ -679,9 +696,17 @@ def check(a):
     if a[0] == 'open':            # 還沒湊滿的先開單
         p = c.get('pool', []); c['pool'] = []; jsave(CHECK, c); return mkcheck(p) if p else print('沒有要開的')
     if a[0] == 'more' and len(a) == 2:   # 錯誤率達 5% 又還有沒抽到的：同一批卷再抽 20 題
-        x = next(x for x in c['list'] if x['id'] == int(a[1])); return mkcheck([p.split('/', 1) for p in x['papers']], set(x['items']), 20)
-    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check more N（加抽 20 題）｜check ok|bad N "備註"')
-    x = next(x for x in c['list'] if x['id'] == int(a[1])); x.update(status=a[0], note=' '.join(a[2:]), signed=now()); jsave(CHECK, c); log(f'抽驗第 {x["id"]} 份 {a[0]}：{x["note"]}')
+        x = next(x for x in c['list'] if x['id'] == int(a[1]))
+        if x['papers'] == ['hand']: return print('手改單本來就全部列出，已全看，沒有可以加抽的')
+        return mkcheck([p.split('/', 1) for p in x['papers']], set(x['items']), 20)
+    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check more N（加抽 20 題）｜check ok|bad N "備註"｜手改單：check ok N 證據.json "備註"')
+    x = next(x for x in c['list'] if x['id'] == int(a[1]))
+    if x['papers'] == ['hand'] and a[0] == 'ok':
+        if not a[2].endswith('.json'): sys.exit('手改單要附證據：check ok N 證據.json "備註"，每題一筆 {"q":"pid#n","src":"出處","quote":"原句或算式"}')
+        bad = evidence(x, a[2])
+        if bad: sys.exit(f'還不能簽，{len(bad)} 題證據不齊：' + '；'.join(bad[:10]))
+        jsave(f'{ST}/check/{x["id"]:03d}.evidence.json', jload(a[2])); a = [*a[:2], f'證據 {len(x["items"])} 題', *a[3:]]
+    x.update(status=a[0], note=' '.join(a[2:]), signed=now()); jsave(CHECK, c); log(f'抽驗第 {x["id"]} 份 {a[0]}：{x["note"]}')
     if a[0] == 'bad': open(STOP, 'w').close(); print('整批已叫停；重核這些卷：', ' '.join(x['papers']))
 def stat(mode):
     rs = [jload(f'{ST}/{mode}/{f}') for f in sorted(os.listdir(f'{ST}/{mode}')) if f.endswith('.json')]

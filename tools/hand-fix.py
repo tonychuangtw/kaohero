@@ -67,7 +67,8 @@ with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
         if wr:
             sh('node', 'tools/build-index.js', '--write')
             if live: sh('node', 'tools/build-pages.js', '--only', ','.join(live), '--write')
-            sh('node', 'test/test.js')
+            sh('node', 'test/test.js'); r = sh('node', 'test/lint.js')   # lint 有列出東西就是轉檔毛病，擋掉（2026-12-26 夜檢）
+            if any(p in r.stdout for p in wr): raise RuntimeError('lint：' + r.stdout[-800:])
     except (RuntimeError, OSError, KeyError) as e:
         if not DRY: sh('git', 'checkout', '--', *[o for o in own if os.path.exists(o)], m.DOUBTS, m.HIST, 'docs/answer-doubt.md', die=False)
         sys.exit(f'🔴 沒寫成，已還原：{e}')
