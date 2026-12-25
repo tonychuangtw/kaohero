@@ -666,11 +666,45 @@ await go('#/mock');
 ok(await ev(`document.querySelectorAll('#main .mk-sel').length === 3`), '模擬考設定頁有三層範圍選單');
 ok((await ev(`document.querySelector('#main').textContent`)).includes('正式規格'), '顯示該科的正式題數與時間');
 ok(await ev(`document.querySelectorAll('#main .chips')[0].children.length === 3`), '模考有全真／半卷／20 題三種規格');
-/* 排行榜（2026-12-25 Tony：假名單拿掉，沒登入改成「登入後看排行榜」） */
-const boardSec = `[...document.querySelectorAll('#main .sec')].find(s => s.textContent.includes('排行榜') && s.querySelector('.bd-login, .bd-list'))`;
-ok(await ev(`!!${boardSec} && ${boardSec}.textContent.includes('登入後看排行榜') && !!${boardSec}.querySelector('.bd-login-btn button, .bd-login-btn iframe, .bd-login-btn div')`),
-   '沒登入：設定頁的排行榜是一句「登入後看排行榜」加登入鈕');
-ok(await ev(`document.querySelectorAll('#main .bd-row').length === 0`), '沒登入：看不到任何名字和分數');
+/* 基準線不占名額（2026-09-11 Tony：「不含那兩個標準線要 50 人」；09-20 起只剩一條）。 */
+ok(await ev(`document.querySelectorAll('#main .bd-row').length === 51`), '模考設定頁就看得到英雄榜');
+ok(await ev(`document.querySelectorAll('#main .bd-row.mark').length === 1`), '榜上只有一條及格基準線');
+ok(await ev(`document.querySelectorAll('#main .bd-row:not(.mark)').length === 50`),
+   '扣掉基準線後榜上剛好 50 人');
+ok((await ev(`[...document.querySelectorAll('#main .sec-h, #main h2, #main h3')]
+   .map(x=>x.textContent).join(' | ')`)).includes('前 50 名英雄榜'),
+   '榜單標題寫明是前 50 名');
+/* 種子名次的三條規則（2026-09-20 Tony：「加入規則讓它定時會跳動」）：
+   同一期內完全固定、跨期分數會動但人大致還是那批、真人越多種子越少。 */
+const boardNow = async () => await ev(
+  `[...document.querySelectorAll('#main .bd-row:not(.mark)')]
+     .map(x=>x.querySelector('.bd-nk').textContent+':'+x.querySelector('.bd-sc').textContent).join('|')`);
+const seedTop = await ev(`document.querySelector('#main .bd-row .bd-nk').textContent`);
+const epoch0 = await boardNow();
+await ev(`location.reload()`);
+for (let i = 0; i < 120; i++) { await sleep(100); if (await ev('document.readyState === "complete"')) break; }
+await sleep(500);
+ok((await ev(`document.querySelector('#main .bd-row .bd-nk').textContent`)) === seedTop,
+   '榜單內容穩定，重新載入不會換一批人');
+ok((await boardNow()) === epoch0, '同一期內榜單完全固定');
+const atEpoch = async (d) => {
+  await ev(`localStorage.setItem('kaohero.boardEpoch', String(Math.floor(Date.now()/(24*3600*1000)) + ${d}))`);
+  await ev(`location.reload()`);
+  for (let i = 0; i < 120; i++) { await sleep(100); if (await ev('document.readyState === "complete"')) break; }
+  await sleep(400);
+  return await boardNow();
+};
+const epoch1 = await atEpoch(1);
+ok(epoch1 !== epoch0, '換一期之後榜單會跳動');
+const names = x => new Set(x.split('|').map(y => y.split(':')[0]));
+const keep = [...names(epoch0)].filter(n => names(epoch1).has(n)).length;
+ok(keep >= 40, '跨一期時大部分還是同一批人（留下 ' + keep + ' / 50）');
+const far = await atEpoch(120);
+ok([...names(epoch0)].filter(n => names(far).has(n)).length < 50, '隔很久之後名單會換血');
+await ev(`localStorage.removeItem('kaohero.boardEpoch')`);
+await ev(`location.reload()`);
+for (let i = 0; i < 120; i++) { await sleep(100); if (await ev('document.readyState === "complete"')) break; }
+await sleep(400);
 await ev(`${BTN('開始模擬考')}.click()`);
 for (let i = 0; i < 120 && !(await ev('!!document.querySelector("#main .mk-clock")')); i++) await sleep(100);
 ok(await ev(`!!document.querySelector('#main .mk-clock')`), '模擬考開始後出現倒數計時');
@@ -729,38 +763,15 @@ ok((await ev(`document.querySelector('#main .dg-fine')?.textContent || ''`)).inc
   const t9 = await ev(`KHDiag.topicOf({exp:'📚 出處：行政訴訟法第 6 條、第 2 條'})`);
   ok(t9 === '行政訴訟法', `法規題聚合到法規名稱：${t9}`);
 }
-ok(await ev(`document.querySelectorAll('#main .bd-row').length === 0 && document.querySelector('#main').textContent.includes('登入後看排行榜')`),
-   '沒登入：結算頁也只有「登入後看排行榜」，沒有名單');
-/* 登入後只列後端回的人。用假的登入與假後端走一遍：有人／沒人／讀不到 */
-const board = async (reply) => {
-  await ev(`(() => { const X = window.__X || (window.__X = window.XMLHttpRequest);
-    window.XMLHttpRequest = function () { const x = new X(), o = x.open; let hit = false;
-      x.open = function (m, u) { hit = /\\/api\\/kgh\\/board/.test(u); return o.apply(x, arguments); };
-      const s = x.send; x.send = function (b) { if (!hit) return s.call(x, b);
-        const r = ${JSON.stringify(reply)}; setTimeout(() => {
-          Object.defineProperty(x, 'status', { value: r.status }); Object.defineProperty(x, 'responseText', { value: JSON.stringify(r.body || {}) }); x.onload(); }, 20); };
-      return x; };
-    window.KHSync = { signedIn: () => null, token: () => null };
-    window.dispatchEvent(new CustomEvent('kh-auth', { detail: null }));
-    window.KHSync = { signedIn: () => ({ email: 'x@y.z' }), token: () => 'sess.e30.sig', apiBase: 'http://127.0.0.1:1' };
-    window.dispatchEvent(new CustomEvent('kh-auth', { detail: { email: 'x@y.z' } })); })()`);
-  await sleep(300);
-  return JSON.parse(await ev(`JSON.stringify({ rows: [...document.querySelectorAll('#main .bd-list .bd-row')].map(r => (r.className.includes('mark') ? '線' : r.querySelector('.bd-no').textContent) + r.querySelector('.bd-nk').textContent), text: document.querySelector('#main').textContent })`));
-};
-await hash('#/mock'); await sleep(300);
-const b1 = await board({ status: 200, body: { rows: [{ nick: '甲', score: 90 }, { nick: '乙', score: 60, me: true }, { nick: '丙', score: 40 }] } });
-ok(b1.rows.join() === '1甲,2乙,線及格基準線,3丙', '登入後：榜上只有後端回的真人，名次照分數、基準線不占名次（' + b1.rows.join() + '）');
-const b2 = await board({ status: 200, body: { rows: [], my: null } });
-ok(b2.rows.join() === '線及格基準線,1我', '登入後：後端還沒有成績時，只有自己這台的成績，不補名單（' + b2.rows.join() + '）');
-await ev(`[...document.querySelectorAll('#main .chips button')].find(b => b.textContent === '半卷').click()`); await sleep(200);
-ok(await ev(`!document.querySelector('#main .bd-row') && document.querySelector('#main').textContent.includes('還沒有人留下成績')`), '登入後：沒人就寫沒人，不補名單');
-await ev(`[...document.querySelectorAll('#main .chips button')].find(b => b.textContent === '20 題').click()`); await sleep(200);
-const b3 = await board({ status: 500 });
-ok(!b3.rows.length && b3.text.includes('讀取失敗') && !b3.text.includes('還沒有人留下成績'), '登入後：讀不到就說讀取失敗，不說成沒人');
-const b4 = await board({ status: 200, body: { rows: [{ nick: '甲', score: 90 }], my: { score: 30, rank: 77 } } });
-ok(b4.rows.join().endsWith('77' + '我'), '登入後：掉出前 50 用後端算的名次（' + b4.rows.join() + '）');
-await ev(`window.XMLHttpRequest = window.__X`);
-await ev(`location.reload()`); for (let i = 0; i < 120; i++) { await sleep(100); if (await ev('document.readyState === "complete"')) break; } await sleep(400);
+ok(await ev(`document.querySelectorAll('#main .bd-row:not(.mark)').length >= 50`), '結算頁的英雄榜有 50 人');
+ok(await ev(`document.querySelectorAll('#main .bd-row.mark').length === 1`), '榜上有一條基準線且另外標色');
+ok(await ev(`!!document.querySelector('#main .bd-row.me')`), '自己的成績有出現在榜上');
+ok(await ev(`[...document.querySelectorAll('#main .bd-row:not(.me) .bd-sc')].map(x=>parseInt(x.textContent)).every((v,i,a)=>i===0||a[i-1]>=v)`),
+   '榜單依分數由高到低排序');
+ok(await ev(`[...document.querySelectorAll('#main .chips')].some(c=>c.textContent.includes('只看好友'))`),
+   '榜單有全站／只看好友兩種範圍');
+ok((await ev(`document.querySelector('#main').textContent`)).includes('請先登入'),
+   '未登入時榜單提示要登入才能上榜');
 await hash('#/friends'); await sleep(300);
 ok((await ev(`document.querySelector('#main').textContent`)).includes('好友碼'), '好友頁可開啟');
 ok((await ev(`document.querySelector('#main').textContent`)).includes('請先登入'),

@@ -294,33 +294,8 @@
     statusTimer = setTimeout(function () { statusEl.textContent = ''; }, 3000);
   }
 
-  function askLogin() {
-    if (window.google && google.accounts && google.accounts.id) {
-      google.accounts.id.prompt();
-    } else if (gisFailed) {
-      dlgConfirm(GIS_RETRY_MSG, function () { gisFailed = false; gisAttempts = 0; loadGis(); });
-    } else { dlgToast('Google 登入元件還在載入，請稍候幾秒再點一次。'); }
-  }
-
-  /* 頁面裡的登入鈕（模考排行榜用）：Google 元件載好就放官方按鈕，還沒載好先放自家的，載好後 renderUi 會換掉。
-     內建瀏覽器登入不了，改放跟頁首同一套指引 */
-  var pageSlot = null;
-  function loginInto(box) {
-    pageSlot = box;
-    box.innerHTML = '';
-    if (IN_WEBVIEW) { renderInApp(box); return; }
-    if (window.google && google.accounts && google.accounts.id) {
-      google.accounts.id.renderButton(box, { type: 'standard', shape: 'pill', size: 'large', text: 'signin_with' });
-      return;
-    }
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'btn'; b.textContent = T('登入'); b.onclick = askLogin;
-    box.appendChild(b);
-  }
-
   function renderUi() {
     announce();
-    if (pageSlot && pageSlot.isConnected && !signedIn()) loginInto(pageSlot); else pageSlot = null;
     if (!ui) return;
     ui.innerHTML = '';
     var p = signedIn();
@@ -342,7 +317,7 @@
       ui.appendChild(chip);
     } else {
       statusEl = null;
-      if (IN_WEBVIEW) { renderInApp(ui); return; }
+      if (IN_WEBVIEW) { renderInApp(); return; }
       var wrap = document.createElement('div');
       wrap.className = 'sync-login-wrap';
       var pill = document.createElement('button');
@@ -350,7 +325,13 @@
       pill.className = 'sync-login';
       pill.textContent = '登入';
       pill.title = 'Google 登入，換手機也看得到自己的錯題本';
-      pill.onclick = askLogin;
+      pill.onclick = function () {
+        if (window.google && google.accounts && google.accounts.id) {
+          google.accounts.id.prompt();
+        } else if (gisFailed) {
+          dlgConfirm(GIS_RETRY_MSG, function () { gisFailed = false; gisAttempts = 0; loadGis(); });
+        } else { dlgToast('Google 登入元件還在載入，請稍候幾秒再點一次。'); }
+      };
       var slot = document.createElement('div');
       slot.className = 'gsi-slot';
       // 空 slot 會蓋在 pill 上把點擊整個吃掉（webview 裡 GSI 不載入時登入鈕就按不動），
@@ -368,7 +349,7 @@
 
   /* 內建瀏覽器：登入鈕的位置改放一行指引＋「複製網址」（能跳就再多一顆「用 Safari 開」）。
      底部提示列（inapp-escape.js 畫的）也有同樣兩顆，這裡是給看頁首找登入的人 */
-  function renderInApp(into) {
+  function renderInApp() {
     var box = document.createElement('div');
     box.className = 'sync-inapp';
     var msg = document.createElement('span');
@@ -395,7 +376,7 @@
       });
     });
     cp.classList.add('sync-inapp-copy');
-    into.appendChild(box);
+    ui.appendChild(box);
   }
 
   function onCredential(resp) {
@@ -495,7 +476,7 @@
 
   window.KHSync = {
     signedIn: signedIn, token: token, apiBase: API_BASE, profile: profile,
-    pull: pull, push: push, exportData: exportData, loginInto: loginInto,
+    pull: pull, push: push, exportData: exportData,
     promptLogin: function () {
       try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.prompt(); } catch (e) {}
     }

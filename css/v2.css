@@ -562,13 +562,7 @@ h3.grp{margin:18px 0 8px;font-size:calc(14.5px * var(--fs,1));font-weight:800;co
 .mk-tb i{display:block;width:100%;max-width:46px;background:var(--brand);border-radius:5px 5px 0 0}
 .mk-tb span{font-size:calc(12px * var(--fs,1));color:var(--ink2);font-variant-numeric:tabular-nums}
 
-/* ── 模考排行榜（2026-09-11）── */
-.bd-login{padding:26px 18px;text-align:center}
-.bd-login p{margin:0 0 14px;font-weight:800;font-size:calc(17px * var(--fs,1))}
-.bd-login-btn{display:flex;justify-content:center;min-height:44px}
-.bd-login .sync-inapp{flex-wrap:wrap;justify-content:center}
-.bd-login .sync-inapp .sync-inapp-t{display:block;max-width:none;flex:1 1 100%}
-.bd-login .sync-inapp.can-escape .sync-inapp-copy{display:inline-block}
+/* ── 模考英雄榜（2026-09-11）── */
 .bd-list{padding:6px 0;max-height:520px;overflow:auto}
 .bd-row{display:flex;align-items:center;gap:10px;padding:9px 14px;
   border-bottom:1px solid var(--line);font-size:calc(15px * var(--fs,1))}
