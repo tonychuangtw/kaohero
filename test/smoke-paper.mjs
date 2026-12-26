@@ -77,8 +77,12 @@ try {
       await at(1);
       for (let i = 1; i < dp[1][0]; i++) { await btn('跳過這一題').click(); await at(i + 1); }
       await page.locator('#main .opt').first().click();
-      ok(await page.locator('.fb-law.fb-dbt + .fb-exp').waitFor().then(() => page.locator('.fb-dbt', { hasText: NX.msg.dbt }).waitFor()).then(() => true, () => false), `存疑的詳解上方有警語（${dp[0]}#${dp[1][0]}）`);
+      ok(await page.locator('.fb-law.fb-dbt + .fb-fold').waitFor().then(() => page.locator('.fb-dbt', { hasText: NX.msg.dbt }).waitFor()).then(() => true, () => false), `存疑的詳解上方有警語（${dp[0]}#${dp[1][0]}）`);
+      // 判定有誤的詳解預設收合、看得到正解；點開才看得到原詳解（2026-12-27）
+      const xp = page.locator('.fb-dbt + details.fb-fold .fb-exp');
+      ok(await xp.count() === 1 && !await xp.isVisible() && await page.locator('.fb-dbt .fb-key', { hasText: '標準答案' }).isVisible(), '有誤的詳解先收合，只露出正解與警語');
       if (process.env.SHOT) await page.locator('.fb-dbt').scrollIntoViewIfNeeded().then(() => page.screenshot({ path: process.env.SHOT + '-' + w + '.png' }));
+      await page.locator('.fb-fold summary').click(); ok(await xp.isVisible(), '點開看得到原詳解');
     }
     ok(!errs.length, '沒有程式錯誤' + (errs[0] ? '：' + errs[0] : ''));
     await ctx.close();

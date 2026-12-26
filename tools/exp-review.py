@@ -444,9 +444,10 @@ def webnum(x, src, block):
     qs = ' '.join(s['quote'] + ''.join(f' 第{n}條' for n in re.findall(r'^https://law\.moj\.gov\.tw/\S*[?&]flno=([\d-]+)', s['url'], re.I)) for s in src); qs += ' ' + ' '.join(str(EN[t]) for t in re.findall('[a-z]+', qs.lower()) if t in EN)
     nn = newnum(x['old'], x['exp'], block + ' ' + re.sub(r'(?<=\d),(?=\d{3})', '', qs))
     qs = re.sub(r'(?<=\d):(?=\d)', '', qs); return [t for t in nn if not re.search(rf'(?<![\d.]){re.escape(t)}(?![\d]|\.\d)', qs)]   # HLA-B*13:01＝1301、naloxone-3- 的 3
-def heavy():
-    """重級、兩次盲評都判錯的存疑題（條件同 tools/exp-doubt-live.js）"""
-    return {(x['pid'], x['n']) for x in jload(DOUBTS, []) if x.get('sev') == '重' and [j.get('old') for j in x.get('judge') or []] == ['err', 'err']}
+def marked():
+    """站上會掛警語的存疑題（條件同 tools/exp-doubt-live.js）：重級、輕級兩次盲評都判錯的，加上官方答案存疑的。
+    帶種類，重降成輕也算有變（2026-12-27 夜檢：以前只看重級，輕級與正解存疑變了站上標示沒跟上）"""
+    return {(x['pid'], x['n'], k) for x in jload(DOUBTS, []) for k in ([x['sev']] if x.get('sev') in ('重', '輕') and [j.get('old') for j in x.get('judge') or []] == ['err', 'err'] else []) + (['正解存疑'] if x.get('cat') == '正解存疑' else [])}
 def doubts(pids):
     """這幾卷可以送查證的存疑：至少一次盲評說舊的錯、題庫還是舊的、沒查過。"""
     seen = {(x['pid'], x['n']) for f in os.listdir(ST + '/verify') if f.endswith('.json') for x in (jload(f'{ST}/verify/{f}') or {}).get('rows', [])}; o = []
@@ -604,7 +605,7 @@ def _apply(mode, recs):
             for c in (('tools/build-index.js', '--write'), *([('tools/build-pages.js', '--only', ','.join(live), '--write')] if live else []), ('test/test.js',)):
                 r = run('node', *c)
                 if r.returncode: back(c[0] + '：' + r.stdout + r.stderr); return []
-        hv0 = heavy()
+        hv0 = marked()
         jsave(DOUBTS, mergedoubt(jload(DOUBTS, []), db, gone if mode != 'review' else set(), {(r['pid'], f['n']) for r in recs for f in r['findings'] if f['take']} if mode == 'review' else set(), nowexp({r['pid'] for r in recs}) if mode == 'review' else {}))
         with open(HIST, 'a', encoding='utf-8') as h:
           for rec in recs:
@@ -614,11 +615,12 @@ def _apply(mode, recs):
                                 'cats': collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take']),
                                 'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
         paths = [DOUBTS, HIST, *(own if pids or sks else [])]
-        if heavy() != hv0:   # 重級存疑變了，站上「還在查證」的標示（noexp.js 的 dbt）與靜態頁跟著重產（2026-12-25 夜檢）
+        mv = sorted({'exam/' + p for p, *_ in marked() ^ hv0 if os.path.isdir('exam/' + p)})
+        if marked() != hv0:   # 存疑變了，站上的警語（noexp.js 的 dbt／adbt／dlt）與靜態頁跟著重產（2026-12-25 夜檢）
             r = run('node', 'tools/build-index.js', '--write')
             if r.returncode:   # 清單改了、標示沒跟上會變成兩邊不一致，整批還原、下次再套（2026-12-26 夜檢）
-                run('git', 'checkout', '--', DOUBTS, HIST, *GEN, *sorted({'exam/' + p for p, _ in heavy() ^ hv0 if os.path.isdir('exam/' + p)})); back('存疑標示重產：' + r.stdout + r.stderr); return []
-            paths += [*GEN, *sorted({'exam/' + p for p, _ in heavy() ^ hv0 if os.path.isdir('exam/' + p)})]
+                run('git', 'checkout', '--', DOUBTS, HIST, *GEN, *mv); back('存疑標示重產：' + r.stdout + r.stderr); return []
+            paths += [*GEN, *mv]
         r = run('bash', 'tools/gadd.sh', *paths)
         tn = sum(x['n'] for x in recs); what = f'詳解複查 {recs[0]["title"]}{" 等 %d 卷" % len(recs) if len(recs) > 1 else ""}：{tn} 題改 {len(ex)} 題' if mode == 'review' else f'存疑上網查證 {tn} 題：改 {len(ex)} 題、舊的沒錯移出 {sum(r["end"] in ("old", "both") for r in rs)} 題' if mode == 'verify' else f'空白題補寫 {name}（{tn} 題）：詳解 {len(ex)}、勘誤 {len(nt)}、跳過 {len(sks)}'
         c = run('git', 'commit', '-q', '-m', f'[kaohero/claude] {what}，存疑 {len(db)}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
@@ -672,21 +674,29 @@ def handadd(items):
     if len(h) < EVERY: return len(h)
     i = len(c['list']) + 1; p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); L = _law(); out = [f'抽驗第 {i} 份：手改 {len(h)} 題，全部看。逐題重開出處，核對那句話真的寫在那裡、官方答案沒抄錯。']
     jsave(f'{ST}/tmp-items.json', [{'pid': x.split('#')[0], 'n': int(x.split('#')[1])} for x in h]); now_ = json.loads(run('node', '-e', 'const L=require("./tools/bank-lib.js"),I=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(JSON.stringify(I.map(x=>L.get(x.pid).b[x.n])))', f'{ST}/tmp-items.json').stdout)
+    kept = set()   # 最後一次手查判「原文沒錯」的
+    for l in open(HIST, encoding='utf-8') if os.path.exists(HIST) else []:
+        if '"mode": "hand"' in l: r = json.loads(l); kept = (kept - set(r.get('changed') or [])) | set(r.get('kept') or [])
+    sk = jload('tools/exp-skips.json', {})
     for x, d, q in zip(h, json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout), now_):
-        t = q.get('exp') or q.get('note') or '（已撤回）'
+        t = q.get('exp') or q.get('note') or '（已撤回）' + next((s['reason'] for s in sk.get(x.split('#')[0], []) if s['n'] == int(x.split('#')[1])), '')
+        kd = ('詳解' if q.get('exp') else '勘誤' if q.get('note') else '撤回勘誤，看撤回的理由對不對') + ('（判定原文沒錯，看判得對不對）' if x in kept else '')
         with _LK: ks = L[0].cited(d['block'] + '\n' + t + '\n' + '；'.join(q.get('ref') or []), L[1])
-        out.append(f'\n===== {x} {"詳解" if q.get("exp") else "勘誤"}\n{d["block"]}\n正解={d["ans"]}\n{t}\n依據：{"；".join(q.get("ref") or [])} {q.get("src", "")}\n' + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
+        out.append(f'\n===== {x} {kd}\n{d["block"]}\n正解={d["ans"]}\n{t}\n依據：{"；".join(q.get("ref") or [])} {q.get("src", "")}\n' + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
     open(p, 'w', encoding='utf-8').write('\n'.join(out)); c = jload(CHECK); c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': ['hand'], 'changed': len(h), 'items': h, 'file': p}); jsave(CHECK, c); print(f'手改滿 {len(h)} 題，開了抽驗第 {i} 份 → {p}')
     if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【手改抽驗第 {i} 份】讀 {p}，{len(h)} 題逐題重開出處（條文、教科書頁、算式重算），一題記一筆 {{"q":"pid#n","src":"出處","quote":"那裡的原句或算式"}} 存成 json → python3 tools/exp-review.py check ok {i} <那個 json> "備註"；有錯先用 hand-fix.py 改好再簽。')
     return 0
 def evidence(x, f):
     """手改單要簽 ok，每題都要有出處與原句（2026-12-26 夜檢：第 120、121 份開單 1–4 分鐘就簽、沒留證據）。
-    src 是「法規名 條號」的，直接拿條文原文比；其餘看有沒有寫。回問題清單。"""
+    src 是法規條號的（「民法 1」「民法第 1 條」「民法第 28 條之 1」都認），直接拿條文原文比；其餘看有沒有寫。
+    舊條文、已廢止的法規對不到現行條文：src 附上網址就不比。回問題清單。"""
     E = {e.get('q'): e for e in jload(f) or []}; L = _law(); nz = lambda s: re.sub(r'\s', '', s or ''); bad = []
     for q in x['items']:
-        e = E.get(q) or {}; m_ = re.match(r'^(\S+) ([\d-]+)$', (e.get('src') or '').strip())
+        e = E.get(q) or {}; s = (e.get('src') or '').strip(); m_ = re.match(r'^(\S+) ([\d-]+)$', s); web = 'http' in s
+        ks = [] if web else [(m_[1], m_[2])] if m_ and m_[1] in L[1] else L[0].cited(s, L[1])
         if len(nz(e.get('src'))) < 2 or len(nz(e.get('quote'))) < 6: bad.append(f'{q} 沒寫出處或原句')
-        elif m_ and m_[1] in L[1] and nz(e['quote']) not in nz(L[1][m_[1]]['arts'].get(m_[2], '')): bad.append(f'{q} 原句不在 {e["src"]}')
+        elif ks and not any(nz(e['quote']) in nz(L[1][a]['arts'].get(b, '')) for a, b in ks): bad.append(f'{q} 原句不在 {s}')
+        elif not ks and not web and re.search(r'第\s*[\d-]+\s*條', s): bad.append(f'{q} 對不到「{s}」這一條：法規寫全名，舊條文或已廢止的附網址')
     return bad
 def check(a):
     c = jload(CHECK) or {'list': []}

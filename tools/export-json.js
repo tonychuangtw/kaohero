@@ -7,6 +7,7 @@ const path = require('path');
 global.window = {};
 require(path.join(__dirname, '..', 'js', 'data', 'exams.js'));
 const EXAMS = window.APP_EXAMS;
+const mark = require('./exp-doubt-live').marker(path.join(__dirname, '..'));   // 存疑警語，跟 pick-json 同一份（2026-12-27 夜檢）
 
 const out = process.argv[2];
 const pats = process.argv.slice(3);
@@ -26,7 +27,7 @@ for (const e of picked) {
   require(f);
   const p = window.APP_EXAM_PAPERS[e.id];
   if (!p) continue;
-  papers.push({ meta: e, qs: p.qs });
+  papers.push({ meta: e, qs: p.qs.map(q => Object.assign({}, q, mark(e.id, q))) });
 }
 fs.writeFileSync(out, JSON.stringify({ papers }, null, 0), 'utf8');
 const n = papers.reduce((s, p) => s + p.qs.length, 0);

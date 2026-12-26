@@ -312,6 +312,9 @@ img{max-width:100%}
 .fb-note .x-l+.x-l{margin-top:6px}
 .fb-law:empty{display:none}
 .fb-law{white-space:normal;margin-top:8px;padding:8px 12px;border-radius:10px;border:1px dashed var(--line);background:rgba(127,127,127,.09)}
+.fb-fold{white-space:normal;margin-top:10px}
+.fb-fold summary{cursor:pointer;padding:6px 0;font-size:calc(13.5px * var(--fs,1));color:var(--dim)}
+.fb-dbt .fb-key{font-size:calc(15px * var(--fs,1));font-weight:600;margin-bottom:4px}
 .fb-law .x-l{margin:0;font-size:calc(13px * var(--fs,1));line-height:1.7}
 .fb.ok{background:var(--good-l);border-color:var(--good)}
 .fb.no{background:var(--bad-l);border-color:var(--bad)}

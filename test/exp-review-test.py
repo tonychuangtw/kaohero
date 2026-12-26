@@ -139,6 +139,12 @@ def tryok(*a):
 put(full[1:]); ok(not tryok('看過了') and not tryok(ev), '手改單沒附證據、少一題都不能簽')
 put([{'q': hs[0], 'src': '民法 1', 'quote': '民事，條文沒有這樣寫的'}] + full[1:]); ok(not tryok(ev), '原句不在條文裡不能簽')
 put([{'q': hs[0], 'src': '民法 1', 'quote': '民事，法律所未規定者，依習慣'}] + full[1:]); ok(tryok(ev, 'x') and m.jload(m.CHECK)['list'][-1]['status'] == 'ok', '證據齊全可以簽')
+evs = lambda src, quote: m.evidence({'items': ['a#1']}, (put([{'q': 'a#1', 'src': src, 'quote': quote}]), ev)[1])
+for s_ in ('民法第 1 條', '民法第1條', '民法第 1 條前段'): ok(evs(s_, '民事，法律所未規定者，依習慣') == [] and evs(s_, '民事，條文沒有這樣寫的'), f'「{s_}」要拿條文原文比')
+ok(evs('民法第 9999 條', '民事，法律所未規定者，依習慣') and not evs('民法第 9999 條（舊條文）https://law.moj.gov.tw/x', '舊條文的原句在這裡'), '對不到的條號要退，附網址的舊條文不比')
+q0 = next((p, [s]) for p, v in json.load(open(ROOT + '/tools/exp-skips.json')).items() for s in v if s.get('nonote') and s['kind'] == 'basis'); x0 = f"{q0[0]}#{q0[1][0]['n']}"   # 看過不寫勘誤的題，題庫裡沒有詳解也沒有勘誤
+c = m.jload(m.CHECK); hs2 = [x0] + [f'pha-115-2-ph3#{i}' for i in range(1, 40)]; ok(m.handadd(hs2) == 0, '第二張手改單'); tx = open(m.jload(m.CHECK)['list'][-1]['file']).read()
+ok(f'===== {x0} 撤回勘誤' in tx and q0[1][0]['reason'][:20] in tx, '撤回勘誤的題要寫明並附理由'); m.jsave(m.CHECK, c)
 m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單')
 xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
 c = m.collections.Counter((x[2]['waskind'], x[2]['way']) for x in m.strat(xs)); ok(len(c) == 4 and min(c.values()) >= 2 and 18 <= sum(c.values()) <= 26, f'空白題抽驗要分層：{c}')
@@ -161,6 +167,21 @@ ok([(s['n'], s['kind'], s['reason']) for s in sk[P2]] == [(2, 'dispute', '新理
 for bad in ('tools/build-index.js', 'tools/build-pages.js', 'test/test.js'):
     r, nd, ck, *_ = ap(bad, *A); ok(r == [] and len(ck) == 1 and {'exam/' + P2, 'sitemap.xml', 'tools/exp-skips.json'} <= set(ck[0]), f'{bad} 失敗要連靜態頁一起還原')
 r, nd, ck, sk, _ = ap('', A[1]); ok(r and nd == ['tools/build-index.js', 'test/test.js'] and sk[P2][1]['reason'] == '新理由', f'整批都跳過也要寫回：{nd}')
+def mk(old, new):
+    """存疑清單從 old 變成 new，站上標示有沒有跟著重產"""
+    real, m.mergedoubt = m.mergedoubt, lambda *a, **k: new
+    try:
+        global sk0; s0 = json.dumps(sk0); seq = []
+        json.dump(sk0, open(SK, 'w')); json.dump(old, open(R + '/' + m.DOUBTS, 'w'))
+        def fake(*a, **k): seq.append(a); return subprocess.CompletedProcess(a, 0, '[]' if 'exp-review-dump' in a[1] else '', '')
+        r0, m.run = m.run, fake; os.chdir(R)
+        try: m._apply('verify', [{**rec(), 'rows': []}])
+        finally: m.run = r0; os.chdir(cwd)
+    finally: m.mergedoubt = real
+    return any(a[:2] == ('node', 'tools/build-index.js') for a in seq), any('exam/' + P2 in a for a in seq if a[:2] == ('bash', 'tools/gadd.sh'))
+dz = lambda sev, cat='事實': [{'pid': P2, 'n': 1, 'cat': cat, 'sev': sev, 'judge': [{'old': 'err'}, {'old': 'err'}]}]
+ok(mk(dz('輕'), []) == (True, True) and mk([], dz('重')) == (True, True) and mk(dz('重'), dz('輕')) == (True, True), '只動輕級、或重降成輕，標示與靜態頁也要重產並提交')
+ok(mk([{'pid': P2, 'n': 1, 'cat': '正解存疑'}], []) == (True, True) and mk(dz('輕'), dz('輕')) == (False, False), '官方答案存疑變了要重產；沒變不重產')
 def rd(tries, *outs):
     o = list(outs); real, m.run = m.run, lambda *a, **k: subprocess.CompletedProcess(a, 0, o.pop(0), '')
     try: return m.ready(tries, 0), len(o)

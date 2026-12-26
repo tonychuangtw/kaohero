@@ -67,7 +67,7 @@
         if (!q) return;
         var e = A.examOf(w.pid);
         out.push({
-          pid: w.pid, n: w.n, q: q, warn: q.exp ? A.doubtMsg(w.pid, w.n) : '', box: boxOf(w), due: w.due || '', exam: e,
+          pid: w.pid, n: w.n, q: q, warn: q.exp ? A.doubtMsg(w.pid, w.n) : '', hide: !!q.exp && A.doubtKey(w.pid, w.n) === 'dbt', box: boxOf(w), due: w.due || '', exam: e,
           subj: e ? e.subj : '', label: (e && e.label) || (p && p.title) || w.pid
         });
       });
@@ -96,7 +96,8 @@
   }
   /* 詳解逐行。沒有詳解但有勘誤提醒（q.note，官方答案與現行法衝突的題）時改印提醒，
      不要只印「詳解還沒寫」——那些題本來就不會有一般詳解（2026-09-23）。 */
-  function expLines(q, warn) {
+  function expLines(q, warn, hide) {
+    if (hide) return [warn];   // 判定有誤、待改寫的詳解先不印，只留正解與警語；改寫後自動恢復（2026-12-27 夜檢）
     var ls = ((q.exp || (q.nosrc ? '' : q.note) || '') + '').split('\n').filter(function (l) { return !!l; });
     if (q.exp && q.alt && q.alt.length && !q.void) ls.push(T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
       .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、')));
@@ -229,7 +230,7 @@
       ans.appendChild(el('b', null, T('正解：')));
       ans.appendChild(document.createTextNode(answerText(q)));
       box.appendChild(ans);
-      var lines = expLines(q, it.warn);
+      var lines = expLines(q, it.warn, it.hide);
       if (lines.length) {
         var xw = el('div', 'px-exp');
         lines.forEach(function (l) { xw.appendChild(el('p', 'px-' + (lineCls(l) || 'l'), l)); });
@@ -313,7 +314,7 @@
   function ankiBack(it) {
     var q = it.q, h = [];
     h.push('<div class=kh-ans>' + esc(T('正解：') + answerText(q)) + '</div>');
-    var lines = expLines(q, it.warn);
+    var lines = expLines(q, it.warn, it.hide);
     if (lines.length) {
       h.push('<div class=kh-exp>' + lines.map(function (l) {
         var c = lineCls(l);

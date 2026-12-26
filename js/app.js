@@ -690,10 +690,11 @@
      只有類科頁用得到，所以進來才載，不塞進首頁的 loader。 */
   var jsWait = {};
   /* 這題的存疑警語，沒有就回空字串。措辭在 tools/exp-doubt-live.js，作答頁與匯出共用；要先載入 noexp.js */
-  function doubtMsg(pid, n) {
-    var X = window.APP_NOEXP || {}, k = Object.keys(X.msg || {}).filter(function (k) { return ((X[k] || {})[pid] || []).indexOf(n) >= 0; })[0];
-    return k ? T(X.msg[k]) : '';
+  function doubtKey(pid, n) {
+    var X = window.APP_NOEXP || {};
+    return Object.keys(X.msg || {}).filter(function (k) { return ((X[k] || {})[pid] || []).indexOf(n) >= 0; })[0] || '';
   }
+  function doubtMsg(pid, n) { var k = doubtKey(pid, n); return k ? T(window.APP_NOEXP.msg[k]) : ''; }
   function loadNoexp(cb) { loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), cb); }
   function loadJs(src, cb) {
     var w = jsWait[src];
@@ -1103,11 +1104,19 @@
         if (q.alt && q.alt.length && !q.void) xw.appendChild(el('p', 'x-l x-src', T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
           .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、'))));
         fb.appendChild(xw);
+        if (!window.APP_NOEXP) xw.hidden = true;   // 標示還沒載到前先不露出，免得有誤的詳解閃一下
         // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
         var lw = el('div', 'fb-law'); fb.appendChild(lw);
         loadNoexp(function () {
           var dm = window.APP_NOEXP && doubtMsg(m.pid || quiz.pid, q.n);
           if (dm) dw.appendChild(el('p', 'x-l', dm));
+          xw.hidden = false;
+          // 判定有誤（dbt）的詳解預設收合，只留正解與警語；改寫後標示消失就自動恢復（2026-12-27 夜檢）
+          if (dm && doubtKey(m.pid || quiz.pid, q.n) === 'dbt') {
+            if (!q.void) dw.insertBefore(el('p', 'x-l fb-key', T('　標準答案：').trim() + ' ' + [q.a].concat(q.alt || []).map(function (i) { return LAB[i] + '. ' + (q.o[i] || ''); }).join('、')), dw.firstChild);
+            var dt = el('details', 'fb-fold'); dt.appendChild(el('summary', null, T('仍要看這份待改寫的詳解')));
+            fb.insertBefore(dt, xw); dt.appendChild(xw);
+          }
           var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
           if (L[q.n]) {
             // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
@@ -2102,7 +2111,7 @@
   function exportApi() {
     return {
       T: T, btn: btn, sectionHead: sectionHead, kpis: kpis, toast: toast,
-      SUBJ: SUBJ, examOf: examOf, loadMany: loadMany, papers: PAPERS, loadNoexp: loadNoexp, doubtMsg: doubtMsg,
+      SUBJ: SUBJ, examOf: examOf, loadMany: loadMany, papers: PAPERS, loadNoexp: loadNoexp, doubtMsg: doubtMsg, doubtKey: doubtKey,
       wrong: state.wrong.slice(), nick: state.nick
     };
   }

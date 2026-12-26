@@ -145,6 +145,7 @@
     '⚠ 這題的官方答案有疑義，目前還找不到可以引用的出處；詳解仍照官方答案說明。': '⚠ The official answer to this question is questionable, but we have not found a source we can cite. The explanation still follows the official answer.',
     '⚠ 複查發現這題詳解的部分內容或出處可能不準確，待查證改寫；正解以考選部公告為準。': '⚠ A recheck found that part of this explanation or its source may be inaccurate; it is waiting to be verified and rewritten. Rely on the official answer.',
     '⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。': '⚠ A law cited here has been amended ({l}); this explanation is pending review. Follow the current text of the law.',
+    '仍要看這份待改寫的詳解': 'Show this explanation anyway (waiting to be rewritten)',
     '（本題詳解尚未撰寫，會分批補上。）': '(The explanation for this question is not written yet; they are being added in batches.)',
     '答錯的題目已自動加入錯題本。': 'This question has been added to your wrong-answer book.',
     '下一題 →': 'Next →',

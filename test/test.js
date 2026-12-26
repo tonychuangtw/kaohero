@@ -310,7 +310,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
     const f = path.join(ROOT, 'exam', p, 'index.html'); if (!live.has(p) || !fs.existsSync(f)) continue;
     const rows = fs.readFileSync(f, 'utf8').split('\n').filter(l => l.includes('kexp-dbt') && l.includes(msg[k]));
     if (rows.length < m[p].length) pos.push(`${p} ${k} 應 ${m[p].length} 頁上 ${rows.length}`);
-    rows.forEach(l => { const a = l.indexOf('kexp-dbt'), b = l.search(/<p>✅|class="kexp-lock"|<p[^>]*>✅/); if (b < 0 || a > b) pos.push(p + ' 警語在詳解後面'); });
+    rows.forEach(l => { const a = l.indexOf('kexp-dbt'), b = l.search(/<p>✅|class="kexp-lock"|<p[^>]*>✅/); if (b < 0 || a > b) pos.push(p + ' 警語在詳解後面'); if (/<p[^>]*>✅/.test(l) && (k === 'dbt') !== l.includes('<details class="kexp-fold">')) pos.push(p + ' ' + k + (k === 'dbt' ? ' 沒收合' : ' 不該收合')); });
   }
   ok(!pos.length, `詳解警語不在詳解前面或漏了 ${pos.length} 處（${pos.slice(0, 5).join('、')}）。修法：看 build-pages.js 的 doubt()，再 node tools/build-pages.js --write --only <卷>`);
   const D = require('../tools/exp-doubt-live'), qOf = (p, n) => live.has(p) ? (window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) || null) : null;
@@ -334,11 +334,13 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
         const run = extra => { cp.execFileSync(py, [path.join(ROOT, 'tools/build-anki.py'), td + '/p.json', td + '/o.apkg', '--deck', 't', ...extra], { stdio: 'ignore', timeout: 60000 });
           return JSON.parse(cp.execFileSync(py, ['-c', 'import sys,zipfile,sqlite3,json,tempfile,os\nd=tempfile.mkdtemp();zipfile.ZipFile(sys.argv[1]).extract("collection.anki2",d)\nprint(json.dumps([r[0].split(chr(31))[3] for r in sqlite3.connect(d+"/collection.anki2").execute("select flds from notes")]))\nimport shutil;shutil.rmtree(d)', td + '/o.apkg'], { encoding: 'utf8' })); };
         const a = run(['--all', '--flat']); ok(a.length === qs.length && a.every(e => /^<div class="no">⚠/.test(e)), 'Anki 個人匯出的詳解最前面沒有警語（tools/build-anki.py）');
-        const b = run(['--public']); ok(b.length === (y ? 1 : 0) + (z ? 1 : 0) && b.every(e => e.includes(msg.adbt) || e.includes(msg.dlt)), '公開 Anki 牌組收了詳解有誤的題（tools/build-anki.py --public）');
+        ok(a.every(e => e.includes(msg.dbt) !== /✅|📚/.test(e)), 'Anki 個人匯出：判定有誤的詳解不該印出來，其他的要印（tools/build-anki.py）');
+        const b = run(['--public']); ok(b.length === (y ? 1 : 0) && b.every(e => e.includes(msg.adbt)), '公開 Anki 牌組收了詳解有誤或部分不準的題（tools/build-anki.py --public）');
       }
     } finally { fs.rmSync(td, { recursive: true, force: true }); }
   }
-  ok(/expLines\(q, it\.warn\)[\s\S]*expLines\(q, it\.warn\)/.test(fs.readFileSync(path.join(ROOT, 'js/export.js'), 'utf8')), 'js/export.js 的列印與 Anki 文字檔都要帶 it.warn');
+  ok(/expLines\(q, it\.warn, it\.hide\)[\s\S]*expLines\(q, it\.warn, it\.hide\)/.test(fs.readFileSync(path.join(ROOT, 'js/export.js'), 'utf8')), 'js/export.js 的列印與 Anki 文字檔都要帶 it.warn、it.hide');
+  { const E = D.marker(ROOT); if (x) { const q = window.APP_EXAM_PAPERS[x.pid].qs.find(q => q.n === x.n); ok(E(x.pid, q).doubt === 'dbt', 'exp-doubt-live 的 marker 認不出詳解有誤的題'); } }
 }
 
 // 待上架佇列 queue 裡的組不准有沒寫的題（沒寫完的放 preparing；否則排到時 daily-release 卡住、擋住後面的組；2026-12-13 夜檢）

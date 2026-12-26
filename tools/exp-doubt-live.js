@@ -34,5 +34,21 @@ function pickAns(root, getq) {
   for (const p in t) t[p] = [...t[p]].sort((a, b) => a - b);
   return t;
 }
+/* 重級裡只有一次盲評判錯的（另一次說沒錯或不確定）：站上不掛，併進每日手查（2026-12-27 夜檢） */
+function once(root, getq) {
+  const t = {};
+  for (const x of load(root)) {
+    if (x.sev !== '重' || bothErr(x) || !(x.judge || []).some(j => j.old === 'err')) continue;
+    const q = getq(x.pid, x.n); if (!q || q.void || !still(x, q)) continue;
+    (t[x.pid] = t[x.pid] || []).push(x.n);
+  }
+  return t;
+}
+/* 匯出用：回這題的 {warn, doubt}（沒有就空物件）。pick-json（挑題）與 export-json（整卷）共用 */
+function marker(root) {
+  const o = global.window; global.window = {}; delete require.cache[require.resolve(path.join(root, 'js/data/noexp.js'))]; require(path.join(root, 'js/data/noexp.js'));
+  const NX = global.window.APP_NOEXP || {}; global.window = o;
+  return (pid, q) => { const k = q.exp && Object.keys(NX.msg || {}).find(k => ((NX[k] || {})[pid] || []).includes(q.n)); return k ? { warn: NX.msg[k], doubt: k } : {}; };
+}
 const count = m => Object.values(m).reduce((a, v) => a + v.length, 0);
-module.exports = { MSG, pick, pickAns, count, still, bothErr, load };
+module.exports = { MSG, pick, pickAns, once, marker, count, still, bothErr, load };

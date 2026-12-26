@@ -55,6 +55,7 @@ S.live['待複核'] = rev;
 /* 存疑＝兩次盲評都判詳解有錯、錯句還在：重（站上標「還在查證」）／輕（只計數），2026-12-25 夜檢 */
 const DL = require('./exp-doubt-live'), dq = DL.pick(ROOT, (p, n) => live.has(p) && window.APP_EXAM_PAPERS[p] ? window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) : null);
 S.live['存疑重'] = DL.count(dq['重']); S.live['存疑輕'] = DL.count(dq['輕']);
+S.live['重一次判錯'] = DL.count(DL.once(ROOT, (p, n) => live.has(p) && window.APP_EXAM_PAPERS[p] ? window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) : null));
 const fmt = n => n.toLocaleString('en-US');
 if (process.argv.includes('--summary-line')) {
   const L = S.live, H = S.held;
@@ -63,7 +64,7 @@ if (process.argv.includes('--summary-line')) {
 }
 if (process.argv.includes('--json')) { console.log(JSON.stringify(S)); process.exit(0); }
 const row = (n, t) => `${n}：${t['卷'].toLocaleString()} 卷 ${t['題'].toLocaleString()} 題；已寫詳解 ${t['已寫'].toLocaleString()}、勘誤 ${t['勘誤']}（待看 ${t['勘誤待看'].toLocaleString()}、看過沒寫 ${t['勘誤看過沒寫']}）、跳過 ${t['跳過'].toLocaleString()}、送分或多答案 ${t['送分或多答案']}、待寫 ${t['待寫'].toLocaleString()} 題（${t['待寫卷']} 卷）`;
-console.log(row('已上架', S.live) + `；詳解待複核 ${rev} 題；詳解存疑（兩次盲評都判錯）重 ${S.live['存疑重']}、輕 ${S.live['存疑輕']} 題`);
+console.log(row('已上架', S.live) + `；詳解待複核 ${rev} 題；詳解存疑（兩次盲評都判錯）重 ${S.live['存疑重']}、輕 ${S.live['存疑輕']} 題；重級只有一次判錯 ${S.live['重一次判錯']} 題（站上不掛，併入手查）`);
 console.log(row('待上架', S.held));
 if (process.argv.includes('--notes')) {
   console.log('\n勘誤候選餘量（node tools/note-targets.js --only-live 依這個順序挑）：');
