@@ -2,14 +2,15 @@
 # r2-verify.sh — 搬 R2 之前／之後驗證檔案真的在、而且設定正確（2026-12-15 夜檢，0 token）
 #
 # 用法：bash tools/r2-verify.sh [抽樣數，預設 20] [網址前綴，預設 https://img.kaohero.com]
-#   抽樣對象：repo 裡的 img/q/*.webp（之後題庫 .js 搬上去時把 LIST 換成 js/data/exam/*.js）
+#   抽樣對象：已上傳（kaohero-r2.list）而且 repo 裡還在的 img/q/*.webp（之後題庫 .js 搬上去時把 LIST 換成 js/data/exam/*.js）
 # 每個檔看三件事：HTTP 200、br 或 gzip 壓縮（webp 本身已壓縮，只要求不是 identity 以外的錯誤）、Cache-Control 有 max-age
 # 離開碼 1＝有檔案不符，印出哪一個、差在哪。搬家前後各跑一次，數字要一樣。
 set -u
 cd "$(dirname "$0")/.."
 N=${1:-20}; BASE=${2:-https://img.kaohero.com}
-mapfile -t ALL < <(ls img/q/*.webp 2>/dev/null)
-[ ${#ALL[@]} -eq 0 ] && { echo "找不到 img/q/*.webp"; exit 1; }
+# 只抽已經傳上去的：待上架的圖本來就還沒上 R2，抽到會誤報 404（2026-12-27 夜檢）
+mapfile -t ALL < <(LC_ALL=C comm -12 <(ls img/q | LC_ALL=C sort) <(LC_ALL=C sort -u "$HOME/.cache/kaohero-r2.list") | sed 's|^|img/q/|')
+[ ${#ALL[@]} -eq 0 ] && { echo "找不到已上傳的題圖"; exit 1; }
 bad=0; ok=0
 for f in $(printf '%s\n' "${ALL[@]}" | shuf -n "$N"); do
   url="$BASE/q/$(basename "$f")"
