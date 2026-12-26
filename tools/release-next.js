@@ -176,7 +176,7 @@ if (args.includes('--promote-ready')) {
 if (args.includes('--peek')) {
   const names = [];
   for (const x of Q.queue.slice(0, +args[args.indexOf('--peek') + 1] || 1)) {
-    if (remaining(x) || unsigned(x.pids).length) break;
+    if (remaining(x) || unsigned(x.pids).length || lawHits(x.pids).some(h => h.hit)) break;   // 同下面 lawHold 的判斷（2026-12-27）
     names.push(x.name + '（' + x.pids.length + ' 卷）');
   }
   console.log(names.join('、'));
