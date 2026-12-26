@@ -19,7 +19,12 @@
 # 用法：bash tools/daily-release.sh [--dry]      紀錄 ~/.claude/daily-release.log
 # 測試：bash test/release-test.sh（在複製的 repo 裡用假的部署、假的送訊跑失敗情境）
 set -uo pipefail
-cd "$(dirname "$0")/.."
+# 先複製一份再跑（2026-12-27）：bash 邊跑邊讀檔，等部署鎖的那幾十分鐘裡有人改了這支，後半段會讀到錯位的內容
+if [ -z "${DR_ROOT:-}" ]; then
+  DR_SELF=$(mktemp) && cp "$0" "$DR_SELF" || exit 1
+  DR_ROOT="$(cd "$(dirname "$0")/.." && pwd)" DR_SELF="$DR_SELF" exec bash "$DR_SELF" "$@"
+fi
+cd "$DR_ROOT" || exit 1
 LOG="${RELEASE_LOG:-$HOME/.claude/daily-release.log}"
 CACHE="${RELEASE_CACHE:-$HOME/.cache}"
 SITE="${RELEASE_SITE:-https://kaohero.com}"
@@ -34,7 +39,8 @@ say() { log "通知：$*"; [ $DRY = 1 ] && { echo "$*"; return; }; bash "$TG" ka
 js() { node -pe "const x=JSON.parse(process.argv[1]);$1" "$2"; }
 
 TMP=$(mktemp -d) || exit 1
-trap 'rm -rf "$TMP"' EXIT
+trap 'rm -rf "$TMP" "$DR_SELF"' EXIT
+export -n DR_ROOT DR_SELF      # 不傳給子程序（測試裡會再叫一次這支）
 
 # 把這次的改動全部退回（佇列檔用開工前的備份，其餘是產生的檔）
 undo() {
@@ -48,11 +54,15 @@ undo() {
 
 # 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K
 prepare() {
-  PIDS=""; NAME=""; K=0
+  PIDS=""; NAME=""; K=0; HELD=""
   local out
   while [ $K -lt "$1" ]; do
     out=$(node tools/release-next.js --pop)
-    [ "$(js '!!x.popped' "$out")" = true ] || break
+    if [ "$(js '!!x.popped' "$out")" != true ]; then
+      # 前面的放了、這一組被擋：記下原因，上架通知要講、也要叫線（2026-12-27 夜檢：以前默默少放一組）
+      HELD=$(js '!x.name?"":x.name+"\t"+(x.left?x.left+" 題詳解沒寫完":x.nocheck?"讀不到抽驗紀錄 check.json":x.law?x.law+" 題引的法條修過、還沒核對":x.unsigned+" 卷的補寫詳解還沒抽驗簽核")' "$out")
+      break
+    fi
     PIDS="$PIDS $(js 'x.pids.join(" ")' "$out")"
     NAME="${NAME:+$NAME＋}$(js 'x.name' "$out")"
     K=$((K + 1))
@@ -162,15 +172,21 @@ release() {
   if [ -n "$bad" ]; then
     say "🔴 每日小更新：「$NAME」已存檔，但網站上有 $(echo $bad | wc -w)／$n 卷打不開：$(echo $bad | cut -c1-200)。部署每 10 分鐘會自動重試，紀錄在 ~/.claude/cf-deploy.log。$note"
   else
-    paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
-    # 只送可索引的頁（2026-12-19 夜檢）：H1 之後只有 index-keep.js EXAMS 那幾種考試的卷頁給 Google，其餘新卷送了也只是 noindex
-    paths=$(node -e "global.window={};require('./js/data/exams.js');const K=require('./tools/index-keep.js').EXAMS;
-      const E=new Map(window.APP_EXAMS.map(e=>[e.id,e.exam]));
-      console.log(process.argv.slice(1).filter(p=>!K.length||K.includes(E.get(p))).map(p=>'/exam/'+p+'/').join(' '))" $PIDS)
+    # 新卷全送，連同所屬考試頁（2026-12-27 夜檢 12/26）：noindex 只對 googlebot，Bing 與走 Bing 索引的 AI 搜尋照收，不能照 index-keep 過濾
+    paths=$(node -e "global.window={};require('./js/data/exams.js');const E=new Map(window.APP_EXAMS.map(e=>[e.id,e.exam])),P=process.argv.slice(1);
+      console.log([...new Set(P.map(p=>E.get(p)).filter(Boolean))].map(x=>'/exam/'+x+'/').concat(P.map(p=>'/exam/'+p+'/')).join(' '))" $PIDS)
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
     # 上架前預警（--upcoming-notes）：有內容才放進日報，出錯寫進 $LOG，不再 2>/dev/null 吞掉（12/12 夜檢）
     up=$(node tools/release-next.js --upcoming-notes 2>> "$LOG") || { log "release-next --upcoming-notes 失敗（rc=$?），日報少了上架前預警那行"; up=""; }
+    if [ $K -lt "$PER_DAY" ] && [ -n "$HELD" ]; then
+      local hname=${HELD%%$'\t'*} hwhy=${HELD#*$'\t'}
+      note="$note
+⏸ 今天少放一組：「$hname」有 $hwhy，已叫本線處理，處理完隔天早上 7 點自動上架。"
+      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架「$hname」有 $hwhy，今天只放了前面 $K 組。修法題：node tools/release-next.js --law --json 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
+    fi
     say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。${up:+$up。}https://kaohero.com/exam/$note"
+    # 案子頁的組數、題數、放完日自動更新（2026-12-27 夜檢：頁上停在 12/20）；失敗只記 log，每晚檢視的 blockers-check 會抓
+    ${RELEASE_PLANSYNC:-python3 tools/plan-sync.py} "上架 $NAME（$n 卷 $nq 題），待上架剩 $rem 組" >> "$LOG" 2>&1 || log "案子頁更新失敗"
   fi
   # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then

@@ -31,7 +31,8 @@ printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py
 printf 'import os\nprint(os.environ.get("FAKE_CORR", ""))\n' > tools/corr-watch.py
-printf '' > tools/indexnow-ping.mjs
+printf 'import fs from "fs";fs.appendFileSync(process.env.PING_LOG, process.argv.slice(2).join(" ")+"\\n")\n' > tools/indexnow-ping.mjs
+export PING_LOG="$W/ping.txt" RELEASE_PLANSYNC="echo PLANSYNC"      # 案子頁更新也是假的，只看有沒有叫
 # 假部署：把 repo 同步到假網站；DEPLOY_FAIL 存在就失敗
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
 mkdir "$W/site"
@@ -42,7 +43,7 @@ mkdir -p "$REVIEW_STATE"; printf '{"list":[],"pool":[]}' > "$REVIEW_STATE/check.
 export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2 RESUME_MARK="$W/cache/resume.mark"
 BASE=$(git rev-parse HEAD); F=0
 inrepo() { [ "$(pwd -P)" = "$(cd "$W/repo" 2>/dev/null && pwd -P)" ] || { echo "🔴 測試目錄不見了（別的 release-test 刪掉？），停下，不在正式 repo 做任何事"; exit 1; }; }
-reset() { inrepo; git reset -q --hard "$BASE"; git clean -fdq; git push -qf; rm -f "$W/DEPLOY_FAIL" .git/hooks/pre-commit "$W/origin.git/hooks/pre-receive"; rm -rf "$W/site"/*; : > "$W/tg.txt"; }
+reset() { inrepo; git reset -q --hard "$BASE"; git clean -fdq; git push -qf; rm -f "$W/DEPLOY_FAIL" .git/hooks/pre-commit "$W/origin.git/hooks/pre-receive"; rm -rf "$W/site"/*; : > "$W/tg.txt"; : > "$W/ping.txt"; }
 check() { if eval "$2"; then echo "✓ $1"; else echo "✗ $1"; sed 's/^/    /' "$W/tg.txt"; F=1; fi; }
 clean() { [ -z "$(git status --porcelain)" ]; }
 said() { grep -q "$1" "$W/tg.txt"; }
@@ -54,6 +55,13 @@ if part 1; then
 reset; run; check "正常：放 2 組、報 🆕、已推上去" 'said "🆕.*上架 2 組" && clean && [ "$(git rev-parse HEAD)" = "$(git -C "$W/origin.git" rev-parse HEAD)" ]'
 reset; corrupt "$(second 1)"; H=$(git rev-parse HEAD); run; check "第 2 組壞：只放第 1 組並註明" 'said "🆕.*上架 1 組" && said "測試沒過，已退回" && clean && [ "$(git rev-parse HEAD)" != "$H" ]'
 reset; corrupt "$(second 0)"; H=$(git rev-parse HEAD); run; check "第 1 組壞：不放、退回、報 🔴" 'said "🔴.*測試沒過" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$H" ]'
+# 第 2 組被擋（補寫的還沒抽驗）：放第 1 組、通知講原因、叫本線；IndexNow 送新卷與所屬考試頁；案子頁有更新（2026-12-27 夜檢）
+reset; P0=$(second 0); P1=$(second 1); mkdir -p "$REVIEW_STATE/blank"; : > "$W/wake.txt"
+printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P1" > "$REVIEW_STATE/blank/k2.json"
+printf '{"list":[],"pool":[["blank","k2"]]}' > "$REVIEW_STATE/check.json"
+run; check "第 2 組被擋：放第 1 組、講原因、叫本線" 'said "🆕.*上架 1 組" && said "今天少放一組.*還沒抽驗簽核" && grep -q "今天只放了前面 1 組" "$W/wake.txt"'
+EX=$(node -p 'global.window={};require("./js/data/exams.js");window.APP_EXAMS.find(e=>e.id===process.argv[1]).exam' "$P0")
+check "IndexNow 送新卷與考試頁、案子頁有更新" 'grep -q "/exam/$EX/ " "$W/ping.txt" && grep -q "/exam/$P0/" "$W/ping.txt" && grep -q "PLANSYNC 上架" "$W/log.txt"'
 fi; if part 2; then
 reset; printf '#!/bin/bash\nexit 1\n' > .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit; run; check "commit 失敗：退回、報 🔴" 'said "🔴.*commit" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$BASE" ]'
 reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod +x "$W/origin.git/hooks/pre-receive"; run; check "push 失敗：照上架、加註" 'said "🆕" && said "推到 GitHub 失敗"'

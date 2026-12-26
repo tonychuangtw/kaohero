@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""plan-sync.py — 上架後把案子頁的數字換成現值（0 token，daily-release.sh 上架成功後叫；2026-12-27 夜檢）。
+換三頁：explanations、kaohero-site 的 summary 題數（exp-stats.js --summary-line）；daily-update 的 summary 開頭（組數、放完日、檔數）＋維護記錄補一行。
+在另一份乾淨的 worktree 裡改再推，線正在改的 ~/TelegramClaude/plans 不會被動到。
+用法：python3 tools/plan-sync.py ["上架 …"]     不給說明＝只換數字；--dry 印差異不推"""
+import datetime, json, os, re, shutil, subprocess, sys, tempfile
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
+dry = '--dry' in sys.argv; what = ' '.join(a for a in sys.argv[1:] if a != '--dry')
+today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).strftime('%Y-%m-%d')
+def run(*a, cwd=ROOT): return subprocess.run(a, cwd=cwd, capture_output=True, text=True, timeout=300, check=True).stdout.strip()
+STATS = re.compile(r'已上架 [\d,]+ 卷 [\d,]+ 題（詳解.*?）、待上架 [\d,]+ 卷 [\d,]+ 題（[^）]*）')
+HEAD = re.compile(r'^(summary: ).*?(?=每天自動上架一小批新題庫)', re.M)
+def sub1(rx, new, s, page):
+    s, n = rx.subn(lambda m: new(m), s, count=1)
+    if n != 1: raise SystemExit(f'🔴 plan-sync：{page} 的 summary 格式認不得，沒有改任何一頁')
+    return s
+def main():
+    line = run('node', 'tools/exp-stats.js', '--summary-line')
+    q = json.loads(run('node', 'tools/release-next.js', '--summary', '--json'))
+    head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，照 release-next 算 {q["end"]} 放完；'
+            f'現在部署 {q["now"]:,} 檔、全部放完估 {q["files"]:,} 檔，離停止線 {q["stop"]:,} 還剩 {q["stop"] - q["files"]:,} 檔'
+            f'{"（⚠ 該把題庫 .js 搬到 R2 了）" if q["tight"] else ""}。')
+    def edit(d):
+        out = {}
+        for page in ('explanations', 'kaohero-site', 'daily-update'):
+            f = os.path.join(d, 'kaohero', page + '.md'); s = open(f, encoding='utf-8').read()
+            if page == 'daily-update':
+                s = sub1(HEAD, lambda m: m.group(1) + head, s, page)
+                if what:
+                    s = sub1(re.compile(r'^## 維護記錄\n\n?', re.M), lambda m: f'## 維護記錄\n\n- {today} 自動上架：{what}\n', s, page)
+            else:
+                s = sub1(STATS, lambda m: line, s, page)
+                s = re.sub(r'(tools/exp-stats\.js（)\d+/\d+(）)', lambda m: m.group(1) + f'{int(today[5:7])}/{int(today[8:])}' + m.group(2), s, count=1)
+            out[f] = re.sub(r'^updated: .*$', f'updated: {today}', s, count=1, flags=re.M)
+        for f, s in out.items(): open(f, 'w', encoding='utf-8').write(s)
+    for i in range(3):      # 別條線剛好也在推就重來，每次都從最新的重做
+        tmp = tempfile.mkdtemp(prefix='plan-sync-'); d = os.path.join(tmp, 'w')
+        try:
+            run('git', 'fetch', '-q', 'origin', 'main', cwd=PLANS)
+            run('git', 'worktree', 'add', '-q', '--detach', d, 'origin/main', cwd=PLANS)
+            edit(d)
+            if dry: print(run('git', 'diff', '--unified=0', cwd=d)); return
+            if not run('git', 'status', '--porcelain', cwd=d): print('案子頁：數字沒變'); return
+            run('git', 'commit', '-q', '-am', f'[kaohero] 案子頁數字自動更新 {today}', cwd=d)
+            if subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:main'], cwd=d, capture_output=True, timeout=300).returncode == 0:
+                print('案子頁：已更新並推上去'); return
+        finally:
+            subprocess.run(['git', 'worktree', 'remove', '--force', d], cwd=PLANS, capture_output=True); shutil.rmtree(tmp, ignore_errors=True)
+    raise SystemExit('🔴 plan-sync：推 3 次都失敗')
+main()
