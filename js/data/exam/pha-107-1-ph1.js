@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "glucose-digitoxose-digitoxose-digoxigenin"
    ],
    "a": 2,
-   "exp": "✅ (C) digoxin 由苷元 digoxigenin 連接三個 digitoxose 組成。\n❌ (A) 多了葡萄糖與乙醯基，屬 lanatoside 類。\n❌ (B) 含乙醯基者為 acetyldigoxin（deslanoside 相關）。\n❌ (D) 糖鏈組成與 digoxin 不符。\n📚 出處：Foye's Principles of Medicinal Chemistry—Cardiac Glycosides"
+   "exp": "✅ (C) digoxin 由苷元 digoxigenin 連接三個 digitoxose 組成。\n❌ (A) 多了葡萄糖與乙醯基，屬 lanatoside 類。\n❌ (B) 含乙醯基者為 acetyldigoxin（lanatoside C 去掉葡萄糖的產物）。\n❌ (D) 糖鏈組成與 digoxin 不符。\n📚 出處：Foye's Principles of Medicinal Chemistry—Cardiac Glycosides"
   },
   {
    "n": 69,

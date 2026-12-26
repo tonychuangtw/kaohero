@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
     "30"
    ],
    "a": 3,
-   "exp": "✅ (D) 選粒（篩選）應使用比製粒篩「更細」的篩號以除去細粉，20 號製粒時常用 30 號篩選粒。\n❌ (A) 10 號篩孔更大，無法篩除細粉。\n❌ (B) 16 號同樣過粗。\n❌ (C) 20 號與製粒篩相同，無篩選效果。\n📚 出處：Ansel's Pharmaceutical Dosage Forms—Granulation"
+   "exp": "✅ (D) 選粒（整粒）是讓乾燥後的顆粒再通過比製粒篩「更細」的篩網，把結塊與過大顆粒整成較小且均勻的粒度，20 號製粒時常用 30 號篩選粒。\n❌ (A) 10 號篩孔更大，過大的顆粒會直接通過，無法整粒。\n❌ (B) 16 號同樣過粗。\n❌ (C) 20 號與製粒篩相同，無法把顆粒整得更小。\n📚 出處：Ansel's Pharmaceutical Dosage Forms—Granulation"
   },
   {
    "n": 30,

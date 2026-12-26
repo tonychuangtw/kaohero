@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
     "emodin"
    ],
    "a": 3,
-   "exp": "✅ (D) emodin 屬蒽醌，由聚酮途徑生成，與苯丙素類無關。\n❌ (A) khellin 屬呋喃色酮，源自苯丙素途徑。\n❌ (B) 香豆素是典型的苯丙素衍生物。\n❌ (C) 蘆丁的黃酮骨架含有苯丙素單元（B 環與 C 環）。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (D) emodin 屬蒽醌，由聚酮途徑生成，與苯丙素類無關。\n❌ (A) khellin 屬呋喃色酮，生藥學分類上與香豆素、黃酮等一起列在苯丙素類（但其色酮骨架在生合成上來自醋酸途徑）。\n❌ (B) 香豆素是典型的苯丙素衍生物。\n❌ (C) 蘆丁的黃酮骨架含有苯丙素單元（B 環與 C 環）。\n📚 出處：Trease and Evans' Pharmacognosy"
   },
   {
    "n": 64,

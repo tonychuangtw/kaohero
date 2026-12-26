@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "若產生kanamycin與neomycin交互抗藥性，並不會進一步導致對amikacin的抗藥性產生"
    ],
    "a": 1,
-   "exp": "✅ (B) aminoglycosides 須經能量依賴性運輸穿過細菌細胞壁；vancomycin（或 β-lactam）破壞細胞壁後，可增加 gentamicin 進入菌體的量，故產生協同作用。\n❌ (A) 鏈球菌與腸球菌對 gentamicin 效果差，是因為細胞壁的通透性使藥物攝取不足，不是核糖體結合差。\n❌ (C) 對 streptomycin 抗藥的結核菌通常不會與 amikacin 產生交互抗藥性，因修飾酵素不同。\n❌ (D) kanamycin 與 neomycin 的交互抗藥常源自相同的修飾酵素，往往會進一步影響 amikacin。\n📚 出處：Katzung，Aminoglycosides 章"
+   "exp": "✅ (B) aminoglycosides 須經能量依賴性運輸穿過細菌細胞膜；vancomycin（或 β-lactam）破壞細胞壁後，可增加 gentamicin 進入菌體的量，故產生協同作用。\n❌ (A) 鏈球菌與腸球菌對 gentamicin 效果差，是因為細胞壁的通透性使藥物攝取不足，不是核糖體結合差。\n❌ (C) 對 streptomycin 抗藥的結核菌通常不會與 amikacin 產生交互抗藥性，因兩者的核糖體標的突變位置不同（streptomycin 多為 rpsL 基因的 S12 蛋白突變，amikacin 多為 rrs 基因的 16S rRNA 突變）。\n❌ (D) kanamycin 與 neomycin 的交互抗藥常源自相同的修飾酵素，往往會進一步影響 amikacin。\n📚 出處：Katzung，Aminoglycosides 章"
   },
   {
    "n": 6,

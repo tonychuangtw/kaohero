@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/112100_305_11_58.webp",
    "a": 0,
-   "exp": "✅ (A) 圖 A 為 canrenone：spironolactone 脫去 7α-硫代乙醯基並形成 6,7 位雙鍵，螺內酯環保留，是體內主要且具活性的醛固酮受體拮抗代謝物。\n❌ (B) 為 canrenoate（內酯開環的羧酸鹽型），須再閉環才成 canrenone。\n❌ (C) 保留 7α-乙醯硫基且內酯已開環，非主要代謝物。\n❌ (D) 即 spironolactone 母藥本身。\n📚 出處：Foye's—醛固酮拮抗劑的代謝"
+   "exp": "✅ (A) 圖 A 為 canrenone：spironolactone 脫去 7α-硫代乙醯基並形成 6,7 位雙鍵，螺內酯環保留，是體內主要且具活性的醛固酮受體拮抗代謝物。\n❌ (B) 為 canrenoate（內酯開環的羧酸鹽型），須再閉環才成 canrenone。\n❌ (C) 保留 7α-乙醯硫基且內酯已開環，非主要代謝物。\n❌ (D) 仍保留母藥的 7α-乙醯硫基與螺內酯環，但 A 環缺少 spironolactone 應有的 4,5 位雙鍵，並非其主要活性代謝物。\n📚 出處：Foye's—醛固酮拮抗劑的代謝"
   },
   {
    "n": 59,

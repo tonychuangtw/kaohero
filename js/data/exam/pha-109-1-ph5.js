@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
     "③④"
    ],
    "a": 0,
-   "exp": "✅ (A) ①②。apixaban 在特殊情況（出血、緊急手術）以校正過的抗 Xa 活性測定；enoxaparin 的常規監測指標即為抗 Xa 活性。\n❌ (B) warfarin 以 INR 監測。\n❌ (C) 未分餾肝素臨床上主要以 aPTT 監測。\n❌ (D) 兩者的監測指標皆非抗 Xa。\n📚 出處：各抗凝血藥仿單；抗凝監測建議"
+   "exp": "✅ (A) ①②。apixaban 在特殊情況（出血、緊急手術）以校正過的抗 Xa 活性測定；enoxaparin 的常規監測指標即為抗 Xa 活性。\n❌ (B) warfarin 以 INR 監測。\n❌ (C) 未分餾肝素臨床上主要以 aPTT 監測。\n❌ (D) warfarin 以 INR 監測；heparin 雖也可用抗 Xa 活性監測（約 0.3～0.7 IU/mL），但傳統上以 aPTT 為主。\n📚 出處：各抗凝血藥仿單；抗凝監測建議"
   },
   {
    "n": 28,

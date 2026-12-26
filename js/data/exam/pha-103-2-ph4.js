@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph4'] = {
     "meperidine的劑量不足"
    ],
    "a": 2,
-   "exp": "✅ (C) 嗎啡 10 mg 約相當於 meperidine 75～100 mg（單次），但以每小時持續給 100 mg 的速率遠超過安全劑量，且會使 normeperidine 蓄積。\n❌ (A) 嗜睡問題並非不建議的主因。\n❌ (B) meperidine 的半衰期反而較短。\n❌ (D) 劑量是過高而非不足。\n📚 出處：Applied Therapeutics—Pain Management"
+   "exp": "✅ (C) 嗎啡 10 mg 約相當於 meperidine 75～100 mg（單次），但以每小時持續給 100 mg 的速率遠超過安全劑量，且會使 normeperidine 蓄積。\n❌ (A) 嗜睡問題並非不建議的主因。\n❌ (B) meperidine 本身的半衰期約 3～4 小時，與嗎啡的 2～3 小時相差不大，不是主要理由；真正長的是代謝物 normeperidine（約 15～30 小時），劑量過高時才會大量蓄積。\n❌ (D) 劑量是過高而非不足。\n📚 出處：Applied Therapeutics—Pain Management"
   },
   {
    "n": 16,

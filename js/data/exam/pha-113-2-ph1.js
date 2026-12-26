@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
     "captopril"
    ],
    "a": 3,
-   "exp": "✅ (D) captopril 屬 ACEI，不經近曲小管的有機酸分泌途徑排出，不會與尿酸競爭，因此最不易引起高尿酸血症或誘發痛風。\n❌ (A) bumetanide 屬亨利氏環利尿劑，會與尿酸競爭近曲小管的分泌，使血中尿酸上升。\n❌ (B) furosemide 的機轉與 bumetanide 相同，同樣會升高尿酸。\n❌ (C) chlorothiazide 屬 thiazide 類，升高尿酸的作用更為典型，痛風病人應避免。\n📚 出處：利尿劑對尿酸代謝的影響，藥理學。"
+   "exp": "✅ (D) captopril 屬 ACEI，藉減少 angiotensin II 生成而降壓，不像利尿劑會因體液減少而增加近曲小管對尿酸的再吸收，因此最不易引起高尿酸血症或誘發痛風。\n❌ (A) bumetanide 屬亨利氏環利尿劑，會與尿酸競爭近曲小管的分泌，使血中尿酸上升。\n❌ (B) furosemide 的機轉與 bumetanide 相同，同樣會升高尿酸。\n❌ (C) chlorothiazide 屬 thiazide 類，升高尿酸的作用更為典型，痛風病人應避免。\n📚 出處：利尿劑對尿酸代謝的影響，藥理學。"
   },
   {
    "n": 19,

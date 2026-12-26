@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/102100_310_11_53.webp",
    "a": 2,
-   "exp": "✅ (C) 圖 C 為 MPPP（1-甲基-4-苯基-4-丙醯氧基哌啶），是 pethidine 的類似物，被稱為 designer heroin；合成不當時混入的 MPTP 會造成不可逆的巴金森氏症。\n❌ (A) 為 3-甲基取代的立體異構物（alphaprodine 類），不是該俗稱所指者。\n❌ (B) 同為 3-甲基取代的另一異構物（betaprodine 類）。\n❌ (D) 為 pethidine（meperidine），4 位帶乙氧羰基，是合法的鎮痛藥。\n📚 出處：Foye's—Opioid Analgesics 與濫用藥物"
+   "exp": "✅ (C) 圖 C 為 MPPP（1-甲基-4-苯基-4-丙醯氧基哌啶），是 pethidine 的類似物，被稱為 designer heroin；合成不當時混入的 MPTP 會造成不可逆的巴金森氏症。\n❌ (A) 為 3-甲基取代的立體異構物（甲基與苯基同側，betaprodine 類），不是該俗稱所指者。\n❌ (B) 同為 3-甲基取代的另一異構物（甲基與苯基異側，alphaprodine 類）。\n❌ (D) 為 pethidine（meperidine），4 位帶乙氧羰基，是合法的鎮痛藥。\n📚 出處：Foye's—Opioid Analgesics 與濫用藥物"
   },
   {
    "n": 54,

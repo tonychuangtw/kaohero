@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "Zn²⁺"
    ],
    "a": 0,
-   "exp": "✅ (A) dantrolene 阻斷肌漿網 ryanodine 受體，抑制鈣離子釋出而使骨骼肌鬆弛；其肝毒性與此類作用背景相關。\n❌ (B) 它不影響鈉離子釋出。\n❌ (C) 與鉀離子通道無關。\n❌ (D) 鋅離子與其作用無關。\n📚 出處：Katzung, Skeletal Muscle Relaxants"
+   "exp": "✅ (A) dantrolene 阻斷肌漿網 ryanodine 受體，抑制鈣離子釋出而使骨骼肌鬆弛；此作用過度即表現為全身肌肉無力等不良反應。\n❌ (B) 它不影響鈉離子釋出。\n❌ (C) 與鉀離子通道無關。\n❌ (D) 鋅離子與其作用無關。\n📚 出處：Katzung, Skeletal Muscle Relaxants"
   },
   {
    "n": 45,

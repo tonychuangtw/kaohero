@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
     "Warfarin"
    ],
    "a": 3,
-   "exp": "✅ (D) warfarin 的 S 型由 CYP2C9 代謝，慢代謝基因型者容易蓄積而出血。\n❌ (A) fluvoxamine 主要由 CYP1A2 代謝。\n❌ (B) omeprazole 由 CYP2C19 代謝。\n❌ (C) isoniazid 的多型性在 N-乙醯轉移酶。\n📚 出處：Shargel, Pharmacogenetics"
+   "exp": "✅ (D) warfarin 的 S 型由 CYP2C9 代謝，慢代謝基因型者容易蓄積而出血。\n❌ (A) fluvoxamine 主要由 CYP2D6 代謝（CYP1A2 為次要途徑），它本身則是 CYP1A2 的強效抑制劑，與 CYP2C9 的遺傳多型性無關。\n❌ (B) omeprazole 由 CYP2C19 代謝。\n❌ (C) isoniazid 的多型性在 N-乙醯轉移酶。\n📚 出處：Shargel, Pharmacogenetics"
   },
   {
    "n": 62,

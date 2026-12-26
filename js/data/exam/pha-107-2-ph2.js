@@ -143,7 +143,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "9"
    ],
    "a": 3,
-   "exp": "✅ (D) procaine 的發色團是對胺基苯甲酸酯；pH 9 時芳香胺不被質子化，氮的孤對電子可與苯環共振，吸光值最大。\n❌ (A) pH 1 時芳香胺完全質子化，共振中斷、吸光下降。\n❌ (B) pH 3 仍以質子化型為主。\n❌ (C) pH 5 尚未完全轉為游離胺型。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
+   "exp": "✅ (D) procaine 的發色團是對胺基苯甲酸酯；pH 9 時芳香胺不被質子化，氮的孤對電子可與苯環共振，吸光值最大。\n❌ (A) pH 1 時芳香胺完全質子化，共振中斷、吸光下降。\n❌ (B) 芳香胺的 pKa 約 2.5，pH 3 時仍有約兩成多為質子化型，吸光值尚未達最大。\n❌ (C) pH 5 時芳香胺已幾乎全為游離型，吸光值接近最大，但質子化型的比例仍高於 pH 9，四個選項中以 pH 9 最完全。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
    "fig": "img/q/107100_305_22_9.webp"
   },
   {
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "quinolinic acid"
    ],
    "a": 2,
-   "exp": "✅ (C) 白屈菜酸（meconic acid）是鴉片的特有成分，與氯化鐵作用呈紅色，用於鴉片鑑別。\n❌ (A) 天門冬胺酸普遍存在，不具專一性。\n❌ (B) 氯化鐵是試藥而非鴉片成分。\n❌ (D) 喹啉酸不是鴉片的特有成分。\n📚 出處：Trease and Evans' Pharmacognosy—Opium"
+   "exp": "✅ (C) 罌粟酸（袂康酸，meconic acid）是鴉片的特有成分，與氯化鐵作用呈紅色，用於鴉片鑑別。\n❌ (A) 天門冬胺酸普遍存在，不具專一性。\n❌ (B) 氯化鐵是試藥而非鴉片成分。\n❌ (D) 喹啉酸不是鴉片的特有成分。\n📚 出處：Trease and Evans' Pharmacognosy—Opium"
   },
   {
    "n": 43,

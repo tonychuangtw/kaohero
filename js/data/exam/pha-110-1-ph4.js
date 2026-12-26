@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
     "fenofibrate"
    ],
    "a": 2,
-   "exp": "✅ (C) cholestyramine 為陰離子交換樹脂，會吸附 warfarin 而「減少」其吸收與作用，因此不會增加出血風險（反而可能使 INR 下降）。\n❌ (A) naproxen 抑制血小板功能並傷害胃黏膜，明顯增加出血風險。\n❌ (B) celecoxib 仍會抑制 CYP2C9 並影響胃腸黏膜，增加出血機會。\n❌ (D) fenofibrate 置換蛋白結合位並抑制代謝，會提高 INR。\n📚 出處：warfarin 交互作用資料"
+   "exp": "✅ (C) cholestyramine 為陰離子交換樹脂，會吸附 warfarin 而「減少」其吸收與作用，因此不會增加出血風險（反而可能使 INR 下降）。\n❌ (A) naproxen 抑制血小板功能並傷害胃黏膜，明顯增加出血風險。\n❌ (B) celecoxib 與 warfarin 同經 CYP2C9 代謝，可能競爭代謝而使 INR 上升，且仍會影響胃腸黏膜，增加出血機會。\n❌ (D) fenofibrate 置換蛋白結合位並抑制代謝，會提高 INR。\n📚 出處：warfarin 交互作用資料"
   },
   {
    "n": 73,

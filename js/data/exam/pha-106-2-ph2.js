@@ -112,7 +112,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
     "10"
    ],
    "a": 0,
-   "exp": "✅ (A) pH 1 時 procaine 的芳香胺完全質子化，氮的孤對電子無法與苯環共振，共軛系統中斷，吸光值最小。\n❌ (B) pH 7 時已部分游離。\n❌ (C) pH 8 時多數為游離胺型。\n❌ (D) pH 10 時完全游離，吸光值最大。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
+   "exp": "✅ (A) pH 1 時 procaine 的芳香胺完全質子化，氮的孤對電子無法與苯環共振，共軛系統中斷，吸光值最小。\n❌ (B) 芳香胺的共軛酸 pKa 約 2.5，pH 7 時已幾乎全為游離胺型，共軛完整，吸光值大。\n❌ (C) pH 8 時芳香胺同樣為游離胺型，吸光值大。\n❌ (D) pH 10 時芳香胺仍為游離胺型；此時改變的是側鏈三級胺（pKa 約 9）的解離，它不與苯環共軛，對吸光影響很小。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
    "fig": "img/q/106100_305_22_7.webp"
   },
   {

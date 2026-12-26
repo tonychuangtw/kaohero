@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "具有降血糖、抗潰瘍及增強免疫功效"
    ],
    "a": 1,
-   "exp": "✅ (B) 本題選錯誤者。人參多醣的主鏈以α-(1→4) 與α-(1→6) 鍵結為主，不是β-(1→6)。\n❌ (A) 它們存在於人參根部。\n❌ (C) 分子中確含少量胜肽部分。\n❌ (D) 具降血糖、抗潰瘍與免疫調節作用。\n📚 出處：Pharmacognosy—Panax Polysaccharides"
+   "exp": "✅ (B) 本題選錯誤者。Panaxan A 與 B 主要由α-(1→6) 鍵結的 D-glucose 單位組成，不是β-(1→6)。\n❌ (A) 它們存在於人參根部。\n❌ (C) 分子中確含少量胜肽部分。\n❌ (D) 具降血糖、抗潰瘍與免疫調節作用。\n📚 出處：Pharmacognosy—Panax Polysaccharides"
   },
   {
    "n": 44,

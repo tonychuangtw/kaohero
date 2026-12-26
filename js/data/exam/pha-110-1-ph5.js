@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph5'] = {
     "simvastatin 10 mg"
    ],
    "a": 0,
-   "exp": "✅ (A) 高強度 statin 定義為可降低 LDL-C 達 50% 以上者，包括 atorvastatin 40～80 mg 與 rosuvastatin 20～40 mg。\n❌ (B) fluvastatin 80 mg 屬低至中強度。\n❌ (C) pitavastatin 4 mg 屬中強度。\n❌ (D) simvastatin 10 mg 屬中低強度。\n📚 出處：ACC/AHA Cholesterol Guidelines"
+   "exp": "✅ (A) 高強度 statin 定義為可降低 LDL-C 達 50% 以上者，包括 atorvastatin 40～80 mg 與 rosuvastatin 20～40 mg。\n❌ (B) fluvastatin 80 mg 屬中強度。\n❌ (C) pitavastatin 4 mg 屬中強度。\n❌ (D) simvastatin 10 mg 屬低強度。\n📚 出處：ACC/AHA Cholesterol Guidelines"
   },
   {
    "n": 78,
