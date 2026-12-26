@@ -299,6 +299,8 @@ function indexHtml() {
   out.push('<h1>國考考古題全部題庫總覽</h1>');
   out.push('<p class="klead">共 ' + fmt(EXAMS.length) + ' 卷、' + fmt(nq) +
     ' 題。點進任一卷可看該卷全部題目與標準答案，並免費試讀前 ' + PREVIEW + ' 題詳解；點考試名稱可看該考試依年度整理的頁面。</p>');
+  /* 考後答案頁（新考期在前）：12/27 夜檢，這兩頁只靠 sitemap，Google 沒來過 */
+  if (ANSWERS.length) out.push('<p>考後對答案：' + ANSWERS.map(a => '<a href="' + a.loc + '">' + esc(a.label + hubName({ id: a.exam, name: EXAM[a.exam].name }) + '答案' + (a.ready ? '與對分' : '（公布後更新）')) + '</a>').join('　·　') + '</p>');
   out.push('<ul class="kidx">');
   HUBS.forEach(h => out.push('<li><a href="/exam/' + esc(h.x.id) + '/">' + esc(hubName(h.x)) + '考古題</a>　<span class="kmut">' + h.list.length + ' 卷</span></li>'));
   out.push('</ul>');

@@ -22,7 +22,7 @@ const CSS = '<style>.ag{display:grid;grid-template-columns:repeat(auto-fill,minm
   '.at{border-collapse:collapse;width:100%;max-width:680px}.at td:first-child,.at th{white-space:nowrap}@media(max-width:400px){.at th,.at td{padding:6px 4px!important}.at td:first-child{white-space:normal!important}}.at th,.at td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}' +
   '.sr{scroll-margin-top:110px}</style>';
 
-/* 對分：作答只留在這一頁，不上傳。輸入的字母依序對第 1、2、3… 題，沒作答打 -
+/* 對分：作答只留在這一頁，不上傳；每科輸入滿 5 題就記一次 answer_score（只記「有人用」，不含作答內容。12/27 夜檢：原本要整科打完才記，會低估）。輸入的字母依序對第 1、2、3… 題，沒作答打 -
    「一律給分」的題沒作答也給分；備註寫「除未作答者不給分外」的（data-b）沒作答不給分 */
 const JS = '<script>(function(){document.querySelectorAll(".sc textarea").forEach(function(t){var o=t.parentNode.querySelector("output"),' +
   'g=document.getElementById(t.dataset.g).children,sent=0;t.addEventListener("input",function(){' +
@@ -30,7 +30,7 @@ const JS = '<script>(function(){document.querySelectorAll(".sc textarea").forEac
   'for(i=0;i<n;i++){li=g[i];a=v[i];li.classList.remove("yes","no");if(!a)continue;if(a==="-"?li.dataset.a.length===4&&!li.dataset.b:li.dataset.a.indexOf(a)>=0){ok++;li.classList.add("yes")}else li.classList.add("no")}' +
   'if(!v){o.textContent="";return}' +
   'o.textContent=v.length<n?"已輸入 "+v.length+"／"+n+" 題，目前答對 "+ok+" 題":v.length>n?"多打了 "+(v.length-n)+" 個，這科只有 "+n+" 題":"答對 "+ok+"／"+n+" 題，換算 "+(Math.round(ok/n*10000)/100)+" 分";' +
-  'if(v.length===n&&!sent&&window.khHit){sent=1;khHit("answer_score")}})})})()</scr' + 'ipt>';
+  'if(v.length>=5&&!sent&&window.khHit){sent=1;khHit("answer_score")}})})})()</scr' + 'ipt>';
 
 module.exports = function ({ EXAMS, EXAM, SUBJS, SITE, TODAY, esc, shellHead, shellFoot, keepExam, loadPaper, hubName }) {
   /* 歷次送分／多答案題數，從題庫算 */

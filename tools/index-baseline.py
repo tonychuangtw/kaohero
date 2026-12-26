@@ -72,6 +72,13 @@ def sitemap_line(tok):
     except Exception as e: return f'sitemap 讀取時間查不到（{type(e).__name__}）。'
 
 
+def branch(n, total):
+    """沒達標時先分兩種（2026-12-27 夜檢 seo 2）：沒來過＝找不到頁，先補站內連結；來過沒收＝看了不想收，才談改內容。10 頁門檻不動。"""
+    if n['unknown'] * 2 > total: return f"其中 {n['unknown']} 頁 Google 根本沒來過（過半）：問題在連結，本線先補站內連結與送審，不動內容。"
+    if n['crawled'] >= n['unknown']: return f"其中 {n['crawled']} 頁 Google 來過但不收：問題在內容，要不要改版等你決定。"
+    return '沒來過與來過沒收差不多，先補連結再看一輪。'
+
+
 def report(res, today):
     """res: {url: (分類, 原文)} → (這次量測成不成功, 回報文字)"""
     n = {k: sum(1 for v in res.values() if v[0] == k) for k in ('indexed', 'crawled', 'unknown', 'other', 'error')}
@@ -85,6 +92,7 @@ def report(res, today):
     elif n['indexed'] >= 10: m += '已達「4 週收錄 ≥ 10 頁」的有效標準，可以談下一步（放回更多考試的頁）。'
     elif n['indexed'] == 0: m += '滿 4 週仍是 0 頁 → 照企劃停下回報，不再擴大，等你決定要不要換方向。'
     else: m += '滿 4 週但不到 10 頁，照企劃先不擴大，等你決定。'
+    if today >= JUDGE and n['indexed'] < 10: m += branch(n, len(res))
     return True, m
 
 

@@ -73,8 +73,20 @@ if win:
 land = {}
 for d, v, p, e, ref, m in rows:
     if not e: land.setdefault((d, v), p)
+src = {}   # 每位訪客當天第一筆瀏覽的外站來源
+for d, v, p, e, ref, m in rows:
+    if not e: src.setdefault((d, v), ref or '（直接／沒有來源）')
 top = lambda cnt, n=10: '\n'.join(f'  {k}  {n_}' for k, n_ in cnt.most_common(n)) or '  （無）'
 print('入口頁（每位訪客當天第一頁）：'); print(top(Counter(land.values())))
+def crosstab(n=15):
+    """來源 × 入口頁（12/27 夜檢 seo 8／promotion 8）：扣掉疑似爬蟲與重開分頁，只列有外站來源的；看哪個考試頁有人從搜尋進來"""
+    ct = Counter((src[k], land[k]) for k in land if not src[k].startswith('（') and k[1] not in bot.get(k[0], ()) and k[1] not in tab.get(k[0], ()))
+    return '\n'.join(f'  {n_:3d}  {r}  →  {p}' for (r, p), n_ in ct.most_common(n)) or '  （無）'
+print('來源 × 入口頁（訪客數，已扣疑似爬蟲與重開分頁）：'); print(crosstab())
+isans = lambda p: '/answer/' in (p or '')
+ansv = {(d, v) for d, v, p, e, ref, m in rows if isans(p)}
+ansn = {k for k in ansv if k[1] not in bot.get(k[0], ()) and k[1] not in tab.get(k[0], ())}
+print(f"考後答案頁：訪客 {len(ansv)}（扣掉疑似爬蟲與重開分頁 {len(ansn)}）、輸入滿 5 題對分 {len({(r[0], r[1]) for r in rows if r[3] == 'answer_score'})}（12/27 前是整科打完才記）")
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
 print('事件：'); print(top(Counter(r[3] for r in rows if r[3])))
 # 申論限時作答漏斗（js/essay-write.js 的 essay:start／done／copy，2026-12-13 夜檢）：每個事件數幾位訪客，看開始後有多少人交卷、複製

@@ -7,7 +7,8 @@
  *
  * 檔案裡用 <!--kh:鍵-->…<!--/kh:鍵--> 標出要換的地方，同一個鍵可出現多次；首屏 hero 的大數字照 span 文字找。
  * 鍵：papers 卷數、qs 題數、exps 已寫詳解、years 年份跨度、catn 分類數（國字）、gao 高普考卷數、
- *     scope 收錄範圍一句、cats 分類清單 <ul> 內容、llmscope／llmspages 給 llms.txt 用。
+ *     scope 收錄範圍一句、cats 分類清單 <ul> 內容、llmscope／llmspages 給 llms.txt 用；
+ *     ans／llmsans 考後答案頁的連結，照 tools/answers/watch.json，新的考期在前（2026-12-27 夜檢：首頁沒有連結，Google 兩個答案頁都沒來過）。
  * build-pages.js 全量執行時會順便 --write（daily-release 上架就會跑到）。
  * 詳解數在兩次全量之間會變（worker 每卷都寫），--check 容許頁面上的數字比實際少 2% 以內，卷數、題數、分類要完全一致。
  */
@@ -69,9 +70,20 @@ function llmPages(S) {
     (multi(o) ? label(o) + '各考試，' : '') + '依年度列出每一卷。').join('\n') + '\n';
 }
 
+/* 考後答案頁：watch.json 每一筆都列，新考期在前。加一筆新考期後這裡會變，test.js 的 --check 會提醒重跑 */
+function answers() {
+  const W = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/answers/watch.json'), 'utf8'));
+  const name = {}; for (const c of CATS_()) c.exams.forEach(x => { name[x.id] = xname(x); });
+  return Object.keys(W).filter(k => W[k] && W[k].exam).map(k => ({ id: k, w: W[k], t: W[k].roc + ' 年第' + (ZH[W[k].nth] || W[k].nth) + '次' + name[W[k].exam] + '答案' }))
+    .sort((a, b) => b.w.roc - a.w.roc || b.w.nth - a.w.nth);
+}
+function CATS_() { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/exams.js'), 'utf8'))(w); return w.APP_CATS; }
+const ansHtml = () => '\n' + answers().map(a => '<li><a href="/answer/' + a.id + '/">' + a.t + '</a>：考選部公布後放上標準答案，輸入自己的作答就能線上對分。</li>').join('\n') + '\n';
+const ansLlm = () => '\n' + answers().map(a => '- [' + a.t + '](https://kaohero.com/answer/' + a.id + '/)：考選部公布後放上標準答案、可線上對分；公布前先列考期與歷次送分題數。').join('\n') + '\n';
+
 function values(S) {
   return { papers: fmt(S.papers), qs: fmt(S.qs), exps: fmt(S.exps), years: S.yr[0] + '–' + S.yr[1], catn: ZH[S.cats.length] || String(S.cats.length),
-    gao: fmt(S.gao), scope: scope(S), cats: catsHtml(S), llmscope: llmScope(S), llmspages: llmPages(S) };
+    gao: fmt(S.gao), scope: scope(S), cats: catsHtml(S), llmscope: llmScope(S), llmspages: llmPages(S), ans: ansHtml(), llmsans: ansLlm() };
 }
 
 function render(src, V, file) {
@@ -101,8 +113,8 @@ function render(src, V, file) {
       out = out.replace(d, (m, a, b) => a + wan + b);
       if (new RegExp('<meta ' + k + ' content="[^"]*全部免費').test(out)) throw new Error('index.html 的 ' + k + ' 不要寫「全部免費」，寫「題目與詳解免費」');
     }
-    for (const k of ['papers', 'qs', 'exps', 'scope', 'cats', 'catn', 'gao']) if (!seen.has(k)) throw new Error('index.html 少了標記 kh:' + k);
-  } else for (const k of ['papers', 'qs', 'exps', 'llmscope', 'llmspages']) if (!seen.has(k)) throw new Error(file + ' 少了標記 kh:' + k);
+    for (const k of ['papers', 'qs', 'exps', 'scope', 'cats', 'catn', 'gao', 'ans']) if (!seen.has(k)) throw new Error('index.html 少了標記 kh:' + k);
+  } else for (const k of ['papers', 'qs', 'exps', 'llmscope', 'llmspages', 'llmsans']) if (!seen.has(k)) throw new Error(file + ' 少了標記 kh:' + k);
   return out;
 }
 const noDate = s => s.replace(/"dateModified":"[\d-]+"/, '"dateModified":""');

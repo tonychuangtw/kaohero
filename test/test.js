@@ -222,6 +222,17 @@ EXAMS.forEach(e => {
   ok(r.status === 0, (r.stdout + r.stderr).trim() || 'home-stats.js --check 失敗');
 }
 
+// 考後答案頁要從首頁與 /exam/ 連得到；llms.txt 的隱私說法要跟首頁一致、不連 #/ 路由的題庫頁（2026-12-27 夜檢）
+{
+  const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8'), home = rd('index.html'), idx = rd('exam/index.html'), llm = rd('llms.txt');
+  const W = JSON.parse(rd('tools/answers/watch.json')), ids = Object.keys(W).filter(k => W[k] && W[k].exam);
+  const miss = ids.filter(id => ![home, idx, llm].every(t => t.includes('/answer/' + id + '/')));
+  ok(ids.length && !miss.length, '首頁、/exam/、llms.txt 都連得到考後答案頁（少了 ' + miss.join('、') + '；node tools/home-stats.js --write 再全量 build-pages）');
+  const P = '只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除';
+  ok(home.includes(P) && llm.includes(P) && !llm.includes('不上傳作答紀錄'), 'llms.txt 的匯出說法跟首頁一致（Anki 牌組會送伺服器）');
+  ok(!llm.includes('/#/exams'), 'llms.txt 連可以被抓取的 /exam/，不連 /#/exams');
+}
+
 // 版本說明是給考生看的，不寫內部過程（2026-12-25：線上出現「Tony 從三個提案選了 A」，是 Duet 逛站抓到的）
 {
   require(path.join(ROOT, 'js/versions.js'));
@@ -414,6 +425,14 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
     const src = require('../tools/answer-pages.js').JS.replace(/<\/?script>/g, '');
     new Function('document', 'window', src)({ querySelectorAll: () => [t], getElementById: () => ({ children: lis }) }, {}); fn(); return o.textContent;
   };
+  // 事件：一科打滿 5 題送一次、不重複、只送名稱（12/27 夜檢）
+  {
+    let fn; const sent = [], t = { value: '', dataset: { g: 'g' }, parentNode: { querySelector: () => ({}) }, addEventListener: (_, f) => { fn = f; } };
+    new Function('document', 'window', 'khHit', require('../tools/answer-pages.js').JS.replace(/<\/?script>/g, ''))({ querySelectorAll: () => [t], getElementById: () => ({ children: Array.from({ length: 80 }, () => mk('A')) }) }, { khHit: 1 }, (...a) => sent.push(a));
+    const type = v => { t.value = v; fn(); };
+    type('ABCD'); const at4 = sent.length; type('ABCDA'); type('ABCDAB'); type('A'.repeat(80));
+    ok(at4 === 0 && JSON.stringify(sent) === '[["answer_score"]]', '對分事件：輸入滿 5 題送一次、只送一次、不帶作答內容');
+  }
   const L = () => [mk('A'), mk('ABCD'), mk('AD'), mk('ABCD', 1)];
   ok(/^答對 4／4/.test(score(L(), 'ABDC')), '對分：全對、多答案、送分都算對');
   ok(/^答對 2／4/.test(score(L(), 'A---')), '對分：一律給分的題沒作答（-）也給分；「除未作答」那種不給');
