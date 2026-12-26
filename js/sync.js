@@ -106,7 +106,18 @@
     var L, R, k;
     try { R = JSON.parse(remoteStr || '{}'); } catch (e) { return localStr; }
     try { L = JSON.parse(localStr || '{}'); } catch (e) { return remoteStr; }
-    var out = { stats: {}, wrong: [], last: L.last || R.last || null, drafts: {} };
+    var out = { stats: {}, wrong: [], last: L.last || R.last || null, drafts: {},
+      mocks: [], nick: L.nick || R.nick || null };
+    // 模考紀錄取聯集（以前合併時整段不見，登入後趨勢圖只剩一台的）；同一天的本機在前
+    var mk = {};
+    (L.mocks || []).concat(R.mocks || []).forEach(function (m) {
+      if (!m) return;
+      var id = [m.date, m.sid, m.spec, m.ok, m.total, m.secs].join('|');
+      if (!mk[id]) { mk[id] = 1; out.mocks.push(m); }
+    });
+    out.mocks = out.mocks.map(function (m, i) { return [m, i]; }).sort(function (a, b) {
+      return String(b[0].date || '').localeCompare(String(a[0].date || '')) || a[1] - b[1];
+    }).slice(0, 30).map(function (x) { return x[0]; });
     var ls = L.stats || {}, rs = R.stats || {};
     for (k in ls) if (Object.prototype.hasOwnProperty.call(ls, k)) out.stats[k] = ls[k];
     for (k in rs) if (Object.prototype.hasOwnProperty.call(rs, k)) {
@@ -139,7 +150,11 @@
         else localStorage.setItem(k, blob[k]);
       });
     } catch (e) {}
+    tell('kh-data');
   }
+  /* kh-data：本機紀錄被換過，app.js 要重讀進記憶體，否則下一次存檔會把剛合併的蓋回去。
+     kh-synced：登入後第一次同步結束（成敗都發），成績頁這時才補送成績。 */
+  function tell(name) { try { window.dispatchEvent(new CustomEvent(name)); } catch (e) {} }
   // 雲端與本機內容其實一樣時不要重載（重載會把做到一半的測驗打斷）
   function sameAsLocal(blob) {
     if (!blob) return false;
@@ -219,6 +234,7 @@
     } catch (e) {}
     try { localStorage.removeItem(TS_KEY); } catch (e) {}
     lastPushedHash = null;
+    tell('kh-data');   // 換帳號：記憶體裡的上一個人的紀錄也要丟掉
   }
 
   function pull(done) {
@@ -408,8 +424,9 @@
     setStatus('同步中…');
     refreshSession(function () {
       pull(function (err, applied) {
-        if (applied) { safeReload(); return; }
-        push();
+        tell('kh-synced');
+        // 先把合併結果推上雲端再重載，不然這台剛做的要等下一輪才上得去
+        push(function () { if (applied) safeReload(); });
       });
     });
   }

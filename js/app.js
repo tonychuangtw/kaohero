@@ -235,11 +235,12 @@
     if (now === authWas) return;
     authWas = now;
     boardCache = {};                 // 榜上的「我」跟著帳號走，換帳號要重抓
-    // 模考成績頁（交卷後）：這時才登入也要上榜、英雄榜要重畫（2026-12-26 夜檢）；作答中的不動
+    // 模考成績頁（交卷後）：這時才登入也要重畫；送成績等 kh-synced。作答中的不動
     var graded = quiz && quiz.graded && (pageName() === 'quiz' || pageName() === 'paper');
-    if (graded && now) sendScore();
     if (graded || AUTH_VIEWS[pageName()]) render();
   });
+  window.addEventListener('kh-data', load);
+  window.addEventListener('kh-synced', function () { sendScore(); });
 
   document.getElementById('burger').onclick = function () {
     var d = document.getElementById('drawer'), open = d.classList.toggle('open');
@@ -1937,22 +1938,41 @@
     main.appendChild(s);
   }
 
-  /* 交卷時登入中就送；交卷後才登入，由 kh-auth 補送。一份只送一次。 */
-  function sendScore() {
-    if (!signedIn() || !quiz.graded || quiz.sent) return;
-    quiz.sent = 1;
-    kghApi('POST', '/score', {
-      sid: quiz.sid, spec: quiz.spec || 'full', nick: state.nick || undefined,
-      score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length,
-    }, function () { boardCache = {}; render(); });
-    // 排名賽另外交一份到固定題組那張表，回來的就是百分位與分數分布（2026-09-23）
-    if (quiz.ranked && quiz.setid && window.KHRank) {
-      window.KHRank.submit(rankApi(), {
-        sid: quiz.sid, spec: quiz.spec || 'full', setid: quiz.setid,
-        nick: state.nick || undefined,
-        score: Math.round(quiz.ok * 100 / quiz.qs.length), total: quiz.qs.length, secs: quiz.secs,
-      }, function (err, d) { rankData = err ? null : d; render(); });
+  /* 交卷時登入中就送；交卷後才登入，等同步合併完（kh-synced）再補送。
+     成功的那一筆才算送過；連線失敗自動再試 3 次，還不行就在成績頁給「再送一次」。 */
+  var RESEND = [5, 20, 60];      // 秒
+  function sendScore(z) {
+    z = z || quiz;
+    if (!signedIn() || !z || !z.graded || z.sending) return;
+    clearTimeout(z.resend);
+    var base = { sid: z.sid, spec: z.spec || 'full', nick: state.nick || undefined,
+      score: Math.round(z.ok * 100 / z.qs.length), total: z.qs.length };
+    var left = 0, retry = false, failed = false;
+    function done(err) {
+      if (err) { failed = true; if (err === 'network' || /^http (429|5)/.test(err)) retry = true; }
+      if (--left) return;
+      z.sending = 0;
+      z.tries = failed ? (z.tries || 0) + 1 : 0;
+      var again = retry && z.tries <= RESEND.length;
+      z.sendFail = failed && !again;
+      if (again) z.resend = setTimeout(function () { sendScore(z); }, RESEND[z.tries - 1] * 1000);
+      boardCache = {};
+      if (quiz === z && { quiz: 1, paper: 1 }[pageName()]) render();
     }
+    var jobs = [];
+    if (!z.sent) jobs.push(function () {
+      kghApi('POST', '/score', base, function (err) { if (!err) z.sent = 1; done(err); });
+    });
+    // 排名賽另外交一份到固定題組那張表，回來的就是百分位與分數分布（2026-09-23）
+    if (z.ranked && z.setid && window.KHRank && !z.rankData) jobs.push(function () {
+      window.KHRank.submit(rankApi(), { sid: base.sid, spec: base.spec, setid: z.setid, nick: base.nick,
+        score: base.score, total: base.total, secs: z.secs,
+      }, function (err, d) { if (!err) z.rankData = d; done(err); });
+    });
+    left = jobs.length;
+    if (!left) return;
+    z.sending = 1; z.sendFail = false;
+    jobs.forEach(function (f) { f(); });
   }
 
   function gradeMock(timeUp) {
@@ -1994,6 +2014,10 @@
     var note = el('p', 'lead', T('※ 這是從歷年考古題隨機抽出的卷，難度未經校準，分數只作練習參考；各類科的實際及格或錄取標準請以考選部公告為準。'));
     note.style.opacity = '.8';
     c.appendChild(note);
+    if (quiz.sendFail && signedIn()) {
+      c.appendChild(el('div', 'warnbox', T('成績還沒上傳到英雄榜（連線問題）。')));
+      c.appendChild(btn(T('再送一次'), 'o', function () { quiz.tries = 0; sendScore(); render(); }));
+    }
     main.appendChild(c);
 
     var hist = (state.mocks || []).filter(function (r) {
@@ -2040,7 +2064,7 @@
     if (window.KHDiag) window.KHDiag.render(main, diagApi());
     // 排名賽的百分位與分數分布（2026-09-23）；一般模擬考是隨機抽題，不會有這一段
     if (quiz.ranked && window.KHRank) {
-      window.KHRank.render(main, rankApi(), { setid: quiz.setid, data: rankData });
+      window.KHRank.render(main, rankApi(), { setid: quiz.setid, data: quiz.rankData, fail: quiz.sendFail });
     }
 
     var row = el('div', 'btnrow'); row.style.marginTop = '16px';
@@ -2088,7 +2112,6 @@
   /* 交給 js/diagnose.js 的介面（模考結算頁的弱點診斷）。 */
   /* 交給 js/rank.js 的介面。它要自己抽固定題組、打 /api/kgh/rank，所以比 diagApi 多給
      EXAMS／papers／loadMany 與 kghApi；state 一樣不外流。 */
-  var rankData = null;           // 最近一次排名賽交卷後端回來的分布，render 時用
   function rankApi() {
     return {
       T: T, btn: btn, sectionHead: sectionHead, toast: toast,

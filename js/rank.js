@@ -115,7 +115,7 @@
     }
     var d = ctx.data;
     if (!d) {
-      s.appendChild(el('p', 'lead', T('成績上傳中…')));
+      s.appendChild(el('p', 'lead', T(ctx.fail ? '成績還沒上傳，暫時算不出排名。' : '成績上傳中…')));
       main.appendChild(s);
       return;
     }

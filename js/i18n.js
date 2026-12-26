@@ -302,6 +302,10 @@
     '答錯與未作答（': 'Wrong and unanswered (',
     '未作答': 'Not answered',
     '再考一次': 'Take another',
+    '成績還沒上傳到英雄榜（連線問題）。': 'Your score has not reached the leaderboard yet (connection problem).',
+    '再送一次': 'Send again',
+    '成績還沒上傳，暫時算不出排名。': 'Your score has not reached the leaderboard yet, so no ranking for now.',
+    '成績上傳中…': 'Uploading your score…',
     '回模擬考設定': 'Back to mock exam setup',
     '照這一科的正式題數與時間限時作答，交卷後才看得到答案':
       'Official question count and time limit; answers revealed only after you submit',
