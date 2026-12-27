@@ -417,6 +417,17 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   const r = require('child_process').spawnSync('bash', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 120000 });
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).split('\n').filter(l => /✗|rror/.test(l)).slice(0, 3).join(' / ')}）`);
 }
+// 公開的 Anki 牌組要從考試頁與同一考試的答案頁連得到（2026-12-27）
+{
+  const F = require('../tools/exam-facts.json'), W = require('../tools/answers/watch.json'), miss = [];
+  const has = (p, a) => { const f = path.join(ROOT, p, 'index.html'); if (!fs.existsSync(f) || !fs.readFileSync(f, 'utf8').includes(a.url)) miss.push(p); };
+  Object.keys(F).filter(k => (F[k] || {}).anki).forEach(k => F[k].anki.forEach(a => {
+    has('exam/' + k, a);
+    Object.keys(W).filter(i => W[i] && W[i].exam === k).forEach(i => has('answer/' + i, a));
+  }));
+  ok(!miss.length, '考試頁與答案頁都有公開 Anki 牌組連結（少了 ' + miss.join('、') + '；全量 node tools/build-pages.js --write）');
+}
+
 // 考後答案頁的對分：真的跑頁面裡那段 JS（送分題沒作答也算對；2026-12-17 夜檢）
 {
   const mk = (a, b) => { const c = new Set(); return { dataset: b ? { a, b: '1' } : { a }, classList: { add: x => c.add(x), remove: (...x) => x.forEach(y => c.delete(y)), has: x => c.has(x) } }; };

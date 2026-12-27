@@ -34,7 +34,14 @@ function header(cur) {
     '</nav></div></header>';
 }
 
-module.exports = { CSS, HIT, CLARITY, head, header };
+/* 公開的 Anki 牌組（tools/exam-facts.json 的 anki；沒有就不顯示）。考試頁與考後答案頁共用 */
+function ankiHtml(exam) {
+  const d = (require('./exam-facts.json')[exam] || {}).anki || [];
+  if (!d.length) return [];
+  return ['<h2 id="anki">免費 Anki 牌組</h2><p>歷屆試題做成 Anki 卡片，附正解與詳解，免費下載：' +
+    d.map(a => '<a href="' + a.url + '" target="_blank" rel="noopener">' + a.t + '（' + a.n.toLocaleString('en-US') + ' 張）</a>').join('　') + '</p>'];
+}
+module.exports = { CSS, HIT, CLARITY, head, header, ankiHtml };
 
 /* 寫靜態頁、決定「最後更新」（2026-12-15 夜檢，build-pages.js 與 build-essay-pages.js 共用）。
    只比標題、描述、正文的文字：一樣就沿用頁上的舊日期，但版型有變照樣寫檔。

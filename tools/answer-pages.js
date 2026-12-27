@@ -92,6 +92,7 @@ module.exports = function ({ EXAMS, EXAM, SUBJS, SITE, TODAY, esc, shellHead, sh
     const hist = history(w.exam).slice(0, 10);
     out.push(`<h2>近 ${hist.length} 次${esc(name)}的送分題</h2><table class="at"><thead><tr><th>考試</th><th>總題數</th><th>一律給分</th><th>多個答案給分</th></tr></thead><tbody>` +
       hist.map(r => `<tr><td>${label(r)}</td><td>${r.n}</td><td>${r.v} 題</td><td>${r.alt} 題</td></tr>`).join('') + '</tbody></table>');
+    out.push(...require('./static-shell.js').ankiHtml(w.exam));
     const rest = IDS.filter(x => x !== id && WATCH[x].exam === w.exam);
     out.push('<p>' + rest.map(x => `<a href="/answer/${x}/">${label(WATCH[x])}${esc(name)}答案</a>　·　`).join('') +
       `<a href="/exam/${w.exam}/">歷屆考古題與詳解</a>　·　<a href="/mock/${w.exam}/">線上模擬考</a></p>`);
