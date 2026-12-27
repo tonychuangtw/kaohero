@@ -18644,7 +18644,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（六）",
   "label": "110 年第二次　藥學（六）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
