@@ -549,6 +549,9 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   上架前要整組一起測：`KH_NOHOLD=1 node tools/build-index.js --write && node test/test.js`，測完記得不帶 KH_NOHOLD 再寫一次
 - ⚠ 07:00 跟 cf-deploy.timer 同一刻：timer 的部署佔著鎖時，舊版 daily-release 叫的 cf-deploy（`flock -n`）直接退出，新卷晚一輪才上線、IndexNow 先送了 404 網址（11/06 症狀：daily-release.log 說上架了，cf-deploy.log 07:00 部署的卻是前一個 commit）。現在 daily-release 帶 `CF_WAIT=1` 等鎖
 - 待上架的卷有幾題引的法條修過：`node tools/release-next.js --law [pid…]`（週一摘要也會列，只提示不擋上架）
+- **被擋的組會跳過、放後面的**（12/28；法條未核、抽驗沒過都算），照舊通知；`check.json` 讀不到仍全部停
+- **`hand-fix.py` 每題要帶 `ev`（src、quote）**：寫入前會重抓網址比原句，對不上就不寫；PDF 兩欄排版的原句用「…」分段。PubMed 網頁 curl 只回 cookie 提示，要用 eutils efetch；goldbook.iupac.org 抓不到，用 web.archive.org 版
+- **衝刺卷**改了跑 `node test/smoke-sprint.mjs`（作答、重整接續、結算、分享，三種 Duo 尺寸截圖）
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
 - **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法。**12/15 起只比正文、標題與描述**：以前比整份 HTML，改個腳本版本號就把數千頁 lastmod 刷成當天（Google 會認定 lastmod 不可信）；現在版型或腳本改了照樣重寫檔，但「最後更新」與 sitemap lastmod 沿用舊日期
 - 補收順序與企劃：https://tony-plans.pages.dev/kaohero/daily-update
