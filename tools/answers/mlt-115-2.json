@@ -1,0 +1,54 @@
+{
+ "code": "115090",
+ "papers": {
+  "mlt1": {
+   "day": "2026-12-27",
+   "a": "CCDDCCBBCCBACABDCADBABDBDBCBCBCDBDDADBDCCCCBBCDBDACBDDCACDABACDDCACCACCCDCADBADA",
+   "corr": {
+    "20": "BD",
+    "33": "AB",
+    "37": "AD"
+   },
+   "corrDay": "2026-12-27"
+  },
+  "mlt2": {
+   "day": "2026-12-27",
+   "a": "BABAABCBABCCBBCCBABDBBAACACABACDACABABDABABDDDBBBBDADCDAABBCAABCDBABCCACBBABCCDA",
+   "corr": {
+    "25": "CD"
+   },
+   "corrDay": "2026-12-27"
+  },
+  "mlt3": {
+   "day": "2026-12-27",
+   "a": "BDCCBDADDADCBACCBBBBDBAACBCDCAAAACDCCDDBDBCDDACDCBABCBCCCAACCBBCBBDABACCBBDDDCDC",
+   "corr": {
+    "10": "ABCD",
+    "41": "ABCD"
+   },
+   "corrDay": "2026-12-27"
+  },
+  "mlt4": {
+   "day": "2026-12-27",
+   "a": "BBCDCCABDADCCBABCBAABACBBBACBCDCCAABCDBADABDBCCBCCDAABAADBBDBCBAADBDACCACADBBCAD",
+   "corr": {
+    "40": "AD",
+    "77": "ABCD"
+   },
+   "corrDay": "2026-12-27"
+  },
+  "mlt5": {
+   "day": "2026-12-27",
+   "a": "CDBDDBCDCDADCDCBCCADAADDDBDCCDAABDBACADCBBBCBDBCCBDBAADBABCCDABADCCBABACDAACBCCD"
+  },
+  "mlt6": {
+   "day": "2026-12-27",
+   "a": "BDDDDDAADCDDCCBBACACCDDDAABBDBBDDABABAABDCAADCAADCACDCDDBBBDDBABDBCAADADDBBDBADB",
+   "corr": {
+    "16": "BC",
+    "70": "BD"
+   },
+   "corrDay": "2026-12-27"
+  }
+ }
+}
