@@ -33,5 +33,7 @@
   }
   window.khHit = function (ev) { send({ p: route(), e: String(ev || '') }); };
   pv();
+  // 對外連結帶 ?utm_source=名稱 時多記一筆事件 utm:<名稱>，看哪個管道帶人來（Telegram、LINE 等 App 開的連結沒有來源網域，2026-12-27 夜檢）
+  try { new URLSearchParams(location.search).forEach(function (v, k) { if (/^utm_source$/i.test(k) && /^[\w.-]{1,30}$/.test(v)) window.khHit('utm:' + v.toLowerCase()); }); } catch (e) {}
   window.addEventListener('hashchange', pv);
 })();
