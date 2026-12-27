@@ -315,6 +315,34 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   ok(window.APP_EXAMS.filter(e => e.exam === 'pharm').every(e => /^\d{4}-\d\d-\d\d$/.test(e.rv || '')), '藥師有卷沒有複查日期');
 }
 
+// 衝刺卷（js/data/sprint.js，2026-12-27 #YORZ）：50 題都在、整卷複查過、有詳解、沒爭議。題目事後變成有爭議就換一題
+{
+  require(path.join(ROOT, 'js/data/sprint.js'));
+  require(path.join(ROOT, 'js/data/noexp.js'));
+  delete require.cache[require.resolve(path.join(ROOT, 'js/data/noexp.js'))];   // 下一段會清掉再讀一次
+  const NX = window.APP_NOEXP || {}, live = require(path.join(ROOT, 'tools/exp-doubt-live.js')).load(ROOT);
+  const dbt = new Set((Array.isArray(live) ? live : Object.values(live).flat()).map(x => x && (x.pid + '#' + x.n)));
+  for (const [ex, S] of Object.entries(window.KH_SPRINT)) {
+    let n = 0; const seen = new Set();
+    for (const [sid, list] of Object.entries(S.list)) for (const x of list) {
+      const [a, m] = x.split('#'), pid = S.pre + a + '-' + sid, e = EXAMS.find(y => y.id === pid);
+      const p = e && window.APP_EXAM_PAPERS[pid], q = p && p.qs.find(y => y.n === +m), id = pid + '#' + m, why = [];
+      if (!q) why.push('題庫裡沒有');
+      else {
+        if (!e.rv) why.push('卷還沒複查');
+        if (!q.exp) why.push('沒有詳解');
+        if (q.void || q.alt || q.note) why.push('送分、多答案或有勘誤');
+        if (Object.values(NX).some(k => k && typeof k === 'object' && k[pid] && (Array.isArray(k[pid]) ? k[pid].includes(+m) : k[pid][m]))) why.push('noexp.js 有標示');
+        if (dbt.has(id)) why.push('在存疑清單');
+      }
+      if (seen.has(id)) why.push('重複');
+      seen.add(id); n++;
+      ok(!why.length, `衝刺卷 ${id} 不能放（${why.join('、')}）。修：在 js/data/sprint.js 換一題同科已複查的`);
+    }
+    ok(n === 50, `衝刺卷 ${ex} 是 ${n} 題，頁面寫 50 題`);
+  }
+}
+
 // 詳解待複核的對帳：noexp.js 的 lawrev 題數＝靜態頁裡 kexp-law 的數量，逐卷比（2026-12-13 夜檢 seo）
 {
   global.window.APP_NOEXP = undefined;

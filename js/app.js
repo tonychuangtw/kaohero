@@ -559,6 +559,11 @@
       w.appendChild(el('p', null, T('這個考試的題庫還在建置中，敬請期待。')));
       main.appendChild(w); return;
     }
+    if (examId === 'pharm') {   // 1 月考前（#YORZ）
+      var sp = el('div', 'panel'); sp.style.marginBottom = '14px';
+      sp.appendChild(item('🎯', T('藥師考前 50 題衝刺卷'), T('六科固定 50 題，每個人同一份，做完看各科對幾題'), null, '#/sprint/pharm'));
+      main.appendChild(sp);
+    }
     if ((meta.stages || []).some(function (st) { return st.groups; })) return viewExamTree(main, meta, examId);
     (meta.stages || []).forEach(function (st) {
       var s = el('section', 'sec');
@@ -1256,6 +1261,7 @@
     quiz.ans[quiz.i] = k; justAnswered = quiz.i;
     var good = isRight(q, k); if (good) quiz.ok++;
     recordAnswer(m.pid, q.n, good);
+    if (quiz.mode === 'sprint') window.KHSprint.save(quiz);
     save(); buildNav(); markNav(); render();
   }
 
@@ -1268,6 +1274,7 @@
     c.appendChild(el('p', 'lead', T('作答 ') + done + T(' 題，答對 ') + quiz.ok + T(' 題，答錯 ') + (done - quiz.ok) + T(' 題。')
       + (quiz.mode === 'paper' ? T('（本卷共 ') + quiz.qs.length + T(' 題）') : '')));
     main.appendChild(c);
+    if (quiz.mode === 'sprint') window.KHSprint.result(main, quiz, sprintApi());
 
     var wrongList = [];
     quiz.ans.forEach(function (a, i) {
@@ -1298,6 +1305,7 @@
     row.appendChild(btn(T('再做一次'), '', function () {
       if (quiz.mode === 'paper') { quiz.done = false; startPaper(quiz.pid); }
       else if (quiz.mode === 'drill') startDrill(quiz.sid);
+      else if (quiz.mode === 'sprint') window.KHSprint.begin(sprintApi(), quiz.eid, false);
       else startWrong(quiz.sid);
     }));
     row.appendChild(btn(T('回首頁'), 'o', null, '#/'));
@@ -2126,6 +2134,23 @@
     };
   }
 
+  /* 考前衝刺卷（js/sprint.js，2026-12-27 #YORZ）：進 #/sprint/<考試> 才載入 */
+  function sprintApi() {
+    return {
+      T: T, btn: btn, sectionHead: sectionHead, toast: toast, SUBJ: SUBJ, papers: PAPERS, loadMany: loadMany, isRight: isRight,
+      start: function (q) { quiz = q; if (location.hash === '#/quiz') render(); else location.hash = '#/quiz'; }
+    };
+  }
+  function viewSprint(main, eid) {
+    loadJs('js/data/sprint.js?v=1', function () {
+      loadJs('js/sprint.js?v=d78265592e', function () {
+        if (location.hash.indexOf('#/sprint') !== 0) return;   // 等載入時已換頁
+        if (window.KHSprint && window.KH_SPRINT) window.KHSprint.render(main, eid, sprintApi());
+        else main.appendChild(el('p', 'lead', T('這一頁沒載入成功，請重新整理再試一次。')));
+      });
+    });
+  }
+
   function diagApi() {
     return {
       T: T, btn: btn, sectionHead: sectionHead, toast: toast,
@@ -2498,6 +2523,7 @@
       if (window.KHPay) window.KHPay.render(main, top, payApi());
       else main.appendChild(el('p', 'lead', T('付費元件尚未載入，請重新整理頁面。')));
     }
+    else if (top === 'sprint') viewSprint(main, seg[1]);
     else if (top === 'export') {
       // 錯題匯出（列印版 PDF／Anki 匯入檔）。元件另外一支檔，只有進這一頁才用到。
       if (window.KHExport) window.KHExport.render(main, exportApi());

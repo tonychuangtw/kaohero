@@ -378,6 +378,7 @@ function hubHtml(h) {
   if (ESSAY_EXAMS[x.id]) out.push('<p>申論題：歷屆申論試題與參考答題架構在 <a href="/essay/">申論題庫</a>。</p>');
   const ans = ANSWERS.filter(a => a.exam === x.id);
   if (ans.length) out.push('<p>考後對答案：' + ans.map(a => '<a href="' + a.loc + '">' + a.label + '答案' + (a.ready ? '與對分' : '（公布後更新）') + '</a>').join('　') + '</p>');
+  if (x.id === 'pharm') out.push('<p>考前衝刺：<a href="/#/sprint/pharm">藥師考前 50 題衝刺卷</a>（六科固定 50 題，每個人同一份，每題附詳解）</p>');
   out.push(...SHELL.ankiHtml(x.id));
   factsHtml(h, name).forEach(t => out.push(t));
   out.push('<p class="kmut">年度：' + years.map(y => '<a href="#y' + y + '">' + y + '</a>').join('　') + '</p>');
