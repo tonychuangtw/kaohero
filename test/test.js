@@ -315,6 +315,20 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   ok(window.APP_EXAMS.filter(e => e.exam === 'pharm').every(e => /^\d{4}-\d\d-\d\d$/.test(e.rv || '')), '藥師有卷沒有複查日期');
 }
 
+// 衝刺卷進頁數：hit.js 實際送出的路徑，要對得上 traffic.py 的比對式（2026-12-28 夜檢：記的是 /#/sprint、比的是開頭 #/sprint，恆為 0）
+{
+  const hit = fs.readFileSync(path.join(ROOT, 'js/hit.js'), 'utf8'), py = fs.readFileSync(path.join(ROOT, 'tools/traffic.py'), 'utf8');
+  const re = k => new RegExp(((new RegExp('^' + k + " = re\\.compile\\(r'(.+?)'\\)", 'm')).exec(py) || [0, '(?!)'])[1]);
+  const sent = hash => { let b = ''; const w = { addEventListener() {} };
+    new Function('window', 'location', 'document', 'navigator', 'sessionStorage', 'Blob', hit)(w, { hostname: 'kaohero.com', pathname: '/', hash, search: '' },
+      { referrer: '' }, { sendBeacon: (u, x) => (b = b || x.s, true) }, { getItem: () => null, setItem() {} }, function (a) { this.s = a[0]; });
+    return JSON.parse(b).p; };
+  const p = sent('#/sprint/pharm');
+  ok(p === '/#/sprint/pharm', `衝刺卷進頁要記考試代碼（送出 ${p}）`);
+  ok(re('SPRINT').test(p) && re('PHA').test(p) && re('SPRINT').test('/#/sprint'), 'traffic.py 的 SPRINT、PHA 要認得衝刺卷的路徑（修：tools/traffic.py）');
+  ok(!re('SPRINT').test(sent('#/mock/pharm')) && !re('PHA').test(sent('#/sprint/nurse')), '別的頁不算衝刺卷、別科衝刺卷不算藥師');
+}
+
 // 衝刺卷（js/data/sprint.js，2026-12-27 #YORZ）：50 題都在、整卷複查過、有詳解、沒爭議。題目事後變成有爭議就換一題
 {
   require(path.join(ROOT, 'js/data/sprint.js'));
@@ -393,7 +407,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
     } finally { fs.rmSync(td, { recursive: true, force: true }); }
   }
   ok(/expLines\(q, it\.warn, it\.hide\)[\s\S]*expLines\(q, it\.warn, it\.hide\)/.test(fs.readFileSync(path.join(ROOT, 'js/export.js'), 'utf8')), 'js/export.js 的列印與 Anki 文字檔都要帶 it.warn、it.hide');
-  { const E = D.marker(ROOT); if (x) { const q = window.APP_EXAM_PAPERS[x.pid].qs.find(q => q.n === x.n); ok(E(x.pid, q).doubt === 'dbt', 'exp-doubt-live 的 marker 認不出詳解有誤的題'); } }
+  { const on = D.once(ROOT, qOf); for (const p in on) ok(on[p].every(n => ['dbt', 'adbt', 'dlt'].some(k => (((window.APP_NOEXP || {})[k] || {})[p] || []).includes(n))), p + ' 重級只有一次判錯的題也要掛警語（node tools/build-index.js --write）'); const E = D.marker(ROOT); if (x) { const q = window.APP_EXAM_PAPERS[x.pid].qs.find(q => q.n === x.n); ok(E(x.pid, q).doubt === 'dbt', 'exp-doubt-live 的 marker 認不出詳解有誤的題'); } }
 }
 
 // 待上架佇列 queue 裡的組不准有沒寫的題（沒寫完的放 preparing；否則排到時 daily-release 卡住、擋住後面的組；2026-12-13 夜檢）

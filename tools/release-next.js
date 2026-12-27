@@ -11,7 +11,9 @@
          node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
    上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
-   輸出一行 JSON：{name, pids, ready, left, queued}；--pop 成功時多 popped:true。 */
+   被擋的組（詳解沒寫完、修法未核、抽驗沒簽）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
+   全部都被擋時印第一組與原因；讀不到抽驗紀錄（check.json）一律停放。
+   輸出一行 JSON：{name, pids, ready, left, law, unsigned, queued, skipped:[{name, left, law, unsigned}]}；--pop 成功時多 popped:true。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const QF = path.join(ROOT, 'tools/release-queue.json');
@@ -50,7 +52,7 @@ function blanks(pids) {
 
 // 引的法條修過、還沒查的題：{pid, n, law, after, hit}。after＝考試那年或之後才施行；hit＝內文真的提到改動處
 function lawHits(pids) {
-  const LP = require('./law-pending'), { I, C } = LP.load(ROOT);   // 核對過的（law-review.py --ok）要比修法時點晚才算
+  const LP = require('./law-pending'), { I, C } = lawHits.db || (lawHits.db = LP.load(ROOT));   // 核對過的（law-review.py --ok）要比修法時點晚才算
   const want = new Set(pids), m = new Map();
   for (const x of LP.active(I, ['on', 'ask'])) {
     const hit = new Set(x.hit || []);
@@ -178,8 +180,9 @@ if (args.includes('--promote-ready')) {
 // --peek N：列出今天會放的組（不改檔）
 if (args.includes('--peek')) {
   const names = [];
-  for (const x of Q.queue.slice(0, +args[args.indexOf('--peek') + 1] || 1)) {
-    if (remaining(x) || unsigned(x.pids).length || lawHits(x.pids).some(h => h.hit)) break;   // 同下面 lawHold 的判斷（2026-12-27）
+  for (const x of Q.queue) {
+    if (names.length >= (+args[args.indexOf('--peek') + 1] || 1)) break;
+    const s = state(x); if (s.nocheck) break; if (!s.ready) continue;
     names.push(x.name + '（' + x.pids.length + ' 卷）');
   }
   console.log(names.join('、'));
@@ -199,17 +202,26 @@ function unsigned(pids) {
   return pids.filter(p => bad.has(p));
 }
 
-const g = Q.queue[0];
-if (!g) { console.log(JSON.stringify({ queued: 0 })); process.exit(0); }
+// 這一組能不能放。內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
+function state(g) {
+  const left = remaining(g), law = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0, uns = unsigned(g.pids).length;
+  const o = { name: g.name, pids: g.pids, ready: left === 0 && law === 0 && !uns, left, law, unsigned: uns };
+  if (unsigned.nocheck) o.nocheck = true;
+  return o;
+}
 
-const left = remaining(g);
-// 內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放，順延到核完（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
-const lawHold = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0;
-const uns = unsigned(g.pids);
-const out = { name: g.name, pids: g.pids, ready: left === 0 && lawHold === 0 && !uns.length, left, law: lawHold, unsigned: uns.length, queued: Q.queue.length };
-if (unsigned.nocheck) out.nocheck = true;
-if (args.includes('--pop') && (out.ready || args.includes('--force'))) {
-  Q.queue.shift();
+if (!Q.queue.length) { console.log(JSON.stringify({ queued: 0 })); process.exit(0); }
+const force = args.includes('--force'), skipped = [];
+let at = 0, out = state(Q.queue[0]);
+const first = out;
+while (!out.ready && !out.nocheck && !force && ++at < Q.queue.length) {
+  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned });
+  out = state(Q.queue[at]);
+}
+if (!out.ready && !force) { out = first; skipped.length = 0; }   // 沒有一組能放：講第一組的原因
+out.queued = Q.queue.length; out.skipped = skipped;
+if (args.includes('--pop') && (out.ready || force)) {
+  const g = Q.queue.splice(at, 1)[0];
   Q.done.push({ name: g.name, n: g.pids.length,
     day: new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10) });
   fs.writeFileSync(QF, JSON.stringify(Q, null, 1) + '\n');

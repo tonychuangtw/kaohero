@@ -3,7 +3,8 @@
    靜態頁讓 2,377 卷各自有一個可被索引的網址，長尾搜尋才進得來。
    這支腳本只「新增」檔案，不動 index.html 與既有的 hash 路由。
 
-   用法：node tools/build-pages.js [--write] [--limit N] [--only <pid>[,<pid>…]]
+   用法：node tools/build-pages.js [--write] [--limit N] [--only <pid>[,<pid>…]] [--special]
+     --special 跟 --only 一起用：順便重產說明頁與藥師爭議題頁（hand-fix.py 改題後用，題數與勘誤才會跟著變）
    不加 --write 只試算並印出統計。 */
 
 const fs = require('fs');
@@ -510,14 +511,19 @@ function mockIndexHtml() {
   return shellFoot(out);
 }
 
-/* 總覽、各考試頁與 sitemap：首頁 + 卷頁總覽 + 考試頁 + 全部卷頁 */
-if (WRITE && !ONLY && !LIMIT) {
-  fs.mkdirSync(OUT, { recursive: true });
-  put(path.join(OUT, 'index.html'), indexHtml(), '/exam/');
+/* 說明頁與藥師爭議題頁：全量時產；--only … --special 也產（2026-12-28 夜檢：手改後這兩頁的題數沒更新） */
+function specials() {
   fs.mkdirSync(path.join(OUT, 'explanations'), { recursive: true });
   put(path.join(OUT, 'explanations/index.html'), require('./how-page.js')({ EXAMS, HUBS, SITE, TODAY, ROOT, HOW, esc, fmt, hubName, shellHead, shellFoot }), HOW);
   fs.mkdirSync(path.join(OUT, 'pharm/disputed'), { recursive: true });
   put(path.join(OUT, 'pharm/disputed/index.html'), require('./disputed-page.js')({ EXAMS, SITE, TODAY, DISPUTED, esc, fmt, loadPaper, figSrc, shellHead, shellFoot }), DISPUTED);
+}
+if (WRITE && ONLY && process.argv.includes('--special')) specials();
+/* 總覽、各考試頁與 sitemap：首頁 + 卷頁總覽 + 考試頁 + 全部卷頁 */
+if (WRITE && !ONLY && !LIMIT) {
+  fs.mkdirSync(OUT, { recursive: true });
+  put(path.join(OUT, 'index.html'), indexHtml(), '/exam/');
+  specials();
   HUBS.forEach(h => {
     const dir = path.join(OUT, h.x.id);
     fs.mkdirSync(dir, { recursive: true });

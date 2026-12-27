@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* exp-stats.js — 詳解的標準數字（0 token）。案子頁 explanations 與 PROGRESS.md 的數字一律抄這支，不另外算（2026-12-10 夜檢）。
-   用法：node tools/exp-stats.js [--json] [--notes] [--summary-line]
+   用法：node tools/exp-stats.js [--json] [--notes] [--summary-line] [--status-line]
+     --status-line   還沒複查的卷數與各考試存疑題數（案子頁 <!-- exp-now --> 區段）
      --summary-line  印案子頁 explanations 的 summary 那行（blockers-check.py 拿它比對頁上的，2026-12-21 夜檢）
      --notes  勘誤的餘量表：各種考試還有幾題候選（已上架／待上架分開），給「勘誤要做到哪裡」的停止線用
    範圍＝js/data/exam/ 全部卷（含待上架區 release-queue.json 的 queue／preparing，含關務 cus-*），分「已上架／待上架」兩欄。
@@ -52,19 +53,33 @@ S.live['勘誤待看'] = noteStat.live['待看']; S.live['勘誤看過沒寫'] =
 S.held['勘誤待看'] = noteStat.held['待看']; S.held['勘誤看過沒寫'] = noteStat.held['看過沒寫'];
 let rev = 0; for (const p in window.APP_NOEXP.lawrev || {}) rev += Object.keys(window.APP_NOEXP.lawrev[p]).length;
 S.live['待複核'] = rev;
-/* 存疑＝兩次盲評都判詳解有錯、錯句還在：重（站上標「還在查證」）／輕（只計數），2026-12-25 夜檢 */
+/* 存疑＝判詳解有錯、錯句還在，站上都有警語：重＝重級且兩次盲評都判錯；輕＝輕級，加上重級只有一次判錯的（2026-12-28 夜檢） */
 const DL = require('./exp-doubt-live'), dq = DL.pick(ROOT, (p, n) => live.has(p) && window.APP_EXAM_PAPERS[p] ? window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) : null);
 S.live['存疑重'] = DL.count(dq['重']); S.live['存疑輕'] = DL.count(dq['輕']);
 S.live['重一次判錯'] = DL.count(DL.once(ROOT, (p, n) => live.has(p) && window.APP_EXAM_PAPERS[p] ? window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) : null));
+/* 還沒複查的卷數、各考試的存疑題數（案子頁抄這裡，2026-12-28 夜檢：頁上寫 1,792／2,146，實際 1,825／2,113）。
+   已上架看 exams.js 的 rv；待上架看複查結果檔（只在 brain 有，沒有那個目錄就不印） */
+const RVD = path.join(process.env.HOME || '', '.cache/kaohero/review/review');
+S.live['未複查卷'] = window.APP_EXAMS.filter(e => !e.rv).length;
+if (fs.existsSync(RVD)) S.held['未複查卷'] = Object.keys(window.APP_EXAM_PAPERS).filter(p => !live.has(p) && !fs.existsSync(path.join(RVD, p + '.json'))).length;
+const EXN = {}; window.APP_CATS.forEach(c => c.exams.forEach(e => { EXN[e.id] = e.name; }));
+const EXM = {}; window.APP_EXAMS.forEach(e => { EXM[e.id] = e.exam; });
+const DBY = {}; for (const s of ['重', '輕']) for (const p in dq[s]) { const k = EXM[p]; (DBY[k] = DBY[k] || { 重: 0, 輕: 0 })[s] += dq[s][p].length; }
+S.live['存疑分科'] = DBY;
 const fmt = n => n.toLocaleString('en-US');
 if (process.argv.includes('--summary-line')) {
   const L = S.live, H = S.held;
   console.log(`已上架 ${fmt(L['卷'])} 卷 ${fmt(L['題'])} 題（詳解 ${fmt(L['已寫'])}、勘誤 ${fmt(L['勘誤'])}${L['重判中'] ? `（其中 ${fmt(L['重判中'])} 題重判中）` : ''}、跳過 ${fmt(L['跳過'])}、送分或多答案 ${fmt(L['送分或多答案'])}，待寫 ${fmt(L['待寫'])}、詳解待複核 ${fmt(rev)}、詳解存疑 ${fmt(S.live['存疑重'] + S.live['存疑輕'])}（重 ${fmt(S.live['存疑重'])}）、勘誤待看 ${fmt(L['勘誤待看'])}）、待上架 ${fmt(H['卷'])} 卷 ${fmt(H['題'])} 題（待寫 ${fmt(H['待寫'])}，勘誤待看 ${fmt(H['勘誤待看'])}）`);
   process.exit(0);
 }
+if (process.argv.includes('--status-line')) {   // 案子頁 explanations、data-quality 的 <!-- exp-now --> 區段；plan-sync.py 換、blockers-check.py 比
+  const top = Object.entries(DBY).sort((a, b) => b[1].重 - a[1].重 || b[1].輕 - a[1].輕).map(([k, v]) => `${EXN[k] || k} ${v.重}／${v.輕}`);
+  console.log(`還沒複查：已上架 ${fmt(S.live['未複查卷'])} 卷、待上架 ${fmt(S.held['未複查卷'] || 0)} 卷。站上掛存疑警語 ${fmt(S.live['存疑重'] + S.live['存疑輕'])} 題（重 ${fmt(S.live['存疑重'])}、輕 ${fmt(S.live['存疑輕'])}，輕裡有 ${S.live['重一次判錯']} 題是重級但只有一次判錯）。各考試重／輕：${top.join('、')}。`);
+  process.exit(0);
+}
 if (process.argv.includes('--json')) { console.log(JSON.stringify(S)); process.exit(0); }
 const row = (n, t) => `${n}：${t['卷'].toLocaleString()} 卷 ${t['題'].toLocaleString()} 題；已寫詳解 ${t['已寫'].toLocaleString()}、勘誤 ${t['勘誤']}（待看 ${t['勘誤待看'].toLocaleString()}、看過沒寫 ${t['勘誤看過沒寫']}）、跳過 ${t['跳過'].toLocaleString()}、送分或多答案 ${t['送分或多答案']}、待寫 ${t['待寫'].toLocaleString()} 題（${t['待寫卷']} 卷）`;
-console.log(row('已上架', S.live) + `；詳解待複核 ${rev} 題；詳解存疑（兩次盲評都判錯）重 ${S.live['存疑重']}、輕 ${S.live['存疑輕']} 題；重級只有一次判錯 ${S.live['重一次判錯']} 題（站上不掛，併入手查）`);
+console.log(row('已上架', S.live) + `；詳解待複核 ${rev} 題；詳解存疑（站上都有警語）重 ${S.live['存疑重']}、輕 ${S.live['存疑輕']} 題（其中 ${S.live['重一次判錯']} 題是重級但只有一次判錯，優先手查）`);
 console.log(row('待上架', S.held));
 if (process.argv.includes('--notes')) {
   console.log('\n勘誤候選餘量（node tools/note-targets.js --only-live 依這個順序挑）：');

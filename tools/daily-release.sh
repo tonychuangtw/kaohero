@@ -8,7 +8,8 @@
 #   2) moex-watch.py：考選部出了本站已收考試的新考期 → 詢問 Tony，明確同意後才轉檔上架
 #   3) corr-watch.py：剛收的考試（tools/corr-watch.json）每天補抓更正答案，抓到就跟題庫核對、叫本線查證
 #   4) note-ref.py：勘誤提醒 q.ref 的條號逐條對全國法規資料庫，對不上就通知（條號掰錯等於教錯）
-# 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），順序照 release-order.js、碰到沒寫完的就停，一次部署
+# 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），順序照 release-order.js，一次部署。
+# 被擋的組（沒寫完、修法未核、抽驗沒簽）跳過、放後面能放的，通知裡講並叫線（2026-12-28 夜檢）；讀不到抽驗紀錄才全停
 #
 # 失敗一定要報（2026-12-08）：以前 commit、push、部署失敗都只寫 log，照樣回報「上架」。現在：
 #   測試沒過 → 退回，只放第一組再試一次；還是沒過就今天不放
@@ -52,17 +53,26 @@ undo() {
   git checkout -q -- index.html llms.txt 2>/dev/null   # build-index 會順手重算首頁數字，退回時一起還原
 }
 
-# 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K
+WHY='g=>"「"+g.name+"」有 "+(g.left?g.left+" 題詳解沒寫完":g.nocheck?"讀不到抽驗紀錄 check.json":g.law?g.law+" 題引的法條修過、還沒核對":g.unsigned+" 卷的詳解抽驗還沒簽核")'
+# 同一組被擋第幾天（記在 kaohero-release-lawhold：組名、天數、日期），印天數
+holdday() {
+  local f="$CACHE/kaohero-release-lawhold" today="${RELEASE_TODAY:-$(TZ=Asia/Taipei date +%F)}" n=1 a b c
+  [ -f "$f" ] && IFS=$'\t' read -r a b c < "$f"
+  if [ "${a:-}" = "$1" ]; then n=${b:-1}; [ "${c:-}" != "$today" ] && n=$((n + 1)); fi
+  [ $DRY = 1 ] || printf '%s\t%s\t%s\n' "$1" "$n" "$today" > "$f"
+  echo "$n"
+}
+# 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K、HELD
 prepare() {
   PIDS=""; NAME=""; K=0; HELD=""
   local out
   while [ $K -lt "$1" ]; do
     out=$(node tools/release-next.js --pop)
     if [ "$(js '!!x.popped' "$out")" != true ]; then
-      # 前面的放了、這一組被擋：記下原因，上架通知要講、也要叫線（2026-12-27 夜檢：以前默默少放一組）
-      HELD=$(js '!x.name?"":x.name+"\t"+(x.left?x.left+" 題詳解沒寫完":x.nocheck?"讀不到抽驗紀錄 check.json":x.law?x.law+" 題引的法條修過、還沒核對":x.unsigned+" 卷的補寫詳解還沒抽驗簽核")' "$out")
+      [ $K -gt 0 ] && HELD=$(js '!x.name?"":[x].map('"$WHY"').join("；")' "$out")   # 後面沒有能放的了
       break
     fi
+    HELD=$(js 'x.skipped.map('"$WHY"').join("；")' "$out")   # 被跳過的組與原因：上架通知要講、也要叫線
     PIDS="$PIDS $(js 'x.pids.join(" ")' "$out")"
     NAME="${NAME:+$NAME＋}$(js 'x.name' "$out")"
     K=$((K + 1))
@@ -102,25 +112,23 @@ release() {
     fi
     if [ "$left" = 0 ]; then   # 詳解寫完但有修法命中題沒核（release-next 的 law，2026-12-19 夜檢）
       # 線改成 blocked 時不會自己醒來核，所以順延就叫線；同一組連 2 天順延改報 🔴（2026-12-21 夜檢 12/20）
-      local hold="$CACHE/kaohero-release-lawhold" today="${RELEASE_TODAY:-$(TZ=Asia/Taipei date +%F)}" hn=1 hname hcnt hday
-      [ -f "$hold" ] && IFS=$'\t' read -r hname hcnt hday < "$hold"
-      if [ "${hname:-}" = "$name" ]; then hn=${hcnt:-1}; [ "${hday:-}" != "$today" ] && hn=$((hn + 1)); fi
+      local hn; hn=$(holdday "$name")
       local lawn=$(js 'x.law' "$st") lst="node tools/release-next.js --law --json $(js 'x.pids.join(" ")' "$st")" icon="⏸"
       [ "$hn" -ge 2 ] && icon="🔴"
       say "$icon 每日小更新：今天沒放$([ "$hn" -ge 2 ] && echo "（同一組已連 $hn 天）")。下一組「$name」有 $lawn 題引的法條修過、內文提到改動處，還沒核對；已叫本線核，核完（law-review.py --ok）隔天早上 7 點自動上架。名單：$lst"
-      [ $DRY = 1 ] || { printf '%s\t%s\t%s\n' "$name" "$hn" "$today" > "$hold"
-        bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組「$name」有 $lawn 題引的法條修過還沒核，今天沒上架$([ "$hn" -ge 2 ] && echo "（已連 $hn 天）")。請用 $lst 看名單，python3 tools/law-review.py <pid> 逐題核，改完或確認沒問題就 law-review.py --ok，build-index、test、commit，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"; }
+      [ $DRY = 1 ] || { bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組「$name」有 $lawn 題引的法條修過還沒核，今天沒上架$([ "$hn" -ge 2 ] && echo "（已連 $hn 天）")。請用 $lst 看名單，python3 tools/law-review.py <pid> 逐題核，改完或確認沒問題就 law-review.py --ok，build-index、test、commit，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"; }
       return 0
     fi
     say "⏸ 每日小更新：今天沒放。下一組「$name」還有 $left 題詳解沒寫完，寫完的隔天早上 7 點自動上架。"
     return 0
   fi
-  [ $DRY = 1 ] || rm -f "$CACHE/kaohero-release-lawhold"
+  [ $DRY = 1 ] || [ "$(js 'x.skipped.length' "$st")" != 0 ] || rm -f "$CACHE/kaohero-release-lawhold"
   [ $DRY = 1 ] && { echo "（--dry）會放：$(node tools/release-next.js --peek "$PER_DAY")"; return 0; }
 
   cp tools/release-queue.json "$TMP/queue.json"
   if ! prepare "$PER_DAY"; then
-    err=$(tail -3 "$TMP/test.txt"); log "「$NAME」測試失敗：$err"
+    err=$(grep -m3 -E '✗|[A-Za-z]*Error:' "$TMP/test.txt" | cut -c1-200); [ -n "$err" ] || err=$(tail -3 "$TMP/test.txt")   # 程式當掉時最後 3 行只有呼叫堆疊
+    log "「$NAME」測試失敗：$err"
     local first="$NAME" k1=$K
     undo
     if [ "$k1" -le 1 ] || ! prepare 1; then
@@ -178,15 +186,17 @@ release() {
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
     # 上架前預警（--upcoming-notes）：有內容才放進日報，出錯寫進 $LOG，不再 2>/dev/null 吞掉（12/12 夜檢）
     up=$(node tools/release-next.js --upcoming-notes 2>> "$LOG") || { log "release-next --upcoming-notes 失敗（rc=$?），日報少了上架前預警那行"; up=""; }
-    if [ $K -lt "$PER_DAY" ] && [ -n "$HELD" ]; then
-      local hname=${HELD%%$'\t'*} hwhy=${HELD#*$'\t'}
+    if [ -n "$HELD" ]; then
+      local hd icon="⏸"; hd=$(holdday "${HELD%%」*}」"); [ "$hd" -ge 2 ] && icon="🔴"
       note="$note
-⏸ 今天少放一組：「$hname」有 $hwhy，已叫本線處理，處理完隔天早上 7 點自動上架。"
-      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架「$hname」有 $hwhy，今天只放了前面 $K 組。修法題：node tools/release-next.js --law --json 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
+$icon 這幾組先跳過$([ "$hd" -ge 2 ] && echo "（第 $hd 天）")：$HELD。今天放了 $K 組，已叫本線處理，處理完隔天早上 7 點自動上架。"
+      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架$HELD，今天跳過、放了其他 $K 組。修法題：node tools/release-next.js --law --json 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
     fi
+    # 案子頁的組數、題數、放完日自動更新（2026-12-27 夜檢：頁上停在 12/20）；失敗要進今天的通知（2026-12-28 夜檢，以前只記 log）
+    timeout 300 ${RELEASE_PLANSYNC:-python3 tools/plan-sync.py} "上架 $NAME（$n 卷 $nq 題），待上架剩 $rem 組" >> "$LOG" 2>&1 \
+      || { log "案子頁更新失敗"; note="$note
+⚠️ 案子頁的數字沒更新成功，本線會補。"; }
     say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。${up:+$up。}https://kaohero.com/exam/$note"
-    # 案子頁的組數、題數、放完日自動更新（2026-12-27 夜檢：頁上停在 12/20）；失敗只記 log，每晚檢視的 blockers-check 會抓
-    ${RELEASE_PLANSYNC:-python3 tools/plan-sync.py} "上架 $NAME（$n 卷 $nq 題），待上架剩 $rem 組" >> "$LOG" 2>&1 || log "案子頁更新失敗"
   fi
   # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then

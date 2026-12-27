@@ -6,9 +6,12 @@
          [{pid,n,drop:"原因",kind:"dispute"}]         撤回勘誤，改記跳過
          [{pid,n,ok:true}]                            查過、現有內容沒錯
          [{pid,n,open:"查了什麼、為什麼還不能定"}]    查過、找不到可靠出處：存疑清單留著、標上查證日
-一次做完：拿提交鎖 → 寫題庫 → 從存疑清單與重判名單移出 → 記 exp-review-log.jsonl → 重產索引與靜態頁 → 測試 → 提交、推送。
+exp／note／ok 每題都要帶出處（2026-12-28 夜檢：手改在抽驗又被改，寫入前先驗）：
+  "ev":{"src":"民法 188","quote":"那條的原句"}   法條自動比原文；src 附網址就去抓那頁比原句；算式、書就照寫。
+  網頁擋程式抓不到、但自己看過的，加 "seen":"怎麼看到的"。改詳解的條號另外過 cite-check，A 類有疑就不寫（確定沒錯加 "citeok":"原因"）。
+一次做完：驗出處 → 拿提交鎖 → 寫題庫 → 從存疑清單與重判名單移出 → 記 exp-review-log.jsonl → 重產索引與靜態頁 → 測試 → 提交、推送。
 任一步失敗就全部還原。手改累計滿 40 題會自動開一份抽驗單（exp-review.py check），以前手改完全沒有人抽驗。"""
-import fcntl, json, os, subprocess, sys, importlib.util
+import fcntl, json, os, re, subprocess, sys, importlib.util
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 DRY = '--dry' in sys.argv; A = [a for a in sys.argv[1:] if a != '--dry']
 if len(A) < 2: sys.exit(__doc__)
@@ -17,6 +20,26 @@ P = json.load(open(A[0], encoding='utf-8')); K = [(p['pid'], p['n']) for p in P]
 kinds = lambda p: [k for k in ('exp', 'note', 'drop', 'ok', 'open') if p.get(k)]
 bad = [p for p in P if len(kinds(p)) != 1]
 if bad or len(set(K)) != len(K): sys.exit(f'每題只能有 exp／note／drop／ok／open 其中一種，而且不能重複：{bad[:3]}')
+def proof():
+    """寫入前驗出處原句，回問題清單；過了把證據存起來，抽驗時可以直接對"""
+    W = [p for p in P if kinds(p)[0] in ('exp', 'note', 'ok')]; q = lambda p: f'{p["pid"]}#{p["n"]}'
+    E = [{'q': q(p), **(p.get('ev') or {})} for p in W]; f = os.path.expanduser('~/.cache/kaohero/work/hand-ev.json'); m.jsave(f, E)
+    bad = m.evidence({'items': [q(p) for p in W]}, f)
+    for p, e in zip(W, E):
+        u = re.search(r'https?://[^\s，。；）)]+', e.get('src') or '')
+        if u and not (p.get('ev') or {}).get('seen'):
+            t = m.page(u[0])
+            if not t: bad.append(f'{e["q"]} 網頁抓不到（自己看過就在 ev 加 "seen"）：{u[0][:80]}')
+            elif not m.inpage(t, e.get('quote') or ''): bad.append(f'{e["q"]} 那頁找不到這句：{(e.get("quote") or "")[:40]}')
+    if G['exp']:
+        c = importlib.util.spec_from_file_location('cc', 'tools/cite-check.py'); cc = importlib.util.module_from_spec(c); c.loader.exec_module(cc)
+        for p in G['exp']:
+            for g, _, k, why, ln in cc.check(q(p), p['exp'].split('\n')):
+                if g == 'A' and not p.get('citeok'): bad.append(f'{k} 條號可疑：{why}｜{ln[:60]}')
+                else: print('（參考）', g, k, why)
+    if not bad and not DRY:
+        with open(f'{m.ST}/hand-evidence.jsonl', 'a', encoding='utf-8') as h: h.writelines(json.dumps({**e, 'at': m.now('%Y-%m-%d %H:%M')}, ensure_ascii=False) + '\n' for e in E)
+    return bad
 G = {k: [p for p in P if kinds(p) == [k]] for k in ('exp', 'note', 'drop', 'ok', 'open')}
 TMP = os.path.expanduser('~/.cache/kaohero/work'); os.makedirs(TMP, exist_ok=True)
 def sh(*a, die=True):
@@ -44,7 +67,10 @@ def drops(rows):
         fs.writeFileSync(f,src.slice(0,i)+"window.APP_EXAM_PAPERS['"+pid+"'] = "+JSON.stringify(p,null,1)+";\n")}
       const ind=/^\{\n {2}/.test(raw)?2:/^\{\n /.test(raw)?1:0;fs.writeFileSync(S,JSON.stringify(sk,null,ind)+(raw.endsWith("\n")?"\n":""))''', f)
 wr = sorted({p['pid'] for k in ('exp', 'note', 'drop', 'ok') for p in G[k]}); live = [p for p in wr if os.path.isdir('exam/' + p)]
-own = [f'js/data/exam/{p}.js' for p in wr] + [f'exam/{p}' for p in live] + ['js/data', 'sitemap.xml', 'tools/exp-skips.json', 'tools/exp-rejudge.json', 'index.html', 'llms.txt']
+own = ['exam/explanations', 'exam/pharm/disputed'] + [f'js/data/exam/{p}.js' for p in wr] + [f'exam/{p}' for p in live] + ['js/data', 'sitemap.xml', 'tools/exp-skips.json', 'tools/exp-rejudge.json', 'index.html', 'llms.txt']
+bad = proof()
+if bad: sys.exit(f'🔴 沒寫：{len(bad)} 處出處或條號不過\n' + '\n'.join(bad))
+for p in P: p.pop('ev', None); p.pop('citeok', None)
 with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
     fcntl.flock(lk, fcntl.LOCK_EX)
     dirty = sh('git', 'status', '--porcelain', '--', *[o for o in own if os.path.exists(o)], m.DOUBTS, m.HIST).stdout
@@ -66,7 +92,7 @@ with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
         sh('python3', 'tools/answer-doubt.py', '--write')
         if wr:
             sh('node', 'tools/build-index.js', '--write')
-            if live: sh('node', 'tools/build-pages.js', '--only', ','.join(live), '--write')
+            if live: sh('node', 'tools/build-pages.js', '--only', ','.join(live), '--write', '--special')   # 說明頁、藥師爭議題頁一起重產（2026-12-28 夜檢）
             sh('node', 'test/test.js'); r = sh('node', 'test/lint.js')   # lint 有列出東西就是轉檔毛病，擋掉（2026-12-26 夜檢）
             if any(p in r.stdout for p in wr): raise RuntimeError('lint：' + r.stdout[-800:])
     except (RuntimeError, OSError, KeyError) as e:

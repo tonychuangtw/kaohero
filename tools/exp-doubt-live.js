@@ -10,15 +10,16 @@ const MSG = {   // 站上唯一的措辭（build-index 寫進 noexp.js 的 msg�
 const fs = require('fs'), path = require('path');
 const nz = s => String(s || '').replace(/\s/g, '');
 const bothErr = x => (x.judge || []).length === 2 && x.judge.every(j => j.old === 'err');
+const oneErr = x => x.sev === '重' && !bothErr(x) && (x.judge || []).some(j => j.old === 'err');   // 重級但只有一次判錯：先掛輕級警語，查明沒錯就拿掉（2026-12-28 夜檢）
 const still = (x, q) => { const e = nz(q && q.exp); return !!e && nz(x.wrong && String(x.wrong).replace(/[／…；]/g, '\n').split('\n').map(nz).filter(s => s.length > 3).find(s => e.includes(s.slice(0, 12)))) !== ''; };
 const load = root => { try { return JSON.parse(fs.readFileSync(path.join(root, 'tools/exp-review-doubts.json'), 'utf8')); } catch (e) { return []; } };
 /* getq(pid, n) → 題目物件；沒有這卷回 null（待上架卷不傳就不算） */
 function pick(root, getq) {
   const out = { 重: {}, 輕: {} };
   for (const x of load(root)) {
-    if (!bothErr(x) || !out[x.sev]) continue;
+    const s = bothErr(x) ? x.sev : oneErr(x) ? '輕' : ''; if (!out[s]) continue;
     const q = getq(x.pid, x.n); if (!q || q.void || !still(x, q)) continue;
-    const t = out[x.sev]; (t[x.pid] = t[x.pid] || new Set()).add(x.n);
+    const t = out[s]; (t[x.pid] = t[x.pid] || new Set()).add(x.n);
   }
   for (const s in out) for (const p in out[s]) out[s][p] = [...out[s][p]].sort((a, b) => a - b);
   return out;
@@ -34,11 +35,11 @@ function pickAns(root, getq) {
   for (const p in t) t[p] = [...t[p]].sort((a, b) => a - b);
   return t;
 }
-/* 重級裡只有一次盲評判錯的（另一次說沒錯或不確定）：站上不掛，併進每日手查（2026-12-27 夜檢） */
+/* 重級裡只有一次盲評判錯的（另一次說沒錯或不確定）：站上掛輕級警語（pick 的「輕」已含），併進每日手查（2026-12-27、12-28 夜檢） */
 function once(root, getq) {
   const t = {};
   for (const x of load(root)) {
-    if (x.sev !== '重' || bothErr(x) || !(x.judge || []).some(j => j.old === 'err')) continue;
+    if (!oneErr(x)) continue;
     const q = getq(x.pid, x.n); if (!q || q.void || !still(x, q)) continue;
     (t[x.pid] = t[x.pid] || []).push(x.n);
   }
@@ -51,4 +52,4 @@ function marker(root) {
   return (pid, q) => { const k = q.exp && Object.keys(NX.msg || {}).find(k => ((NX[k] || {})[pid] || []).includes(q.n)); return k ? { warn: NX.msg[k], doubt: k } : {}; };
 }
 const count = m => Object.values(m).reduce((a, v) => a + v.length, 0);
-module.exports = { MSG, pick, pickAns, once, marker, count, still, bothErr, load };
+module.exports = { MSG, pick, pickAns, once, marker, count, still, bothErr, oneErr, load };

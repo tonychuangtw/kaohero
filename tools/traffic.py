@@ -33,7 +33,8 @@ rows = [r for r in rows if r[1] not in drop and (r[0], r[1]) not in own]
 if own: print(f'（排除自家逛站：{len(own)} 個訪客代號）')
 if drop: print(f'（排除本機測試流量：{len(drop)} 個訪客代號）')
 print(f'近 {days} 天（台北 {since} 起）：瀏覽 {sum(1 for r in rows if not r[3] and r[0] >= since)}、事件 {sum(1 for r in rows if r[3] and r[0] >= since)}')
-PHA = re.compile(r'/(exam|answer|paper)/pha-|/(exam|mock)/pharm(/|$)')
+PHA = re.compile(r'/(exam|answer|paper)/pha-|/(exam|mock)/pharm(/|$)|#/sprint(/pharm)?$')   # 衝刺卷 12/28 前只記 /#/sprint，那時只有藥師一種
+SPRINT = re.compile(r'#/sprint(/pharm)?$')
 pha, anki = {}, {}
 for d, v, p, e, ref, m in rows:
     if '#/anki' in (p or ''): anki.setdefault(d, set()).add(v)
@@ -88,7 +89,7 @@ ansv = {(d, v) for d, v, p, e, ref, m in rows if isans(p)}
 ansn = {k for k in ansv if k[1] not in bot.get(k[0], ()) and k[1] not in tab.get(k[0], ())}
 print(f"考後答案頁：訪客 {len(ansv)}（扣掉疑似爬蟲與重開分頁 {len(ansn)}）、輸入滿 5 題對分 {len({(r[0], r[1]) for r in rows if r[3] == 'answer_score'})}（12/27 前是整科打完才記）")
 spr = lambda f: len({(r[0], r[1]) for r in rows if f(r)})
-print(f"藥師衝刺卷：進頁訪客 {spr(lambda r: (r[2] or '').startswith('#/sprint'))}、做完 50 題 {spr(lambda r: r[3] == 'sprint_done')}（2027/01/22 前不到 20 人做完就不擴到別科，#YORZ）")
+print(f"藥師衝刺卷：進頁訪客 {spr(lambda r: SPRINT.search(r[2] or ''))}、做完 50 題 {spr(lambda r: r[3] == 'sprint_done')}（2027/01/22 前不到 20 人做完就不擴到別科，#YORZ）")
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
 print('事件：'); print(top(Counter(r[3] for r in rows if r[3])))
 # 申論限時作答漏斗（js/essay-write.js 的 essay:start／done／copy，2026-12-13 夜檢）：每個事件數幾位訪客，看開始後有多少人交卷、複製

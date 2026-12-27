@@ -42,6 +42,18 @@ for page in ('explanations', 'kaohero-site'):
         print(f'❌ 案子頁 {page} 的 summary 跟現值對不上')
         print('   頁上：' + (sm.group(1)[:200] if sm else '（沒有 summary）')); print('   現值：' + cur)
         print('   怎麼修：summary 裡的題數整段換成 node tools/exp-stats.js --summary-line 的輸出，前後的說明文字留著')
+# 未複查卷數、各考試存疑題數：頁上的 <!-- exp-now --> 區段要等於 exp-stats.js --status-line（2026-12-28 夜檢：頁上 1,792／2,146，實際 1,825／2,113）
+now_ = subprocess.run(['node', 'tools/exp-stats.js', '--status-line'], cwd=ROOT, capture_output=True, text=True, timeout=300).stdout.strip()
+for page in () if ONLY else ('explanations', 'data-quality'):
+    try:
+        pg = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read()
+    except OSError:
+        continue
+    sm = re.search(r'<!-- exp-now -->(.*?)<!-- /exp-now -->', pg, re.S)
+    if now_ and not (sm and now_ in sm.group(1)):
+        bad = True
+        print(f'❌ 案子頁 {page} 的未複查卷數或存疑題數不是現值'); print('   現值：' + now_)
+        print('   怎麼修：python3 tools/plan-sync.py（會推 plans repo），或把 <!-- exp-now --> 區段換成現值')
 # 總複查已暫停，頁上卻還寫接著跑（12/24 夜檢：data-quality 的「現況」收工後沒改）。只看維護記錄以前的段落，歷史紀錄不算
 if not ONLY and re.search(r'^STATUS:\s*(blocked|paused)', txt) and re.search(r'^OBJECTIVE:.*暫停', txt, re.M):
     for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion'):

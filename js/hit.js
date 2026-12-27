@@ -17,10 +17,10 @@
     } catch (e) {}
   }
   function route(h0) {
-    // paper／mock／exam 多記第二段（卷號、考試代碼），才數得出藥師等單一考試的站內作答（2026-12-18 夜檢）；其他頁只記頁型
+    // paper／mock／exam／sprint 多記第二段（卷號、考試代碼），才數得出藥師等單一考試的站內作答（2026-12-18 夜檢）；其他頁只記頁型
     // 第一次送出改用開頁時的網址（index.html 開頭存的 KH_H0）：#/mock/pharm/… 在 hit.js 載入前已被 app.js 換成 #/mock（2026-12-19 夜檢）
     var s = (h0 != null ? h0 : (location.hash || '')).replace(/^#\/?/, '').split('?')[0].split('/');
-    var h = s[0] + (/^(paper|mock|exam)$/.test(s[0]) && s[1] ? '/' + s[1] : '');
+    var h = s[0] + (/^(paper|mock|exam|sprint)$/.test(s[0]) && s[1] ? '/' + s[1] : '');
     return location.pathname + (h ? '#/' + h : '');
   }
   var last = '', first = true;

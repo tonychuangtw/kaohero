@@ -40,7 +40,7 @@ Object.entries(ex).sort((a, b) => b[1].s / b[1].n - a[1].s / a[1].n).forEach(([k
 hot.sort((a, b) => b[1] / b[2] - a[1] / a[2]);
 console.log(`跳過超過 15% 的卷：${hot.length}`);
 if (process.argv.includes('--papers')) hot.forEach(h => console.log(h[0], `${h[1]}／${h[2]}`));
-/* 兩次盲評都判錯、錯句還在站上的題（只算已上架），判法同 exp-doubt-live.js */
+/* 站上掛著存疑警語的題（只算已上架），判法同 exp-doubt-live.js */
 function doubtTable() {
   global.window = {}; require(path.join(ROOT, 'js/data/exams.js'));
   const DL = require('./exp-doubt-live.js'), name = {}, exam = {};
@@ -55,7 +55,7 @@ function doubtTable() {
   };
   const m = DL.pick(ROOT, getq), sev = {}, why = {}, ex = {}, add = (o, k, s) => { (o[k] = o[k] || { 重: 0, 輕: 0 })[s]++; };
   for (const s in m) for (const p in m[s]) for (const n of m[s][p]) { sev[p + '#' + n] = s; add(ex, exam[p], s); }
-  for (const x of DL.load(ROOT)) { const k = x.pid + '#' + x.n; if (sev[k] && DL.bothErr(x)) { add(why, x.cat || '其他', sev[k]); delete sev[k]; } }
+  for (const x of DL.load(ROOT)) { const k = x.pid + '#' + x.n; if (sev[k] && (DL.bothErr(x) || DL.oneErr(x))) { add(why, x.cat || '其他', sev[k]); delete sev[k]; } }
   const t = (h, o) => [`| ${h} | 重 | 輕 | 合計 |`, '|---|---:|---:|---:|', ...Object.entries(o).sort((a, b) => b[1].重 + b[1].輕 - a[1].重 - a[1].輕).map(([k, v]) => `| ${k} | ${v.重} | ${v.輕} | ${v.重 + v.輕} |`)].join('\n');
   return `${day}：重 ${DL.count(m.重)} 題、輕 ${DL.count(m.輕)} 題（只算已上架）\n\n${t('原因', why)}\n\n${t('考試', ex)}`;
 }

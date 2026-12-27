@@ -2142,7 +2142,7 @@
     };
   }
   function viewSprint(main, eid) {
-    loadJs('js/data/sprint.js?v=1', function () {
+    loadJs('js/data/sprint.js?v=2bca875d91', function () {
       loadJs('js/sprint.js?v=d78265592e', function () {
         if (location.hash.indexOf('#/sprint') !== 0) return;   // 等載入時已換頁
         if (window.KHSprint && window.KH_SPRINT) window.KHSprint.render(main, eid, sprintApi());

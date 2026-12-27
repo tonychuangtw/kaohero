@@ -26,6 +26,8 @@ cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid   # 只准用在這個測試 repo；正式 repo 出現這個值 test.js 會擋（2026-12-22）
 cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,release-order.js,exam-dates.json,build-index.js,build-pages.js,how-page.js,disputed-page.js,static-shell.js,asset-hash.js,home-stats.js,index-keep.js,answer-pages.js,build-essay-pages.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
+# 其他改了還沒提交的工具也要帶，清單漏一支就整批誤報（2026-12-28 漏 exp-doubt-live.js）；下面會換成假檔的照樣被蓋掉
+git -C "$SRC" diff --name-only --diff-filter=AM HEAD -- tools | while IFS= read -r f; do cp "$SRC/$f" "$f"; done
 cp "$SRC"/test/{test.js,index-check.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
@@ -51,6 +53,7 @@ clean() { [ -z "$(git status --porcelain)" ]; }
 said() { grep -q "$1" "$W/tg.txt"; }
 run() { inrepo; bash tools/daily-release.sh; }
 second() { node -pe 'const q=JSON.parse(require("fs").readFileSync("tools/release-queue.json","utf8")).queue;require("./tools/release-order.js").sort(q);q['"$1"'].pids[0]'; }
+only() { node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));require("./tools/release-order.js").sort(Q.queue);Q.queue=[Q.queue[0]];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n")'; git commit -qam only; git push -q; }
 corrupt() { node -e 'const fs=require("fs"),f="js/data/exam/"+process.argv[1]+".js";fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace("✅ (","✅ ["))' "$1"; git commit -qam corrupt; git push -q; }
 
 if part 1; then
@@ -61,9 +64,15 @@ reset; corrupt "$(second 0)"; H=$(git rev-parse HEAD); run; check "第 1 組壞�
 reset; P0=$(second 0); P1=$(second 1); mkdir -p "$REVIEW_STATE/blank"; : > "$W/wake.txt"
 printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P1" > "$REVIEW_STATE/blank/k2.json"
 printf '{"list":[],"pool":[["blank","k2"]]}' > "$REVIEW_STATE/check.json"
-run; check "第 2 組被擋：放第 1 組、講原因、叫本線" 'said "🆕.*上架 1 組" && said "今天少放一組.*還沒抽驗簽核" && grep -q "今天只放了前面 1 組" "$W/wake.txt"'
+P2=$(second 2); run; check "第 2 組被擋：放第 1、3 組、講原因、叫本線" 'said "🆕.*上架 2 組" && said "⏸ 這幾組先跳過.*抽驗還沒簽核" && grep -q "今天跳過、放了其他 2 組" "$W/wake.txt" && [ -d "exam/$P2" ] && [ ! -d "exam/$P1" ]'
 EX=$(node -p 'global.window={};require("./js/data/exams.js");window.APP_EXAMS.find(e=>e.id===process.argv[1]).exam' "$P0")
 check "IndexNow 送新卷與考試頁、案子頁有更新" 'grep -q "/exam/$EX/ " "$W/ping.txt" && grep -q "/exam/$P0/" "$W/ping.txt" && grep -q "PLANSYNC 上架" "$W/log.txt"'
+# 案子頁更新失敗要進通知（2026-12-28 夜檢）；第 1 組被擋：放後面的、不全站停更，連 2 天改 🔴
+reset; P0=$(second 0); : > "$W/wake.txt"; rm -f "$W/cache/kaohero-release-lawhold"
+printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P0" > "$REVIEW_STATE/blank/k2.json"
+RELEASE_PLANSYNC=false RELEASE_TODAY=2026-01-01 run; check "第 1 組被擋：放後面 2 組；案子頁沒更新成功要講" 'said "🆕.*上架 2 組" && said "⏸ 這幾組先跳過" && said "案子頁的數字沒更新成功" && [ ! -d "exam/$P0" ] && grep -q "今天跳過" "$W/wake.txt"'
+: > "$W/tg.txt"; check "被擋的組留在佇列" 'grep -q "\"$P0\"" <(node -p "JSON.stringify(JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")).queue)")'
+RELEASE_TODAY=2026-01-02 run; check "同一組第 2 天還被擋：🔴，其他照放" 'said "🆕.*上架 2 組" && said "🔴 這幾組先跳過（第 2 天）"'
 fi; if part 2; then
 reset; printf '#!/bin/bash\nexit 1\n' > .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit; run; check "commit 失敗：退回、報 🔴" 'said "🔴.*commit" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$BASE" ]'
 reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod +x "$W/origin.git/hooks/pre-receive"; run; check "push 失敗：照上架、加註" 'said "🆕" && said "推到 GitHub 失敗"'
@@ -88,22 +97,22 @@ Q.preparing=g;fs.writeFileSync(f,JSON.stringify(Q,null,1));fs.writeFileSync(proc
 node tools/release-next.js --promote-ready > /dev/null
 check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
 # 修法未核順延：叫本線、同一組連 2 天改 🔴、放行後清記號（2026-12-21 夜檢 12/20）。release-next 換成假的回「修法未核」
-reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1}))' > tools/release-next.js
+reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1,skipped:[]}))' > tools/release-next.js
 : > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'
 : > "$W/tg.txt"; RELEASE_TODAY=2026-01-01 run; check "同一天再跑：還是第 1 天" 'said "⏸" && ! said "🔴"'
 : > "$W/tg.txt"; RELEASE_TODAY=2026-01-02 run; check "修法未核第 2 天：改報 🔴" 'said "🔴.*已連 2 天"'
 # 補寫的空白題沒抽驗就不放、叫本線；簽完就放得出來（2026-12-23 夜檢）
 cp "$W/rn.js" tools/release-next.js; P0=$(second 0); mkdir -p "$REVIEW_STATE/blank"
 printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P0" > "$REVIEW_STATE/blank/k1.json"
-ready() { node -pe 'const x=JSON.parse(process.argv[1]);x.ready+"/"+x.unsigned' "$(node tools/release-next.js)"; }
+ready() { node -pe 'const x=JSON.parse(process.argv[1]);(x.skipped[0]?"false/"+x.skipped[0].unsigned:x.ready+"/"+x.unsigned)' "$(node tools/release-next.js)"; }
 printf '{"list":[],"pool":[["blank","k1"]]}' > "$REVIEW_STATE/check.json"; check "還沒開單：不能放" '[ "$(ready)" = false/1 ]'
 printf '{"list":[{"id":1,"status":"open","papers":["blank/k1"]}]}' > "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
-run; check "單子沒簽：⏸ 不放、叫本線" 'said "⏸.*還沒抽驗簽核" && grep -q "還沒抽驗" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+only; H=$(git rev-parse HEAD); run; check "只剩這組、單子沒簽：⏸ 不放、叫本線" 'said "⏸.*還沒抽驗簽核" && grep -q "還沒抽驗" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 printf '{"list":[{"id":1,"status":"ok","papers":["blank/k1"]}],"pool":[]}' > "$REVIEW_STATE/check.json"; check "簽了：可以放" '[ "$(ready)" = true/0 ]'
 rm "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
 run; check "抽驗紀錄不見：🔴 停放、叫本線" 'said "🔴.*讀不到詳解抽驗紀錄" && grep -q "check.json" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 printf '{"li' > "$REVIEW_STATE/check.json"; check "抽驗紀錄壞掉：不能放" '[[ "$(ready)" = false/* ]]'
 fi
 git checkout -q -- tools/release-next.js 2>/dev/null
-[ $F = 0 ] || { echo "第 $RT_PART 份有失敗"; tail -20 "$W/log.txt"; }
+[ $F = 0 ] || { echo "第 $RT_PART 份有失敗"; tail -40 "$W/log.txt"; }
 exit $F

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """plan-sync.py — 上架後把案子頁的數字換成現值（0 token，daily-release.sh 上架成功後叫；2026-12-27 夜檢）。
 換三頁：explanations、kaohero-site 的 summary 題數（exp-stats.js --summary-line）；daily-update 的 summary 開頭（組數、放完日、檔數）＋維護記錄補一行。
+explanations、data-quality 的 <!-- exp-now --> 區段（未複查卷數、各考試存疑題數）也換成 exp-stats.js --status-line（2026-12-28 夜檢）。
 在另一份乾淨的 worktree 裡改再推，線正在改的 ~/TelegramClaude/plans 不會被動到。
 用法：python3 tools/plan-sync.py ["上架 …"]     不給說明＝只換數字；--dry 印差異不推"""
 import datetime, json, os, re, shutil, subprocess, sys, tempfile
@@ -11,6 +12,7 @@ if what.startswith('-'): sys.exit(f'不認得的參數：{what}（用法：plan-
 today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).strftime('%Y-%m-%d')
 def run(*a, cwd=ROOT): return subprocess.run(a, cwd=cwd, capture_output=True, text=True, timeout=300, check=True).stdout.strip()
 STATS = re.compile(r'已上架 [\d,]+ 卷 [\d,]+ 題（詳解.*?）、待上架 [\d,]+ 卷 [\d,]+ 題（[^）]*）')
+NOW = re.compile(r'<!-- exp-now -->.*?<!-- /exp-now -->', re.S)
 HEAD = re.compile(r'^(summary: ).*?(?=每天自動上架一小批新題庫)', re.M)
 def sub1(rx, new, s, page):
     s, n = rx.subn(lambda m: new(m), s, count=1)
@@ -18,21 +20,24 @@ def sub1(rx, new, s, page):
     return s
 def main():
     line = run('node', 'tools/exp-stats.js', '--summary-line')
+    st = run('node', 'tools/exp-stats.js', '--status-line')
     q = json.loads(run('node', 'tools/release-next.js', '--summary', '--json'))
     head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，照 release-next 算 {q["end"]} 放完；'
             f'現在部署 {q["now"]:,} 檔、全部放完估 {q["files"]:,} 檔，離停止線 {q["stop"]:,} 還剩 {q["stop"] - q["files"]:,} 檔'
             f'{"（⚠ 該把題庫 .js 搬到 R2 了）" if q["tight"] else ""}。')
     def edit(d):
         out = {}
-        for page in ('explanations', 'kaohero-site', 'daily-update'):
+        for page in ('explanations', 'kaohero-site', 'daily-update', 'data-quality'):
             f = os.path.join(d, 'kaohero', page + '.md'); s = open(f, encoding='utf-8').read()
             if page == 'daily-update':
                 s = sub1(HEAD, lambda m: m.group(1) + head, s, page)
                 if what:
                     s = sub1(re.compile(r'^## 維護記錄\n\n?', re.M), lambda m: f'## 維護記錄\n\n- {today} 自動上架：{what}\n', s, page)
-            else:
+            elif page != 'data-quality':
                 s = sub1(STATS, lambda m: line, s, page)
                 s = re.sub(r'(tools/exp-stats\.js（)\d+/\d+(）)', lambda m: m.group(1) + f'{int(today[5:7])}/{int(today[8:])}' + m.group(2), s, count=1)
+            if page in ('explanations', 'data-quality'):
+                s = sub1(NOW, lambda m: f'<!-- exp-now -->（{int(today[5:7])}/{int(today[8:])}，腳本產生）{st}<!-- /exp-now -->', s, page)
             out[f] = re.sub(r'^updated: .*$', f'updated: {today}', s, count=1, flags=re.M)
         for f, s in out.items(): open(f, 'w', encoding='utf-8').write(s)
     for i in range(3):      # 別條線剛好也在推就重來，每次都從最新的重做
