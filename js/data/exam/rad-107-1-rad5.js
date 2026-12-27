@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "2"
    ],
    "a": 1,
-   "exp": "✅ (B) 顱內立體定位治療的整體靶向準確度通常要求約 1 mm。評估時須涵蓋影像定位、擺位到射束投遞的全流程。\n❌ (A) 0.5 mm 可作為特定組件的較嚴目標，並非本題所問的一般整體標準。\n❌ (C) 1.5 mm 超過典型顱內靶向精度。\n❌ (D) 2 mm 為題述基準的兩倍，對小靶區與陡峭劑量梯度偏寬。\n📚 出處：[ACR 顱內立體定位放射手術實務參數，整體靶向準確度](https://www.acr.org/-/media/ACR/Files/Practice-Parameters/stereobrain.pdf)"
+   "exp": "✅ (B) 顱內立體定位治療的整體靶向準確度通常要求約 1 mm。評估時須涵蓋影像定位、擺位到射束投遞的全流程。\n❌ (A) 0.5 mm 可作為特定組件的較嚴目標，並非本題所問的一般整體標準。\n❌ (C) 1.5 mm 超過典型顱內靶向精度。\n❌ (D) 2 mm 為題述基準的兩倍，對小靶區與陡峭劑量梯度偏寬。\n📚 出處：[ACR 顱內立體定位放射手術實務參數，整體靶向準確度](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=121)"
   },
   {
    "n": 48,

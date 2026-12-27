@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
     "要先置好靜脈管道，間隔至少10分鐘以上，放射藥物才由此靜脈管道注射入受檢者"
    ],
    "a": 3,
-   "exp": "✅ (D) 先建立靜脈管道，讓受檢者在安靜環境休息至少10分鐘再注射，可降低穿刺刺激對當下腦血流分布的影響。\n❌ (A) 一般靜息腦灌注檢查沒有一律禁食6小時的要求。\n❌ (B) 閱讀會活化視覺與語言相關腦區，改變局部灌注。\n❌ (C) 睜眼或閉眼依標準化流程維持一致，並無一律閉眼10分鐘的要求。\n📚 出處：靜息腦灌注SPECT的注射環境與受檢者準備。[腦灌注造影作業指引](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/Public%20Comment/ACR%E2%80%93ACNM%E2%80%93SNMMI%E2%80%93SPR%20PP%20SINGLE-PHOTON%20EMISSION%20BRAIN%20PERFUSION%20IMAGING%20SPECT%20SPECT%20CT%29.pdf#page=4)"
+   "exp": "✅ (D) 先建立靜脈管道，讓受檢者在安靜環境休息至少10分鐘再注射，可降低穿刺刺激對當下腦血流分布的影響。\n❌ (A) 一般靜息腦灌注檢查沒有一律禁食6小時的要求。\n❌ (B) 閱讀會活化視覺與語言相關腦區，改變局部灌注。\n❌ (C) 睜眼或閉眼依標準化流程維持一致，並無一律閉眼10分鐘的要求。\n📚 出處：靜息腦灌注SPECT的注射環境與受檢者準備。[腦灌注造影作業指引](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=187)"
   },
   {
    "n": 23,

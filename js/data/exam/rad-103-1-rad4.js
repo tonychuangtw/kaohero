@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
    ],
    "a": 2,
    "fig": "img/q/103020_308_44_72.webp",
-   "exp": "✅ (C) 圖中 90% 色塊接近白色，輸出到底片後是低光密度區，可作為監測基底加霧化值的指標。真正的基底加霧化值以未曝光、已沖洗底片測得。\n❌ (A) 10% 色塊偏黑，對應較高的底片光密度。\n❌ (B) 20% 色塊也在暗階，光密度仍高於亮端色塊。\n❌ (D) 50% 位於中灰階，用於監測中段光密度。\n📚 出處：[ACR《CT 品質管制手冊》雷射底片印表機與 SMPTE 色塊測試](https://www.acr.org/-/media/ACR/Files/Clinical-Resources/QC-Manuals/CT_QCManual.pdf)"
+   "exp": "✅ (C) 圖中 90% 色塊接近白色，輸出到底片後是低光密度區，可作為監測基底加霧化值的指標。真正的基底加霧化值以未曝光、已沖洗底片測得。\n❌ (A) 10% 色塊偏黑，對應較高的底片光密度。\n❌ (B) 20% 色塊也在暗階，光密度仍高於亮端色塊。\n❌ (D) 50% 位於中灰階，用於監測中段光密度。\n📚 出處：[ACR《CT 品質管制手冊》雷射底片印表機與 SMPTE 色塊測試](https://web.archive.org/web/20220901091453/https://www.acr.org/-/media/ACR/Files/Clinical-Resources/QC-Manuals/CT_QCManual.pdf)"
   },
   {
    "n": 73,
