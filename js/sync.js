@@ -321,6 +321,7 @@
       var chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'sync-chip';
+      chip.setAttribute('data-clarity-mask', 'true');   // 名字第一個字與信箱不送 Clarity；要在插進畫面前加
       chip.title = (p.email || '') + ' — 點擊登出';
       chip.setAttribute('aria-label', '已登入 ' + (p.email || '') + '，點擊登出');
       chip.textContent = (p.given_name || p.name || p.email || '?').charAt(0).toUpperCase();

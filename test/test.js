@@ -628,6 +628,23 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   ok(r === '100 年查過,112 年近,110 年近,115 年遠,114 年無', '上架順序不對：' + r);
 }
 
+/* 暱稱、好友碼、頭像字母的 Clarity 遮蔽（2026-12-28）：js/ 或測試本身有改才開瀏覽器跑一次（約 10 秒），
+   過了記在 ~/.cache，沒改就不重跑——exp-worker 每卷都跑這支，不能每次都開瀏覽器 */
+{
+  const dir = path.join(ROOT, 'js'), h = require('crypto').createHash('sha1');
+  fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => path.join(dir, f)).concat(path.join(__dirname, 'clarity-mask.mjs'))
+    .forEach(f => h.update(path.basename(f)).update(fs.readFileSync(f)));
+  const sum = h.digest('hex'), mark = path.join(require('os').homedir(), '.cache/kaohero/clarity-mask.ok');
+  if (!fs.existsSync(mark) || fs.readFileSync(mark, 'utf8').trim() !== sum) {
+    const r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'clarity-mask.mjs')], { encoding: 'utf8', timeout: 90000, env: { ...process.env, CLARITY_ROOT: ROOT } });
+    if (r.status === 2) console.log('  跳過 Clarity 遮蔽檢查：' + r.stdout.trim());
+    else {
+      ok(r.status === 0, 'Clarity 遮蔽檢查沒過（單獨重跑：node test/clarity-mask.mjs）：\n' + ((r.stdout || '').split('\n').filter(l => /✗|怎麼修/.test(l)).join('\n') || String(r.error || r.stderr).slice(0, 300)));
+      if (r.status === 0) { fs.mkdirSync(path.dirname(mark), { recursive: true }); fs.writeFileSync(mark, sum); }
+    }
+  }
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +
