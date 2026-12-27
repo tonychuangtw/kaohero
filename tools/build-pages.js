@@ -319,6 +319,28 @@ function indexHtml() {
    也是「高普考考古題 115」這類搜尋的落地頁。 */
 /* 年份區間：起訖同一年只寫「民國 115 年」，不寫「115 至 115 年」（12/21 每晚檢視） */
 const yr = (lo, hi, sep) => lo === hi ? '民國 ' + lo + ' 年' : '民國 ' + lo + sep + hi + ' 年';
+/* 考期、科目題數與時間、及格標準、近年及格率（tools/exam-facts.json；沒有資料的考試不顯示）。12/27 夜檢 */
+const FACTS = require('./exam-facts.json');
+function factsHtml(h, name) {
+  const f = FACTS[h.x.id], out = [];
+  if (!f) return out;
+  if (f.when) out.push('<h2 id="when">' + esc(name) + '考試什麼時候考</h2><p>' + esc(f.when) + '</p>');
+  out.push('<h2 id="subjects">' + esc(name) + '考哪些科目、幾題、考多久</h2>');
+  mockStages(h).forEach(st => {
+    out.push('<h3>' + esc(st.name + (st.note ? '（' + st.note + '）' : '')) + '</h3><ul class="kidx">');
+    st.subs.forEach(sid => { const s = stdOf(sid);
+      out.push('<li>' + esc(subjName(sid, h.list.find(e => e.subj === sid))) + '　<span class="kmut">' + s.n + ' 題・' + s.mins + ' 分鐘・歷屆 ' + s.papers + ' 卷</span></li>'); });
+    out.push('</ul>');
+  });
+  if (f.pass) out.push('<h2 id="pass">' + esc(name) + '幾分及格</h2><p>' + esc(f.pass) + '<br><span class="kmut">依據：' + esc(f.passSrc) + '</span></p>');
+  if ((f.stats || []).length) {
+    out.push('<h2 id="rate">' + esc(name) + '近年及格率</h2><ul class="kidx">');
+    f.stats.forEach(s => out.push('<li>' + s.roc + ' 年' + (s.nth ? '第' + ['', '一', '二'][s.nth] + '次' : '') + (s.stage ? '・' + s.stage : '') + '　<b>' + s.rate + '%</b><br><span class="kmut">報考 ' +
+      fmt(s.reg) + '・到考 ' + fmt(s.att) + '・及格 ' + fmt(s.ok) + ' 人</span></li>'));
+    out.push('</ul><p class="kmut">及格率＝及格人數 ÷ 到考人數。資料來源：考選部開放資料（考試統計）。</p>');
+  }
+  return out;
+}
 function hubHtml(h) {
   const { x, list } = h;
   const name = hubName(x);
@@ -347,6 +369,7 @@ function hubHtml(h) {
   if (ESSAY_EXAMS[x.id]) out.push('<p>申論題：歷屆申論試題與參考答題架構在 <a href="/essay/">申論題庫</a>。</p>');
   const ans = ANSWERS.filter(a => a.exam === x.id);
   if (ans.length) out.push('<p>考後對答案：' + ans.map(a => '<a href="' + a.loc + '">' + a.label + '答案' + (a.ready ? '與對分' : '（公布後更新）') + '</a>').join('　') + '</p>');
+  factsHtml(h, name).forEach(t => out.push(t));
   out.push('<p class="kmut">年度：' + years.map(y => '<a href="#y' + y + '">' + y + '</a>').join('　') + '</p>');
   years.forEach(y => {
     const ys = list.filter(e => e.roc === y);
