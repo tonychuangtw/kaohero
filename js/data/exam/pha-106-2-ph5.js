@@ -29,8 +29,9 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "a": 0,
    "note": "⚠ 官方答案 (A)，但 (B) 較符合現有證據。\n題幹沒有提到急性冠心症等高風險條件。2004 年 ISAR-REACT 試驗的對象是擇期冠狀動脈介入治療、已先給 clopidogrel 600 mg 的病人，加用 abciximab 在 30 天內沒有可測得的臨床好處。\n因此 aspirin＋clopidogrel 600 mg＋未分段肝素的 (B) 就已足夠，「缺少 abciximab」不能當作排除 (B) 的理由。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "研究"
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "ISAR-REACT 試驗 https://pubmed.ncbi.nlm.nih.gov/14724302/"
   },
   {
    "n": 2,

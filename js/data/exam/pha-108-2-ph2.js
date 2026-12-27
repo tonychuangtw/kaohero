@@ -29,8 +29,9 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "a": 3,
    "note": "⚠ 官方答案 (D)，但藥典就是用酸鹼滴定測水合三氯乙醛。\n美國藥典（USP 35）的含量測定法：檢品加入定量過量的 1 N 氫氧化鈉，放置 2 分鐘使其分解，再以 1 N 硫酸回滴剩下的鹼，屬於酸鹼殘餘滴定。\n所以「不適用酸滴定」的說法有疑義。它和其他三項的差別在於本身不是鹼，要先加鹼分解才能回滴。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "教科書"
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "USP 35 Chloral Hydrate 含量測定 https://www.drugfuture.com/Pharmacopoeia/USP35/data/v35300/usp35nf30s0_m14960.html"
   },
   {
    "n": 2,
@@ -284,7 +285,10 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    ],
    "a": 2,
    "note": "⚠ 官方公布答案是 (C) 微溶。\n但生藥學檢查揮發油純度的通說是：揮發油本身可溶於 70% 乙醇，摻入的石油系油類（petroleum oils）等礦油性不純物則不溶，加入 70% 乙醇後會呈現混濁或分層，判別依據正是「不溶」，依此應選 (A)。\n本題官方答案與教科書通說不符，建議以「石油系油類不溶於 70% 乙醇」記憶這個考點。",
-   "ref": []
+   "ref": [],
+   "checked": "2026-12-27",
+   "basis": "教科書",
+   "src": "《The Volatile Oils》Vol. 1 溶解度章 https://chestofbooks.com/health/aromatherapy/The-Volatile-Oils-Vol1/Solubility.html"
   },
   {
    "n": 20,

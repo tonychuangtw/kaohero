@@ -55,8 +55,8 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
     "在微酸性環境中不會造成沉澱"
    ],
    "a": 2,
-   "note": "⚠ 官方公布答案是 (C)。但「與生理食鹽水併用可能造成沉澱」正是教科書明載的性質：phenylmercuric nitrate 遇氯離子等鹵化物會生成難溶的苯汞鹵化物而析出，因此不建議與含氯化鈉的製劑併用。\n照此判斷 (C) 屬於正確敘述，不該是本題要挑出的錯誤選項。本題官方答案與通說衝突，記住「苯汞鹽忌鹵化物、常用濃度約 0.002%」這個重點即可。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (C) 題目問錯誤的敘述。苯汞鹽遇鹵化物會形成較難溶的化合物，以溴化物、碘化物最明顯；但濃度低到 0.002% 時，和氯化物併用可能不會沉澱，所以官方把「與生理食鹽水併用可能造成沉澱」列為錯誤。濃度較高時仍要避開鹵化物。\n❌ (A) 正確敘述：它是有機汞類抗微生物劑，用作眼用製劑的保存劑時濃度很低，約 0.002%。\n❌ (B) 正確敘述：pilocarpine nitrate 是硝酸鹽，不含鹵離子，不會和苯汞鹽形成難溶的鹵化物。\n❌ (D) 正確敘述：在酸性配方中，phenylmercuric nitrate 不會沉澱，因此比醋酸鹽或硼酸鹽適合。\n📚 出處：眼用製劑保存劑：硝酸苯汞的配伍禁忌（鹵化物）與使用濃度，https://m.chemicalbook.com/ProductChemicalPropertiesCB3738746_EN.htm"
   },
   {
    "n": 4,
@@ -955,8 +955,11 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
     "quinidine"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。但 quinidine 是藥理教科書明載會「增強」非去極化神經肌肉阻斷劑作用的藥物，併用時阻斷程度會被放大，並非「較不受影響」。\ncarbamazepine 與 phenytoin 長期使用會對非去極化阻斷劑產生拮抗、縮短作用時間，theophylline 也會干擾。四個選項都存在交互作用，本題難以找到無爭議的答案；把各藥究竟是增強或拮抗記熟，比背這題答案有用。",
-   "ref": []
+   "note": "⚠ 官方公布答案是 (D) quinidine，但它會「增強」神經肌肉阻斷作用，不是「較不受影響」。\nrocuronium 仿單寫明：quinidine 可延長阻斷作用；長期使用 carbamazepine 或 phenytoin 的病人則會出現阻抗，作用變弱、時間變短。\n考試照官方答案；要記的是 quinidine 增強、carbamazepine 與 phenytoin 減弱。",
+   "ref": [],
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "rocuronium 仿單 https://labeling.pfizer.com/ShowLabeling.aspx?id=4593"
   },
   {
    "n": 68,

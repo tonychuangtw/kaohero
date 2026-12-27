@@ -949,8 +949,9 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "a": 1,
    "note": "⚠ 官方答案 (B)，但和仿單數據不符。\n各藥仿單的口服絕對生體可用率：alogliptin 約 100%、sitagliptin 約 87%、linagliptin 約 30%。\n依這些數字，最高的是 (C) alogliptin。考古題的公布答案是 sitagliptin，讀書時請以仿單數字為準。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "題目矛盾"
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "仿單 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38d30e4f-4212-4f7a-96b5-74b277b56cba https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0098dec4-f0e5-45d5-8aa4-5d0faf9ab142 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d02a4d4-d312-80b4-05c4-691b8f0aa7aa"
   },
   {
    "n": 67,

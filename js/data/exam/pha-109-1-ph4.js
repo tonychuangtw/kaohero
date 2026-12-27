@@ -113,8 +113,9 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "a": 0,
    "note": "⚠ 官方答案 (A) 14 天，但和考試當時的 USP <795> 不符。\n當時的規定是：含水「口服」製劑冷藏 14 天；含水的外用、皮膚用製劑 30 天。乳膏屬於後者，應為 (B)。同一份考卷第 12 題也把「局部或皮膚含水配方不超過 30 天」當成正確敘述。\n2023 年新版改依水活性與有無防腐劑分類：含水而未防腐 14 天、有防腐 35 天。作答時先看題目依哪一版。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "指引"
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "舊版 USP <795> https://www.pharmacy.texas.gov/files_pdf/BN/Nov14/Tab_28.pdf ；2023 年版 https://pccarx.com/Blog/usp-chapter-795-related-changes-to-formulations"
   },
   {
    "n": 8,
@@ -998,8 +999,9 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "a": 0,
    "note": "⚠ 官方答案 (A) CYP1A2，但 (C) CYP2D6 更符合題意。\n美國 FDA 的藥物交互作用表列有誘導劑的是 CYP1A2、2B6、2C8、2C9、2C19 與 3A，沒有列 CYP2D6 的誘導劑；CYP2D6 一般認為幾乎不受誘導。\nrifampin 對 CYP1A2 的誘導雖然比 CYP3A4 弱，仍然存在。讀書時請記「CYP2D6 幾乎不能被誘導」。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "指引"
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "美國 FDA 藥物交互作用表 https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems"
   },
   {
    "n": 71,

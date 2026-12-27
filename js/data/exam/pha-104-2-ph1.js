@@ -1033,7 +1033,10 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    ],
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。zidovudine 帶的是疊氮基（azido，–N₃），不是 diazo，所以 (B) 錯。但 (C) 也錯：把它磷酸化成單磷酸的是宿主細胞的 thymidine kinase，HIV 本身沒有這種酵素。\n(B) 和 (C) 都是錯誤敘述；別和靠病毒 thymidine kinase 活化的 acyclovir 混淆。",
-   "ref": []
+   "ref": [],
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/7546907/"
   },
   {
    "n": 73,

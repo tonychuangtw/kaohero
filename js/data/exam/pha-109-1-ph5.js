@@ -211,8 +211,9 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "a": 3,
    "note": "⚠ 官方答案 (D)，但和考試當時的 GOLD 指引不符。\n症狀少、近期曾因急性惡化住院，屬於 GOLD 2017～2022 年版的 C 組，該組的起始治療是單用長效抗膽鹼藥（LAMA），也就是 (C) tiotropium。\n2023 年起 C、D 兩組合併為 E 組，起始治療改以 LABA＋LAMA 為主，吸入型類固醇要看嗜酸性球再考慮。無論哪一版，ICS＋LABA 都不是這位病人的第一選擇。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "指引"
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "C 組起始單用 LAMA https://pmc.ncbi.nlm.nih.gov/articles/PMC8126295/ ；2023 年版 E 組 https://pmc.ncbi.nlm.nih.gov/articles/PMC11037508/"
   },
   {
    "n": 15,

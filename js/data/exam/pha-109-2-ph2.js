@@ -567,10 +567,11 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
     "procaine(pKa 9.0)"
    ],
    "a": 3,
-   "note": "⚠ 官方答案 (D)，它只比較 pKa：procaine 的 pKa 最高，在 pH 8.4 解離最多。但逆相滯留還要看分子本身的脂溶性。\n用 logD＝logP－log(1＋10^(pKa－pH)) 估算：morphine 的 logP 約 0.9，logD 約 0.6；procaine 的 logP 約 2，logD 約 1.3。\nmorphine 的 logD 更低，滯留時間應該最短，依此 (C) 較合理。",
+   "note": "⚠ 官方答案 (D)，它只比較 pKa：procaine 的 pKa 最高，在 pH 8.4 解離最多。但逆相滯留還要看分子本身的脂溶性。\n用 logD＝logP－log(1＋10^(pKa－pH)) 估算：morphine 的 logP 約 0.9，logD 約 0.6；procaine 的 logP 約 1.9，logD 約 1.2。\nmorphine 的 logD 更低，滯留時間應該最短，依此 (C) 較合理。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "題目矛盾"
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "morphine：0.89－log(1＋10^(8.4－8.4))＝0.59；procaine：1.92－log(1＋10^(9.0－8.4))＝1.22。logP 取自 https://pubchem.ncbi.nlm.nih.gov/compound/4914 與 /5288826"
   },
   {
    "n": 40,

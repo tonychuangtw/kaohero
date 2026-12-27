@@ -1064,8 +1064,9 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "fig": "img/q/110020_305_11_74.webp",
    "note": "⚠ 官方答案 (D)，但和共結晶結構不符。\ncopanlisib 與 PI3Kγ 的共結晶（PDB 5G2N）顯示：佔據 adenine 位置、與 Val882 形成氫鍵的是含 quinazoline 的稠環；aminopyrimidine 伸進較深的口袋，與 Asp836、Asp841 作用；morpholine 朝向溶劑端。\n依此結合 adenine 部位的應是 (B) quinazoline。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "研究"
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9297732/"
   },
   {
    "n": 75,

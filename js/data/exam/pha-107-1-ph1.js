@@ -764,7 +764,10 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    ],
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。含黃素單氧酶（FMO）主要氧化氮、硫等親核性雜原子；環氧化與苄位碳的羥化一般都由 CYP450 進行，選項 C 同樣不是它的典型反應。\n請記：FMO 做 N-氧化與 S-氧化，碳的羥化與環氧化歸 CYP450。",
-   "ref": []
+   "ref": [],
+   "checked": "2026-12-27",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/1441608/"
   },
   {
    "n": 54,

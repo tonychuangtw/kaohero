@@ -517,10 +517,11 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
     "hydromorphone-6-glucuronide 不具止痛活性"
    ],
    "a": 1,
-   "note": "⚠ 官方答案 (B)，但依仿單這個答案有疑義。\n鹽酸 hydromorphone 仿單寫「易溶於水」，硫酸 morphine 仿單寫「可溶於水」，以臨床使用的鹽類來看，hydromorphone 水溶性較佳，(B) 並沒有錯。只有比較游離鹼的脂溶性時，(B) 才算錯。\n較可疑的是 (C)：hydromorphone 的 6 位是酮基，仿單列的代謝物是 hydromorphone-3-glucuronide（超過 95%）和少量 6 位還原代謝物，沒有列 6-glucuronide。\n考試照官方答案記 (B)；臨床要記的是 3-glucuronide 會在腎功能不良時蓄積。",
+   "note": "⚠ 官方答案 (B)，但依仿單這個答案有疑義。\n鹽酸 hydromorphone 仿單寫「易溶於水」，硫酸 morphine 仿單寫 1 份約需 21 份水才溶。以臨床使用的鹽類來看，hydromorphone 水溶性較佳，(B) 並沒有錯。\n較可疑的是 (C)：仿單列的代謝物是 hydromorphone-3-glucuronide（超過 95%）和少量 6 位還原代謝物，沒有列 6-glucuronide。\n考試照官方答案記 (B)，但不要記成 hydromorphone 的水溶性比 morphine 差。",
    "ref": [],
-   "checked": "2026-12-23",
-   "basis": "題目矛盾"
+   "checked": "2026-12-27",
+   "basis": "指引",
+   "src": "hydromorphone 仿單 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18f6f54e-1537-4181-9d07-54ddf881a9ee ；morphine 仿單 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1034467f-d436-4b87-a902-c7e8885daa8a"
   },
   {
    "n": 37,
