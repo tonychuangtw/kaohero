@@ -3,7 +3,7 @@
 #
 # 用法：bash tools/r2-cachefix.sh scan      對每張已上傳的圖問一次標頭，沒有 max-age 的列進 todo（約 3～6 分）
 #       bash tools/r2-cachefix.sh put [N]   重傳 todo 前 N 張（預設全部）；傳成功的記進 done
-# 不動 kaohero-r2.list（部署用的已傳清單）、不拿部署鎖。4 條同時傳＝每 5 分約 400～500 次（上限 1,200），留額度給部署；1.4 萬張約 3 小時
+# 不動 kaohero-r2.list（部署用的已傳清單）、不拿部署鎖。3 條同時傳、部署中先停；1.4 萬張約 5～6 小時
 set -uo pipefail
 cd "$(dirname "$0")/.."
 D="$HOME/.cache/kaohero/r2-cachefix"; mkdir -p "$D"; touch "$D/done"
@@ -22,12 +22,13 @@ scan)
   echo "已上傳 $(wc -l < "$D/all") 張、問到 200 的 $(grep -c '^200' "$D/scan")、沒有 max-age 的 $(wc -l < "$D/todo") 張" ;;
 put)
   set -a; . "$HOME/.config/cloudflare/kaohero.env"; set +a
-  put() { local c; c=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -X PUT \
+  put() { local c; while pgrep -f 'cf-deploy[.]sh' >/dev/null; do sleep 5; done   # 部署中就讓路
+    c=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -X PUT \
       -H @<(printf 'Authorization: Bearer %s' "$CF_PAGES_TOKEN") -H "Content-Type: image/webp" -H "Cache-Control: public, max-age=31536000, immutable" \
       --data-binary @"img/q/$1" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/r2/buckets/kaohero-img/objects/q/$1")
     if [ "$c" = 200 ]; then echo "$1" >> "$D/done"; else echo "bad $c $1"; [ "$c" = 429 ] && sleep 60; fi; }
   export -f put; export D
-  LC_ALL=C comm -23 "$D/todo" <(LC_ALL=C sort -u "$D/done") | head -n "${2:-999999}" | xargs -r -d '\n' -P 4 -I{} bash -c 'put "$1"' _ {} > "$D/bad"
+  LC_ALL=C comm -23 "$D/todo" <(LC_ALL=C sort -u "$D/done") | head -n "${2:-999999}" | xargs -r -d '\n' -P 3 -I{} bash -c 'put "$1"' _ {} > "$D/bad"
   echo "累計補好 $(sort -u "$D/done" | wc -l)／$(wc -l < "$D/todo") 張，這次失敗 $(wc -l < "$D/bad") 張"; [ ! -s "$D/bad" ] ;;
 *) sed -n 2,8p "$0"; exit 1 ;;
 esac

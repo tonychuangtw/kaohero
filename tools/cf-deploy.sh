@@ -68,9 +68,14 @@ if [ "$files" -ge 17000 ] && [ ! -f "$HOME/.cache/kaohero-files-warned" ]; then
 fi
 
 # 3) 部署（wrangler 只上傳內容有變的檔）
-out=$(npx --yes wrangler@4 pages deploy "$STAGE" --project-name "$PROJECT" --branch main \
-  --commit-hash "$HEAD" --commit-message "$(git log -1 --format=%s | head -c 200)" --commit-dirty=true 2>&1)
-rc=$?
+# Cloudflare 收件常回 502／520／524（2026-12-27 一早 4 次，補跑就過）：同一次最多試 3 回，傳過的檔不會重傳
+for try in 1 2 3; do
+  out=$(npx --yes wrangler@4 pages deploy "$STAGE" --project-name "$PROJECT" --branch main \
+    --commit-hash "$HEAD" --commit-message "$(git log -1 --format=%s | head -c 200)" --commit-dirty=true 2>&1)
+  rc=$?
+  [ $rc -eq 0 ] && break
+  [ $try -lt 3 ] && { log "⚠ 第 $try 次部署失敗，${CF_RETRY_SLEEP:-45} 秒後重試"; sleep "${CF_RETRY_SLEEP:-45}"; }
+done
 if [ $rc -eq 0 ]; then
   echo "$HEAD" > "$STATE"
   log "部署 ${HEAD:0:9}（$files 檔）"
