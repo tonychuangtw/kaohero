@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
     "②＞①＞③"
    ],
    "a": 2,
-   "exp": "✅ (C) 互補雙股之熱穩定性取決於鹼基堆疊與氫鍵數：RNA-RNA雙股堆疊最緊密且每對鹼基形成較多氫鍵，最穩定；DNA-RNA雜合股次之；DNA-DNA雖有雙股螺旋但每對氫鍵數最少且堆疊較鬆，最不穩定，故排序為②＞③＞①。\n❌ (A) ①＞③＞②與實際相反，DNA-DNA穩定性最低而非最高。\n❌ (B) ①＞②＞③同樣高估DNA-DNA、低估RNA-RNA。\n❌ (D) ②＞①＞③仍將DNA-DNA列於DNA-RNA之上，次序錯誤。\n📚 出處：Lehninger《Principles of Biochemistry》核酸二級結構與熱穩定性；Stryer《Biochemistry》核酸章節。"
+   "exp": "✅ (C) 相同序列與長度下，三種互補雙股每對鹼基的氫鍵數相同（A-T與A-U皆2個、G-C皆3個），熱穩定性差異主要來自螺旋構形與鹼基堆疊：RNA-RNA雙股為A型螺旋，鹼基堆疊作用最強，最穩定；DNA-RNA雜合股次之；DNA-DNA雙股一般為B型螺旋，堆疊作用較弱，最不穩定，故排序為②＞③＞①。\n❌ (A) ①＞③＞②與實際相反，DNA-DNA穩定性最低而非最高。\n❌ (B) ①＞②＞③同樣高估DNA-DNA、低估RNA-RNA。\n❌ (D) ②＞①＞③仍將DNA-DNA列於DNA-RNA之上，次序錯誤。\n📚 出處：Lehninger《Principles of Biochemistry》核酸二級結構與熱穩定性；Stryer《Biochemistry》核酸章節。"
   },
   {
    "n": 32,

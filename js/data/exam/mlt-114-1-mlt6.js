@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "Shewanella putrefaciens"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Ashdown's agar 含 crystal violet、bile salts 及 gentamicin，可抑制其他菌並使 Burkholderia cepacia 形成紫紅色菌落，為其選擇性培養基。\n❌ (B) Alcaligenes faecalis 為周邊鞭毛革蘭氏陰性桿菌，常用 MacConkey、TSI 等一般培養基分離，不需特殊選擇培養基。\n❌ (C) Stenotrophomonas maltophilia 常用含 imipenem 或 methicillin 的選擇培養基（如 VIA、XMSM），非 Ashdown's agar。\n❌ (D) Shewanella putrefaciens 常用血瓊脂或海水相關培養基，Ashdown's agar 並非其標準培養基。\n📚 出處：《臨床微生物學》Burkholderia cepacia 培養基章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 與 Burkholderia 章節。"
+   "exp": "✅ (A) Ashdown's agar 含 crystal violet 與 gentamicin 作為選擇劑，原本是為類鼻疽桿菌 Burkholderia pseudomallei 設計的選擇性培養基；四個選項中只有 B. cepacia 與它同屬 Burkholderia，故選 A。若選項出現 B. pseudomallei，應優先選它；分離 B. cepacia 本身較常用 BC agar 或 OFPBL agar。\n❌ (B) Alcaligenes faecalis 為周邊鞭毛革蘭氏陰性桿菌，常用 MacConkey、TSI 等一般培養基分離，不需特殊選擇培養基。\n❌ (C) Stenotrophomonas maltophilia 常用含 imipenem 或 methicillin 的選擇培養基（如 VIA、XMSM），非 Ashdown's agar。\n❌ (D) Shewanella putrefaciens 常用血瓊脂或海水相關培養基，Ashdown's agar 並非其標準培養基。\n📚 出處：《臨床微生物學》Burkholderia 培養基章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 與 Burkholderia 章節。"
   },
   {
    "n": 2,

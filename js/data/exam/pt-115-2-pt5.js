@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt5'] = {
     "病患正確啟動腹橫肌進行腹部內縮時，壓力要維持 70 mmHg 不變"
    ],
    "a": 0,
-   "exp": "✅ (A) 使用 Stabilizer 壓力生物回饋儀訓練腹橫肌時，病患採俯臥、氣囊置於腹部下方，充氣至 70 mmHg 作為基準，再令其做腹部內縮（drawing-in）使壓力略升，為臨床標準做法。\n❌ (B) 氣囊應置於腹部下方而非下背腰椎，且姿勢為俯臥。\n❌ (C) 正確收縮時壓力僅上升約 2-4 mmHg（慣用 0-10 mmHg 微調），而非 10-20 mmHg。\n❌ (D) 收縮時壓力應略上升而非固定不變。\n📚 出處：Stabilizer pressure biofeedback 腹橫肌訓練標準操作（Richardson & Jull）"
+   "exp": "✅ (A) 使用 Stabilizer 壓力生物回饋儀訓練腹橫肌時，病患採俯臥、氣囊置於腹部下方，充氣至 70 mmHg 作為基準，再令其做腹部內縮（drawing-in），腹壁上提離開氣囊而使壓力下降，為臨床標準做法。\n❌ (B) 仰躺、氣囊置於下背腰椎區域時，基準壓力應為 40 mmHg，而非 70 mmHg；70 mmHg 用於俯臥、氣囊置於腹部下方的擺位。\n❌ (C) 俯臥下正確收縮時壓力應下降約 4～10 mmHg，而非上升 10～20 mmHg；壓力上升表示腹部外凸或以錯誤方式代償。\n❌ (D) 俯臥下正確內縮時壓力應下降約 4～10 mmHg，維持 70 mmHg 不變表示腹壁未有效內縮。\n📚 出處：Stabilizer pressure biofeedback 腹橫肌訓練標準操作（Richardson & Jull）"
   },
   {
    "n": 32,
