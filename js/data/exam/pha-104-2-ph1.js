@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "5"
    ],
    "a": 1,
-   "exp": "✅ (B) 苯并噻二嗪類的 C-3 位引入親脂性取代基（如 hydrochlorothiazide 的衍生物）可顯著增強利尿活性。\n❌ (A) 2 位為 NH，可接受甲基等小烷基取代而保有活性（如 polythiazide），但以親脂基增強活性的關鍵位置是 3 位。\n❌ (C) 4 位取代不利於活性。\n❌ (D) 5 位屬苯環部分，非活性關鍵取代點。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (B) 苯并噻二嗪類在 3 位引入親脂性取代基，利尿效力會明顯增強，例如 trichlormethiazide、polythiazide 的效力都高於 3 位無取代的 hydrochlorothiazide。\n❌ (A) 2 位氮可接小烷基（如 polythiazide 的 2-甲基）而保有活性，但題目問的「以親脂基增強活性」指的是 3 位。\n❌ (C) 4 位是環內氮，不是以親脂基增強活性的位置。\n❌ (D) 5 位在苯環上，不是以親脂基增強活性的位置。\n📚 出處：Foye's Principles of Medicinal Chemistry，thiazide 類利尿劑構效關係"
   },
   {
    "n": 59,
