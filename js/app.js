@@ -928,7 +928,7 @@
     list.forEach(function (e) {
       var st = state.stats[e.id];
       p.appendChild(item('📄', e.label,
-        e.n + unitQ() + (e.exp ? T('　｜✍ 詳解 ') + e.exp + unitQ() : '')
+        e.n + unitQ() + (e.exp ? T('　｜✍ 詳解 ') + e.exp + unitQ() + (e.rv ? '' : T('　｜尚未複查')) : '')
         + (st ? T('　｜作答 ') + st.n + T(' 次，正確率 ') + pct(st.ok, st.n) + '%' : ''),
         null, '#/paper/' + e.id));
     });
@@ -1044,6 +1044,12 @@
     meta.appendChild(el('span', null, (T('第 ') + (quiz.i + 1) + ' / ' + quiz.qs.length + unitQ())));
     meta.appendChild(el('span', null, quiz.mode === 'paper' ? quiz.title + ' · ' + origQ(q.n) : m.title));
     c.appendChild(meta);
+    // 整卷作答的第一題：這一卷沒複查過要先講（2026-12-27 Tony #TDF4 A；e.rv 由 build-index 產）
+    var pe = quiz.mode === 'paper' && quiz.i === 0 && examOf(m.pid);
+    if (pe && pe.exp && !pe.rv) {
+      var rv = el('p', 'muted krev', T('⚠ 這一卷的詳解尚未複查，法條與數字請對照出處。'));
+      rv.appendChild(howLink()); c.appendChild(rv);
+    }
     // 題組短文（閱讀測驗、克漏字）：每一題都自帶一份，單看一題也讀得懂
     if (q.psg) {
       var pb = el('div', 'psg');
@@ -2385,6 +2391,7 @@
     main.appendChild(c);
   }
 
+  function howLink() { var a = el('a', null, T('詳解怎麼查')); a.href = '/exam/explanations/'; a.target = '_blank'; return a; }
   function viewAbout(main) {
     main.appendChild(el('h1', 'pg-h', T('使用說明與版本紀錄')));
     var c = el('div', 'panel'); c.style.padding = '20px';
@@ -2395,6 +2402,8 @@
     c.appendChild(el('p', null,
       T('試題與標準答案取自考選部「考畢試題查詢平臺」公開之考畢試題與測驗式試題標準答案（政府資訊公開資料）。')
       + T('若標準答案有公布更正，本站以更正後的答案為準。站上的詳解與所有文案皆為本站自行撰寫。')));
+    var hw = el('p', null, T('詳解由 AI 協助撰寫並複查，步驟、警語的意思、發現錯誤怎麼告訴我們：'));
+    hw.appendChild(howLink()); c.appendChild(hw);
     c.appendChild(el('h3', 'ph', T('資料存在哪裡')));
     c.appendChild(el('p', null, T('不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳；只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除。換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。')));
     var cl = el('p', 'muted', T('本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 '));

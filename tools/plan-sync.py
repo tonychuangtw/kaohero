@@ -7,6 +7,7 @@ import datetime, json, os, re, shutil, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
 dry = '--dry' in sys.argv; what = ' '.join(a for a in sys.argv[1:] if a != '--dry')
+if what.startswith('-'): sys.exit(f'不認得的參數：{what}（用法：plan-sync.py [--dry] [上架了什麼]）')   # 12/27 有人打 --help，被當成上架內容寫進案子頁
 today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).strftime('%Y-%m-%d')
 def run(*a, cwd=ROOT): return subprocess.run(a, cwd=cwd, capture_output=True, text=True, timeout=300, check=True).stdout.strip()
 STATS = re.compile(r'已上架 [\d,]+ 卷 [\d,]+ 題（詳解.*?）、待上架 [\d,]+ 卷 [\d,]+ 題（[^）]*）')

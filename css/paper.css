@@ -92,6 +92,11 @@ h3{font-size:calc(16.5px * var(--fs,1));font-weight:800;margin:20px 0 4px}
 .klead{color:var(--dim);font-size:calc(15px * var(--fs,1));margin:0 0 18px;max-width:52em}
 .kmut{color:var(--dim);font-size:calc(13.5px * var(--fs,1))}
 .kcta{margin:18px 0 26px}
+.krev{margin:0 0 14px;font-size:calc(13.5px * var(--fs,1));color:var(--dim)}
+.krev a{color:inherit;text-decoration:underline}
+.ktw{overflow-x:auto}
+.ktb{border-collapse:collapse;font-size:calc(14px * var(--fs,1))}
+.ktb th,.ktb td{padding:7px 16px 7px 0;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
 .kbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:11px;
   padding:11px 18px;font-size:calc(15.5px * var(--fs,1));font-weight:700;
   border:1px solid var(--brand);background:var(--brand);color:var(--on-brand)}

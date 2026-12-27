@@ -535,14 +535,14 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
     查名稱的程式原本只看出處行、只認條例辦法等字尾，模型也沒有解釋原文。現在 `rare()` 會列出查無又少見的要點／規定／作業程序名稱，`juds()` 附解釋原文；查一號解釋用 `python3 tools/jud.py 613`（813 號抓不到）
   - 說法跟規定原文相反、出處指錯部（12/23 第 104 份：報案三聯單寫「不得開立」，原文是「得以書函核實答覆」；兵役證明寫「依命題當時施行細則」，其實在核發辦法第 8 條）：
     模型沒有那部規定的原文。`tools/police-rules.json` 存受理報案、單一窗口、警勤區規定，`prules()` 自動附；已廢止的法規由 `laws()` 在標題標「⚠ 已於…廢止」。行政規則原文多半在 6laws.net/6law/law3/<名稱>.htm
-  - 抽驗單要用 `check ok|bad N` 簽（手改單要附證據：`check ok N 證據.json "備註"`，每題一筆 q／src／quote），沒簽的卷 `release-next.js` 不讓上架；`check open` 是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
+  - 抽驗單要用 `check ok|bad N` 簽（手改單要附證據：`check ok N 證據.json "備註"`，每題一筆 q／src／quote），沒簽的卷 `release-next.js` 不讓上架；`check open`、`check pre` 都是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
   - 訊息有「safeguards flagged」：換 Opus 5.5 試一次，再擋就進 `blocked.json`、不重送、問 Tony。⛔ 不改寫題目或提示詞去閃
   - 改 index.html、app.js 這些站台檔也要先拿 `~/.cache/kaohero-exp-commit.lock`：12/23 沒拿，批次看到沒提交的檔，約 60 份當輪沒套用
   - log「沒寫齊：success… safeguards flagged this message」（獸醫病原、毒物類的卷會遇到）＝模型安全過濾誤擋；處理照上一條
   週額度分段只擋「開新的一卷」，規則在 `cap()`；log「不開新卷：週額度 N%，上限 M%」是在等，不是當掉
   - ⚠ 停檔、額度、逾時讓盲評沒做完的卷只留 `<卷>.part`，下次補盲評。12/22 第一版直接存成做完，20 題沒人評過就進了存疑清單（症狀：log「報 5 取 0」整排、盲評全是 none）
 - **詳解待複核標示**（12/09 #3A）：build-index 把「法條修正已施行（state on）、詳解內文提到改動處（hit）、已上架、不在 `tools/law-checked.json`」的題寫進 `noexp.js` 的 `lawrev`，作答頁與靜態頁顯示「⚠ 這題引用的法條已修正…詳解待複核」；憲法訴訟法 30 排除。改寫或核對後 `python3 tools/law-review.py --ok 'pid#n' … [--fixed]` 再跑 build-index 就消失。逐批核對：`python3 tools/law-review.py --year 113`（或 `--week`、pid）讀題與新舊條文
-- 上架順序由 `release-next.js` 自動排：年度由新到舊（12/08 Tony #NQO7）。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則新年度會排第一、擋住每天上架
+- 上架順序在 `tools/release-order.js`：整組複查過的 → 下次考期近的（`tools/exam-dates.json`，考選部公布新計畫表就補）→ 年度新的（12/27 Tony #TDF4）。別支腳本要用順序就叫它，不自己排。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則會擋住每天上架
 - 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 9 種成功／失敗情境），改 moex-watch／corr-watch 後跑 `python3 test/moex-test.py`。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
 - **待上架區**：題本檔先放進 `js/data/exam/`，pid 列進 `release-queue.json` 的 `queue`（一組＝一種考試的一個年度），`build-index` 就不列它們
   （exp-next／worker 照樣會寫詳解，`build-pages --only` 也不會產頁）。一卷都還沒上架的考試，`build-index` 會把它從 APP_CATS 拿掉。

@@ -30,12 +30,21 @@ const catOrder = {}; spec.cats.forEach((c, i) => catOrder[c.id] = i);
 const examOrder = {}; spec.cats.forEach(c => c.exams.forEach((x, i) => examOrder[x.id] = i));
 const subjOrder = Object.keys(spec.subjects);
 
+// 詳解複查日期 rv（exp-review.py 做完一卷就在 exp-review-log.jsonl 記一行，取最後一次）；沒有 rv＝還沒複查，
+// 作答頁與靜態頁卷首標「詳解尚未複查」（2026-12-27 Tony #TDF4 A）
+const RV = {};
+try {
+  fs.readFileSync(path.join(ROOT, 'tools/exp-review-log.jsonl'), 'utf8').split('\n').filter(l => l.includes('"review"'))
+    .map(l => JSON.parse(l)).filter(r => r.mode === 'review').forEach(r => { const d = r.at.slice(0, 10); if (!(RV[r.pid] > d)) RV[r.pid] = d; });
+} catch (e) { if (e.code !== 'ENOENT') throw e; }
+
 const exams = Object.values(papers).filter(p => !HELD.has(p.id)).map(p => ({
   id: p.id, cat: p.cat, exam: p.exam, stage: p.stage, roc: p.roc, nth: p.nth,
   subj: p.subj, subjName: p.subjName, label: p.title,
   n: p.qs.length,
   exp: p.qs.filter(q => q.exp && q.exp.trim()).length,
   mins: p.mins,
+  rv: RV[p.id],
 })).sort((a, b) =>
   (catOrder[a.cat] - catOrder[b.cat]) || (examOrder[a.exam] - examOrder[b.exam]) ||
   (b.roc - a.roc) || (a.nth - b.nth) ||
@@ -104,11 +113,13 @@ sk.lawrev = {};
 
 if (process.argv.includes('--write')) {
   // 待複核標示改了的卷，靜態頁跟著重產（12/11 noexp 變了靜態頁沒跟上，test.js 現在會擋）
-  let old = {};
+  let old = {}, oldRv = {};
+  try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/exams.js'), 'utf8'))(w); w.APP_EXAMS.forEach(e => { oldRv[e.id] = e.rv; }); } catch (e) {}
   try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); old = w.APP_NOEXP || {}; } catch (e) {}
   const marks = ['lawrev', 'dbt', 'adbt', 'dlt'], sig = (o, p) => JSON.stringify(marks.map(k => [(o[k] || {})[p] || 0, k !== 'lawrev' && (o[k] || {})[p] ? (o.msg || {})[k] || 0 : 0]));   // 措辭改了也算有變
-  const revChanged = [...new Set([].concat(...marks.map(k => Object.keys(old[k] || {}).concat(Object.keys(sk[k])))))]
-    .filter(p => sig(old, p) !== sig(sk, p) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
+  const rvDiff = p => p in oldRv && oldRv[p] !== RV[p];   // 複查日期變了，靜態頁卷首也要跟著改
+  const revChanged = [...new Set([].concat(...marks.map(k => Object.keys(old[k] || {}).concat(Object.keys(sk[k]))), Object.keys(oldRv).filter(rvDiff)))]
+    .filter(p => (sig(old, p) !== sig(sk, p) || rvDiff(p)) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
   // 寫完 noexp.js 之後同步重產、看回傳碼，失敗就整支 exit 1（2026-12-13 夜檢：舊版在 exit 時跑、stdio ignore，失敗照樣回 0）
   const regenPages = () => {
     if (!revChanged.length) return;

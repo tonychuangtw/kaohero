@@ -9,7 +9,7 @@
          node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
          node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
-   上架順序：年度由新到舊，同年照佇列裡的先後（2026-12-08 Tony #NQO7）。每次讀檔都排一次，入列時不用管位置。
+   上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
    輸出一行 JSON：{name, pids, ready, left, queued}；--pop 成功時多 popped:true。 */
 const fs = require('fs'), path = require('path');
@@ -19,8 +19,8 @@ const args = process.argv.slice(2);
 const Q = JSON.parse(fs.readFileSync(QF, 'utf8'));
 global.window = {};   // 題庫檔 require 一次就快取，window 中途不能重設
 const year = g => +(/^\d+/.exec(g.name) || [0])[0];
-const byYear = list => list.sort((a, b) => year(b) - year(a));   // Array.sort 是穩定排序
-byYear(Q.queue);
+const { sort } = require('./release-order');
+sort(Q.queue);
 let skips = {};
 try { skips = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/exp-skips.json'), 'utf8')); } catch {}
 
@@ -165,7 +165,7 @@ if (args.includes('--promote-ready')) {
     if (remaining(g)) return true;
     Q.queue.push(g); names.push(g.name); return false;
   });
-  byYear(Q.queue);
+  sort(Q.queue);
   if (names.length) {
     const temp = QF + '.tmp-' + process.pid;
     fs.writeFileSync(temp, JSON.stringify(Q, null, 1) + '\n');

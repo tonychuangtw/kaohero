@@ -301,6 +301,20 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   });
 }
 
+// 卷首複查標示（2026-12-27 Tony #TDF4 A、#WOII B）：靜態頁跟 exams.js 的 rv 要一致；沒複查的標「尚未複查」，藥師附日期，其他考試不寫日期
+{
+  const bad = [];
+  window.APP_EXAMS.forEach(e => {
+    const f = path.join(ROOT, 'exam', e.id, 'index.html');
+    if (!fs.existsSync(f)) return;
+    const m = fs.readFileSync(f, 'utf8').match(/<p class="krev">([^<]*)/), t = m ? m[1] : '';
+    const want = !e.rv ? (e.exp ? '⚠ 這一卷的詳解尚未複查' : '') : e.exam === 'pharm' ? '詳解複查日期：' + e.rv + '。' : '';
+    if (want ? !t.startsWith(want) : t) bad.push(e.id);
+  });
+  ok(!bad.length, '卷首複查標示跟 exams.js 不一致（跑 node tools/build-pages.js --write）：' + bad.length + ' 卷，例 ' + bad.slice(0, 3));
+  ok(window.APP_EXAMS.filter(e => e.exam === 'pharm').every(e => /^\d{4}-\d\d-\d\d$/.test(e.rv || '')), '藥師有卷沒有複查日期');
+}
+
 // 詳解待複核的對帳：noexp.js 的 lawrev 題數＝靜態頁裡 kexp-law 的數量，逐卷比（2026-12-13 夜檢 seo）
 {
   global.window.APP_NOEXP = undefined;
@@ -548,6 +562,16 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   const ks = [...app.matchAll(/T\('([^']*不會上傳[^']*)'\)/g)].map(m => m[1]);
   ok(ks.length === 2, `app.js 應有兩處「不會上傳」，實得 ${ks.length}`);
   ks.forEach(k => ok(dict.includes(`'${k}':`), `i18n.js 沒有這句的英文：${k.slice(0, 40)}`));
+}
+
+// 上架順序看考期：每種考試都要在 exam-dates.json 有一筆（查不到就空陣列），漏了會靜默排到最後（2026-12-27）
+{
+  const D = require('../tools/exam-dates.json').dates, O = require('../tools/release-order.js');
+  const miss = [...new Set(EXAMS.map(e => e.id).concat(require('../tools/release-queue.json').queue.flatMap(g => g.pids)).map(p => p.split('-')[0]))].filter(p => !Array.isArray(D[p]));
+  ok(!miss.length, `tools/exam-dates.json 少了 ${miss.join('、')}：照考選部計畫表補考期，查不到就填 []`);
+  const g = (name, p) => ({ name, pids: [p] }), r = O.sort([g('115 年遠', 'b-1'), g('110 年近', 'a-1'), g('112 年近', 'a-2'), g('100 年查過', 'b-2'), g('114 年無', 'c-1')],
+    { dates: { a: ['2026-01-01', '2027-01-16'], b: ['2027-02-01'], c: [] }, reviewed: new Set(['b-2']), today: '2026-12-27' }).map(x => x.name).join();
+  ok(r === '100 年查過,112 年近,110 年近,115 年遠,114 年無', '上架順序不對：' + r);
 }
 
 let voidN = 0, altN = 0;

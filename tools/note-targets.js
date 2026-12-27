@@ -52,8 +52,8 @@ for (const pid of Object.keys(skips).sort()) {
 }
 const rank = {};
 if (args.includes('--live')) {
-  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8')), yr = g => parseInt(g.name) || 0;
-  [...R.queue].sort((a, b) => yr(b) - yr(a)).concat(R.preparing || []).forEach((g, i) => g.pids.forEach(p => { rank[p] = i + 1; }));
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
+  require('./release-order').sort([...R.queue]).concat(R.preparing || []).forEach((g, i) => g.pids.forEach(p => { rank[p] = i + 1; }));
 }
 rows.sort((a, b) => (rank[a.pid] || 0) - (rank[b.pid] || 0) || KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
 if (args.includes('--count')) {

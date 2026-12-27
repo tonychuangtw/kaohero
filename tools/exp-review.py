@@ -692,8 +692,8 @@ def sheet(kind, h, **more):
     open(p, 'w', encoding='utf-8').write('\n'.join(out)); c = jload(CHECK); c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': [kind], 'changed': len(h), 'items': h, 'file': p, **more}); jsave(CHECK, c); print(f'{word}抽驗第 {i} 份，{len(h)} 題 → {p}')
     if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【{word}抽驗第 {i} 份】讀 {p}，{len(h)} 題逐題重開出處（條文、教科書頁、算式重算），一題記一筆 {{"q":"pid#n","src":"出處","quote":"那裡的原句或算式"}} 存成 json → python3 tools/exp-review.py check ok {i} <那個 json> "備註"；有錯先用 hand-fix.py 改好再簽。')
 def upcoming(days=7, per=2):
-    """未來 7 天會上架、還沒複查過的題：{pid#n: 那組的名稱}（順序同 release-next.js：年度由新到舊）。"""
-    q = sorted((jload('tools/release-queue.json') or {}).get('queue', []), key=lambda g: -int((re.match(r'\d+', g['name']) or [0])[0]))[:days * per]
+    """未來 7 天會上架、還沒複查過的題：{pid#n: 那組的名稱}（順序照 release-order.js）。"""
+    q = json.loads(run('node', 'tools/release-order.js', str(days * per)).stdout)
     own = {p: g['name'] for g in q for p in g['pids'] if not os.path.exists(f'{ST}/review/{p}.json')}
     js = 'const L=require("./tools/bank-lib.js"),o=[];for(const p of JSON.parse(require("fs").readFileSync(0))){const b=L.get(p).b;for(const n in b)if(b[n].exp)o.push([p,+n,b[n].exp])}console.log(JSON.stringify(o))'
     return {f'{p}#{n}': (own[p], e) for p, n, e in json.loads(run('node', '-e', js, input=json.dumps(list(own))).stdout)}

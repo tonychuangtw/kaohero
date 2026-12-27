@@ -31,7 +31,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'js/data/exam'))) {
 const rank = {};
 try {
   const release = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
-  release.queue.concat(release.preparing || [])
+  require('./release-order').sort(release.queue).concat(release.preparing || [])
     .forEach((g, i) => g.pids.forEach(pid => { rank[pid] = i; }));
 } catch {}
 const rk = pid => (pid in rank ? rank[pid] : 1e9);

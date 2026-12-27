@@ -7,7 +7,7 @@
 import concurrent.futures as cf, fcntl, importlib.util, json, os, re, shutil, subprocess, sys, tempfile
 s = importlib.util.spec_from_file_location('er', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exp-review.py')); R = importlib.util.module_from_spec(s); s.loader.exec_module(R)
 D = R.ST + '/note'; os.makedirs(D, exist_ok=True)
-JS = r"""const fs=require('fs');global.window={};require('./js/data/exams.js');const on=new Set(window.APP_EXAMS.map(e=>e.id)),rq=JSON.parse(fs.readFileSync('tools/release-queue.json','utf8'));
+JS = r"""const fs=require('fs');global.window={};require('./js/data/exams.js');const on=new Set(window.APP_EXAMS.map(e=>e.id)),rq=JSON.parse(fs.readFileSync('tools/release-queue.json','utf8'));require('./tools/release-order.js').sort(rq.queue);
 const f=g=>g.flatMap(x=>x.pids||x.papers||x),soon=f(rq.queue.slice(0,14)),rest=[...f(rq.queue.slice(14)),...f(rq.preparing)],out=[];
 for(const [w,ps] of [['soon',soon],['live',[...on]],['rest',rest]])for(const p of ps){window.APP_EXAM_PAPERS={};const x='./js/data/exam/'+p+'.js';delete require.cache[require.resolve(x)];require(x);
 for(const q of window.APP_EXAM_PAPERS[p].qs)if(q.note&&!(q.ref||[]).length&&!q.src)out.push({pid:p,n:q.n,w,note:q.note,basis:q.basis||''})}

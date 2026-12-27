@@ -123,6 +123,14 @@ function doubt(q) {
 }
 /* 判定有誤（dbt）的詳解預設收合，只留正解與警語；改寫後標示消失就恢復（2026-12-27 夜檢） */
 function fold(q, html) { return ((window.APP_NOEXP.dbt || {})[q.pid] || []).includes(q.n) ? '<details class="kexp-fold"><summary>仍要看這份待改寫的詳解</summary>' + html + '</details>' : html; }
+/* 卷首一行：沒複查過的卷標「尚未複查」；藥師卷附複查日期（2026-12-27 Tony #TDF4 A、#WOII B） */
+const HOW = '/exam/explanations/';
+const RV_SHOW = ['pharm'];
+function reviewLine(e) {
+  const how = '<a href="' + HOW + '">詳解怎麼查</a>';
+  if (!e.rv) return e.exp ? '<p class="krev">⚠ 這一卷的詳解尚未複查，法條與數字請對照出處。' + how + '</p>' : '';
+  return RV_SHOW.includes(e.exam) ? '<p class="krev">詳解複查日期：' + e.rv + '。' + how + '</p>' : '';
+}
 /* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
 function lawAmend(q) {
   const l = ((window.APP_NOEXP.lawrev || {})[q.pid] || {})[q.n];
@@ -203,6 +211,7 @@ function pageHtml(e, paper) {
   out.push('<p class="klead">本卷共 <b>' + e.n + '</b> 題，其中 <b>' + e.exp + '</b> 題附有本站自撰的逐題詳解。' +
     '題目與標準答案取自考選部「考畢試題查詢平臺」的公開資料；詳解由本站撰寫並標註出處。' +
     '本頁列出全部題目與標準答案，並免費試讀前 ' + PREVIEW + ' 題的詳解；其餘詳解在線上作答時逐題顯示。</p>');
+  out.push(reviewLine(e));
   out.push('<p class="kcta"><a class="kbtn" href="/#/paper/' + esc(e.id) + '">▶ 線上作答這一卷（' + e.n + ' 題，建議 ' + e.mins + ' 分鐘）</a></p>');
   out.push('<ol class="klist">');
   paper.qs.forEach((q, i) => { q.pid = e.id; out.push(qHtml(q, e.label.replace(/\s+/g, ' ').trim(), i)); });
@@ -217,7 +226,7 @@ function pageHtml(e, paper) {
   out.push('<p class="kfine">題目與標準答案來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）。' +
     '最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>');
   out.push('</main>');
-  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="/#/about">使用說明</a></footer>');
+  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="' + HOW + '">詳解怎麼查</a>　·　<a href="/#/about">使用說明</a></footer>');
   out.push(SHELL.HIT + SHELL.CLARITY + '</body></html>');
   return out.join('\n');
 }
@@ -263,7 +272,7 @@ function shellHead(title, desc, url, ld, cur, noindex) {
 function shellFoot(out) {
   out.push('<p class="kfine">題目與標準答案來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）。最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>');
   out.push('</main>');
-  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="/essay/">申論題庫</a>　·　<a href="/#/about">使用說明</a></footer>');
+  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="/essay/">申論題庫</a>　·　<a href="' + HOW + '">詳解怎麼查</a>　·　<a href="/#/about">使用說明</a></footer>');
   out.push(SHELL.HIT + SHELL.CLARITY + '</body></html>');
   return out.join('\n');
 }
@@ -503,6 +512,8 @@ function mockIndexHtml() {
 if (WRITE && !ONLY && !LIMIT) {
   fs.mkdirSync(OUT, { recursive: true });
   put(path.join(OUT, 'index.html'), indexHtml(), '/exam/');
+  fs.mkdirSync(path.join(OUT, 'explanations'), { recursive: true });
+  put(path.join(OUT, 'explanations/index.html'), require('./how-page.js')({ EXAMS, HUBS, SITE, TODAY, ROOT, HOW, esc, fmt, hubName, shellHead, shellFoot }), HOW);
   HUBS.forEach(h => {
     const dir = path.join(OUT, h.x.id);
     fs.mkdirSync(dir, { recursive: true });
@@ -524,7 +535,7 @@ if (WRITE && !ONLY && !LIMIT) {
   const LM = Object.values(LASTMOD).sort().pop() || TODAY;   // 首頁跟著最新一頁走
   const u = (loc, pri) => '  <url><loc>' + SITE + loc + '</loc><lastmod>' + (LASTMOD[loc] || LM) + '</lastmod><priority>' + pri + '</priority></url>';
   /* sitemap 只放還讓 Google 收的頁（INDEX_KEEP，見檔頭 H1 那段）；noindex 的頁不列 */
-  const urls = [u('/', '1.0'), u('/exam/', '0.9')];
+  const urls = [u('/', '1.0'), u('/exam/', '0.9'), u(HOW, '0.6')];
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
   urls.push(u('/mock/', '0.9'));
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));

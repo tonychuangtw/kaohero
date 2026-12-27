@@ -25,8 +25,8 @@ git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid   # 只准用在這個測試 repo；正式 repo 出現這個值 test.js 會擋（2026-12-22）
-cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,static-shell.js,asset-hash.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
-cp "$SRC"/test/{test.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
+cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,release-order.js,exam-dates.json,build-index.js,build-pages.js,how-page.js,static-shell.js,asset-hash.js,home-stats.js,index-keep.js,answer-pages.js,build-essay-pages.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
+cp "$SRC"/test/{test.js,index-check.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py
@@ -36,6 +36,8 @@ export PING_LOG="$W/ping.txt" RELEASE_PLANSYNC="echo PLANSYNC"      # 案子頁�
 # 假部署：把 repo 同步到假網站；DEPLOY_FAIL 存在就失敗
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
 mkdir "$W/site"
+# 版型、樣式改了還沒提交時，副本裡的舊靜態頁要先全量重產，否則 test.js 每種情境都擋（2026-12-27）
+node tools/build-index.js --write >/dev/null; node tools/build-pages.js --write >/dev/null; node tools/build-essay-pages.js --write >/dev/null
 git add -A; git commit -q -m base; git push -q
 python3 -m http.server $PORT --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
 export REVIEW_STATE="$W/review"   # 不讀正式的抽驗紀錄；缺檔會停放，所以給一份空的
@@ -48,7 +50,7 @@ check() { if eval "$2"; then echo "✓ $1"; else echo "✗ $1"; sed 's/^/    /' 
 clean() { [ -z "$(git status --porcelain)" ]; }
 said() { grep -q "$1" "$W/tg.txt"; }
 run() { inrepo; bash tools/daily-release.sh; }
-second() { node -pe 'const q=JSON.parse(require("fs").readFileSync("tools/release-queue.json","utf8")).queue;q.sort((a,b)=>parseInt(b.name)-parseInt(a.name));q['"$1"'].pids[0]'; }
+second() { node -pe 'const q=JSON.parse(require("fs").readFileSync("tools/release-queue.json","utf8")).queue;require("./tools/release-order.js").sort(q);q['"$1"'].pids[0]'; }
 corrupt() { node -e 'const fs=require("fs"),f="js/data/exam/"+process.argv[1]+".js";fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace("✅ (","✅ ["))' "$1"; git commit -qam corrupt; git push -q; }
 
 if part 1; then
@@ -71,7 +73,7 @@ reset; ( exec 7> "$W/cache/kaohero-exp-commit.lock"; flock 7; sleep 8 ) & sleep 
 wait %2 2>/dev/null
 # 新卷帶「詳解待複核」：build-index 寫進 noexp.js，靜態頁要先產再測，否則 test.js 對帳擋下（2026-12-13 夜檢）
 reset; node -e '
-const fs=require("fs"),Q=JSON.parse(fs.readFileSync("tools/release-queue.json"));Q.queue.sort((a,b)=>parseInt(b.name)-parseInt(a.name));
+const fs=require("fs"),Q=JSON.parse(fs.readFileSync("tools/release-queue.json"));require("./tools/release-order.js").sort(Q.queue);
 const pid=Q.queue[0].pids[0];global.window={};require(process.cwd()+"/js/data/exam/"+pid+".js");const q=window.APP_EXAM_PAPERS[pid].qs.find(q=>q.exp);
 const f="tools/law-impact.json",I=JSON.parse(fs.readFileSync(f));I.push({law:"測試法",art:"1",what:"mod",date:20260101,found:"2026-01-01",state:"on",hit:[pid+"#"+q.n],qs:[]});
 fs.writeFileSync(f,JSON.stringify(I))'; git commit -qam lawrev; git push -q; H=$(git rev-parse HEAD)
