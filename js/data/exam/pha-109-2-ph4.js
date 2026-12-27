@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
     "olanzapine"
    ],
    "a": 3,
-   "exp": "✅ (D) 抗精神病藥（如 olanzapine）會干擾正腎上腺素運輸體，抑制 ¹²³I-MIBG 的攝取而影響造影結果，檢查前須停藥 7～10 天以上。\n❌ (A) tramadol 對此類造影的干擾不需長時間停藥。\n❌ (B) amlodipine 屬鈣離子阻斷劑，也會干擾 MIBG 的攝取與滯留，但停藥約 48 小時即可，不需 7～10 天。\n❌ (C) salmeterol 為吸入型 β2 作用劑，全身影響小。\n📚 出處：核醫造影檢查前用藥須知（¹²³I-MIBG）"
+   "exp": "✅ (D) olanzapine 會干擾 ¹²³I-MIBG 的攝取而影響造影結果，建議停藥時間為 7～10 天。\n❌ (A) tramadol 也會干擾攝取，但建議停藥約 24 小時即可。\n❌ (B) amlodipine 屬鈣離子阻斷劑，建議停藥約 48 小時即可。\n❌ (C) salmeterol 屬擬交感神經藥，建議停藥約 24 小時即可。\n📚 出處：EANM 腎上腺素造影（¹²³I-MIBG）指引，藥物干擾與建議停藥時間表"
   },
   {
    "n": 54,
