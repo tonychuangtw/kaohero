@@ -31,7 +31,7 @@ module.exports = ({ EXAMS, HUBS, SITE, TODAY, ROOT, HOW, esc, fmt, hubName, shel
   h('查了還不能確定的，會標出來');
   out.push('<ul>' + [['dbt'], ['adbt'], ['dlt']].filter(([k]) => cnt(k)).map(([k]) => '<li>' + esc(X.msg[k]) + '（目前 ' + fmt(cnt(k)) + ' 題）</li>').join('') +
     '<li>引用的法條後來修正：標「詳解待複核」，附上條文連結（目前 ' + fmt(cnt('lawrev')) + ' 題）</li>' +
-    '<li>官方答案與現行法規或教科書不一致：不硬寫詳解，改寫一段提醒，說明官方答案是什麼、哪裡不同</li></ul>');
+    '<li>官方答案與現行法規或教科書不一致：不硬寫詳解，改寫一段提醒，說明官方答案是什麼、哪裡不同（<a href="/exam/pharm/disputed/">藥師的整理在這裡</a>）</li></ul>');
   h('發現錯誤怎麼告訴我們');
   p('寫信到 <a href="mailto:' + esc(mail) + '">' + esc(mail) + '</a>，附上考試、年度、科目與題號，說明哪一句有問題；有出處更好。');
   p('收到後會重開出處核對：有依據就改寫，查不到依據就先標存疑，不會只憑印象改。');

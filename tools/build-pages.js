@@ -124,7 +124,7 @@ function doubt(q) {
 /* 判定有誤（dbt）的詳解預設收合，只留正解與警語；改寫後標示消失就恢復（2026-12-27 夜檢） */
 function fold(q, html) { return ((window.APP_NOEXP.dbt || {})[q.pid] || []).includes(q.n) ? '<details class="kexp-fold"><summary>仍要看這份待改寫的詳解</summary>' + html + '</details>' : html; }
 /* 卷首一行：沒複查過的卷標「尚未複查」；藥師卷附複查日期（2026-12-27 Tony #TDF4 A、#WOII B） */
-const HOW = '/exam/explanations/';
+const HOW = '/exam/explanations/', DISPUTED = '/exam/pharm/disputed/';
 const RV_SHOW = ['pharm'];
 function reviewLine(e) {
   const how = '<a href="' + HOW + '">詳解怎麼查</a>';
@@ -378,7 +378,8 @@ function hubHtml(h) {
   if (ESSAY_EXAMS[x.id]) out.push('<p>申論題：歷屆申論試題與參考答題架構在 <a href="/essay/">申論題庫</a>。</p>');
   const ans = ANSWERS.filter(a => a.exam === x.id);
   if (ans.length) out.push('<p>考後對答案：' + ans.map(a => '<a href="' + a.loc + '">' + a.label + '答案' + (a.ready ? '與對分' : '（公布後更新）') + '</a>').join('　') + '</p>');
-  if (x.id === 'pharm') out.push('<p>考前衝刺：<a href="/#/sprint/pharm">藥師考前 50 題衝刺卷</a>（六科固定 50 題，每個人同一份，每題附詳解）</p>');
+  if (x.id === 'pharm') out.push('<p>考前衝刺：<a href="/#/sprint/pharm">藥師考前 50 題衝刺卷</a>（六科固定 50 題，每個人同一份，每題附詳解）</p>',
+    '<p>送分與爭議題：<a href="' + DISPUTED + '">藥師歷年送分、更正答案與爭議題</a>（依年度與科目整理，附出處）</p>');
   out.push(...SHELL.ankiHtml(x.id));
   factsHtml(h, name).forEach(t => out.push(t));
   out.push('<p class="kmut">年度：' + years.map(y => '<a href="#y' + y + '">' + y + '</a>').join('　') + '</p>');
@@ -515,6 +516,8 @@ if (WRITE && !ONLY && !LIMIT) {
   put(path.join(OUT, 'index.html'), indexHtml(), '/exam/');
   fs.mkdirSync(path.join(OUT, 'explanations'), { recursive: true });
   put(path.join(OUT, 'explanations/index.html'), require('./how-page.js')({ EXAMS, HUBS, SITE, TODAY, ROOT, HOW, esc, fmt, hubName, shellHead, shellFoot }), HOW);
+  fs.mkdirSync(path.join(OUT, 'pharm/disputed'), { recursive: true });
+  put(path.join(OUT, 'pharm/disputed/index.html'), require('./disputed-page.js')({ EXAMS, SITE, TODAY, DISPUTED, esc, fmt, loadPaper, figSrc, shellHead, shellFoot }), DISPUTED);
   HUBS.forEach(h => {
     const dir = path.join(OUT, h.x.id);
     fs.mkdirSync(dir, { recursive: true });
@@ -536,7 +539,7 @@ if (WRITE && !ONLY && !LIMIT) {
   const LM = Object.values(LASTMOD).sort().pop() || TODAY;   // 首頁跟著最新一頁走
   const u = (loc, pri) => '  <url><loc>' + SITE + loc + '</loc><lastmod>' + (LASTMOD[loc] || LM) + '</lastmod><priority>' + pri + '</priority></url>';
   /* sitemap 只放還讓 Google 收的頁（INDEX_KEEP，見檔頭 H1 那段）；noindex 的頁不列 */
-  const urls = [u('/', '1.0'), u('/exam/', '0.9'), u(HOW, '0.6')];
+  const urls = [u('/', '1.0'), u('/exam/', '0.9'), u(HOW, '0.6'), u(DISPUTED, '0.8')];
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
   urls.push(u('/mock/', '0.9'));
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));

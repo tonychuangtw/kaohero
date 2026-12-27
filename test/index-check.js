@@ -16,7 +16,7 @@ module.exports = function (ROOT, EXAMS) {
   const locs = [...xml.matchAll(/<loc>https:\/\/kaohero\.com([^<]*)<\/loc>/g)].map(m => m[1]);
   const inMap = new Set(locs);
   // 該收的：首頁、兩個總覽、保留考試的考試頁＋模考頁＋每一卷
-  const want = new Set(['/', '/exam/', '/mock/', '/exam/explanations/']);
+  const want = new Set(['/', '/exam/', '/mock/', '/exam/explanations/', '/exam/pharm/disputed/']);
   EXAMS.filter(e => kept(e.exam)).forEach(e => ['/exam/' + e.exam + '/', '/mock/' + e.exam + '/', '/exam/' + e.id + '/'].forEach(x => want.add(x)));
   require(path.join(ROOT, 'tools/answer-pages.js')).locs().filter(a => kept(a.exam)).forEach(a => want.add(a.loc));
   say([...want].filter(x => !inMap.has(x)), '該給 Google 收卻不在 sitemap.xml');
