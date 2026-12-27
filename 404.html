@@ -9,7 +9,8 @@
 // 網址不分大小寫（shared.md §16）：本站實際路徑全是小寫，有大寫就轉成小寫再試一次。
 // Cloudflare Pages 有這個檔就會用它回 404（沒有的話會把每個不存在的路徑都回首頁、狀態 200）。
 (function () {
-  var p = location.pathname, l = p.toLowerCase();
+  // 開頭的多個斜線收成一個：不收的話 //別的網站/Abc 會被當成別人的網址，把訪客帶走（2026-12-28）
+  var p = location.pathname, l = p.toLowerCase().replace(/^[\/\\]+/, '/');
   if (p !== l) location.replace(l + location.search + location.hash);
 })();
 </script>

@@ -546,6 +546,18 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   ok(/!q\.exp\s*&&\s*!q\.note/.test(src), 'build-index.js 的修法待複核又只看 q.exp 了：只有勘誤的題會漏掉，條件要寫成 (!q.exp && !q.note)');
 }
 
+/* 404 頁轉小寫（2026-12-28）：真的執行 404.html 那段程式。//別的網站/Abc 不收斜線就 replace，瀏覽器會開到別人的網站 */
+{
+  const js = /<script>([\s\S]*?)<\/script>/.exec(fs.readFileSync(path.join(ROOT, '404.html'), 'utf8'))[1];
+  const go = u => { const l = new URL(u); let to = null;
+    new Function('location', js)({ pathname: l.pathname, search: l.search, hash: l.hash, replace: x => { to = new URL(x, u).href; } }); return to; };
+  const S = 'https://kaohero.com';
+  for (const p of ['//Evil.test/Abc', '///Evil.test/Abc', '/\\Evil.test/Abc', '/.//Evil.test/Abc'])
+    ok(go(S + p) === S + '/evil.test/abc', '404.html 會把訪客帶到別的網站：' + p + ' → ' + go(S + p) + '。轉小寫後要 .replace(/^[\\/\\\\]+/, \'/\')');
+  ok(go(S + '/Exam/?A=B#X') === S + '/exam/?A=B#X', '404.html 要把大寫路徑轉小寫、參數與 # 原樣留著');
+  ok(go(S + '/nosuch/') === null, '404.html 對全小寫的路徑不能再轉址（會無限重載）');
+}
+
 /* Clarity 熱點圖試點（2026-12-20）：四個環節漏一個就等於沒裝或錄到敏感內容，所以改成自動檢查 */
 {
   const idx = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
