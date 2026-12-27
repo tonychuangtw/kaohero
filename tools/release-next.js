@@ -194,6 +194,8 @@ function unsigned(pids) {
   const keys = [...(c.list || []).filter(x => x.status !== 'ok').flatMap(x => x.papers), ...(c.pool || []).map(x => x.join('/'))].filter(k => k.startsWith('blank/'));
   const bad = new Set();
   for (const k of keys) try { for (const r of JSON.parse(fs.readFileSync(path.join(S, k + '.json'), 'utf8')).rows) if (r.take) bad.add(r.p.pid); } catch { }
+  // 上架前抽驗錯 2 題以上、加抽的單還沒簽：那幾組先不放（2026-12-27 夜檢）
+  for (const x of c.list) if (x.status !== 'ok') (x.hold || []).forEach(p => bad.add(p));
   return pids.filter(p => bad.has(p));
 }
 
