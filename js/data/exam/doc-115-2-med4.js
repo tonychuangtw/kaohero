@@ -462,7 +462,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "長期臥床無反應的病患，開閉眼、肢體動作、腦幹反射與呼吸型態皆為 Full Outline of Unresponsiveness score 評估的項目"
    ],
    "a": 1,
-   "exp": "✅ (B) 「坐立難安、激動」在嬰幼兒 GCS 語言項目評為 3 分（此敘述最不適當）：兒童版 GCS 語言項目中，「持續激動不安」（irritable, restless）評為 4 分；3 分對應的是「對疼痛哭泣」。\n❌ (A) 語言表達反應在嬰幼兒與較大兒童的評估不同：正確，嬰幼兒以哭聲與互動性取代言語內容，故有專用的兒童版量表。\n❌ (C) 「可定位疼痛」在動作項目評為 5 分：正確，動作項目 6 分為依指令動作、5 分為定位疼痛、4 分為對痛回縮。\n❌ (D) FOUR score 評估開閉眼、肢體動作、腦幹反射與呼吸型態：正確，這四個面向正是 Full Outline of Unresponsiveness 的四大項目，特別適用於插管而無法評估語言的病人。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，意識障礙評估章；Wijdicks EF et al.《Validation of a New Coma Scale: The FOUR Score》, Ann Neurol 2005。"
+   "exp": "✅ (B) 「坐立難安、激動」在嬰幼兒 GCS 語言項目評為 3 分（此敘述最不適當）：嬰幼兒版 GCS 語言項目中，「坐立難安、激動」（restless, agitated）評為 2 分；3 分對應的是「持續易怒」（persistently irritable），4 分為哭鬧但可安撫，5 分為適當字詞或社交性微笑、可注視追視，1 分為無反應。\n❌ (A) 語言表達反應在嬰幼兒與較大兒童的評估不同：正確，嬰幼兒以哭聲與互動性取代言語內容，故有專用的兒童版量表。\n❌ (C) 「可定位疼痛」在動作項目評為 5 分：正確，動作項目 6 分為依指令動作、5 分為定位疼痛、4 分為對痛回縮。\n❌ (D) FOUR score 評估開閉眼、肢體動作、腦幹反射與呼吸型態：正確，這四個面向正是 Full Outline of Unresponsiveness 的四大項目，特別適用於插管而無法評估語言的病人。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，意識障礙評估章；Wijdicks EF et al.《Validation of a New Coma Scale: The FOUR Score》, Ann Neurol 2005。"
   },
   {
    "n": 33,

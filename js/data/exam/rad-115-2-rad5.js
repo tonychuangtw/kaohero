@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
     "BSF與射源距離無關"
    ],
    "a": 2,
-   "exp": "✅ (C) 隨射束品質提高，BSF 約在半值層 2 mm Cu 附近達峰值。再提高能量，散射更偏向前方，BSF 通常下降。\n❌ (A) 對 250 kV 射束，擴大照野可增加回到測量點的散射貢獻。\n❌ (B) 8 MV 光子較鈷-60 光子更偏向前向散射，其散射因子較小。\n❌ (D) 固定射束品質及測量點照野時，比值中的距離效應大致抵消。\n📚 出處：[IAEA《Radiation Oncology Physics》第6章〈Photon Beams〉，峰值散射因子](https://international.anl.gov/training/materials/IAEA%20Publications/Radiation%20Oncology%20Physics%20Handbook/Radiation%20Oncology%20Physics%20-%20Slides%20-%20pdf/Chapter_06_Photon_beams.pdf)"
+   "exp": "✅ (C) 隨射束品質提高，BSF 約在半值層 1 mm Cu 附近達峰值，2 mm Cu 已過峰值。再提高能量，散射更偏向前方，BSF 通常下降。\n❌ (A) 對 250 kV 射束，擴大照野可增加回到測量點的散射貢獻。\n❌ (B) 8 MV 光子較鈷-60 光子更偏向前向散射，其散射因子較小。\n❌ (D) 固定射束品質及測量點照野時，比值中的距離效應大致抵消。\n📚 出處：[IAEA《Radiation Oncology Physics》第6章〈Photon Beams〉，峰值散射因子](https://international.anl.gov/training/materials/IAEA%20Publications/Radiation%20Oncology%20Physics%20Handbook/Radiation%20Oncology%20Physics%20-%20Slides%20-%20pdf/Chapter_06_Photon_beams.pdf)"
   },
   {
    "n": 39,
