@@ -1,9 +1,8 @@
-# Cloudflare Pages 回應標頭（2026-12-19 夜檢）
-# 靜態頁載 /js/hit.js 不帶版本號（改統計不用重產六千多頁），快取改 5 分鐘讓更新很快生效
+# Cloudflare Pages 回應標頭（2026-12-19 夜檢；12/29 改）
+# 靜態頁載 hit.js、clarity.js 不帶版本號（改統計不用重產六千多頁），更新要很快生效。
+# ⚠ 不要改回 max-age=300：kaohero.com 的網域設定會把短於 4 小時的快取蓋成 14400（只有 pages.dev 照給）。
+#   no-cache＝瀏覽器每次先問有沒有新版，沒變就回 304、不重新下載
 /js/hit.js
-  Cache-Control: public, max-age=300
-# clarity.js 靜態頁同樣不帶版本號（2026-12-28 補：原本漏設）
-# ⚠ 12/28 實測：這兩條只在 kaohero.pages.dev 生效，kaohero.com 回的仍是 max-age=14400，
-#   所以看過的訪客最久 4 小時才拿到新版；要改得動 Cloudflare 網域設定
+  Cache-Control: no-cache
 /js/clarity.js
-  Cache-Control: public, max-age=300
+  Cache-Control: no-cache
