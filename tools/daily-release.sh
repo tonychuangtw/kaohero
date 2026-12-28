@@ -54,7 +54,8 @@ undo() {
 }
 
 WHY='g=>"「"+g.name+"」有 "+(g.left?g.left+" 題詳解沒寫完":g.nocheck?"讀不到抽驗紀錄 check.json":g.law?g.law+" 題引的法條修過、還沒核對":g.unsigned+" 卷的詳解抽驗還沒簽核")'
-# 同一組被擋第幾天（記在 kaohero-release-lawhold：組名、天數、日期），印天數
+# 同一組被擋第幾天（記在 kaohero-release-lawhold：組名、天數、日期），印天數。$1 一律是不帶「」的組名，
+# 「全擋」與「跳過、放後面的」兩條路共用，天數才接得上（2026-12-28 夜檢）
 holdday() {
   local f="$CACHE/kaohero-release-lawhold" today="${RELEASE_TODAY:-$(TZ=Asia/Taipei date +%F)}" n=1 a b c
   [ -f "$f" ] && IFS=$'\t' read -r a b c < "$f"
@@ -64,14 +65,17 @@ holdday() {
 }
 # 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K、HELD
 prepare() {
-  PIDS=""; NAME=""; K=0; HELD=""
+  PIDS=""; NAME=""; K=0; HELD=""; HELDN=""; HELDP=""
   local out
   while [ $K -lt "$1" ]; do
     out=$(node tools/release-next.js --pop)
     if [ "$(js '!!x.popped' "$out")" != true ]; then
-      [ $K -gt 0 ] && HELD=$(js '!x.name?"":[x].map('"$WHY"').join("；")' "$out")   # 後面沒有能放的了
+      if [ $K -gt 0 ]; then   # 後面沒有能放的了
+        HELD=$(js '!x.name?"":[x].map('"$WHY"').join("；")' "$out"); HELDN=$(js 'x.name||""' "$out"); HELDP=$(js '(x.pids||[]).join(" ")' "$out")
+      fi
       break
     fi
+    HELDN=$(js '(x.skipped[0]||{}).name||""' "$out"); HELDP=$(js 'x.skipped.flatMap(g=>g.pids||[]).join(" ")' "$out")
     HELD=$(js 'x.skipped.map('"$WHY"').join("；")' "$out")   # 被跳過的組與原因：上架通知要講、也要叫線
     PIDS="$PIDS $(js 'x.pids.join(" ")' "$out")"
     NAME="${NAME:+$NAME＋}$(js 'x.name' "$out")"
@@ -85,7 +89,7 @@ prepare() {
 }
 
 release() {
-  local st queued name left note="" err ok i p bad n nq blank law rem paths
+  local st queued name left note="" err ok i p bad n nq blank law rem paths up nt
   PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt)
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
@@ -186,11 +190,18 @@ release() {
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
     # 上架前預警（--upcoming-notes）：有內容才放進日報，出錯寫進 $LOG，不再 2>/dev/null 吞掉（12/12 夜檢）
     up=$(node tools/release-next.js --upcoming-notes 2>> "$LOG") || { log "release-next --upcoming-notes 失敗（rc=$?），日報少了上架前預警那行"; up=""; }
+    # 勘誤待看：剛上架的與未來 7 天要上的卷裡，跳過沒寫詳解、還沒看要不要寫勘誤的題（2026-12-28 夜檢；只提醒、不擋上架）
+    nt=$(node tools/note-targets.js --count --week 2>> "$LOG" | grep -oE '待看 [0-9]+' | grep -oE '[0-9]+') || nt=""
+    if [ "${nt:-0}" -gt 0 ]; then
+      note="$note
+📝 站上和未來 7 天要上的卷有 $nt 題還沒看要不要寫勘誤，已叫本線補。"
+      bash "$WAKE" kaohero --say "系統派工（daily-release）：站上與未來 7 天要上架的卷有 $nt 題勘誤待看。node tools/note-targets.js --week 看題目，查證後寫勘誤（set-note.js）、補詳解，或記判定不寫（note-pass.js）。線本體做、不開批次；不擋上架，做完本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
+    fi
     if [ -n "$HELD" ]; then
-      local hd icon="⏸"; hd=$(holdday "${HELD%%」*}」"); [ "$hd" -ge 2 ] && icon="🔴"
+      local hd icon="⏸"; hd=$(holdday "$HELDN"); [ "$hd" -ge 2 ] && icon="🔴"
       note="$note
 $icon 這幾組先跳過$([ "$hd" -ge 2 ] && echo "（第 $hd 天）")：$HELD。今天放了 $K 組，已叫本線處理，處理完隔天早上 7 點自動上架。"
-      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架$HELD，今天跳過、放了其他 $K 組。修法題：node tools/release-next.js --law --json 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
+      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架$HELD，今天跳過、放了其他 $K 組。修法題：node tools/release-next.js --law --json $HELDP 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
     fi
     # 案子頁的組數、題數、放完日自動更新（2026-12-27 夜檢：頁上停在 12/20）；失敗要進今天的通知（2026-12-28 夜檢，以前只記 log）
     timeout 300 ${RELEASE_PLANSYNC:-python3 tools/plan-sync.py} "上架 $NAME（$n 卷 $nq 題），待上架剩 $rem 組" >> "$LOG" 2>&1 \

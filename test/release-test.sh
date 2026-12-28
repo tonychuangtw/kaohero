@@ -73,6 +73,11 @@ printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P0" > "$REVIEW_STATE/
 RELEASE_PLANSYNC=false RELEASE_TODAY=2026-01-01 run; check "第 1 組被擋：放後面 2 組；案子頁沒更新成功要講" 'said "🆕.*上架 2 組" && said "⏸ 這幾組先跳過" && said "案子頁的數字沒更新成功" && [ ! -d "exam/$P0" ] && grep -q "今天跳過" "$W/wake.txt"'
 : > "$W/tg.txt"; check "被擋的組留在佇列" 'grep -q "\"$P0\"" <(node -p "JSON.stringify(JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")).queue)")'
 RELEASE_TODAY=2026-01-02 run; check "同一組第 2 天還被擋：🔴，其他照放" 'said "🆕.*上架 2 組" && said "🔴 這幾組先跳過（第 2 天）"'
+check "派工帶被擋組的卷號、天數記檔的組名不帶「」" 'grep -q -- "--law --json .*$P0" "$W/wake.txt" && ! grep -q "「" "$W/cache/kaohero-release-lawhold"'
+check "勘誤待看：通知講題數、叫本線" 'said "📝 .*還沒看要不要寫勘誤" && grep -q "note-targets.js --week" "$W/wake.txt"'
+# 前兩天是「跳過、放後面的」，第 3 天變成全部被擋：天數要接得上（2026-12-28 夜檢：兩條路記的組名不一樣，每次都從第 1 天算）
+GN=$(cut -f1 "$W/cache/kaohero-release-lawhold") node -e 'const g=process.env.GN;require("fs").writeFileSync("tools/release-next.js","if(process.argv.length>2){console.log(\"0\");process.exit(0)}console.log("+JSON.stringify(JSON.stringify({name:g,pids:["x-1"],ready:false,left:0,law:3,queued:1,skipped:[]}))+")")'
+: > "$W/tg.txt"; RELEASE_TODAY=2026-01-03 run; check "先跳過 2 天、第 3 天全擋：接著算第 3 天" 'said "🔴.*已連 3 天"'
 fi; if part 2; then
 reset; printf '#!/bin/bash\nexit 1\n' > .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit; run; check "commit 失敗：退回、報 🔴" 'said "🔴.*commit" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$BASE" ]'
 reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod +x "$W/origin.git/hooks/pre-receive"; run; check "push 失敗：照上架、加註" 'said "🆕" && said "推到 GitHub 失敗"'

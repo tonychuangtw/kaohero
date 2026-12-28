@@ -14,6 +14,7 @@ def run(*a, cwd=ROOT): return subprocess.run(a, cwd=cwd, capture_output=True, te
 STATS = re.compile(r'已上架 [\d,]+ 卷 [\d,]+ 題（詳解.*?）、待上架 [\d,]+ 卷 [\d,]+ 題（[^）]*）')
 NOW = re.compile(r'<!-- exp-now -->.*?<!-- /exp-now -->', re.S)
 HEAD = re.compile(r'^(summary: ).*?(?=每天自動上架一小批新題庫)', re.M)
+def core(s): return re.sub(r'(?<=exp-now -->（)\d+/\d+|(?<=tools/exp-stats\.js（)\d+/\d+', '', s)
 def sub1(rx, new, s, page):
     s, n = rx.subn(lambda m: new(m), s, count=1)
     if n != 1: raise SystemExit(f'🔴 plan-sync：{page} 的 summary 格式認不得，沒有改任何一頁')
@@ -38,7 +39,8 @@ def main():
                 s = re.sub(r'(tools/exp-stats\.js（)\d+/\d+(）)', lambda m: m.group(1) + f'{int(today[5:7])}/{int(today[8:])}' + m.group(2), s, count=1)
             if page in ('explanations', 'data-quality'):
                 s = sub1(NOW, lambda m: f'<!-- exp-now -->（{int(today[5:7])}/{int(today[8:])}，腳本產生）{st}<!-- /exp-now -->', s, page)
-            out[f] = re.sub(r'^updated: .*$', f'updated: {today}', s, count=1, flags=re.M)
+            if core(s) != core(open(f, encoding='utf-8').read()):   # 只有日期變就不動那頁，「更新日」才有意義（2026-12-28 夜檢）
+                out[f] = re.sub(r'^updated: .*$', f'updated: {today}', s, count=1, flags=re.M)
         for f, s in out.items(): open(f, 'w', encoding='utf-8').write(s)
     for i in range(3):      # 別條線剛好也在推就重來，每次都從最新的重做
         tmp = tempfile.mkdtemp(prefix='plan-sync-'); d = os.path.join(tmp, 'w')

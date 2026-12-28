@@ -215,7 +215,7 @@ const force = args.includes('--force'), skipped = [];
 let at = 0, out = state(Q.queue[0]);
 const first = out;
 while (!out.ready && !out.nocheck && !force && ++at < Q.queue.length) {
-  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned });
+  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned, pids: out.pids });
   out = state(Q.queue[at]);
 }
 if (!out.ready && !force) { out = first; skipped.length = 0; }   // 沒有一組能放：講第一組的原因

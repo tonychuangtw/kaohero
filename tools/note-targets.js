@@ -4,6 +4,7 @@
    用法：node tools/note-targets.js [--out <檔>] [--limit N] [--skip N] [--list] [--only-live] [--all] [--count]
      --list  只印 pid #題號 與當初跳過的理由（不含題目全文）
      --only-live  只挑已上架的卷（2026-12-11 夜檢：待上架的題混在一起，看不出站上還缺多少）
+     --week  只挑已上架＋未來 7 天要上架的卷（daily-release 每天報這個數，2026-12-28 夜檢）
      --all   連「看過判定不寫勘誤」的題（note-pass.js 記的 nonote）也挑；預設跳過
      --count 只印數量：待看、看過沒寫
 
@@ -28,10 +29,14 @@ const ALL = args.includes('--all');
 global.window = {};
 require(path.join(ROOT, 'js/data/exams.js'));
 const liveSet = new Set(window.APP_EXAMS.map(e => e.id));
+if (args.includes('--week')) {
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
+  require('./release-order').sort([...R.queue]).slice(0, (+process.env.PER_DAY || 2) * 7).forEach(g => g.pids.forEach(p => liveSet.add(p)));
+}
 const rows = [];
 let passed = 0;
 for (const pid of Object.keys(skips).sort()) {
-  if (ONLYLIVE && !liveSet.has(pid)) continue;
+  if ((ONLYLIVE || args.includes('--week')) && !liveSet.has(pid)) continue;
   const hits = skips[pid].filter(s => {
     if (!KIND.includes(kindOf(s))) return false;
     if (s.nonote) { passed++; return ALL; }
