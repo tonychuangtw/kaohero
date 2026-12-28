@@ -418,7 +418,12 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "3週",
     "12週"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布的答案是 (C) 3 週，但各來源的建議不同，現行仿單短得多。\n²⁰¹Tl 氯化鉈現行仿單寫的是：給藥後至少 96 小時（4 天）停止哺乳，並把擠出的母乳丟掉。四個選項沒有一個是 4 天。\n考古題記官方答案；臨床上請依現行仿單與核醫科指示。",
+   "ref": [],
+   "checked": "2026-12-29",
+   "basis": "指引",
+   "src": "Curium 氯化鉈 ²⁰¹Tl 注射液仿單 https://www.curiumpharma.com/wp-content/uploads/Thallous-Chloride-Insert-1.pdf"
   },
   {
    "n": 30,

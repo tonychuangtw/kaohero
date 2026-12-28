@@ -759,7 +759,12 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "僅②③④",
     "①②③④"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布的答案是 (B)，把 ③PET 排除在外。但加馬刀的治療計畫可以把 PET 一起做影像融合：東京大學 2009 年的研究用 Leksell Gamma Knife 4C，就融合了 CT、PET 等影像來修正計畫，PET 可顯示代謝活性高的病灶。\n照現在的做法，①②③④ 都能用，(D) 比較合理。作答記官方答案，觀念上別記成「加馬刀不能用 PET」。",
+   "ref": [],
+   "checked": "2026-12-29",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/19319470/"
   },
   {
    "n": 54,

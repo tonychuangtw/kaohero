@@ -12931,7 +12931,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "103 年第二次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100,
   "rv": "2026-12-23"
  },
@@ -33058,7 +33058,7 @@ window.APP_EXAMS = [
   "subjName": "放射線診斷原理與技術學",
   "label": "113 年第一次　放射線診斷原理與技術學",
   "n": 80,
-  "exp": 73,
+  "exp": 74,
   "mins": 60
  },
  {
@@ -33072,7 +33072,7 @@ window.APP_EXAMS = [
   "subjName": "放射線治療原理與技術學",
   "label": "113 年第一次　放射線治療原理與技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -85907,4 +85907,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "594ec96c2f";
+window.APP_NOEXP_V = "7e383d7176";
