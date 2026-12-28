@@ -33,6 +33,8 @@ module.exports = function (ROOT, EXAMS) {
   say(pages.filter(([, h]) => !h.includes(KEEP.NOINDEX)).map(x => x[0]), '不給 Google 收卻沒有 googlebot noindex');
   say(pages.filter(([, h]) => tags(h).some(t => /"robots"/i.test(t) && /noindex|none/i.test(t))).map(x => x[0]), '用了 robots noindex，會連 Bing 與 AI 搜尋一起擋');
   const hd = path.join(ROOT, '_headers');
+  for (const f of ['hit.js', 'clarity.js']) if (fs.existsSync(hd) && !new RegExp('^/js/' + f.replace('.', '\\.') + '\\n\\s+Cache-Control: private, no-cache$', 'm').test(fs.readFileSync(hd, 'utf8')))
+    bad.push(`_headers 的 /js/${f} 要寫「Cache-Control: private, no-cache」，別的寫法在 kaohero.com 會被蓋成快取 4 小時`);
   if (fs.existsSync(hd) && /x-robots-tag/i.test(fs.readFileSync(hd, 'utf8'))) bad.push('_headers 有 X-Robots-Tag，會擋到全部搜尋引擎');
   return { bad, kept: want.size, rest: pages.length };
 };

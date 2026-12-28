@@ -4,9 +4,9 @@
 const { ver } = require('./asset-hash.js');
 const CSS = '/css/paper.css?v=' + ver('css/paper.css');
 /* 匿名流量計數（推廣企劃 D1），放在每個靜態頁 </body> 前 */
-const HIT = '<script src="/js/hit.js" defer></script>';  // 不帶 ?v=，靠 _headers 的 no-cache更新（2026-12-19 夜檢）
+const HIT = '<script src="/js/hit.js" defer></script>';  // 不帶 ?v=，靠 _headers 的 private, no-cache更新（2026-12-19 夜檢）
 /* Microsoft Clarity 熱點圖試點（2026-12-20 seoaeo 線派工）：腳本自己認網域、敏感頁不錄，說明見 js/clarity.js。
-   同樣不帶 ?v=（靠 _headers 的 no-cache），改內容不用重產頁；加／拿掉這一行才要全量重產 */
+   同樣不帶 ?v=（靠 _headers 的 private, no-cache），改內容不用重產頁；加／拿掉這一行才要全量重產 */
 const CLARITY = '<script src="/js/clarity.js" defer></script>';
 
 const NAV = [['/', '首頁'], ['/exam/', '考試題庫'], ['/mock/', '模擬考'], ['/essay/', '申論題庫'],
