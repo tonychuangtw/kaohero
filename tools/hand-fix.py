@@ -102,5 +102,8 @@ with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
     cnt = '、'.join(f'{t} {len(G[k])}' for k, t in (('exp', '改詳解'), ('note', '改勘誤'), ('drop', '撤回勘誤'), ('ok', '沒錯'), ('open', '查過仍存疑')) if G[k])
     sh('git', 'commit', '-q', '-m', f'[kaohero/claude] 手查 {len(P)} 題（{cnt}）：{A[1]}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
     if sh('git', 'push', '-q', die=False).returncode: sh('git', 'pull', '--rebase', '--autostash', '-q'); sh('git', 'push', '-q')
+if live:   # 部署上線後由 cf-deploy.sh 通知搜尋引擎（2026-12-28 夜檢 seo 3）
+    c = sh('git', 'rev-parse', 'HEAD').stdout.strip(); q = os.path.expanduser('~/.cache/kaohero/indexnow-queue')
+    with open(q, 'a') as fh: fh.writelines(f'{c} /exam/{p}/\n' for p in live)
 n = m.handadd([f'{p["pid"]}#{p["n"]}' for k in ('exp', 'note', 'ok', 'drop') for p in G[k]])   # 查過沒錯、撤回勘誤的也要抽驗（2026-12-27 夜檢）
 print(f'已提交：{cnt}；手改待抽驗累計 {n} 題（滿 {m.EVERY} 題自動開單）')

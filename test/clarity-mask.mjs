@@ -32,6 +32,7 @@ const SPOTS = [
   ['右上角頭像字母', '', '.sync-chip', LETTER], ['右上角頭像的信箱（title）', '', '.sync-chip', EMAIL],
   ['模擬考頁「更改暱稱」按鈕', 'mock', 'button', ME], ['模擬考頁英雄榜，別人', 'mock', '.bd-nk', BOARD], ['模擬考頁英雄榜，自己', 'mock', '.bd-nk', ME],
   ['設定暱稱視窗的輸入框', 'mock', '.dlg-input', ME], ['改完後的「更改暱稱」按鈕', 'mock', 'button', NEW],
+  ['對話框的訊息文字', 'mock', '.dlg-msg', EMAIL],
   ['成績頁排名榜', 'quiz', '.bd-nk', RANK], ['成績頁英雄榜', 'quiz', '.bd-nk', BOARD],
   ['好友頁自己的好友碼', 'friends', 'p', CODE], ['好友頁自己的暱稱', 'friends', 'p', ME],
   ['好友頁朋友的暱稱', 'friends', '#main *', PAL], ['好友頁朋友的好友碼', 'friends', '#main *', PALCODE],
@@ -61,7 +62,7 @@ function watch(PII) {
     .observe(document, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['title', 'aria-label', 'alt', 'placeholder', 'value'] });
 }
 
-const browser = await chromium.launch({ executablePath: exe });
+const browser = await chromium.launch({ executablePath: exe, args: ['--disable-blink-features=AutomationControlled'] }); /* webdriver 要是 false，不然 clarity.js 當成自動化、整支不載 */
 let bad = 0; const errs = [], hits = [], toasts = [];
 const ok = (c, m) => { console.log((c ? '  ✓ ' : '  ✗ ') + m); if (!c) bad++; };
 async function run(body) {
@@ -95,10 +96,11 @@ async function run(body) {
   finally { await ctx.close(); }
 }
 /* 自家測試（?nohit）不載 Clarity（2026-12-28，派工 1228-0927-nw）：站內切頁、同分頁再開靜態頁都不准有送往 clarity.ms 的請求 */
-async function nohit(name, start, want, { noHit = false, noStore = false } = {}) {
+async function nohit(name, start, want, { noHit = false, noStore = false, bot = false } = {}) {
   const ctx = await browser.newContext({ locale: 'zh-TW' }); let n = 0;
   try {
     const page = await ctx.newPage(); page.setDefaultTimeout(15000);
+    if (bot) await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => true }));
     if (noStore) await page.addInitScript(() => Object.defineProperty(window, 'sessionStorage', { get() { throw new Error('擋掉'); } }));
     await page.route('**/*', r => {
       const x = new URL(r.request().url());
@@ -122,6 +124,7 @@ try {
     nohit('首頁起，切 4 頁再開靜態頁', '/?nohit', false),
     nohit('靜態頁起，hit.js 沒載到', '/exam/pharm/?a=1&NoHit', false, { noHit: true }),
     nohit('瀏覽器不給用 sessionStorage', '/?nohit', false, { noStore: true }),
+    nohit('自動化瀏覽器，不帶 ?nohit', '/', false, { bot: true }),
     nohit('對照：不帶 ?nohit 照錄', '/', true),
     run(async ({ page, main, has }) => {          // 模擬考頁：英雄榜、更改暱稱、視窗、提示
       await page.evaluate(() => { location.hash = '#/mock'; }); await has(BOARD); await has('目前：' + ME);
@@ -130,6 +133,7 @@ try {
       await inp.fill(NEW); await page.locator('.dlg-ok').click();
       toasts.push(await page.waitForFunction(() => [...document.querySelectorAll('.toast.on')].map(t => t.textContent).join('') || null).then(h => h.jsonValue()));
       await has('目前：' + NEW);
+      await page.evaluate(m => { window.KHDialog.info('帳號 ' + m); }, EMAIL); await page.locator('.dlg-msg', { hasText: EMAIL }).waitFor();
     }),
     run(async ({ page, main, has }) => {          // 本週排名賽交卷後的成績頁
       await page.evaluate(() => { location.hash = '#/mock'; }); await has(BOARD);

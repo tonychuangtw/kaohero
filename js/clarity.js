@@ -14,7 +14,8 @@
      自己判斷、自己記，不靠 hit.js 先載；讀不到 sessionStorage 也照網址判斷。直接 return，之後站內換頁也不會再載 */
   var off = /[?&]nohit\b/i.test(location.search);
   try { if (off) sessionStorage.setItem('kh-nohit', '1'); else off = !!sessionStorage.getItem('kh-nohit'); } catch (e) { }
-  if (off) return;
+  /* 自動化瀏覽器（Playwright、無頭 Chrome、每日巡檢）沒帶 ?nohit 也不錄（12/29）；只擋這一次，不寫進分頁記號 */
+  if (off || navigator.webdriver) return;
 
   var SENS = { account: 1, plans: 1, admin: 1, friends: 1 };
   function page() {

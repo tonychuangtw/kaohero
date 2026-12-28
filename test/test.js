@@ -628,11 +628,11 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   ok(r === '100 年查過,112 年近,110 年近,115 年遠,114 年無', '上架順序不對：' + r);
 }
 
-/* 暱稱、好友碼、頭像字母的 Clarity 遮蔽（2026-12-28）：js/ 或測試本身有改才開瀏覽器跑一次（約 10 秒），
+/* 暱稱、好友碼、頭像字母的 Clarity 遮蔽（2026-12-28）：js/、index.html 或測試本身有改才開瀏覽器跑一次（約 10 秒），
    過了記在 ~/.cache，沒改就不重跑——exp-worker 每卷都跑這支，不能每次都開瀏覽器 */
 {
   const dir = path.join(ROOT, 'js'), h = require('crypto').createHash('sha1');
-  fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => path.join(dir, f)).concat(path.join(__dirname, 'clarity-mask.mjs'))
+  fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => path.join(dir, f)).concat(path.join(__dirname, 'clarity-mask.mjs'), path.join(ROOT, 'index.html'))
     .forEach(f => h.update(path.basename(f)).update(fs.readFileSync(f)));
   const sum = h.digest('hex'), mark = path.join(require('os').homedir(), '.cache/kaohero/clarity-mask.ok');
   if (!fs.existsSync(mark) || fs.readFileSync(mark, 'utf8').trim() !== sum) {

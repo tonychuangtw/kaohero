@@ -17,6 +17,14 @@ g, m = ib.report(res(indexed=12, crawled=17, error=1), D(2027, 1, 17)); t('有�
 g, m = ib.report(res(indexed=3, crawled=27), D(2027, 1, 13)); t('1/13 當天開始判定', g and '不到 10 頁' in m)
 g, m = ib.report(res(unknown=21, crawled=9), D(2027, 1, 13)); t('沒達標、沒來過過半 → 先補連結', '先補站內連結' in m and '要不要改版' not in m)
 g, m = ib.report(res(unknown=9, crawled=21), D(2027, 1, 13)); t('沒達標、來過沒收居多 → 問要不要改內容', '要不要改版等你決定' in m and '先補站內連結' not in m)
+A, Z = '2026-12-20T01:00:00Z', '2026-12-10T01:00:00Z'
+def at(ts, n, kind='crawled', pre='c'): return {f'{pre}{i}': (kind, 'x', ts) for i in range(n)}
+g, m = ib.report({**res(unknown=20), **at(A, 10)}, D(2027, 1, 13)); t('H1 後爬過 10 頁、收 0 → 內容或信任，不再補連結（就算沒來過的過半）', '內容或信任' in m and '先補站內連結' not in m)
+g, m = ib.report({**res(unknown=21), **at(A, 9)}, D(2027, 1, 13)); t('只爬過 9 頁 → 照舊先補連結', '內容或信任' not in m and '先補站內連結' in m)
+g, m = ib.report({**res(unknown=20), **at(Z, 10)}, D(2027, 1, 13)); t('H1 之前爬的不算', '內容或信任' not in m)
+g, m = ib.report({**res(unknown=21), **at(A, 9)}, D(2027, 1, 13), at(A, 3, pre='m')); t('手動送審的頁也算進爬過幾頁', '來過 12 頁' in m)
+g, m = ib.report({**res(unknown=21), **at(A, 9)}, D(2027, 1, 13), {**at(A, 3, pre='m'), 'mm': ('indexed', 'x', A)}); t('手動送審有一頁被收 → 不判內容問題', '內容或信任' not in m)
+g, m = ib.report({**res(unknown=19, indexed=1), **at(A, 10)}, D(2027, 1, 13)); t('有收錄 → 不走這條', '內容或信任' not in m)
 g, m = ib.report(res(indexed=12, unknown=18), D(2027, 1, 13)); t('達標就不分流', '先補' not in m and '改版' not in m)
 g, m = ib.report(res(unknown=30), D(2027, 1, 12)); t('判定日前不分流', '先補' not in m)
 t('分類', [ib.classify(*a)[0] for a in (('PASS', 'Submitted and indexed'), ('NEUTRAL', 'URL is unknown to Google'), ('NEUTRAL', 'Crawled - currently not indexed', 'x'), ('NEUTRAL', 'Discovered - currently not indexed'), ('', ''))] == ['indexed', 'unknown', 'crawled', 'other', 'error'])

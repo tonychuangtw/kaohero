@@ -54,7 +54,7 @@ async function grab(url, must) {
 const TAG = await grab('https://www.clarity.ms/tag/zw1ibhp08r', 'scripts.clarity.ms');
 const LIB_URL = /https:\/\/scripts\.clarity\.ms\/[^"]+/.exec(TAG)[0], LIB = await grab(LIB_URL, 'clarity');
 
-const browser = await chromium.launch({ executablePath: exe });
+const browser = await chromium.launch({ executablePath: exe, args: ['--disable-blink-features=AutomationControlled'] }); /* webdriver 要是 false，不然 clarity.js 當成自動化、整支不載 */
 async function open(hash, slowTag = 0, login = false) {
   const ctx = await browser.newContext({ locale: 'zh-TW', viewport: { width: 1200, height: 800 } });
   const page = await ctx.newPage(), body = [];

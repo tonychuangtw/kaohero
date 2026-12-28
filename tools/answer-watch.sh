@@ -24,14 +24,16 @@ live() { local want got; want=$(grid < "answer/$1/index.html")
   got=$(curl -s -f -m 20 "$SITE/answer/$1/?r=$(date +%s)") || return 1; [ "$(grid <<< "$got")" = "$want" ]; }
 verify() {   # $1＝最多試幾次，每次隔 ANSWER_WAIT 秒
   [ -s "$PEND" ] || return 0
-  local ok="" wait="" id k u
+  local ok="" wait="" id k u ex
   for id in $(cut -f1 "$PEND" | sort -u); do
     for ((k = 1; k <= $1; k++)); do live "$id" && break; [ "$k" -lt "$1" ] && sleep "${ANSWER_WAIT:-20}"; done
     if [ "$k" -le "$1" ]; then ok="$ok $id"; else wait="$wait $id"; fi
   done
   for id in $ok; do
     u="/answer/$id/"
-    node tools/indexnow-ping.mjs "$u" /exam/pharm/ >> "$LOG" 2>&1 || log "IndexNow 失敗"
+    # 考試頁照 watch.json 的 exam 帶，不寫死藥師（2026-12-28 夜檢 seo 3）
+    ex=$(node -p 'require("./tools/answers/watch.json")[process.argv[1]].exam||""' "$id" 2>/dev/null)
+    node tools/indexnow-ping.mjs "$u" ${ex:+/exam/$ex/} >> "$LOG" 2>&1 || log "IndexNow 失敗"
     say "📝 考後答案頁已更新：
 $(awk -F'\t' -v i="$id" '$1==i{print $1"："$2}' "$PEND")
 $SITE$u"

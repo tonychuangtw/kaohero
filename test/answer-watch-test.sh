@@ -6,12 +6,12 @@ SRC=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d) || exit 1; trap 'rm -rf "$
 R="$T/repo"; mkdir -p "$R"/{tools/answers,answer/p1,exam/pharm,exam/other,test,js/data,mock} "$T"/{bin,live,cache,home}; cd "$R" || exit 1
 git init -q . && git config user.name t && git config user.email t@t
 cp "$SRC"/tools/{answer-watch.sh,gadd.sh} tools/
-echo '{"p1":{"from":"2000-01-01","to":"2999-01-01"}}' > tools/answers/watch.json
+echo '{"p1":{"exam":"mlt","from":"2000-01-01","to":"2999-01-01"}}' > tools/answers/watch.json
 page() { printf '<h1>x</h1>\n<ol class="ag" id="g">%s</ol>\n' "$1"; }
 page 舊 > answer/p1/index.html; cp answer/p1/index.html "$T/live/"; touch sitemap.xml index.html llms.txt exam/pharm/index.html exam/other/index.html mock/index.html
 echo "import os;p='$T/news';print(open(p).read(),end='') if os.path.exists(p) else None" > tools/answer-fetch.py   # 有 news 檔＝有新答案
 echo "const fs=require('fs');if(fs.existsSync('$T/news')){fs.copyFileSync('$T/new.html','answer/p1/index.html');fs.unlinkSync('$T/news');for(const f of ['exam/other/index.html','mock/index.html','index.html','llms.txt','exam/new-'+Date.now()+'.html'])fs.appendFileSync(f,'改\\n')}" > tools/build-pages.js
-echo "process.exit(require('fs').existsSync('$T/bad')?1:0)" > test/test.js; echo "require('fs').appendFileSync('$T/ping','x\n')" > tools/indexnow-ping.mjs; sed -i 's/require(.fs.)/(await import("fs"))/' tools/indexnow-ping.mjs
+echo "process.exit(require('fs').existsSync('$T/bad')?1:0)" > test/test.js; echo "require('fs').appendFileSync('$T/ping',process.argv.slice(2).join(' ')+'\n')" > tools/indexnow-ping.mjs; sed -i 's/require(.fs.)/(await import("fs"))/' tools/indexnow-ping.mjs
 echo "[ -e '$T/down' ] && exit 1; cp answer/p1/index.html '$T/live/'" > tools/cf-deploy.sh
 printf '#!/bin/sh\n[ -e "%s/off" ] && exit 22\ncat "%s/live/index.html"\n' "$T" "$T" > "$T/bin/curl"; chmod +x "$T/bin/curl"
 echo "cat >> '$T/sent'" > "$T/tg.sh"
@@ -24,6 +24,7 @@ news() { page "$1" > "$T/new.html"; printf 'p1\t%s\n' "$2" > "$T/news"; }
 run() { bash tools/answer-watch.sh > /dev/null 2>&1; echo $?; }
 t "$(run)" 0 "沒有新答案：安靜"; t "$(n sent)" 0 "沒有新答案：不送訊"
 news 新一 "甲科公布"; t "$(run)" 0 "部署成功"; t "$(n sent 已更新) $(n ping)" "1 1" "部署成功才通知、送 IndexNow"
+t "$(head -1 "$T/ping")" "/answer/p1/ /exam/mlt/" "IndexNow 帶該考試的頁，不寫死藥師"
 touch "$T/down"; news 新二 "乙科公布"; t "$(run)" 1 "部署失敗離開碼 1"
 t "$(n sent 已更新) $(n ping) $(n sent 線上還是舊的)" "1 1 1" "部署失敗：舊頁回 200 也不報已更新、不送 IndexNow"
 run > /dev/null; t "$(n sent 已更新) $(n sent 線上還是舊的)" "1 1" "下一小時還沒好：留著，今天不重報"

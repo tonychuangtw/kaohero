@@ -15,7 +15,7 @@ if (live.trim() !== key) { console.error(`正式站還沒有 ${SITE}/${key}.txt�
 
 const args = process.argv.slice(2);
 let urls = [];
-if (args[0] === '--rest') for (const d of ['exam', 'mock', 'essay']) {
+if (args[0] === '--rest') for (const d of ['exam', 'mock', 'essay', 'answer']) {
   for (const x of ['', ...readdirSync(new URL(`../${d}/`, import.meta.url)).map(n => n + '/')]) {
     const f = new URL(`../${d}/${x}index.html`, import.meta.url);
     if (existsSync(f) && readFileSync(f, 'utf8').includes('<meta name="googlebot" content="noindex')) urls.push(`${SITE}/${d}/${x}`);

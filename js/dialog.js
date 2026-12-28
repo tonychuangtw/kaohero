@@ -46,6 +46,7 @@
     }
     var body = document.createElement('div');
     body.className = 'dlg-msg';
+    body.setAttribute('data-clarity-mask', 'true');   // 訊息可能帶暱稱、好友碼、信箱，插進畫面前就要遮
     body.textContent = String(msg);       // 一律 textContent，不用 innerHTML
     box.appendChild(body);
     var input = null;

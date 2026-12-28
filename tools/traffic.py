@@ -91,7 +91,16 @@ print(f"考後答案頁：訪客 {len(ansv)}（扣掉疑似爬蟲與重開分頁
 spr = lambda f: len({(r[0], r[1]) for r in rows if f(r)})
 print(f"藥師衝刺卷：進頁訪客 {spr(lambda r: SPRINT.search(r[2] or ''))}、做完 50 題 {spr(lambda r: r[3] == 'sprint_done')}（2027/01/22 前不到 20 人做完就不擴到別科，#YORZ）")
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
-print('事件：'); print(top(Counter(r[3] for r in rows if r[3])))
+print('事件（次數，不是人數）：'); print(top(Counter(r[3] for r in rows if r[3])))
+def utmlike(k):
+    """帶 utm 進來、但除了 utm 那筆就只有一頁、電腦、沒有來源＝像爬蟲。bot／tab 只抓「當天只有一筆」的，utm 會多記一筆事件，抓不到"""
+    h = [x for x in per_v[k] if not (x[1] or '').startswith('utm:')]
+    return k[1] in bot.get(k[0], ()) or k[1] in tab.get(k[0], ()) or (len(h) <= 1 and all(not x[1] and not x[2] and not x[3] for x in h))
+utm = {}   # 12/28 夜檢 promotion 7：事件次數不是人數，同一人重新整理會重複記，改用（日期, 訪客代號）去重
+for r in rows:
+    if (r[3] or '').startswith('utm:'): utm.setdefault(r[3][4:], set()).add((r[0], r[1]))
+print('utm 來源（訪客數；括號是扣掉像爬蟲的）：')
+print('\n'.join(f'  {k}  {len(v)}（{sum(1 for x in v if not utmlike(x))}）' for k, v in sorted(utm.items(), key=lambda x: -len(x[1]))) or '  （無）')
 # 申論限時作答漏斗（js/essay-write.js 的 essay:start／done／copy，2026-12-13 夜檢）：每個事件數幾位訪客，看開始後有多少人交卷、複製
 ess = {k: len({r[1] for r in rows if r[3] == 'essay:' + k}) for k in ('start', 'done', 'copy')}
 pct = lambda a, b: f'{a * 100 // b}%' if b else '—'

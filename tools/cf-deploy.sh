@@ -79,6 +79,7 @@ done
 if [ $rc -eq 0 ]; then
   echo "$HEAD" > "$STATE"
   log "部署 ${HEAD:0:9}（$files 檔）"
+  r=$(bash tools/indexnow-queue.sh "$HEAD" 2>&1); [ -z "$r" ] || log "$r"   # 手改的頁上線後才送 IndexNow
 else
   log "🔴 部署失敗 rc=$rc：$(echo "$out" | tail -3 | tr '\n' ' ')"
   exit 1
