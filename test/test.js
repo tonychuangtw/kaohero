@@ -228,6 +228,10 @@ EXAMS.forEach(e => {
   const W = JSON.parse(rd('tools/answers/watch.json')), ids = Object.keys(W).filter(k => W[k] && W[k].exam);
   const miss = ids.filter(id => ![home, idx, llm].every(t => t.includes('/answer/' + id + '/')));
   ok(ids.length && !miss.length, '首頁、/exam/、llms.txt 都連得到考後答案頁（少了 ' + miss.join('、') + '；node tools/home-stats.js --write 再全量 build-pages）');
+  // 詳解怎麼查、藥師爭議題兩頁要連得到；404 不連 #/ 路由的申論（2026-12-28 夜檢 seo）
+  const two = ['/exam/explanations/', '/exam/pharm/disputed/'].filter(u => ![home, llm].every(t => t.includes(u)));
+  ok(!two.length, '首頁、llms.txt 都連得到「詳解怎麼查」「藥師爭議題」（少了 ' + two.join('、') + '）');
+  ok(!rd('404.html').includes('/#/essays'), '404.html 的申論題庫連 /essay/，不連 /#/essays');
   const P = '只有匯出 Anki 牌組（.apkg）時，會把題號與暱稱送到伺服器製作，做完就刪除';
   ok(home.includes(P) && llm.includes(P) && !llm.includes('不上傳作答紀錄'), 'llms.txt 的匯出說法跟首頁一致（Anki 牌組會送伺服器）');
   ok(!llm.includes('/#/exams'), 'llms.txt 連可以被抓取的 /exam/，不連 /#/exams');

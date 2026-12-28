@@ -32,6 +32,8 @@
 <!--/kh:llmsans-->
 - [線上模擬考](https://kaohero.com/mock/)：每種考試一頁，列出每科正式題數與時間，點科目直接開始限時模擬考。
 - [申論題庫](https://kaohero.com/essay/)：歷屆申論試題與參考答題架構。
+- [詳解怎麼查](https://kaohero.com/exam/explanations/)：詳解怎麼寫、依據哪些來源、怎麼複查與更正。
+- [藥師爭議題](https://kaohero.com/exam/pharm/disputed/)：藥師考古題中送分、更正答案與答案有爭議的題目整理。
 - [準備方式介紹](https://kaohero.com/#/guide)：刷題順序與複習節奏的建議。
 - [使用說明與版本紀錄](https://kaohero.com/#/about)：資料來源、隱私說明與更新歷程。
 

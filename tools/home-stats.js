@@ -117,14 +117,17 @@ function render(src, V, file) {
   } else for (const k of ['papers', 'qs', 'exps', 'llmscope', 'llmspages', 'llmsans']) if (!seen.has(k)) throw new Error(file + ' 少了標記 kh:' + k);
   return out;
 }
+const VIS = /最後更新：<time datetime="[\d-]+">[\d-]+<\/time>/;   // 頁尾看得到的日期，跟 JSON-LD 的 dateModified 一起換（2026-12-28 夜檢：停在 10/10）
 const noDate = s => s.replace(/"dateModified":"[\d-]+"/, '"dateModified":""');
+const syncVis = s => { const d = (s.match(/"dateModified":"([\d-]+)"/) || [])[1]; return d ? s.replace(VIS, '最後更新：<time datetime="' + d + '">' + d + '</time>') : s; };
 const today = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
 
 function run() {
   const S = stats(), V = values(S), bad = [];
   for (const file of ['index.html', 'llms.txt']) {
     const p = path.join(ROOT, file), src = fs.readFileSync(p, 'utf8');
-    let out = render(src, V, file);
+    let out = syncVis(render(src, V, file));
+    if (file === 'index.html' && !VIS.test(src)) throw new Error('index.html 找不到「最後更新：<time …>」');
     if (CHECK && noDate(out) !== noDate(src)) {
       // 詳解數只差一點（兩次全量之間 worker 又寫了幾卷）不算過期
       const m = src.match(/<!--kh:exps-->([\d,]+)<!--\/kh:exps-->/), shown = m ? +m[1].replace(/,/g, '') : -1;
@@ -134,6 +137,7 @@ function run() {
     }
     if (noDate(out) !== noDate(src)) {
       out = out.replace(/"dateModified":"[\d-]+"/, '"dateModified":"' + today() + '"');
+      out = syncVis(out);
       if (WRITE) fs.writeFileSync(p, out);
       console.log((WRITE ? '已更新 ' : '會更新 ') + file + '：' + V.papers + ' 卷、' + V.qs + ' 題、詳解 ' + V.exps + '、' + S.cats.length + ' 類');
     }
