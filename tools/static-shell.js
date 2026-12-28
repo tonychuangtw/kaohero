@@ -50,6 +50,7 @@ module.exports = { CSS, HIT, CLARITY, head, header, ankiHtml };
 function pageCore(html) {
   const g = re => (html.match(re) || ['', ''])[1];
   const main = g(/<main[^>]*>([\s\S]*?)<\/main>/)
+    .replace(/<p class="krev">[\s\S]*?<\/p>/g, '')               // 複查日那行不是題目內容，只有它變不換「最後更新」（2026-12-28 夜檢）
     .replace(/<time[^>]*>[^<]*<\/time>/g, '')
     .replace(/(src|href)="([^"?]*)\?[^"]*"/g, '$1="$2"')          // 圖片版號不算
     .replace(/<img[^>]*src="([^"]*)"[^>]*>/g, ' [img $1] ')       // 補圖、換圖算內容
