@@ -4,6 +4,7 @@
 #
 # 為什麼不灌數字：每頁都從本機 http://127.0.0.1:<埠>/go.html 跳過去，第一筆 ref＝127.0.0.1，
 # traffic.py 會把整個訪客代號排除（本機測試流量）。
+# 為什麼擋 clarity.ms：這支不能帶 ?nohit（就是要驗計數），不擋會被 Clarity 當訪客錄進去（2026-12-28）。
 # 為什麼要手機 UA：後端擋 headless／bot 字樣的 UA，用預設 UA 送出去會被丟掉、看起來像「沒記到」。
 #
 # 用法：bash tools/hit-selftest.sh        （約 1 分鐘；全部記到離開碼 0，少記離開碼 1 並印哪頁）
@@ -35,7 +36,7 @@ UA='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 
 for c in "${CASES[@]}"; do
   u=${c%%|*}
   enc=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1],safe=""))' "$u")
-  timeout 40 "$CHROME" --headless --no-sandbox --disable-gpu --user-data-dir="$PROF" --user-agent="$UA" \
+  timeout 40 "$CHROME" --headless --no-sandbox --disable-gpu --host-resolver-rules="MAP *.clarity.ms ~NOTFOUND" --user-data-dir="$PROF" --user-agent="$UA" \
     --virtual-time-budget=15000 --dump-dom "http://127.0.0.1:$PORT/go.html#$enc" >/dev/null 2>&1 </dev/null
 done
 sleep 3

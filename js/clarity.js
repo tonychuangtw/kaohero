@@ -10,6 +10,11 @@
   var ID = 'zw1ibhp08r';
   var HOSTS = { 'kaohero.com': 1, 'www.kaohero.com': 1 };
   if (!HOSTS[location.hostname]) return;
+  /* 自家測試不錄（2026-12-28）：網址帶 ?nohit，或這個分頁開過 ?nohit（sessionStorage 的 kh-nohit，跟 hit.js 同一個記號）。
+     自己判斷、自己記，不靠 hit.js 先載；讀不到 sessionStorage 也照網址判斷。直接 return，之後站內換頁也不會再載 */
+  var off = /[?&]nohit\b/i.test(location.search);
+  try { if (off) sessionStorage.setItem('kh-nohit', '1'); else off = !!sessionStorage.getItem('kh-nohit'); } catch (e) { }
+  if (off) return;
 
   var SENS = { account: 1, plans: 1, admin: 1, friends: 1 };
   function page() {

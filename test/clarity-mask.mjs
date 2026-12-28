@@ -1,6 +1,6 @@
 /* clarity-mask.mjs — 會顯示暱稱、好友碼、信箱、頭像字母的地方，都要有 Clarity 遮蔽（2026-12-28，派工 1228-0642-t9）。
    用假登入、假後端把站走一遍，畫面每次變動都找有沒有個資；沒有 data-clarity-mask、那頁又在錄，就失敗並印出是哪個元素。
-   不連 clarity.ms、不連外，約 10 秒。真的送出去的內容由 clarity-leak.mjs 驗（要連外，手動跑）。
+   順便驗自家測試（?nohit）不載 Clarity。不連 clarity.ms、不連外，約 10 秒。真的送出去的內容由 clarity-leak.mjs 驗（要連外，手動跑）。
    用法：node test/clarity-mask.mjs   離開碼 0 過／1 有漏／2 環境不足。js/ 有改時 test/test.js 會自動跑。
    新的地方會顯示暱稱：那一頁沒走到就加進下面的路線，並在 SPOTS 補一筆。 */
 import { createRequire } from 'node:module';
@@ -94,8 +94,35 @@ async function run(body) {
   } catch (e) { ok(false, '流程沒走完：' + String(e.message).split('\n')[0]); }
   finally { await ctx.close(); }
 }
+/* 自家測試（?nohit）不載 Clarity（2026-12-28，派工 1228-0927-nw）：站內切頁、同分頁再開靜態頁都不准有送往 clarity.ms 的請求 */
+async function nohit(name, start, want, { noHit = false, noStore = false } = {}) {
+  const ctx = await browser.newContext({ locale: 'zh-TW' }); let n = 0;
+  try {
+    const page = await ctx.newPage(); page.setDefaultTimeout(15000);
+    if (noStore) await page.addInitScript(() => Object.defineProperty(window, 'sessionStorage', { get() { throw new Error('擋掉'); } }));
+    await page.route('**/*', r => {
+      const x = new URL(r.request().url());
+      if (/(^|\.)clarity\.ms$/.test(x.hostname)) n++;
+      if (x.hostname !== 'kaohero.com' || (noHit && x.pathname === '/js/hit.js')) return r.abort();
+      let f = resolve(ROOT, '.' + decodeURIComponent(x.pathname)); if (existsSync(f) && statSync(f).isDirectory()) f += '/index.html';
+      return existsSync(f) ? r.fulfill({ body: readFileSync(f), contentType: MIME[extname(f)] || 'application/octet-stream' }) : r.fulfill({ status: 404, body: '' });
+    });
+    const loaded = () => page.waitForFunction(() => performance.getEntriesByType('resource').some(e => /\/js\/clarity\.js/.test(e.name) && e.responseEnd) && document.readyState === 'complete');
+    await page.goto('https://kaohero.com' + start); await loaded(); await page.waitForTimeout(300);
+    if (start.startsWith('/?') || start === '/') for (const h of ['#/exams', '#/mock', '#/account', '#/about']) { await page.evaluate(v => { location.hash = v; }, h); await page.waitForTimeout(250); }
+    const a = n;
+    await page.goto('https://kaohero.com/exam/pharm/'); await loaded(); await page.waitForTimeout(300);      // 網址沒帶 ?nohit，靠分頁記號
+    if (noStore) ok(a === 0, `?nohit ${name}：送往 clarity.ms ${a} 次（要 0）`);                  // 記不住就只看帶 ?nohit 的那一頁
+    else ok(want ? a > 0 && n > a : n === 0, `?nohit ${name}：送往 clarity.ms ${n} 次（要${want ? '兩頁都有' : ' 0'}）`);
+  } catch (e) { ok(false, `?nohit ${name} 沒走完：` + String(e.message).split('\n')[0]); }
+  finally { await ctx.close(); }
+}
 try {
   await Promise.all([
+    nohit('首頁起，切 4 頁再開靜態頁', '/?nohit', false),
+    nohit('靜態頁起，hit.js 沒載到', '/exam/pharm/?a=1&NoHit', false, { noHit: true }),
+    nohit('瀏覽器不給用 sessionStorage', '/?nohit', false, { noStore: true }),
+    nohit('對照：不帶 ?nohit 照錄', '/', true),
     run(async ({ page, main, has }) => {          // 模擬考頁：英雄榜、更改暱稱、視窗、提示
       await page.evaluate(() => { location.hash = '#/mock'; }); await has(BOARD); await has('目前：' + ME);
       await main.locator('button', { hasText: '更改暱稱' }).click();
