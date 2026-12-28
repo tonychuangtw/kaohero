@@ -2,6 +2,8 @@
 # 靜態頁載 /js/hit.js 不帶版本號（改統計不用重產六千多頁），快取改 5 分鐘讓更新很快生效
 /js/hit.js
   Cache-Control: public, max-age=300
-# clarity.js 靜態頁同樣不帶版本號（2026-12-28 補：原本漏設，改了要等 4 小時）
+# clarity.js 靜態頁同樣不帶版本號（2026-12-28 補：原本漏設）
+# ⚠ 12/28 實測：這兩條只在 kaohero.pages.dev 生效，kaohero.com 回的仍是 max-age=14400，
+#   所以看過的訪客最久 4 小時才拿到新版；要改得動 Cloudflare 網域設定
 /js/clarity.js
   Cache-Control: public, max-age=300
