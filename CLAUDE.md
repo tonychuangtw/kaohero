@@ -550,6 +550,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - ⚠ 07:00 跟 cf-deploy.timer 同一刻：timer 的部署佔著鎖時，舊版 daily-release 叫的 cf-deploy（`flock -n`）直接退出，新卷晚一輪才上線、IndexNow 先送了 404 網址（11/06 症狀：daily-release.log 說上架了，cf-deploy.log 07:00 部署的卻是前一個 commit）。現在 daily-release 帶 `CF_WAIT=1` 等鎖
 - 待上架的卷有幾題引的法條修過：`node tools/release-next.js --law [pid…]`（週一摘要也會列，只提示不擋上架）
 - **被擋的組會跳過、放後面的**（12/28；法條未核、抽驗沒過都算），照舊通知；`check.json` 讀不到仍全部停
+- **存疑題查不到出處的結案方式**（12/29）：刪掉查不到出處的那句，留站得住的理由；刪了不成五行詳解就撤下 `q.exp` 改寫勘誤（`note`）。不留「別重查」的存疑題在站上掛警語
+- **勘誤待看**：上架後與未來 7 天要上的卷，`node tools/note-targets.js --week --list` 列出，能寫的用 hand-fix，不能寫的 `node tools/note-pass.js --why`（沒查證過就寫明沒查證）；daily-release 通知有待看題數就當天清
 - **`hand-fix.py` 每題要帶 `ev`（src、quote）**：寫入前會重抓網址比原句，對不上就不寫；PDF 兩欄排版的原句用「…」分段。PubMed 網頁 curl 只回 cookie 提示，要用 eutils efetch；goldbook.iupac.org 抓不到，用 web.archive.org 版
 - **衝刺卷**改了跑 `node test/smoke-sprint.mjs`（作答、重整接續、結算、分享，三種 Duo 尺寸截圖）
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
