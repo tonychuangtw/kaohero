@@ -13,7 +13,7 @@
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
    被擋的組（詳解沒寫完、修法未核、抽驗沒簽）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
    全部都被擋時印第一組與原因；讀不到抽驗紀錄（check.json）一律停放。
-   輸出一行 JSON：{name, pids, ready, left, law, unsigned, queued, skipped:[{name, left, law, unsigned}]}；--pop 成功時多 popped:true。 */
+   輸出一行 JSON：{name, pids, ready, left, law, unsigned, queued, skipped:[{name, left, law, unsigned, pids}]}；--pop 成功時多 popped:true。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const QF = path.join(ROOT, 'tools/release-queue.json');
