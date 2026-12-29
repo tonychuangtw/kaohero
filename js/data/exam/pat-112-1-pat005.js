@@ -1,0 +1,344 @@
+/* 112 年　專利師　專業英文（25 題）
+   試題與標準答案為考選部考畢試題查詢平臺公開資料；解析為本站自撰。 */
+window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};
+window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
+ "id": "pat-112-1-pat005",
+ "cat": "pro",
+ "exam": "pat",
+ "stage": 1,
+ "roc": 112,
+ "nth": 1,
+ "code": "112140",
+ "subj": "pat005",
+ "title": "112 年　專利師　專業英文",
+ "subjName": "專業英文",
+ "src": "考選部考畢試題查詢平臺公開之試題與標準答案",
+ "mins": 75,
+ "qs": [
+  {
+   "n": 1,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following patent category requires the patentees to present thetechnical evaluation reports in order to warn the potential infringers?",
+   "o": [
+    "Invention patent",
+    "Utility model patent",
+    "Design patent",
+    "Plant patent"
+   ],
+   "a": 1
+  },
+  {
+   "n": 2,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following method is not stipulated for calculating damages?",
+   "o": [
+    "The method set forth in Article 216 of the R.O.C. Civil Code",
+    "The profit earned by the infringer from patent infringement",
+    "The amount calculated on the basis of reasonable royalties",
+    "The statutory damages authorized by the R.O.C. Patent Act"
+   ],
+   "a": 3
+  },
+  {
+   "n": 3,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following patent category has primary protection on theornamental appearance and visual appeal of products?",
+   "o": [
+    "Invention patent",
+    "Utility model patent",
+    "Design patent",
+    "Plant patent"
+   ],
+   "a": 2
+  },
+  {
+   "n": 4,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, under what condition could the right to apply for a patent be assignedor abandoned while such right is jointly owned by two or more persons or entities?",
+   "o": [
+    "Without any restriction",
+    "Consent of half joint owners",
+    "Consent of two-thirds of joint owners",
+    "Consent of all joint owners"
+   ],
+   "a": 3
+  },
+  {
+   "n": 5,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not lead to the extinguishment ofa patent right?",
+   "o": [
+    "The patent term has expired",
+    "The patentee has charged excessive royalties",
+    "The patentee has passed away without heirs",
+    "The patentee abandoned the patent"
+   ],
+   "a": 1
+  },
+  {
+   "n": 6,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following subject could be granted a design patent?",
+   "o": [
+    "The shape of an article solely dictated by its function",
+    "The layout of integrated circuits and electronic circuits",
+    "Fine arts",
+    "The graphic user interface applied to an article"
+   ],
+   "a": 3
+  },
+  {
+   "n": 7,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following is not the requirement for patentability?",
+   "o": [
+    "Novelty",
+    "Inventive step",
+    "Secrecy",
+    "Industrial applicability"
+   ],
+   "a": 2
+  },
+  {
+   "n": 8,
+   "pt": 1,
+   "type": "single",
+   "q": "is found where the accused subject matter falls precisely within the express boundaries of thepatent claim.",
+   "o": [
+    "Doctrine of equivalents",
+    "Literal infringement",
+    "Unclean hands doctrine",
+    "Equitable estoppel"
+   ],
+   "a": 1
+  },
+  {
+   "n": 9,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following cannot be used as a defense against patent infringement accusations?",
+   "o": [
+    "Forum shopping",
+    "Implied license",
+    "Inequitable conduct",
+    "Patent exhaustion"
+   ],
+   "a": 0
+  },
+  {
+   "n": 10,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following can be used as extrinsic evidence in claim interpretation?",
+   "o": [
+    "Specification",
+    "Dictionaries",
+    "Patent claims",
+    "Prosecution history"
+   ],
+   "a": 1
+  },
+  {
+   "n": 11,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following issue could possibly be argued in patent litigation while the claims employ wordsof degree, such as “close to,” “approximately,” “substantially equal,” or “closely approximate”?",
+   "o": [
+    "Definiteness",
+    "Inventorship",
+    "Utility",
+    "Eligibility"
+   ],
+   "a": 0
+  },
+  {
+   "n": 12,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following requirement mandates the patentee to disclose sufficient information in the patentapplication so that a skilled artisan would be able to practice the claimed invention without undueexperimentation?",
+   "o": [
+    "Eligibility",
+    "Enablement",
+    "Estoppel",
+    "Essentiality"
+   ],
+   "a": 1
+  },
+  {
+   "n": 13,
+   "pt": 1,
+   "type": "single",
+   "q": "The court has the discretion to increase the damages up to three times the amount found or assessed. Theso-called “enhanced damages” are frequently awarded when the infringer acted in blatant disregard of thepatentee’s rights. This circumstance is termed ＿＿＿ .",
+   "o": [
+    "Divided infringement",
+    "Inducing infringement",
+    "Contributory infringement",
+    "Willful infringement"
+   ],
+   "a": 3
+  },
+  {
+   "n": 14,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
+   "o": [
+    "The pledgee of the patent right shall not be allowed to exploit the right, unless the patentee confers theright.",
+    "The owner of the right to apply for a patent includes an inventor, a designer, and a pledgee.",
+    "The successor of the right to apply for a patent can transfer the right to the assignee.",
+    "The patent right can be transferred to an assignee after the patent application has been approved."
+   ],
+   "a": 1
+  },
+  {
+   "n": 15,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
+   "o": [
+    "A foreign applicant who is not the citizen of WTO members is unable to make a priority claim.",
+    "When the earlier patent application is a patent application for invention that has been published, itcannot be claimed as a priority case.",
+    "When the earlier patent application has been withdrawn, it cannot be claimed as a priority case.",
+    "For a patent application filed with priority, examination on its patentability shall be based on the priority date."
+   ],
+   "a": 0
+  },
+  {
+   "n": 16,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
+   "o": [
+    "Three inventions related to a single general inventive concept cannot be filed in one application.",
+    "A patent application that substantially contains two inventions may request by the applicant to bedivided into two divisional applications.",
+    "The filing date of the divisional patent application shall be the same as the filing date of the originalapplication.",
+    "The divisional patent application shall not extend beyond the scope of content disclosed in the description of the original patent application as filed."
+   ],
+   "a": 0
+  },
+  {
+   "n": 17,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements related to substantive examinationis NOT correct?",
+   "o": [
+    "All kinds of patent applications have the procedures of substantive examination.",
+    "Any person may request for a substantive examination of a patent application for invention.",
+    "Design patent applications do not have to request for substantive examinations.",
+    "When a request for a substantive examination over a patent application for invention is more than three years, the application shall be deemed to have been withdrawn."
+   ],
+   "a": 0
+  },
+  {
+   "n": 18,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements related to utility model patents isNOT correct?",
+   "o": [
+    "Any person may file a request for a technical evaluation report of a utility model patent.",
+    "A patent application for a utility model patent will undergo administrative examination and formalityexamination procedures.",
+    "A right holder of utility model patent may not send a warning letter to an accused patent infringerwithout the technical evaluation report to the utility model patent.",
+    "The technical evaluation report for exercising the rights to utility model patent shall be assumed to have the patentability."
+   ],
+   "a": 3
+  },
+  {
+   "n": 19,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
+   "o": [
+    "The claim may be made against a person who is fully aware that the patent application for inventionhas been laid open but continues to commercially exploit the invention prior to its publication.",
+    "If the patent certificate number is not marked on the patented article, the patentee cannot claim damagesfor the infringement.",
+    "An invention patent will be assigned a publication number eighteen months after the filing date.",
+    "If the patent certificate number cannot be fixed on the patented article, the patentee may make such marking on the labels or packaging."
+   ],
+   "a": 1
+  },
+  {
+   "n": 20,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which of the following statements regarding to the patent invalidationis NOT correct?",
+   "o": [
+    "The patent invalidation is a kind of public examination.",
+    "Whoever possesses legal interests due to the revocation of a patent may file an invalidation action afterthe said patent has become extinguished ipso facto.",
+    "The patentee shall provide a response within one month after having been served with a copy of therequest form from the Specific Patent Agency.",
+    "The revocation of an invention patent right shall become final and binding if no administrative remedy proceedings are filed."
+   ],
+   "a": 1
+  },
+  {
+   "n": 21,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, the right to apply for a patent cannot be the subject of ＿＿＿ .",
+   "o": [
+    "Litigation",
+    "Assignment",
+    "Pledge",
+    "Inheritance"
+   ],
+   "a": 2
+  },
+  {
+   "n": 22,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not limit the exclusive rights ofpatents?",
+   "o": [
+    "Acts done privately and for non-commercial purposes",
+    "Necessary acts to exploit the invention for research or experimental purposes",
+    "Patentees not practicing or commercializing the invented technology",
+    "Vehicles merely passing through the territory of the country"
+   ],
+   "a": 2
+  },
+  {
+   "n": 23,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following concept could best explain why business methods or computer software are oftenargued ineligible for patent protection?",
+   "o": [
+    "Laws of nature",
+    "Natural phenomena",
+    "Abstract ideas",
+    "Morality criterion"
+   ],
+   "a": 2
+  },
+  {
+   "n": 24,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following does not belong to “secondary considerations” in determining the non-obviousnessrequirement?",
+   "o": [
+    "The failure of others to solve the problem addressed by the invention",
+    "The existence of a long-felt need for the invention",
+    "The research and development cost of the invention",
+    "The commercial success of the invention"
+   ],
+   "a": 2
+  },
+  {
+   "n": 25,
+   "pt": 1,
+   "type": "single",
+   "q": "In accordance with Article 24 of the R.O.C. Patent Act, which of the following is NOT listed in thestatutory exclusion from invention patents?",
+   "o": [
+    "Processes for producing microorganisms",
+    "Diagnostic methods for treating animals",
+    "Therapeutic methods for treating humans",
+    "Inventions contrary to public order or morality"
+   ],
+   "a": 0
+  }
+ ]
+};

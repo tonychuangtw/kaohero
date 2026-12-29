@@ -11017,6 +11017,36 @@ window.APP_SUBJECTS = {
   "name": "平面測量與營建管理",
   "note": "大地工程基礎學科(四)(平面測量、營建管理)",
   "stage": 1
+ },
+ "pat001": {
+  "name": "專利法規",
+  "note": "",
+  "stage": 1
+ },
+ "pat002": {
+  "name": "專利行政與救濟法規",
+  "note": "",
+  "stage": 1
+ },
+ "pat003": {
+  "name": "普通物理與普通化學",
+  "note": "",
+  "stage": 1
+ },
+ "pat004": {
+  "name": "專利審查基準與實務",
+  "note": "",
+  "stage": 1
+ },
+ "pat005": {
+  "name": "專業英文",
+  "note": "",
+  "stage": 1
+ },
+ "pat006": {
+  "name": "專業日文",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [

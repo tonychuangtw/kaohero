@@ -1,0 +1,344 @@
+/* 104 年　專利師　專業英文（25 題）
+   試題與標準答案為考選部考畢試題查詢平臺公開資料；解析為本站自撰。 */
+window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};
+window.APP_EXAM_PAPERS['pat-104-1-pat005'] = {
+ "id": "pat-104-1-pat005",
+ "cat": "pro",
+ "exam": "pat",
+ "stage": 1,
+ "roc": 104,
+ "nth": 1,
+ "code": "104130",
+ "subj": "pat005",
+ "title": "104 年　專利師　專業英文",
+ "subjName": "專業英文",
+ "src": "考選部考畢試題查詢平臺公開之試題與標準答案",
+ "mins": 75,
+ "qs": [
+  {
+   "n": 1,
+   "pt": 1,
+   "type": "single",
+   "q": "On the utility model patent, which of the following statements is true?",
+   "o": [
+    "The utility model patent may be claimed on a specific technical process.",
+    "The requirement of inventive step shall be examined to grant a utility model patent.",
+    "The claims and the specification are indispensable for the application of a utility model patent.",
+    "The term of a utility model patent will not expire until the end of twelve years after the patent application was made."
+   ],
+   "a": 2
+  },
+  {
+   "n": 2,
+   "pt": 1,
+   "type": "single",
+   "q": "The derivative design patent is currently authorized by the Taiwan Patent Act. Which of the following statementsabout the derivative design patent is not appropriate?",
+   "o": [
+    "The application date of a derivative design patent may be subsequent to that of the original design patent.",
+    "The publication of the original design patent is not relevant to the application date of the derivative designpatent.",
+    "The term of a derivative design patent is dependent upon that of the original design patent.",
+    "The exclusive rights about a derivative design patent may be independently asserted by the patent without considering the original design patent."
+   ],
+   "a": 1
+  },
+  {
+   "n": 3,
+   "pt": 1,
+   "type": "single",
+   "q": "If the Taiwan Patent Act were added a provision stating the term of a patent owned by a foreigner is 10 yearsafter the patent application was made, what rule such the provision would have violated under the TRIPSAgreement?",
+   "o": [
+    "Reciprocity",
+    "The Most-Favored-Nation Treatment",
+    "National Treatment",
+    "Technology Neutrality"
+   ],
+   "a": 2
+  },
+  {
+   "n": 4,
+   "pt": 1,
+   "type": "single",
+   "q": "On the technical evaluation report of a utility model patent, which of the following statements is true?",
+   "o": [
+    "The application of the technical evaluation report will be rejected provided that the related utility model patentexpired.",
+    "Without the technical evaluation report, the patentee can’t assert the exclusive rights against the infringers.",
+    "The competitor in the market may apply for the technical evaluation report when the related patent applicationhas been published.",
+    "The patentee may warn others of any potential infringing act even though the technical evaluation report is not simultaneously presented."
+   ],
+   "a": 2
+  },
+  {
+   "n": 5,
+   "pt": 1,
+   "type": "single",
+   "q": "A filed a patent application on the invention X in U.S. on January 1, 2014. For the purpose of the internationalpatent strategy, A is also filing a patent application of the same invention in Taiwan on November 1, 2014. But Afound that B has filed the same invention in Taiwan earlier than November 1, 2014. In order to secure thenovelty requirement of A’s application on the invention X in Taiwan, A should follow the Taiwan PatentAct to ＿＿＿ about the patent application in Taiwan.Choose the one sentence that best completes the above sentence.",
+   "o": [
+    "request an earlier publication",
+    "claim the international priority",
+    "request a substantive examination",
+    "amend the claims"
+   ],
+   "a": 1
+  },
+  {
+   "n": 6,
+   "pt": 1,
+   "type": "single",
+   "q": "WTO Members shall provide for the protection of plant varieties either by patents or by an effective sui generissystem or by any combination thereof.“sui generis”means:",
+   "o": [
+    "superior",
+    "unique",
+    "inferior",
+    "powerful"
+   ],
+   "a": 1
+  },
+  {
+   "n": 7,
+   "pt": 1,
+   "type": "single",
+   "q": "A was employed by B to develop a new touch-screen device. Without the consent of B, A has filed the patentapplication and is granted a patent about the invented device after A conceived a touch-screen device X runninga special function the traditional devices were never embedded with. Which of the following statements isappropriate under the Taiwan Patent Act?",
+   "o": [
+    "While A enjoys the inventorship of X, B is entitled to the statutory license about X.",
+    "B may request an invalidation action against A at the Taiwan Intellectual Property Office to restore B’s legalstatus about the patent according to Article 35 of the Taiwan Patent Act.",
+    "A and B both enjoy the joint inventorship about X.",
+    "While B enjoys the inventorship of X, A is entitled to the statutory license about X."
+   ],
+   "a": 1
+  },
+  {
+   "n": 8,
+   "pt": 1,
+   "type": "single",
+   "q": "may be adopted as a defense against any infringement of patented pharmaceuticals made for the relatedresearch and trials to pursue the market approval of drugs under the Pharmaceutical Affairs Act.Choose the one phrase that best completes the above sentence.",
+   "o": [
+    "The exhaustion doctrine",
+    "The experimental exemption",
+    "The prior user right",
+    "The compulsory license"
+   ],
+   "a": 1
+  },
+  {
+   "n": 9,
+   "pt": 1,
+   "type": "single",
+   "q": "On the remedy of paragraph one of Article 96 under the Taiwan Patent Act that equips the patentee to stop fromthe continuous status of the patent infringement, which of the following terms is best fit for the aforesaidremedy?",
+   "o": [
+    "The permanent injunction",
+    "The damages",
+    "The preliminary injunction",
+    "The border control"
+   ],
+   "a": 0
+  },
+  {
+   "n": 10,
+   "pt": 1,
+   "type": "single",
+   "q": "Based upon the jurisprudence of estoppel, any person can’t request another invalidation proceeding against apatent again in accordance with the same evidence under the same fact provided that such the evidence has beenraised in the prior invalidation proceeding and been denied as a ground to invalidate the patent before the TaiwanIntellectual Property Office.In the above paragraph, “estoppel” means:",
+   "o": [
+    "jurisdiction",
+    "preclusion",
+    "injunction",
+    "confiscation"
+   ],
+   "a": 1
+  },
+  {
+   "n": 11,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the same creation, A plans to file the application of the invention patent and the application of the utilitymodel patent at same date. Which of the following statements about the aforesaid applications is true?",
+   "o": [
+    "A merely chooses either the application of the invention patent or the application of the utility model patentfor further prosecution procedures at the filing date.",
+    "The application of the invention patent will be automatically withdrawn provided that the utility model patenthas been granted prior to the approval decision about the application of the invention patent made by theTaiwan Intellectual Property Office.",
+    "If the utility model patent was finally revoked through the invalidation proceeding, the application of theinvention patent will be rejected according to Article 32 of the Taiwan Patent Act.",
+    "Someone infringed the utility model patent which has been granted prior to the approval decision about the application of the invention patent. The patentee is entitled to the remedies against such the infringement,other than the compensation about the exploitation of the creation during the publication of the patentapplication according to Article 41 of the Taiwan Patent Act."
+   ],
+   "a": 2
+  },
+  {
+   "n": 12,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the Taiwan Patent Act, which of the following statements is incorrect?",
+   "o": [
+    "Any person may file an invalidation action of the granted patent term extension to the Intellectual PropertyOffice.",
+    "Any person may request for an invalidation action against an invention patent when the invention patentee isnot the owner of the right to apply for the invention patent.",
+    "Any person within three years after the filing date of a patent application for invention may make a requestwith the Intellectual Property Office for substantive examination of the patent application.",
+    "After a patent application for utility model is published, any person may file a request with the Intellectual Property Office for a technical evaluation report of utility model patent."
+   ],
+   "a": 1
+  },
+  {
+   "n": 13,
+   "pt": 1,
+   "type": "single",
+   "q": "FRAND licensing, are licensing obligations that is often required by standards organizations for members thatparticipate in the standard-setting process.What does “FRAND” usually stand for?",
+   "o": [
+    "free and anti-discriminatory terms",
+    "free, released and non-standard terms",
+    "friendly terms",
+    "fair, reasonable and non-discriminatory terms"
+   ],
+   "a": 3
+  },
+  {
+   "n": 14,
+   "pt": 1,
+   "type": "single",
+   "q": "The express grant of ＿＿＿ conveys promises by the patentee not to practice the patent himself and not to grantany further licenses to third party. Choose the one phrase that best completes the above sentence.",
+   "o": [
+    "a sole license",
+    "an exclusive license",
+    "a non-exclusive license",
+    "a statutory license"
+   ],
+   "a": 1
+  },
+  {
+   "n": 15,
+   "pt": 1,
+   "type": "single",
+   "q": "is an illustrative example for practicing the invention claimed, and is located within the specification of apatent. Choose the one phrase that best completes the above sentence.",
+   "o": [
+    "Prior art",
+    "Case reference",
+    "An embodiment",
+    "Abstract"
+   ],
+   "a": 2
+  },
+  {
+   "n": 16,
+   "pt": 1,
+   "type": "single",
+   "q": "Secondary considerations may be used as objective evidence of the actual marketplace setting to strengthen theassessment of the inventive step under patent law. Which of the following evidence is not admitted as secondaryconsiderations?",
+   "o": [
+    "Unexpected results",
+    "Commercial success",
+    "Copying",
+    "Suggestion of prior art"
+   ],
+   "a": 3
+  },
+  {
+   "n": 17,
+   "pt": 1,
+   "type": "single",
+   "q": "The specification of a patent works closely the claims in the cases of patent prosecution or patent infringement.Which of the following statements about the patent specification is true?",
+   "o": [
+    "The specification serves the boundary of patent rights to secure the patentee’s interest under patent law.",
+    "The specification is irrelevant to the evaluation of enablement about a patent.",
+    "The specification always functions with the claims but can’t be unlimitedly imported to claim construction tonarrow the interpretation of a claim.",
+    "The specification may be considered extrinsic evidence for the purpose of claim construction."
+   ],
+   "a": 2
+  },
+  {
+   "n": 18,
+   "pt": 1,
+   "type": "single",
+   "q": "The calculation of damages through the model of reasonable royalties is made on a hypothetical negotiationbetween the patentee and the infringer at the time of patent infringement.In the above paragraph, “hypothetical” means:",
+   "o": [
+    "authentic",
+    "assumed",
+    "factual",
+    "reliable"
+   ],
+   "a": 1
+  },
+  {
+   "n": 19,
+   "pt": 1,
+   "type": "single",
+   "q": "The license agreement states: “Licensee hereby indemnify Licensor from any lawsuit brought against it….”“indemnify” means:",
+   "o": [
+    "identify damage and loss",
+    "deny responsibility",
+    "compensate damage and loss",
+    "equally share damage and loss"
+   ],
+   "a": 2
+  },
+  {
+   "n": 20,
+   "pt": 1,
+   "type": "single",
+   "q": "The invention defined by Article 21 of the Taiwan Patent Act serves an eligible subject-matter of a patent. Whichof the following statements about the invention is true?",
+   "o": [
+    "All creations related to DNA modification should not be considered the eligible inventions under the TaiwanPatent Act on the ground that such the creations are of nature products.",
+    "The software-related creations should not be considered the eligible inventions under the Taiwan Patent Act toavoid the monopoly enjoyed by the patentee over algorithm or abstract ideas.",
+    "The method to produce the specific microorganisms may be admitted as an eligible invention according to theTaiwan Patent Act.",
+    "The business model may be an eligible invention without considering any technical effect from such the model."
+   ],
+   "a": 2
+  },
+  {
+   "n": 21,
+   "pt": 1,
+   "type": "single",
+   "q": "Concerning the application of an invention patent, ＿＿＿ shall disclose the invention in such clear andsufficient terms as to enable a person ordinarily skilled in the art to which it pertains to carry out the same.",
+   "o": [
+    "claims",
+    "the specification",
+    "the deposit of biological material",
+    "the demand letter"
+   ],
+   "a": 1
+  },
+  {
+   "n": 22,
+   "pt": 1,
+   "type": "single",
+   "q": "Compulsory licensing is designed to reconcile the conflicting interests between patent protection and publichealth under patent law. Which of the following statements about compulsory licensing admitted by theTaiwan Patent Act is true?",
+   "o": [
+    "Exploitation of a compulsory license shall be predominantly for the supply of domestic market withoutexceptions.",
+    "Taiwanese generic manufacturers can’t file an application of compulsory licensing in Taiwan and export thepatented drugs to any state with insufficient or no manufacturing capacities in the pharmaceutical sector wherethe epidemics have been spreading.",
+    "Compulsory licensing can’t be made until the requestor has made efforts to obtain authorization from the rightholder on reasonable commercial terms and conditions and that such effort have not been successful within areasonable period of time.",
+    "Under a compulsory licensing, the licensee of a compulsory license won’t need to pay appropriate remuneration to the patentee."
+   ],
+   "a": 2
+  },
+  {
+   "n": 23,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the Taiwan Patent Act, which of the following statements is incorrect?",
+   "o": [
+    "The Intellectual Property Office may advance the laying-open of a patent application upon the request of theapplicant.",
+    "The term of a utility model patent shall expire after a period of ten years starting from the filing date.",
+    "If extension of patent term is allowed, patent annuities shall still be paid during the extended patent term.",
+    "The duration of relevant time periods as specified in the Taiwan Patent Act shall include the beginning date thereof."
+   ],
+   "a": 3
+  },
+  {
+   "n": 24,
+   "pt": 1,
+   "type": "single",
+   "q": "Although the specification should be clear and straightforward with avoidance of unnecessary technical jargon,the use of recognized terms of art is acceptable, and will often be desirable. Terms already having an establishedmeaning should not be allowed to be used to mean something different if this is likely to cause confusion. Theremay, however, be circumstances where a term may legitimately be borrowed from a(n) ＿＿＿ art. Terminologyand signs must be consistent throughout the application.Choose the one that best completes the above sentence.",
+   "o": [
+    "conscious",
+    "analogous",
+    "erroneous",
+    "extemporaneous"
+   ],
+   "a": 1
+  },
+  {
+   "n": 25,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the Taiwan Patent Act, which of the following statements is incorrect?",
+   "o": [
+    "Where a patent contains more than one claim, an invalidation action may be filed against parts of the claims.",
+    "An invalidation statement shall not be modified, added or narrowed after filing.",
+    "Where an invention patent is revoked finally and bindingly, the effect of patent right shall be deemed not tohave existed.",
+    "An invalidation action may be withdrawn by the requester before a decision concerned has been rendered.However, if the patentee has already submitted a response, such withdrawal shall be consented by thepatentee."
+   ],
+   "a": 1
+  }
+ ]
+};

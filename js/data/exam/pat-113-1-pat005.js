@@ -1,0 +1,344 @@
+/* 113 年　專利師　專業英文（25 題）
+   試題與標準答案為考選部考畢試題查詢平臺公開資料；解析為本站自撰。 */
+window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};
+window.APP_EXAM_PAPERS['pat-113-1-pat005'] = {
+ "id": "pat-113-1-pat005",
+ "cat": "pro",
+ "exam": "pat",
+ "stage": 1,
+ "roc": 113,
+ "nth": 1,
+ "code": "113130",
+ "subj": "pat005",
+ "title": "113 年　專利師　專業英文",
+ "subjName": "專業英文",
+ "src": "考選部考畢試題查詢平臺公開之試題與標準答案",
+ "mins": 75,
+ "qs": [
+  {
+   "n": 1,
+   "pt": 1,
+   "type": "single",
+   "q": "Unless otherwise provided for in the R.O.C. Patent Act, the patentee of an invention patent has toprevent others from exploiting the invention without the patentee’s consent.",
+   "o": [
+    "a dominant position",
+    "a dominant right",
+    "an inclusive right",
+    "an exclusive right"
+   ],
+   "a": 3
+  },
+  {
+   "n": 2,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, where an invention patent is revoked finally and bindingly, the effectof patent right ＿＿＿ .",
+   "o": [
+    "should be deemed not to have existed",
+    "may be deemed not to have existed",
+    "should become extinguished on the publication date of the invention patent",
+    "may become extinguished on the filing date of the invention patent"
+   ],
+   "a": 0
+  },
+  {
+   "n": 3,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the Paris Convention for the Protection of Industrial Property, patents granted in differentContracting States for the same invention ＿＿＿ .",
+   "o": [
+    "are interdependent on each other",
+    "are independent of each other",
+    "are dependent on each other",
+    "interfere with each other"
+   ],
+   "a": 1
+  },
+  {
+   "n": 4,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, ＿＿＿ should, within the scope of the license granted, exclude thepatentee and third parties from exploiting the patented invention.",
+   "o": [
+    "an exclusive licensor",
+    "an exclusive licensee",
+    "a non-exclusive licensor",
+    "an inclusive licensee"
+   ],
+   "a": 1
+  },
+  {
+   "n": 5,
+   "pt": 1,
+   "type": "single",
+   "q": "An owner of patented invention may sell the invention, transferring all the exclusive rights of it toanother person or legal entity. When all these rights are transferred, it is said that ＿＿＿ of suchrights has taken place.",
+   "o": [
+    "the assignment",
+    "licensing",
+    "establishment of a pledge",
+    "entrusting"
+   ],
+   "a": 0
+  },
+  {
+   "n": 6,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the Agreement on Trade-Related Aspects of Intellectual Property Rights, Members mayexclude from patentability inventions dangerous to human, animal or plant life or health or seriouslyprejudicial to the environment, because the inventions ＿＿＿ .",
+   "o": [
+    "do not meet the requirement of industrial applicability",
+    "are contrary to ordre public or morality",
+    "do not meet the requirement of inventiveness",
+    "do not help achieve the goal of climate neutrality"
+   ],
+   "a": 1
+  },
+  {
+   "n": 7,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, where an invalidation action against an invention patent is consideredwell grounded, the patent right should be ＿＿＿ .",
+   "o": [
+    "granted",
+    "validated",
+    "revoked",
+    "valid"
+   ],
+   "a": 2
+  },
+  {
+   "n": 8,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, where the inventor’s ＿＿＿ is infringed, the inventor may request fornecessary disposition(s) to have his/her name indicated or to restore the impaired reputation.",
+   "o": [
+    "exclusive right to dispose as a whole",
+    "right to be restored as a whole",
+    "exclusive rights as such",
+    "right to be indicated as such"
+   ],
+   "a": 3
+  },
+  {
+   "n": 9,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the Agreement on Trade-Related Aspects of Intellectual Property Rights, for the purposes ofcivil proceedings in respect of the infringement of the rights of the owner, if the subject matter of apatent is a process for obtaining a product, the judicial authorities should have the authority to orderthe ＿＿＿ to prove that the process to obtain an identical product is different from the patentedprocess.",
+   "o": [
+    "defendant",
+    "plaintiff",
+    "claimant",
+    "Specific Patent Agency"
+   ],
+   "a": 0
+  },
+  {
+   "n": 10,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, the Specific Patent Agency should assign a patent examiner to conductthe ＿＿＿ of a patent application for invention.",
+   "o": [
+    "substantive examination",
+    "substantial examination",
+    "authentic review",
+    "normative review"
+   ],
+   "a": 0
+  },
+  {
+   "n": 11,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the provisions on ＿＿＿ , the Paris Convention for the Protection of Industrial Propertyprovides that, as regards the protection of industrial property, each Contracting State must grant thesame protection to nationals of other Contracting States that it grants to its own nationals.",
+   "o": [
+    "most-favored national treatment",
+    "citizens’ treatment",
+    "most-favored-nation treatment",
+    "national treatment"
+   ],
+   "a": 3
+  },
+  {
+   "n": 12,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the Agreement on Trade-Related Aspects of Intellectual Property Rights, Membersshould ＿＿＿ the provisions of this Agreement within their own legal system and practice.",
+   "o": [
+    "be free to determine the appropriate method of implementing",
+    "follow the specific methods of implementing",
+    "on certain conditions follow the specific methods of implementing",
+    "not implement"
+   ],
+   "a": 0
+  },
+  {
+   "n": 13,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, a claimed utility model should be patented if, after ＿＿＿ , there is noevent negating its patentability, and the claim(s) and the drawing(s) thereof shall be published.",
+   "o": [
+    "familiarity test",
+    "formality examination",
+    "formula test",
+    "similarity examination"
+   ],
+   "a": 1
+  },
+  {
+   "n": 14,
+   "pt": 1,
+   "type": "single",
+   "q": "In accordance with the R.O.C. Patent Act, which one of following descriptions concerning “thepurposing of enacting the Patent Act” and “types of patents” is true?",
+   "o": [
+    "The Patent Act is enacted to encourage the creations of invention, utility model and design topromote industrial development.",
+    "The Patent Act is enacted to maintain industrial ethics and order in competition.",
+    "An “artistic work” is classified into a type of the term “patent” described in the Patent Act.",
+    "A “musical work” is classified into a kind of the term “patent” referred to in the Patent Act."
+   ],
+   "a": 0
+  },
+  {
+   "n": 15,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, where the term of an invention patent has expired, the patent shouldbecome ＿＿＿ .",
+   "o": [
+    "an extinguisher",
+    "non-existed",
+    "extinguished",
+    "distinguished"
+   ],
+   "a": 2
+  },
+  {
+   "n": 16,
+   "pt": 1,
+   "type": "single",
+   "q": "Under the R.O.C. Patent Act, in case an infringement of invention patent occurs due to intentionalact or negligence, the patentee may claim for ＿＿＿ suffered therefrom.",
+   "o": [
+    "property",
+    "damages",
+    "comprehension",
+    "complications"
+   ],
+   "a": 1
+  },
+  {
+   "n": 17,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following descriptions about “duty of staff members and patent examiners” under theR.O.C. Patent Act is true?",
+   "o": [
+    "While serving in the Taiwan Intellectual Property Office, staff members shall receive any interestsrelated to such patent indirectly for succession.",
+    "Patent examiners of the Taiwan Intellectual Property Office are not required to keep confidentialany design of an applicant which have been possessed by them in the course of performing theirduties for interior uses.",
+    "Where, for a concerned patent case, the patent examiner’s spouse is the patentee, the patentexaminer requires to exclude himself or herself.",
+    "Where, for a concerned patent case, the patent examiner is currently related to the invalidation requester by consanguinity within the ninth degree or by affinity within the eighth degree, thepatent examiner needs to exclude himself or herself."
+   ],
+   "a": 2
+  },
+  {
+   "n": 18,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the R.O.C. Patent Act, which one of the following statements about “patent application”is wrong?",
+   "o": [
+    "If the delay has exceeded one year after expiration of the statutory time period caused by naturalcalamity or other causes not attributable to the applicant, an application for reinstatement shallnot be accepted.",
+    "Where an examination decision cannot be delivered, such decision shall be published in the PatentGazette and deemed to have been delivered thirty days after publication.",
+    "Application for patent and other relevant proceedings may be electronically processed.",
+    "The duration of relevant time periods shall include the beginning date thereof."
+   ],
+   "a": 3
+  },
+  {
+   "n": 19,
+   "pt": 1,
+   "type": "single",
+   "q": "Which one of the following descriptions concerning “substantial applicable condition of novelty” inaccordance with the R.O.C. Patent Act is wrong?",
+   "o": [
+    "The invention was exploited publicly before the filing of the patent application.",
+    "The invention was known publicly after the filing of the patent application.",
+    "Where an invention claimed in a patent application for invention is identical to an inventiondisclosed in the drawings of an earlier-filed patent application for invention published after thelater-filed patent application, an invention patent shall not be granted.",
+    "Where the later-filed applicant of invention claimed in a patent application for the identical disclosed drawings of an earlier-filed patent application for invention is also the applicant of anearlier-filed patent application, an invention patent shall be granted."
+   ],
+   "a": 1
+  },
+  {
+   "n": 20,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following statements about a subject matter in the “statutory protection of utility modelpatent” in accordance with the R.O.C. Patent Act is true?",
+   "o": [
+    "A utility model, which is contrary to morality or public order, shall not be granted a utility modelpatent.",
+    "Layout of integrated circuits and electronic circuits shall be granted a utility model patent.",
+    "Primary biological processes for the production of animals shall be granted a utility model patent.",
+    "The shape of an article solely dictated by its function shall be granted a utility model patent."
+   ],
+   "a": 0
+  },
+  {
+   "n": 21,
+   "pt": 1,
+   "type": "single",
+   "q": "Which one of the following statements related to “priority claim” under the R.O.C. Patent Act iscorrect?",
+   "o": [
+    "Where an applicant has first applied for a patent in a foreign state, any member of the WorldIntellectual Property Organization (WIPO), the applicant may claim priority in respect of anR.O.C. patent application for the same invention if the R.O.C. patent application for the sameinvention is filed within eighteen months after the filing date of the said first patent application.",
+    "Within six months after the earliest priority date, the applicant shall submit a certified copy of thefirst patent application issued by the member of the World Trade Organization (WTO).",
+    "An applicant filing a patent application based on an earlier patent application for utility model inthe R.O.C. may make a priority claim with respect to the utility model disclosed in thedescriptions, drawings, or claims submitted for the earlier patent application that has not beenpublished.",
+    "Priority claimed shall not be withdrawn upon an expiry of six months after the filing date of the earlier patent application."
+   ],
+   "a": 2
+  },
+  {
+   "n": 22,
+   "pt": 1,
+   "type": "single",
+   "q": "Which of the following descriptions related to “importation of patented articles or devices” and“compulsory license” in accordance with the Paris Convention is wrong?",
+   "o": [
+    "Importation by the patentee into the state where the patent has been granted of articlesmanufactured in any state of the Union for the Paris Convention shall entail forfeiture of thepatent.",
+    "No proceedings for revocation or the forfeiture of a patent may be instituted before the expirationof two years from the grant of the first compulsory license.",
+    "A compulsory license shall be non-exclusive and not be transferable, even in the form of the grantof a sub-license, except with that part of the enterprise or goodwill which exploits such license.",
+    "When a product is imported into a state of the Union for the Paris Convention where there exists a patent protecting a process of manufacture of the product, the patentee shall have all the rights,with regard to the imported product, that are accorded to him by the legislation of the importedstate, on the basis of the process patent, with respect to products manufactured in that state."
+   ],
+   "a": 0
+  },
+  {
+   "n": 23,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the TRIPS Agreement, which one of the following statements about “patent rightsconferred” is wrong?",
+   "o": [
+    "Where the subject matter of a patent is a product, third parties do not allow to make, use, offer forsale, sell, or import for these purposes that product without a patent owner’s consent.",
+    "Where the subject matter of a patent is a process, there are no restrictions to third parties using theprocess and no limitations to use, offer for sale, sell, or import for these purposes at least theproduct obtained directly by that process.",
+    "WTO members’ laws may consider the legitimate interests of third parties to provide limitedexceptions to the exclusive rights conferred by a patent, provided that such exceptions do notunreasonably conflict with an ordinary use of the patent and do not fairly prejudice the legitimateinterests of the patent owner.",
+    "Patent owners have the right to transfer, or assign by succession, the patent and to make licensing contracts."
+   ],
+   "a": 1
+  },
+  {
+   "n": 24,
+   "pt": 1,
+   "type": "single",
+   "q": "According to the Enforcement Rule of the Patent Act, which one of the following descriptions relatedto “the original or the certified copy” is correct?",
+   "o": [
+    "Any documents of proof submitted pursuant to the Patent Act and Enforcement Rule of the PatentAct shall be the photocopy thereof.",
+    "With regard to the certified priority document for patent application, the parties involved maysubmit the photocopy instead even though the photocopy of the documents of proof is identicalto the original or the certified copy.",
+    "Where a photocopy of the documentary evidence is submitted as evidence of invalidation, it shallbe proved to be identical to the original or the certified copy thereof.",
+    "When the original or the certified copy of the documents of proof has been verified by the Taiwan Intellectual Property Office, it may be kept by the Taiwan Intellectual Property Office."
+   ],
+   "a": 2
+  },
+  {
+   "n": 25,
+   "pt": 1,
+   "type": "single",
+   "q": "Which one of the following statements about “the description of a patent application for invention”and “deposit for a biological material” in accordance with the Enforcement Rule of the Patent Act iswrong?",
+   "o": [
+    "The paragraphs of the description may be arranged with two consecutive Arabic numbers inseparate square brackets so that each of the paragraphs can be clearly identified.",
+    "The title of invention should concisely describe the contents of the claimed inventions; irrelevantwording is not permitted.",
+    "When a patent application for invention involves a biological material, where the biologicalmaterial concerned has been deposited, the description shall specify the depository, date ofdeposit, and deposit number.",
+    "Before the patent application filing, the biological material concerned has been deposited in a foreign depository recognized by the Taiwan Intellectual Property Office, the description shallalso specify the foreign depository, date of deposit, and deposit number."
+   ],
+   "a": 0
+  }
+ ]
+};
