@@ -569,6 +569,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - **一年兩次的考試**（社會工作師 `sw`，2026-11-06）：rows 檔一個考試代碼一個 `rows-<roc>-<code>.json`，裡面帶 `"nth"`；spec 設 `multi: True`，
     pid 第三段＝次別、標題「114 年第二次　科目」。考試代碼用 `moexlib.year_codes` 找，標題關鍵字要兩種寫法都試（105 年寫「社工師」）。
     同場的花東補辦（106111）不收。工作目錄 `~/exam-pdfs/sw`
+  - gen_civil 切出 0 題或少一截、PDF 明明有字＝題號是小圖，或題號單獨一行被當頁碼丟掉：`~/.venvs/pdf/bin/python tools/numimg.py <題本.pdf> <題數> --write` 補上題號再重轉（原檔留 `.orig.pdf`）
+  - 題本放進 `js/data/exam/` 到測試通過、提交為止，整段要握住 `~/.cache/kaohero-exp-commit.lock`：12/30 中途放掉，6 條 worker 有 5 卷因全站測試不過被退回重寫
   - 裁圖 `cropfig` 回「找不到第 N 題」而 PDF 確實存在＝那卷題號是圖片（102 年第一次國文），整卷不收
 
 ## 其他
