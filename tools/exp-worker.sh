@@ -208,6 +208,15 @@ wait_quota() {   # 額度守門：codex／gemini／agy-claude 共用 tools/exp_q
   local last_q="" q="" qeng="" duty_flag=(--duty)
   while :; do
     [ -f "$STOP" ] && return 0
+    # codex 當班只留 3 條：一卷要跑 40 分，6 條一起在 79% 開卷，守門看不到還在跑的用量，12/29 就衝過 80% 到 100%
+    if [ "$ENGINE" = codex ] && [ "${INST:-1}" -gt "${EXP_CODEX_PAR:-3}" ]; then
+      q="codex 當班只開 ${EXP_CODEX_PAR:-3} 條，第 $INST 條待命"
+      [ "$q" != "$last_q" ] && { log "wait $q"; last_q="$q"; }
+      # 沒卷了、或在寫的那幾條都收工了（連敗、額度），待命的也收工，不然母程式一直等、整批不算做完
+      if [ -z "$(node tools/exp-next.js --match "$MATCH" 2>/dev/null | head -1)" ] || [ "$(ls "$SUMDIR"/*.sum 2>/dev/null | wc -l)" -ge "${EXP_CODEX_PAR:-3}" ]; then
+        log "待命的這條收工"; return 1; fi
+      sleep "${EXP_WAIT_SEC:-120}"; pick_engine; continue
+    fi
     if { [ "$ENGINE" = codex ] || [ "$ENGINE" = agy ]; } && [ -z "${EXP_STATE:-}" ]; then
       qeng="$ENGINE"; duty_flag=(--duty)
       if [ "$ENGINE" = agy ]; then

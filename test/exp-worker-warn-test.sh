@@ -95,7 +95,7 @@ FAKE_CODEX_MSG="You've hit your usage limit. Please try again at 3:34 PM." \
   FAKE_SENT="$S/sent" \
   EXP_CODEX_CLI="$T/fake-codex.sh" \
   EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" \
-  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 \
+  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 EXP_CODEX_PAR=6 \
   EXP_CODEX_HOLD_OK="$T/fake-hold.sh" \
   EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_NOW="$NOW0" \
   bash "$WORKER" --match .
@@ -109,7 +109,7 @@ FAKE_CODEX_MSG="You've hit your usage limit. Please try again at 3:34 PM." \
   FAKE_SENT="$S/sent" \
   EXP_CODEX_CLI="$T/fake-codex.sh" \
   EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" \
-  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 \
+  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 EXP_CODEX_PAR=6 \
   EXP_CODEX_HOLD_OK="$T/fake-hold.sh" \
   EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_NOW=$(( NOW0 + 1800 )) \
   bash "$WORKER" --match .
@@ -122,7 +122,7 @@ FAKE_CODEX_MSG="You've hit your usage limit. Please try again at 3:34 PM." \
   FAKE_SENT="$S/sent" \
   EXP_CODEX_CLI="$T/fake-codex.sh" \
   EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" \
-  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 \
+  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 EXP_CODEX_PAR=6 \
   EXP_CODEX_HOLD_OK="$T/fake-hold.sh" \
   EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_NOW=$(( NOW0 + 3601 )) \
   bash "$WORKER" --match .
@@ -136,7 +136,7 @@ FAKE_CODEX_MSG="synthetic backend boom: network reset by peer" \
   FAKE_SENT="$S/sent" \
   EXP_CODEX_CLI="$T/fake-codex.sh" \
   EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" \
-  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 \
+  EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 EXP_CODEX_PAR=6 \
   EXP_CODEX_HOLD_OK="$T/fake-hold.sh" \
   EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_SHELF=99 EXP_NOW="$NOW0" \
   bash "$WORKER" --match .
@@ -156,5 +156,14 @@ ok '! grep -q "模型沒寫" "$S/worker.log" && grep -q "只剩擱置中的卷" 
   "6. 6 小時內失敗 3 次的卷先擱置，不再叫模型"
 sed -i "s/^[0-9]*/$(( $(date +%s) - 21700 ))/" "$S/failed.ts"; one
 ok 'grep -q "模型沒寫" "$S/worker.log"' "7. 擱置滿 6 小時恢復"
+
+# 8. codex 當班預設只有 3 條在寫，其餘待命；寫的都收工後待命的也要收工（12/30：待命的不收工，整批永遠不算做完）
+S="$T/s8"; mkdir -p "$S"; touch "$S/sent"
+FAKE_CODEX_MSG="boom" FAKE_SENT="$S/sent" EXP_CODEX_CLI="$T/fake-codex.sh" \
+  EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=5 \
+  EXP_CODEX_HOLD_OK="$T/fake-hold.sh" EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_WAIT_SEC=1 EXP_NOW="$NOW0" \
+  timeout 60 bash "$WORKER" --match . || true
+ok '[ "$(grep -c "待命$" "$S/worker.log")" -eq 2 ] && [ "$(grep -c "待命的這條收工" "$S/worker.log")" -eq 2 ] && grep -q "全部收工（5 條）" "$S/worker.log"' \
+  "8. codex 當班只開 3 條，其餘待命；寫的收工後待命的跟著收工"
 
 echo "exp-worker-warn 測試全過（${PASS} 項）"

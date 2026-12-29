@@ -7,6 +7,7 @@ trap 'rm -rf "$T"' EXIT
 NOW=1800000000
 FUTURE=$(( NOW + 7200 ))
 PASS=0
+SW0=$(ls "$HOME"/.claude/exp-{expand,review}.go 2>/dev/null || true)
 
 cat > "$T/le.sh" <<'EOF'
 #!/usr/bin/env bash
@@ -51,18 +52,34 @@ echo "" >> "$FAKE_DIR/sent"
 EOF
 chmod +x "$T"/*.sh
 
+# 開關檔、單位查詢、啟動指令一定要全部換成假的：12/30 run_case 漏了，走到批次順序那段就刪掉正式的 exp-expand.go、啟動了 exp-review
+cat > "$T/inactive.sh" <<'EOF'
+#!/usr/bin/env bash
+exit 1
+EOF
+cat > "$T/start-worker.sh" <<'EOF'
+#!/usr/bin/env bash
+echo "STARTED" >> "$FAKE_DIR/started"
+EOF
+chmod +x "$T/inactive.sh" "$T/start-worker.sh"
+
 run_case() {
   local name="$1" duty="$2" cw="$3" ch="$4" gw="$5" gh="$6" last="$7" qu="$8"
   local D="$T/c-$PASS"
   mkdir -p "$D"
   [ -n "$last" ] && echo "$last" > "$D/last"
   [ -n "$qu" ] && echo "$qu" > "$D/quota-until"
+  [ -n "${9:-}" ] && echo "$9" > "$D/auto"
   touch "$D/switches" "$D/sent" "$D/relay.log"
   FAKE_DIR="$D" FAKE_DUTY="$duty" FAKE_CODEX_WEEK="$cw" FAKE_CODEX_H5="$ch" \
   FAKE_GEM_WEEK="$gw" FAKE_GEM_H5="$gh" FAKE_NOW="$NOW" FAKE_FUTURE="$FUTURE" \
   RELAY_LOG="$D/relay.log" RELAY_LOCK="$D/relay.lock" RELAY_OFF="$D/relay.off" \
   RELAY_ENGINE="$T/le.sh" RELAY_QOK="$T/qok.sh" RELAY_CODEX="$T/codex.sh" RELAY_AGY="$T/agy.sh" \
-  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" \
+  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" RELAY_AUTO_CLAUDE="$D/auto" \
+  RELAY_WORKER_LOG="$D/worker.log" RELAY_WORKER_BACKOFF="$D/backoff" \
+  RELAY_EXPAND_GO="$D/expand.go" RELAY_WORKER_STOP="$D/worker.stop" \
+  RELAY_REVIEW_GO="$D/review.go" RELAY_REVIEW_STOP="$D/review.stop" \
+  RELAY_ACTIVE_CMD="$T/inactive.sh" RELAY_NEXT_LEFT="" RELAY_START_WORKER="$T/start-worker.sh" \
   RELAY_COOLDOWN=3600 RELAY_NOW="$NOW" RELAY_BATCH_STATE="詳解複查 6 條執行中（測試）" \
   bash "$ROOT/tools/engine-relay.sh"
   LAST_D="$D"
@@ -112,6 +129,19 @@ ok 'grep -qx "SWITCH:claude" "$LAST_D/switches" && grep -q "兩家額度都用�
 
 run_case 8b gemini 10 10 98 10 "" ""
 ok 'grep -qx "SWITCH:claude" "$LAST_D/switches" && grep -q "兩家額度都用完了" "$LAST_D/sent"' "8b. gemini 週 98% → 切 claude"
+ok '[ "$(cat "$LAST_D/auto")" = gemini ]' "8c. 自己切到 claude 的留下記號（原本是 gemini）"
+
+# 8d–8h. claude 當班
+run_case 8d claude 10 10 10 10 "" ""
+ok '[ ! -s "$LAST_D/switches" ]' "8d. Tony 自己切到 claude（沒記號）→ 不動"
+run_case 8e claude 10 10 98 10 "" "" gemini
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -e "$LAST_D/auto" ] && grep -q "/engine codex" "$LAST_D/sent"' "8e. 有記號、gemini 還滿、codex 有額度 → 通知打 /engine codex、不自己切、只通知一次"
+run_case 8f claude 10 10 10 10 "" "" gemini
+ok '[ ! -s "$LAST_D/switches" ] && grep -q "/engine gemini" "$LAST_D/sent"' "8f. 兩家都恢復 → 先提原本那家"
+run_case 8g claude 98 10 98 10 "" "" gemini
+ok '[ ! -s "$LAST_D/switches" ] && [ -s "$LAST_D/auto" ]' "8g. 兩家都還滿 → 留在 claude、記號留著"
+run_case 8h codex 10 10 10 10 "" "" gemini
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -e "$LAST_D/auto" ]' "8h. 已不是 claude 當班 → 舊記號作廢"
 
 # 9. quota.py CLI 與門檻確認（gemini 94% 可用、95% 滿；codex 79% 可用、80% 滿）
 run_case 9 gemini 30 79 20 94 "" ""
@@ -128,7 +158,7 @@ run_relay_batch() {
   FAKE_GEM_WEEK=20 FAKE_GEM_H5=20 FAKE_NOW="$now_t" FAKE_FUTURE="$FUTURE" \
   RELAY_LOG="$D/relay.log" RELAY_LOCK="$D/relay.lock" RELAY_OFF="$D/relay.off" \
   RELAY_ENGINE="$T/le.sh" RELAY_QOK="$T/qok.sh" RELAY_CODEX="$T/codex.sh" RELAY_AGY="$T/agy.sh" \
-  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" \
+  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" RELAY_AUTO_CLAUDE="$D/auto" \
   RELAY_COOLDOWN=3600 RELAY_NOW="$now_t" \
   RELAY_WORKER_LOG="$D/worker.log" RELAY_WORKER_BACKOFF="$D/backoff" RELAY_WORKER_BACKOFF_SEC=1800 \
   RELAY_EXPAND_GO="$D/expand.go" RELAY_WORKER_STOP="$D/worker.stop" \
@@ -138,15 +168,6 @@ run_relay_batch() {
   bash "$ROOT/tools/engine-relay.sh" "${args[@]}"
   LAST_D="$D"
 }
-cat > "$T/inactive.sh" <<'EOF'
-#!/usr/bin/env bash
-exit 1
-EOF
-cat > "$T/start-worker.sh" <<'EOF'
-#!/usr/bin/env bash
-echo "STARTED" >> "$FAKE_DIR/started"
-EOF
-chmod +x "$T/inactive.sh" "$T/start-worker.sh"
 
 D10="$T/b-10"; mkdir -p "$D10"
 cat > "$D10/worker.log" <<'EOF'
@@ -176,4 +197,5 @@ EOF
 run_relay_batch "$D11" 0 "$NOW"
 ok 'grep -qx "STARTED" "$LAST_D/started" && [ ! -s "$LAST_D/sent" ]' "11. 上一輪有寫出卷 → 正常重開不退避"
 
+[ "$SW0" = "$(ls "$HOME"/.claude/exp-{expand,review}.go 2>/dev/null || true)" ] || { echo "✗ 測試動到正式開關檔 ~/.claude/exp-*.go"; exit 1; }
 echo "engine-relay 測試全過（${PASS} 項）"

@@ -5,6 +5,8 @@
 #   ② 5 小時額度滿（門檻共用 tools/exp_quota.py：codex 80%、gemini 95%）或線本體 quota-until 暫停中：
 #      另一家兩個時間窗（週＋5 小時）都有額度就換過去接著做，兩家都滿才原地等；換過一次至少隔 1 小時才能再換。
 #   複查批次收工了但還沒做完：切好後由這支再開一次（claude 當班不開：總複查吃 Claude 週額度要 Tony 另外說）。
+#   ⓪ 這支自己因為額度切到 claude 的，留記號 kaohero-relay.auto-claude（記原本是哪家）；有一家兩窗都有額度就通知 Tony 一次，切不切由他 /engine（12/30 夜檢）。
+#      Tony 自己 /engine claude 的沒有記號，不動。
 #   停用：touch ~/.claude/kaohero-relay.off    紀錄 ~/.claude/kaohero-relay.log    試跑：--dry
 #   lines/kaohero.json 的 autoClaudeOnQuota=false 跟這支是一組：不然線撞到 codex 額度會先被切回 Claude。
 set -u
@@ -14,6 +16,7 @@ LE=${RELAY_ENGINE:-$TS/line-engine.sh}; QOK=${RELAY_QOK:-$SH/tools/ai-quota-ok.s
 CODEX=${RELAY_CODEX:-$SH/tools/codex-usage.sh}; SEND=${RELAY_SEND:-$TS/tg-send.sh}
 QU=${RELAY_QUOTA_UNTIL:-$H/.claude/channels/telegram-kaohero/neutral/quota-until}
 LAST=${RELAY_LAST_SWITCH:-$H/.cache/kaohero-relay.last}; COOL=${RELAY_COOLDOWN:-3600}; NOW_S=${RELAY_NOW:-$(date +%s)}
+AUTO=${RELAY_AUTO_CLAUDE:-$H/.cache/kaohero-relay.auto-claude}
 WLOG=${RELAY_WORKER_LOG:-$H/.claude/exp-worker.log}
 WBACKOFF=${RELAY_WORKER_BACKOFF:-$H/.cache/kaohero-relay-worker.backoff}
 WBACKOFF_SEC=${RELAY_WORKER_BACKOFF_SEC:-1800}
@@ -35,8 +38,10 @@ now=$(bash "$LE" kaohero --check 2>/dev/null | sed -n 's/.*現在由：*\(claude
 case "$now" in
   codex)  other=gemini; next=gemini ;;
   gemini) other=codex;  next=claude ;;
-  *) exit 0 ;;   # claude 當班、切換中、查不到：不動
+  claude) [ -s "$AUTO" ] || exit 0 ;;   # Tony 自己切到 claude 的：不動
+  *) exit 0 ;;   # 切換中、查不到：不動
 esac
+[ "$now" = claude ] || [ "$DRY" = 1 ] || rm -f "$AUTO"   # 已經不是 claude 當班，舊記號作廢
 
 ensure_batch(){
   local eng="$1"
@@ -63,18 +68,31 @@ ensure_batch(){
   fi
 }
 
+# ⓪ 之前是這支切到 claude 的：有一家恢復額度就通知 Tony 一次，不自己切（shared.md §13：換過去後不自動換回來）
+if [ "$now" = claude ]; then
+  from=$(head -1 "$AUTO"); [ "$from" = codex ] && order="codex gemini" || order="gemini codex"
+  for e in $order; do
+    q_check both "$e" >/dev/null || continue
+    say "額度恢復：$e 可用，通知 Tony（不自動切）"; [ "$DRY" = 1 ] && exit 0
+    printf '%s\n' "💡 $e 的額度恢復了。現在還是 Claude 當班（之前兩家額度用完才換過來），要換回去請打 /engine $e。" | bash "$SEND" kaohero >/dev/null 2>&1 && rm -f "$AUTO"
+    exit 0
+  done
+  exit 0
+fi
+
 # ① 週額度 98%（照舊）
 if ! why=$(q_check week "$now"); then
   say "$now → $next：$why"; [ $DRY = 1 ] && exit 0
   # 要換過去的那家也沒額度：gemini 滿就退到 claude（線總要有人回話）；claude 也滿就先不動
   if [ "$next" = gemini ] && ! n=$(bash "$QOK" agy); then say "gemini 也沒額度，改切 claude：$n"; next=claude; fi
   if [ "$next" = claude ] && ! n=$(bash "$QOK" claude); then say "claude 也沒額度，先等：$n"; exit 0; fi
-  [ "$next" = claude ] && m="兩家額度都用完了，切回 Claude 回你訊息；詳解複查先停，等你說要不要用 Claude 接著做。" || m="照你說的切到 Gemini 接著做，約 5 分鐘。"
+  [ "$next" = claude ] && m="兩家額度都用完了，先切到 Claude 回你訊息，額度恢復會通知你；詳解複查先停，等你說要不要用 Claude 接著做。" || m="照你說的切到 Gemini 接著做，約 5 分鐘。"
   printf '%s\n' "🔁 $why。$m" | bash "$SEND" kaohero >/dev/null 2>&1
   if bash "$LE" kaohero "$next" --by Tony >>"$LOG" 2>&1; then
     mkdir -p "$(dirname "$LAST")"; echo "$NOW_S" > "$LAST"
     rm -f "$WBACKOFF"
-    if [ "$next" != claude ]; then
+    if [ "$next" = claude ]; then echo "$now" > "$AUTO"
+    else
       batch_note=$(ensure_batch "$next")
       say "週額度切換後續接批次：$batch_note"
     fi

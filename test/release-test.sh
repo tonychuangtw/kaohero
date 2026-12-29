@@ -39,7 +39,7 @@ export PING_LOG="$W/ping.txt" RELEASE_PLANSYNC="echo PLANSYNC"      # 案子頁�
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
 mkdir "$W/site"
 # 壞題與新考試抽驗兩個關卡先歸零，只在第 4 份自己造（正式佇列前面剛好有壞題時，其他情境會跟著變）
-node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));for(const k in S)S[k].forEach(s=>{if(s.kind==="damaged")s.kind="defer"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")'; echo '{}' > tools/release-gate.json
+node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));for(const k in S)S[k].forEach(s=>{if(s.kind==="damaged")s.kind="defer"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")'; node -e 'const fs=require("fs"),f="tools/release-gate.json",G=JSON.parse(fs.readFileSync(f));for(const k in G)G[k]=0;fs.writeFileSync(f,JSON.stringify(G)+"\n")'   # 歸零不刪：刪掉 test.js 會說沒設
 # 版型、樣式改了還沒提交時，副本裡的舊靜態頁要先全量重產，否則 test.js 每種情境都擋（2026-12-27）
 node tools/build-index.js --write >/dev/null; node tools/build-pages.js --write >/dev/null; node tools/build-essay-pages.js --write >/dev/null
 git add -A; git commit -q -m base; git push -q
@@ -121,7 +121,7 @@ run; check "抽驗紀錄不見：🔴 停放、叫本線" 'said "🔴.*讀不到
 # 壞題沒修、新考試沒抽驗也不放（2026-12-29 夜檢）
 why() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.damaged,x.sample].join("/")' "$(node tools/release-next.js)"; }
 chk() { printf '{"list":[%s],"pool":[]}' "$1" > "$REVIEW_STATE/check.json"; }
-chk ''; EX=${P0%%-*}; echo "{\"$EX\":2}" > tools/release-gate.json
+chk ''; EX=${P0%%-*}; node -e 'const fs=require("fs"),f="tools/release-gate.json",G=JSON.parse(fs.readFileSync(f));G[process.argv[1]]=2;fs.writeFileSync(f,JSON.stringify(G)+"\n")' "$EX"
 check "新考試沒抽驗：差 2 題不能放" '[ "$(why)" = false/0/2 ]'
 chk "{\"id\":1,\"status\":\"ok\",\"papers\":[\"hand\"],\"items\":[\"$P0#1\",\"$P0#2\"]},{\"id\":2,\"status\":\"open\",\"papers\":[\"pre\"],\"items\":[\"$P0#3\"]},{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#4\"]}"
 check "手改單、沒簽的單不算，同題只算一次" '[ "$(why)" = false/0/1 ]'

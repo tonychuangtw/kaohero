@@ -157,7 +157,7 @@ if (!process.env.KH_NOHOLD) {
   const held = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids), hs = new Set(held);
   const live = new Set(fs.readdirSync(path.join(ROOT, 'js/data/exam')).map(f => f.replace(/\.js$/, '')).filter(p => !hs.has(p)).map(ex));
   const gate = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-gate.json'), 'utf8'));
-  const miss = [...new Set(held.map(ex))].filter(e => !live.has(e) && !gate[e]);
+  const miss = [...new Set(held.map(ex))].filter(e => !live.has(e) && !(e in gate));
   ok(miss.length === 0, `新考試都有設抽驗題數（缺 ${miss.join('、') || '無'}；在 tools/release-gate.json 加一筆，例 "ins": 40）`);
 }
 
