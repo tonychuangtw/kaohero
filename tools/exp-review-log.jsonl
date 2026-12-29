@@ -4449,3 +4449,32 @@
 {"mode": "blank", "pid": "cbr-104-1-cbr002_27+20", "at": "2026-12-29 22:08", "n": 20, "changed": ["cbr-104-1-cbr003#3", "cbr-104-1-cbr002#27", "cbr-104-1-cbr002#36", "cbr-104-1-cbr003#4", "cbr-103-1-cbr002#26", "cbr-103-1-cbr002#32", "cbr-103-1-cbr002#34", "cbr-103-1-cbr003#22", "cbr-103-1-cbr003#29", "cbr-103-1-cbr004#36", "cbr-103-1-cbr004#39", "cbr-102-1-cbr002#10", "cbr-104-1-cbr003#12", "cbr-103-1-cbr002#33", "cbr-102-1-cbr003#28"], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 9.5}
 {"mode": "blank", "pid": "arc-104-1-arc001_77+15", "at": "2026-12-29 22:10", "n": 15, "changed": ["arc-103-1-arc001#73", "arc-103-1-arc001#56", "arc-102-1-arc001#20", "arc-102-1-arc001#21", "arc-102-1-arc001#33", "arc-102-1-arc001#37", "arc-102-1-arc001#51", "arc-102-1-arc001#56", "arc-102-1-arc001#79", "arc-102-1-arc003#47"], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 11.6}
 {"mode": "verify", "web": [], "pid": "pol-105-1-b008_6+3", "at": "2026-12-29 22:12", "n": 1, "changed": [], "doubt": 1, "cats": {}, "by": "gemini", "usd": 0, "min": 0.9}
+{"mode": "review", "pid": "tea-115-1-t4003", "at": "2026-12-29 22:13", "n": 25, "changed": ["tea-115-1-t4003#10"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "gemini", "usd": 0, "min": 2.8}
+{"mode": "review", "pid": "tea-115-1-t4002", "at": "2026-12-29 22:14", "n": 25, "changed": ["tea-115-1-t4002#2", "tea-115-1-t4002#3", "tea-115-1-t4002#15"], "doubt": 1, "cats": {"錯選項理由": 2, "正解理由": 1}, "by": "gemini", "usd": 0, "min": 5.0}
+{"mode": "review", "pid": "tea-115-1-t5001", "at": "2026-12-29 22:14", "n": 25, "changed": ["tea-115-1-t5001#2", "tea-115-1-t5001#19", "tea-115-1-t5001#20", "tea-115-1-t5001#24"], "doubt": 0, "cats": {"錯選項理由": 2, "出處": 1, "法條": 1}, "by": "gemini", "usd": 0, "min": 5.6}
+{"mode": "review", "pid": "tea-115-1-t5004", "at": "2026-12-29 22:17", "n": 25, "changed": ["tea-115-1-t5004#12", "tea-115-1-t5004#13"], "doubt": 0, "cats": {"正解理由": 1, "錯選項理由": 1}, "by": "gemini", "usd": 0, "min": 4.4}
+{"mode": "review", "pid": "tea-115-1-t5003", "at": "2026-12-29 22:17", "n": 25, "changed": ["tea-115-1-t5003#9"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "gemini", "usd": 0, "min": 4.7}
+{"mode": "review", "pid": "soc-114-2-s002", "at": "2026-12-29 22:18", "n": 40, "changed": ["soc-114-2-s002#18", "soc-114-2-s002#28"], "doubt": 0, "cats": {"法條": 2}, "by": "gemini", "usd": 0, "min": 4.8}
+{"mode": "review", "pid": "tea-115-1-t5002", "at": "2026-12-29 22:18", "n": 25, "changed": ["tea-115-1-t5002#5", "tea-115-1-t5002#11", "tea-115-1-t5002#16"], "doubt": 0, "cats": {"正解理由": 1, "錯選項理由": 2}, "by": "gemini", "usd": 0, "min": 7.4}
+{"mode": "review", "pid": "soc-114-2-s005", "at": "2026-12-29 22:20", "n": 38, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.1}
+{"mode": "review", "pid": "soc-114-2-s004", "at": "2026-12-29 22:21", "n": 40, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.8}
+{"mode": "review", "pid": "soc-114-2-s003", "at": "2026-12-29 22:21", "n": 40, "changed": ["soc-114-2-s003#20"], "doubt": 0, "cats": {"正解理由": 1}, "by": "gemini", "usd": 0, "min": 7.2}
+{"mode": "review", "pid": "soc-114-2-s006", "at": "2026-12-29 22:22", "n": 39, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.2}
+{"mode": "review", "pid": "cus-114-1-cusa012", "at": "2026-12-29 22:22", "n": 10, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 1.1}
+{"mode": "review", "pid": "soc-114-2-s001", "at": "2026-12-29 22:22", "n": 39, "changed": ["soc-114-2-s001#29"], "doubt": 0, "cats": {"正解理由": 1}, "by": "gemini", "usd": 0, "min": 10.3}
+{"mode": "review", "pid": "cus-114-1-cusa002", "at": "2026-12-29 22:23", "n": 25, "changed": ["cus-114-1-cusa002#14"], "doubt": 0, "cats": {"法條": 1}, "by": "gemini", "usd": 0, "min": 2.9}
+{"mode": "review", "pid": "cus-114-1-cusa016", "at": "2026-12-29 22:24", "n": 25, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.6}
+{"mode": "review", "pid": "cus-114-1-cusa024", "at": "2026-12-29 22:24", "n": 15, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 1.0}
+{"mode": "review", "pid": "cus-114-1-cusa020", "at": "2026-12-29 22:24", "n": 25, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.5}
+{"mode": "review", "pid": "cus-114-1-cusa023", "at": "2026-12-29 22:25", "n": 25, "changed": ["cus-114-1-cusa023#19"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "gemini", "usd": 0, "min": 2.7}
+{"mode": "review", "pid": "acc-114-1-k003", "at": "2026-12-29 22:25", "n": 20, "changed": ["acc-114-1-k003#3", "acc-114-1-k003#4", "acc-114-1-k003#6", "acc-114-1-k003#7", "acc-114-1-k003#8", "acc-114-1-k003#9", "acc-114-1-k003#17"], "doubt": 0, "cats": {"數字計算": 5, "錯選項理由": 2}, "by": "gemini", "usd": 0, "min": 8.0}
+{"mode": "review", "pid": "cus-114-1-cusa019", "at": "2026-12-29 22:25", "n": 24, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.6}
+{"mode": "review", "pid": "cus-114-1-cusb002", "at": "2026-12-29 22:25", "n": 24, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 1.8}
+{"mode": "review", "pid": "cus-114-1-cusb016", "at": "2026-12-29 22:26", "n": 10, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 1.5}
+{"mode": "review", "pid": "cus-114-1-cusb009", "at": "2026-12-29 22:27", "n": 25, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.8}
+{"mode": "review", "pid": "cus-114-1-cusb015", "at": "2026-12-29 22:27", "n": 20, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.9}
+{"mode": "review", "pid": "cus-114-1-cusb029", "at": "2026-12-29 22:28", "n": 50, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 1.6}
+{"mode": "review", "pid": "cus-114-1-cusb018", "at": "2026-12-29 22:28", "n": 50, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.5}
+{"mode": "review", "pid": "cus-114-1-cusb026", "at": "2026-12-29 22:28", "n": 40, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.9}
+{"mode": "review", "pid": "cus-114-1-cusb019", "at": "2026-12-29 22:29", "n": 40, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 3.6}
+{"mode": "review", "pid": "cus-114-1-cusb030", "at": "2026-12-29 22:30", "n": 50, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 2.3}

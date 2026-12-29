@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusa023'] = {
    ],
    "psg": "The issue of deception, or falsification, is a prevalent concern in various aspects of society. Whether it be in academic research, business practices, or personal interactions, the act of falsifying information （16） trust and integrity. In academic settings, falsifying data or plagiarizing content not only （17） ethical standards but also diminishes the credibility of scholarly work. Similarly, in business, misleading advertising or financial fraud can lead to significant legal and financial （18） , as well as tarnish the reputation of organizations. On a personal level, （19） behavior erodes relationships and erodes the fabric of trust that binds individuals together. Therefore, it is imperative for individuals and institutions to uphold honesty and transparency in all endeavors, fostering a culture of integrity and （20） . Only through honesty and authenticity can we cultivate trust and build a more ethical and trustworthy society.",
    "a": 3,
-   "exp": "✅ (D) 「deceitful」意為「欺騙的、不誠實的」。句意：在個人層面，欺騙行為會侵蝕人際關係，破壞維繫彼此的信任，既呼應主題「deception」，也符合「erodes」的負面語意。\n❌ (A) 「conscientious」意為「認真負責的」，這種行為有助於建立信任，不會侵蝕關係。\n❌ (B) 「legitimate」意為「合法的、正當的」，正當行為不會破壞信任，語意不合。\n❌ (C) 「forthright」意為「坦率直接的」，與欺騙相反，也不符合本文提倡誠實的主旨。\n📚 出處：英文克漏字－形容詞辨義與主題呼應（deception、deceitful）"
+   "exp": "✅ (D) 「deceitful」意為「欺騙的、不誠實的」。句意：在個人層面，欺騙行為會侵蝕人際關係，破壞維繫彼此的信任，既呼應主題「deception」，也符合「erodes」的負面語意。\n❌ (A) 「conscientious」意為「認真負責的」，這種行為有助於建立信任，不會侵蝕關係。\n❌ (B) 「legitimate」意為「合法的、正當的」，正當行為不會破壞信任，語意不合。\n❌ (C) 「forthright」意為「坦率直接的」，與欺騙相反，不會侵蝕人際關係與信任。\n📚 出處：英文克漏字－形容詞辨義與主題呼應（deception、deceitful）"
   },
   {
    "n": 20,
