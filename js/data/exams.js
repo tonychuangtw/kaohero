@@ -10962,6 +10962,41 @@ window.APP_SUBJECTS = {
   "name": "估價與理算概要",
   "note": "",
   "stage": 1
+ },
+ "cpa001": {
+  "name": "國文",
+  "note": "國文（作文與測驗）",
+  "stage": 1
+ },
+ "cpa002": {
+  "name": "審計學",
+  "note": "",
+  "stage": 1
+ },
+ "cpa003": {
+  "name": "高等會計學",
+  "note": "",
+  "stage": 1
+ },
+ "cpa004": {
+  "name": "稅務法規",
+  "note": "",
+  "stage": 1
+ },
+ "cpa005": {
+  "name": "公司法、證券交易法與商業會計法",
+  "note": "",
+  "stage": 1
+ },
+ "cpa006": {
+  "name": "成本會計與管理會計",
+  "note": "",
+  "stage": 1
+ },
+ "cpa007": {
+  "name": "中級會計學",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [
@@ -74321,7 +74356,8 @@ window.APP_EXAMS = [
   "label": "114 年　五等　財政學大意",
   "n": 50,
   "exp": 50,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "cus-114-1-cusc011",
