@@ -157,23 +157,30 @@ ${left}（範圍 ${MATCH}）"
 fi
 
 codex_hold() { [ "$ENGINE" = codex ] && ! "${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" >/dev/null 2>&1; }   # codex 週額度 98% 存檔暫停中？
-wait_quota() {   # 額度守門：session-limit 暫停中或 paused-until 未到就等，不要在撞頂時空轉燒重試
-  # codex：主線 codex-limit-alert.sh 到 98% 會寫暫停檔並把 runner 上跑到一半的 codex 停掉（2026-12-04 TG 4701：
-  # 線都存檔停了，這支 5 條平行沒看暫停檔，7 分鐘把最後 2% 燒完）。暫停中就等，重置或 Tony 解除後自己接著寫。
-  local held=0
+wait_quota() {   # 額度守門：codex／gemini 共用 tools/exp_quota.py（codex 80%、gemini 95%、週 98%、quota-until）
+  local last_q="" q="" qeng=""
   while :; do
     [ -f "$STOP" ] && return 0
-    if codex_hold; then
-      [ "$held" = 0 ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; held=1; }
-    elif [ "$ENGINE" = agy ] && [ -z "${EXP_STATE:-}" ] && ! q=$("${EXP_QUOTA_OK:-$HOME/TelegramClaude/claude-shared/tools/ai-quota-ok.sh}" agy 2>/dev/null); then
-      log "wait agy 額度（$q）"                    # gemini 當班：週限／5 小時窗用完就等，不空轉重試（2026-12-10 夜檢）
+    if { [ "$ENGINE" = codex ] || [ "$ENGINE" = agy ]; } && [ -z "${EXP_STATE:-}" ]; then
+      qeng="$ENGINE"; [ "$ENGINE" = agy ] && qeng=gemini
+      if q=$(python3 "$ROOT/tools/exp_quota.py" both "$qeng" --duty 2>/dev/null); then
+        return 0
+      fi
+      [ "$q" != "$last_q" ] && { log "wait $qeng 額度（${q:-額度滿}）"; last_q="$q"; }
+    elif codex_hold; then
+      q="codex 週額度暫停"
+      [ "$q" != "$last_q" ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; last_q="$q"; }
     elif [ "$ENGINE" = claude ]; then            # 這兩個記號是本機 Claude 訂閱的額度，別的引擎不受影響
       local until_ts; until_ts=$(cat "$PAUSED" 2>/dev/null || echo 0)
-      if [ "${until_ts:-0}" -gt "$(date +%s)" ] 2>/dev/null; then log "wait paused-until $(TZ=Asia/Taipei date -d "@$until_ts" '+%H:%M')"
-      elif grep -qE '^mode=(pause|hit)' "$LSTATE" 2>/dev/null; then log "wait session-limit"
+      if [ "${until_ts:-0}" -gt "$(date +%s)" ] 2>/dev/null; then
+        q="paused-until $(TZ=Asia/Taipei date -d "@$until_ts" '+%H:%M')"
+        [ "$q" != "$last_q" ] && { log "wait $q"; last_q="$q"; }
+      elif grep -qE '^mode=(pause|hit)' "$LSTATE" 2>/dev/null; then
+        q="session-limit"
+        [ "$q" != "$last_q" ] && { log "wait $q"; last_q="$q"; }
       else return 0; fi
     else return 0; fi
-    sleep 300; pick_engine                       # 等的時候線可能被切走，跟著換
+    sleep 120; pick_engine                       # 等的時候線可能被切走，跟著換
   done
 }
 

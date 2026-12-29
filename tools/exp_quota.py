@@ -55,10 +55,30 @@ def quota_until_why(eng, now=None):
     return ''
 
 def agy_usage():
+    default = SH + '/tools/agy-usage.sh'
+    use_cache = (agy_cmd() == default)
+    cache_path = H + '/.cache/kaohero-agy-usage.cache'
+    if use_cache:
+        try:
+            if time.time() - os.path.getmtime(cache_path) < 240:
+                cached = open(cache_path, encoding='utf-8').read()
+                if cached:
+                    return cached
+        except OSError:
+            pass
     try:
-        return _run('bash', agy_cmd()).stdout
+        out = _run('bash', agy_cmd()).stdout
     except Exception:
         return ''
+    if use_cache and out:
+        try:
+            os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+            tmp = f'{cache_path}.{os.getpid()}'
+            open(tmp, 'w', encoding='utf-8').write(out)
+            os.replace(tmp, cache_path)
+        except OSError:
+            pass
+    return out
 
 def week_why(eng, agy_out=None):
     if eng == 'codex':

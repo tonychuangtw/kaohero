@@ -31,7 +31,15 @@ esac
 ensure_batch(){
   local eng="$1"
   if [ -n "${RELAY_BATCH_STATE:-}" ]; then printf '%s' "$RELAY_BATCH_STATE"; return 0; fi
-  if systemctl --user is-active -q exp-review; then
+  if systemctl --user is-active -q exp-worker; then
+    printf '%s' "新擴題詳解 6 條執行中，下一卷自動改由 ${eng} 接手"
+  elif [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ] && [ -n "$(node tools/exp-next.js 2>/dev/null | head -1)" ] && ! systemctl --user is-active -q exp-review; then
+    if bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1; then
+      printf '%s' "新擴題詳解 6 條已接上（${eng}）"
+    else
+      printf '%s' "新擴題詳解啟動失敗，請查 ~/.claude/kaohero-relay.log"
+    fi
+  elif systemctl --user is-active -q exp-review; then
     printf '%s' "詳解複查 6 條執行中，下一卷自動改由 ${eng} 接手"
   elif [ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ]; then
     systemctl --user reset-failed exp-review 2>/dev/null
@@ -39,15 +47,6 @@ ensure_batch(){
       printf '%s' "詳解複查 6 條已重開接上（${eng}）"
     else
       printf '%s' "詳解複查重開失敗，請查 ~/.claude/kaohero-relay.log"
-    fi
-  elif systemctl --user is-active -q exp-worker; then
-    printf '%s' "新擴題詳解批次執行中，下一卷自動改由 ${eng} 接手"
-  elif [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ] && [ -n "$(node tools/exp-next.js 2>/dev/null | head -1)" ]; then
-    rm -f "$H/.claude/exp-expand.go"
-    if bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1; then
-      printf '%s' "新擴題詳解 6 條已接上（${eng}）"
-    else
-      printf '%s' "新擴題詳解啟動失敗，請查 ~/.claude/kaohero-relay.log"
     fi
   else
     printf '%s' "目前無執行中批次"
@@ -96,18 +95,21 @@ if ! h5_why=$(q_check h5 "$now" --duty); then
   fi
 fi
 
-# ③ 複查批次該跑而沒在跑（切換時被停、撞錯收工）→ 再開；做完或人工喊停就不開
-if [ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ] && ! systemctl --user is-active -q exp-review; then
+# ③ 批次順序（#ABKM A：新擴題優先，寫完自動接回詳解複查）
+if [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ]; then
+  left=$(node tools/exp-next.js 2>/dev/null | head -1)
+  if [ -n "$left" ]; then
+    if ! systemctl --user is-active -q exp-worker && ! systemctl --user is-active -q exp-review; then
+      say "新擴題優先，啟動 6 條 exp-worker（$now 當班）"; [ $DRY = 1 ] && exit 0
+      bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1
+    fi
+    exit 0
+  else
+    say "新擴題待寫已清零，收掉 exp-expand.go 接回詳解複查"; [ $DRY = 1 ] || rm -f "$H/.claude/exp-expand.go"
+  fi
+fi
+if [ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ] && ! systemctl --user is-active -q exp-review && ! systemctl --user is-active -q exp-worker; then
   say "複查批次沒在跑，重開（$now 當班）"; [ $DRY = 1 ] && exit 0
   systemctl --user reset-failed exp-review 2>/dev/null
   systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1
-elif ! systemctl --user is-active -q exp-review && [ ! -e "$H/.claude/exp-review.go" ] && [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ] && ! systemctl --user is-active -q exp-worker; then
-  left=$(node tools/exp-next.js 2>/dev/null | head -1)
-  if [ -n "$left" ]; then
-    say "詳解複查已完成，自動接續 6 條 exp-worker 寫新擴題詳解（$now 當班）"; [ $DRY = 1 ] && exit 0
-    rm -f "$H/.claude/exp-expand.go"
-    bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1
-  else
-    say "exp-expand.go：已無待寫卷，收掉記號"; [ $DRY = 1 ] || rm -f "$H/.claude/exp-expand.go"
-  fi
 fi
