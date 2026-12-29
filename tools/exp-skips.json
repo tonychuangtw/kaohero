@@ -173,6 +173,14 @@
    "at": "2026-12-10"
   }
  ],
+ "arc-115-1-arc004": [
+  {
+   "n": 8,
+   "kind": "damaged",
+   "reason": "D選項轉檔為「3.03 2」，數值混入其他字元。[考選部原卷](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=115180&q=1&s=0104&t=Q)",
+   "at": "2026-12-29"
+  }
+ ],
  "aud-102-2-aud1": [
   {
    "n": 28,
