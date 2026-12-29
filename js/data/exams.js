@@ -11047,6 +11047,36 @@ window.APP_SUBJECTS = {
   "name": "專業日文",
   "note": "",
   "stage": 1
+ },
+ "plt001": {
+  "name": "植物病害診斷鑑定與防治學",
+  "note": "",
+  "stage": 1
+ },
+ "plt002": {
+  "name": "植物蟲害診斷鑑定與防治學",
+  "note": "",
+  "stage": 1
+ },
+ "plt003": {
+  "name": "植物生理及生理障礙診斷與治療學",
+  "note": "",
+  "stage": 1
+ },
+ "plt004": {
+  "name": "植物栽培管理及土壤與肥料學",
+  "note": "",
+  "stage": 1
+ },
+ "plt005": {
+  "name": "農藥藥理與應用學",
+  "note": "",
+  "stage": 1
+ },
+ "plt006": {
+  "name": "植物有害生物綜合管理學",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [
