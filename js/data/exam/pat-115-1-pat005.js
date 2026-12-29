@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['pat-115-1-pat005'] = {
     "Deemed as lack of novelty",
     "Deemed Loss of Novelty",
     "Lack of novelty based on legal fiction",
-    "Lack of novelty based on presumption∣"
+    "Lack of novelty based on presumption"
    ],
    "a": 3,
    "exp": "✅ (D) 「presumption」是「推定」，可以舉反證推翻；題幹規定的是「擬制喪失新穎性」，只要符合要件，法律就直接視為不具新穎性，不容以反證推翻，因此用「推定」描述並不正確。\n❌ (A) 「Deemed as lack of novelty」意為「視為欠缺新穎性」，deemed 正是法律上「視為」（擬制）的用語，能涵蓋本規定。\n❌ (B) 「Deemed Loss of Novelty」即「擬制喪失新穎性」，是此制度常見的英文譯名。\n❌ (C) 「legal fiction」是「法律擬制」。先申請案在後案申請時尚未公開，本來不算先前技術，由法律擬制為喪失新穎性，敘述相符。\n📚 出處：專利法「發明專利：專利要件」之擬制喪失新穎性；法律概念「擬制（視為）與推定之區別」"

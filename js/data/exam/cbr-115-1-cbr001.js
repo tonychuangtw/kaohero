@@ -159,11 +159,11 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements about Institute Cargo Clauses",
+   "q": "Which of the following statements about Institute Cargo Clauses (A) (ICC(A)), Institute Cargo Clauses (B) (ICC(B)), and Institute Cargo Clauses (C) (ICC(C)) is incorrect?",
    "o": [
-    "(ICC(A)), Institute CargoClauses",
-    "(ICC(B)), and Institute Cargo Clauses",
-    "(ICC(C)) is incorrect?A. ICC(A) has the broadest coverage.B. ICC(C) has the lowest insurance premium.C. ICC(A), ICC(B), and ICC(C) do not cover war risks and strike risks.",
+    "ICC(A) has the broadest coverage.",
+    "ICC(C) has the lowest insurance premium.",
+    "ICC(A), ICC(B), and ICC(C) do not cover war risks and strike risks.",
     "ICC(B) and ICC(C) present all coverage items in a comprehensive manner."
    ],
    "a": 3
