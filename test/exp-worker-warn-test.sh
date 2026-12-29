@@ -138,7 +138,7 @@ FAKE_CODEX_MSG="synthetic backend boom: network reset by peer" \
   EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" \
   EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=6 \
   EXP_CODEX_HOLD_OK="$T/fake-hold.sh" \
-  EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_NOW="$NOW0" \
+  EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_SHELF=99 EXP_NOW="$NOW0" \
   bash "$WORKER" --match .
 cnt=$(grep -c '^⚠️' "$S/sent" || true)
 skip_cnt=$(grep -c '略過重複告警（1 小時內已報：nopatch）' "$S/worker.log" || true)

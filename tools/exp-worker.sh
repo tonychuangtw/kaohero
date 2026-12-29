@@ -313,7 +313,7 @@ claim() {   # $1=pid；認領成功回 0
 # 同一卷 6 小時內失敗 3 次先擱置，換別卷寫（12/29 codex 額度滿時 arc-113 一卷被連打 178 次）
 note_fail() { printf '%s\n' "$1" >> "$FAILED"; echo "$(date +%s) $1" >> "$FAILED.ts"
   shelved "$1" && log "$1 6 小時內失敗 3 次，先擱置 6 小時"; return 0; }
-shelved() { [ -f "$FAILED.ts" ] && awk -v t=$(( $(date +%s) - 21600 )) -v p="$1" '$1>t && $2==p {n++} END {exit !(n>=3)}' "$FAILED.ts"; }
+shelved() { [ -f "$FAILED.ts" ] && awk -v t=$(( $(date +%s) - 21600 )) -v p="$1" -v m="${EXP_SHELF:-3}" '$1>t && $2==p {n++} END {exit !(n>=m)}' "$FAILED.ts"; }
 can_mix() { [ "$1" -lt 6 ] && [[ "$ENGINE" = claude || "$ENGINE" = codex || "$ENGINE" = agy ]] && ! grep -qxF "$2" "$NOMIX" 2>/dev/null; }
 
 while :; do
