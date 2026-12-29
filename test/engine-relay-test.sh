@@ -1,0 +1,111 @@
+#!/usr/bin/env bash
+# engine-relay-test.sh — 假額度數字驗證 tools/engine-relay.sh 的 5 小時互換、冷卻、quota-until 與週額度規則（0 token，不碰正式單位／不發真 TG）。
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+T="$(mktemp -d -t engine-relay-test-XXXXXX)"
+trap 'rm -rf "$T"' EXIT
+NOW=1800000000
+FUTURE=$(( NOW + 7200 ))
+PASS=0
+
+cat > "$T/le.sh" <<'EOF'
+#!/usr/bin/env bash
+if [ "${2:-}" = "--check" ]; then
+  echo "   · 現在由：${FAKE_DUTY}-neutral；test"
+else
+  echo "SWITCH:$2" >> "$FAKE_DIR/switches"
+fi
+EOF
+
+cat > "$T/qok.sh" <<'EOF'
+#!/usr/bin/env bash
+case "${1:-}" in
+  codex)
+    if [ "${FAKE_CODEX_WEEK:-0}" -ge 98 ]; then echo "codex 沒額度：週額度已用 ${FAKE_CODEX_WEEK}%"; exit 1; fi
+    exit 0 ;;
+  agy)
+    if [ "${FAKE_GEM_WEEK:-0}" -ge 98 ] || [ "${FAKE_GEM_H5:-0}" -ge 98 ]; then echo "agy 沒額度：Gemini 已用滿"; exit 1; fi
+    exit 0 ;;
+  claude)
+    if [ "${FAKE_CLAUDE_WEEK:-0}" -ge 98 ]; then echo "claude 沒額度：週額度已用 ${FAKE_CLAUDE_WEEK}%"; exit 1; fi
+    exit 0 ;;
+esac
+EOF
+
+cat > "$T/codex.sh" <<'EOF'
+#!/usr/bin/env bash
+echo "${FAKE_NOW} ${FAKE_CODEX_WEEK:-0}.0 ${FAKE_CODEX_H5:-0}.0 01/05 08:30 ${FAKE_FUTURE} $((FAKE_FUTURE+86400))"
+EOF
+
+cat > "$T/agy.sh" <<'EOF'
+#!/usr/bin/env bash
+echo "Gemini 週限：已用 ${FAKE_GEM_WEEK:-0}%（台北 01/05 08:30 重置）"
+echo "Gemini 5小時：已用 ${FAKE_GEM_H5:-0}%（台北 01/01 19:00 重置）"
+EOF
+
+cat > "$T/send.sh" <<'EOF'
+#!/usr/bin/env bash
+cat >> "$FAKE_DIR/sent"
+echo "" >> "$FAKE_DIR/sent"
+EOF
+chmod +x "$T"/*.sh
+
+run_case() {
+  local name="$1" duty="$2" cw="$3" ch="$4" gw="$5" gh="$6" last="$7" qu="$8"
+  local D="$T/c-$PASS"
+  mkdir -p "$D"
+  [ -n "$last" ] && echo "$last" > "$D/last"
+  [ -n "$qu" ] && echo "$qu" > "$D/quota-until"
+  touch "$D/switches" "$D/sent" "$D/relay.log"
+  FAKE_DIR="$D" FAKE_DUTY="$duty" FAKE_CODEX_WEEK="$cw" FAKE_CODEX_H5="$ch" \
+  FAKE_GEM_WEEK="$gw" FAKE_GEM_H5="$gh" FAKE_NOW="$NOW" FAKE_FUTURE="$FUTURE" \
+  RELAY_LOG="$D/relay.log" RELAY_LOCK="$D/relay.lock" RELAY_OFF="$D/relay.off" \
+  RELAY_ENGINE="$T/le.sh" RELAY_QOK="$T/qok.sh" RELAY_CODEX="$T/codex.sh" RELAY_AGY="$T/agy.sh" \
+  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" \
+  RELAY_COOLDOWN=3600 RELAY_NOW="$NOW" RELAY_BATCH_STATE="詳解複查 6 條執行中（測試）" \
+  bash "$ROOT/tools/engine-relay.sh"
+  LAST_D="$D"
+}
+
+ok() { local cond="$1" msg="$2"; if eval "$cond"; then PASS=$((PASS+1)); echo "✓ $msg"; else echo "✗ $msg"; cat "$LAST_D/relay.log" "$LAST_D/switches" "$LAST_D/sent"; exit 1; fi; }
+
+# 1. codex 5h 滿（82%）+ gemini 兩窗都有額度 → 切 gemini
+run_case 1 codex 30 82 20 30 "" ""
+ok 'grep -qx "SWITCH:gemini" "$LAST_D/switches" && grep -q "codex 額度已滿" "$LAST_D/sent" && grep -q "gemini" "$LAST_D/sent" && grep -q "詳解複查 6 條執行中" "$LAST_D/sent" && [ "$(cat "$LAST_D/last")" = "$NOW" ]' "1. codex 5h 滿 → 切 gemini 並通知批次狀態"
+
+# 2. gemini 5h 滿（96%）+ codex 兩窗都有額度 → 切 codex
+run_case 2 gemini 30 40 20 96 "" ""
+ok 'grep -qx "SWITCH:codex" "$LAST_D/switches" && grep -q "gemini 額度已滿" "$LAST_D/sent" && grep -q "codex" "$LAST_D/sent" && [ "$(cat "$LAST_D/last")" = "$NOW" ]' "2. gemini 5h 滿 → 切 codex 並通知批次狀態"
+
+# 3. 兩家 5h 都滿 → 不切換、log 記兩家都滿原地等
+run_case 3 codex 30 85 20 96 "" ""
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -s "$LAST_D/sent" ] && grep -q "兩家額度都滿" "$LAST_D/relay.log"' "3. 兩家 5h 都滿 → 不切換、原地等"
+
+# 4. codex 5h 滿 + gemini 週限滿 → 不切換、原地等
+run_case 4 codex 30 85 98 10 "" ""
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -s "$LAST_D/sent" ] && grep -q "兩家額度都滿" "$LAST_D/relay.log"' "4. codex 5h 滿 + gemini 週限滿 → 不切換、原地等"
+
+# 5. 冷卻 1 小時內（距上次切換 20 分鐘）→ 不來回跳
+run_case 5 gemini 30 20 20 96 $(( NOW - 1200 )) ""
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -s "$LAST_D/sent" ] && grep -q "不到 1 小時" "$LAST_D/relay.log"' "5. 冷卻 1 小時內（20 分）→ 不切換"
+
+# 6. 超過 1 小時（65 分鐘）→ 允許切換
+run_case 6 gemini 30 20 20 96 $(( NOW - 3900 )) ""
+ok 'grep -qx "SWITCH:codex" "$LAST_D/switches" && [ "$(cat "$LAST_D/last")" = "$NOW" ]' "6. 超過冷卻 1 小時（65 分）→ 允許切換"
+
+# 7. quota-until 暫停中（數值未滿、毫秒 > now）+ 另一家有額度 → 切換
+run_case 7 codex 10 10 10 10 "" $(( (NOW + 600) * 1000 ))
+ok 'grep -qx "SWITCH:gemini" "$LAST_D/switches" && grep -q "quota-until\|暫停中" "$LAST_D/sent"' "7. quota-until 暫停中 → 切換到 gemini"
+
+# 8. 週額度 98% 規則照舊：codex 週 98% 且 gemini 週 98% → 切 claude
+run_case 8 codex 98 10 98 10 "" ""
+ok 'grep -qx "SWITCH:claude" "$LAST_D/switches" && grep -q "兩家額度都用完了" "$LAST_D/sent"' "8a. codex+gemini 週 98% → 切 claude"
+
+run_case 8b gemini 10 10 98 10 "" ""
+ok 'grep -qx "SWITCH:claude" "$LAST_D/switches" && grep -q "兩家額度都用完了" "$LAST_D/sent"' "8b. gemini 週 98% → 切 claude"
+
+# 9. quota.py CLI 與門檻確認（gemini 94% 可用、95% 滿；codex 79% 可用、80% 滿）
+run_case 9 gemini 30 79 20 94 "" ""
+ok '[ ! -s "$LAST_D/switches" ]' "9. gemini 94% 未滿、codex 79% 未滿 → 不切換"
+
+echo "engine-relay 測試全過（${PASS} 項）"
