@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
     "enlightened"
    ],
    "a": 2,
-   "exp": "✅ (C) disgusted 是「感到噁心、厭惡的」，恐怖片血腥畫面讓她作嘔，與 sick to her stomach 語意一致。\n❌ (A) admired 是「欽佩」，為正面情緒，且應用被動接 by 某人。\n❌ (B) fulfilled 是「感到充實滿足的」，同屬正面，與反胃矛盾。\n❌ (D) enlightened 是「受啟發的」，指獲得領悟，與生理不適無關。\n📚 出處：英文字彙；情緒形容詞 disgusted。"
+   "exp": "✅ (C) disgusted 是「感到噁心、厭惡的」，恐怖片血腥畫面讓她作嘔，與 sick to her stomach 語意一致。\n❌ (A) admired 是「受欽佩的」（被動意義），為正面評價，與恐怖片讓人反胃的語境不合。\n❌ (B) fulfilled 是「感到充實滿足的」，同屬正面，與反胃矛盾。\n❌ (D) enlightened 是「受啟發的」，指獲得領悟，與生理不適無關。\n📚 出處：英文字彙；情緒形容詞 disgusted。"
   },
   {
    "n": 27,
