@@ -4,13 +4,16 @@
 # 每段複查完，接著把那段的存疑上網查證（主線 1222-2213-ce），再進下一段；空白題那段沒有新舊兩份可比，不查。
 # 開跑／續跑同一行（做過的不重花，審到一半的只補盲評）：
 #   systemd-run --user --collect --unit exp-review -p WorkingDirectory=$PWD -E PATH="$PATH" bash tools/exp-review-all.sh
+# 用哪家 AI 跟線的當班走（claude／codex／gemini），codex 98% 換 gemini 由 tools/engine-relay.sh 做；同時最多 6 個（Tony 12/29 TG 2301）
 # 停：touch ~/.claude/exp-review.stop（做完手上這個 session）。進度 python3 tools/exp-review.py stat、抽驗 … check；紀錄 ~/.claude/exp-review.log
 cd "$(dirname "$0")/.." || exit 1
 W="bash $HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-wake-line.sh kaohero --say"
+GO=$HOME/.claude/exp-review.go; touch "$GO"   # 有這個檔而批次沒在跑，tools/engine-relay.sh 會重開；做完或被停就拿掉
 for s in pha blank jan law rest held; do
   if [ $s = blank ]; then set -- "blank --match ."; else set -- "review --stage $s" "verify --stage $s"; fi
-  for a in "$@"; do python3 tools/exp-review.py $a --par 6 --max 10 --push 30 --apply; rc=$?; [ $rc = 0 ] || break; done
-  [ $rc = 3 ] && { $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎、連續失敗或週額度到上限），看 ~/.claude/exp-review.log 最後幾行。紀錄寫「收工：週額度…」的 ⛔ 不要續跑，照 PROGRESS 回報 Tony、等他說新的上限；其他原因處理完才照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
+  for a in "$@"; do python3 tools/exp-review.py $a --par 6 --max 6 --push 30 --apply; rc=$?; [ $rc = 0 ] || break; done
+  [ $rc = 3 ] && { rm -f "$GO"; $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎、連續失敗或週額度到上限），看 ~/.claude/exp-review.log 最後幾行。紀錄寫「收工：週額度…」的 ⛔ 不要續跑，照 PROGRESS 回報 Tony、等他說新的上限；其他原因處理完才照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
   [ $rc != 0 ] && exit $rc
 done
+rm -f "$GO"
 $W "【exp-review】六段全部跑完：看 python3 tools/exp-review.py stat 與 check，補案子頁、回回收單 1222-2156-xp 與 1222-2157-89。"

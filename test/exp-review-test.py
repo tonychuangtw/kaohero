@@ -222,4 +222,40 @@ w = f'{T}/up.sh'; open(w, 'w').write(f"#!/bin/bash\nprintf '%s' '{ML('12-24 19:3
 rc, fs, st, lg = batch('12-24 19:40', ('12-24 19:21', 89)); env['EXP_CLAUDE_BIN'] = old
 ok(rc == 3 and fs == [P + '.json'] and st, f'做到一半升到 90%：手上的做完、下一卷不開：{rc} {fs} {st} {lg[-300:]}')
 m.jsave(m.CHECK, ck); m.check(['bad', '2', 'x']); ok(os.path.exists(T + '/stop'), 'bad 要叫停')
+# 9. codex／gemini 當班：經轉接程式送去 runner（這裡用假的 codex／agy 在本機跑），格式、補題、撞額度、圖檔路徑
+RF = r"""#!/usr/bin/env python3
+import json, os, re, sys
+a = sys.argv; me = os.path.basename(a[0]); S = os.environ['FAKE_DIR']; p = sys.stdin.read() if me == 'codex' else a[a.index('-p') + 1]
+sc = json.load(open(a[a.index('--output-schema' if me == 'codex' else '--json-schema') + 1])); o = sc['required']; open(S + '/rcalls', 'a').write(me + ':' + o[0] + '\n')
+if os.path.exists(S + '/quota'): os.remove(S + '/quota'); print(json.dumps({'type': 'error', 'message': "You've hit your usage limit"}) if me == 'codex' else ''); sys.stderr.write('Individual quota reached. Resets in 1h'); sys.exit(1)
+if os.path.exists(S + '/junk'): os.remove(S + '/junk'); print('{}'); sys.exit(0)
+if me == 'codex': assert '-s' in a and a[a.index('-s') + 1] == 'read-only'
+else: assert '--dangerously-skip-permissions' not in a
+for x in re.findall(r'(/var/tmp/kh-rv-[^\s、：，（]+?/img\d+\.\w+)', p): assert os.path.getsize(x) > 0; open(S + '/rimgs', 'a').write(x + '\n')
+b = re.split(r'^#(\d+) ', p.split('=== 題目 ===')[-1], flags=re.M); ks = [int(k) for k in b[1::2]]
+if o[0] == 'judge' or o[0].startswith('judge'):
+    r = {o[0]: [{'k': int(k), 'jia': 'ok' if '（補一句）' in t.split('--- 乙 ---')[0] else 'err', 'yi': 'err' if '（補一句）' in t.split('--- 乙 ---')[0] else 'ok', 'src': 'calc', 'fit': 'none', 'why': 't'} for k, t in zip(b[1::2], b[2::2])]}
+else:
+    ex = {int(m[1]): m[2].strip() for f in set(re.findall(r'/var/tmp/kh-rv-[^\s、：，]+/exp-\d+\.txt', p)) for m in re.finditer(r'(?ms)^#(\d+) 正解=\S+\n(.*?)(?=^#\d+ 正解=|\Z)', open(f).read())}
+    r = {'answers': [{'k': k, 'mine': 'A', 'sure': '高', 'key': ''} for k in ks], 'findings': [{'k': k, 'cat': '錯選項理由', 'sev': '輕', 'wrong': '', 'why': 't', 'exp': ex[k].replace('\n📚', '（補一句）\n📚')} for k in ks[:3]]}
+if me == 'codex':
+    open(a[a.index('-o') + 1], 'w').write(json.dumps(r)); print(json.dumps({'type': 'turn.completed', 'usage': {'input_tokens': 5, 'output_tokens': 7}}))
+else: print(json.dumps({'structured_output': r, 'usage': {'input_tokens': 5, 'output_tokens': 7}}))
+"""
+os.makedirs(T + '/home/.npm-global/bin')
+for x in ('codex', 'agy'): open(f'{T}/home/.npm-global/bin/{x}', 'w').write(RF); os.chmod(f'{T}/home/.npm-global/bin/{x}', 0o755)
+def remote_case(eng, me, case):
+    d = f'{T}/r-{eng}-{case}'; os.makedirs(d + '/st'); pid = P if case else 'rad-111-1-rad3'      # 各用各的狀態目錄，六種一起跑
+    if case: open(f'{d}/{case}', 'w').close()
+    r = go('review', '--pids', pid, REVIEW_ENGINE=eng, EXP_REMOTE_SH=f'env HOME={T}/home bash -c', FAKE_DIR=d, REVIEW_STATE=d + '/st', REVIEW_LOG=d + '/log', REVIEW_STOP=d + '/stop')
+    o = f'{d}/st/review/{pid}.json'; return eng, me, case, d, json.load(open(o)) if os.path.exists(o) else None, r.stderr[-300:]
+import concurrent.futures as cf
+with cf.ThreadPoolExecutor(6) as ex: rs = list(ex.map(lambda x: remote_case(*x), [(e, m_, c) for e, m_ in (('codex', 'codex'), ('gemini', 'agy')) for c in ('', 'quota', 'junk')]))
+for eng, me, case, d, o, er in rs:
+    ok(o, f'{eng} {case} 要做完：{er}{open(d + "/log").read()[-600:]}'); rc_ = open(d + '/rcalls').read().split()
+    ok(len(o['findings']) == 3 and all([(j['old'], j['new']) for j in x['judge']] == [('err', 'ok')] * 2 for x in o['findings']), f'{eng} {case} 三題都要盲評兩次、甲乙要對回新舊'); ok(not os.path.exists(d + '/calls'), f'{eng} 當班不能叫到 claude')
+    ok(all(x.startswith(me + ':') for x in rc_) and len(rc_) == (4 if case else 3), f'{eng} {case} 撞額度、沒寫齊要重叫一次，平常不多叫：{rc_}'); ok(list(o['use']['models']) == [eng], '要記是哪家做的')
+    if case: ok(all(x['take'] for x in o['findings']), f'{eng} {case} 重叫後照樣採用')
+    else: ok(os.path.exists(d + '/rimgs'), f'{eng} 有圖的卷，圖要送得到')
+ok(not [x for x in os.listdir('/var/tmp') if x.startswith('kh-rv-') and os.path.exists(f'/var/tmp/{x}/exp-ask-remote.py') and os.stat(f'/var/tmp/{x}').st_mtime > os.stat(T + '/fake').st_mtime], '轉接用的暫存目錄要清掉')
 subprocess.run(['rm', '-rf', T]); print(f'exp-review 測試全過（{n} 項）')

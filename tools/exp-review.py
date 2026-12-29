@@ -26,7 +26,7 @@ verify（主線 1222-2213-ce）：至少一次盲評說舊的錯的存疑題，�
   程式自己重抓那個網址，比得到那句才算數。支持新的 → 改（紀錄留網址與原文）；支持舊的、兩種都對 → 移出存疑；查不到、對不到原文 → 留存疑
 blank 一批約 20 題：寫詳解／勘誤／跳過 → 全新 session 審一次，ok 才寫進題庫；退回與漏寫的重寫、再審一次，仍不過就列跳過，新理由寫回 exp-skips.json。
   每寫 300 題分層抽 20 題開單；沒簽的卷 release-next.js 不放上架（2026-12-23 夜檢）。"""
-import argparse, collections, concurrent.futures as cf, datetime, difflib, fcntl, html, importlib.util, json, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time, unicodedata
+import argparse, collections, concurrent.futures as cf, datetime, difflib, fcntl, html, importlib.util, json, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time, unicodedata, traceback
 H = os.path.expanduser('~'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 SH = H + '/TelegramClaude/claude-shared'; ST = os.environ.get('REVIEW_STATE', H + '/.cache/kaohero/review')
 CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL = os.environ.get('EXP_MODEL', 'claude-opus-5-6'); ALT = os.environ.get('EXP_ALT_MODEL', 'claude-opus-5-5')
@@ -56,13 +56,39 @@ def jsave(f, o):
     os.makedirs(os.path.dirname(f) or '.', exist_ok=True); t = f'{f}.{os.getpid()}.{threading.get_ident()}'
     json.dump(o, open(t, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); os.replace(t, f)
 
+ENG = {'at': 0, 'v': 'claude' if FAST else ''}; HOLDQ = {}; AGY = {'at': 0, 'v': 0}; EL = threading.Lock(); H5 = 80     # H5＝codex／gemini 5 小時窗用到這裡就先等，留給線本身回訊息
+def engine():
+    """這一刻用哪家＝線的當班引擎（shared.md §13），兩分鐘查一次；查不到（切換中）沿用上次的。"""
+    if FAST or 'REVIEW_ENGINE' in os.environ and '--apply' not in sys.argv: return os.environ.get('REVIEW_ENGINE', 'claude')   # 指定引擎只准試跑用
+    with EL:
+        if time.time() - ENG['at'] > 120: ENG['v'] = duty() or ENG['v']; ENG['at'] = time.time()
+        return ENG['v']
+def far(eng):
+    """codex／gemini 現在能不能開下一個；不能回原因。codex 週額度 98%（含暫停檔）在 ai-quota-ok.sh，切 gemini 由 tools/engine-relay.sh 做。"""
+    if HOLDQ.get(eng, 0) > time.time(): return f'{eng} 剛撞到額度，{now()} 起等 15 分再試'
+    r = run(SH + '/tools/ai-quota-ok.sh', 'agy' if eng == 'gemini' else eng)
+    if r.returncode == 1: return r.stdout.strip() or eng + ' 沒額度'
+    if eng == 'codex':
+        u = run('bash', SH + '/tools/codex-usage.sh', '--latest').stdout.split()
+        try: return f'codex 5 小時額度 {u[2]}%，等重置' if float(u[2]) >= H5 and int(u[-2]) > time.time() else ''
+        except (IndexError, ValueError): return ''
+    if eng == 'gemini':
+        with EL:                       # 問一次要幾秒，五分鐘內共用同一個讀數
+            if time.time() - AGY['at'] > 300: AGY['v'] = int((re.search(r'Gemini 5小時：已用 (\d+)%', run('bash', SH + '/tools/agy-usage.sh').stdout) or [0, 0])[1]); AGY['at'] = time.time()
+        if AGY['v'] >= H5: return f'gemini 5 小時額度 {AGY["v"]}%，等重置'
+    return ''
 def gate():
     """可以開下一卷就回 True；要停回 False。額度暫停、記憶體不足時在這裡等。"""
     said = ''
     while True:
         if os.path.exists(STOP): return False
         if FAST: return True
-        why = ''
+        why = ''; eng = engine()
+        if eng != 'claude':
+            why = far(eng) if eng else '查不到當班引擎'
+            if not why: return True
+            if why[:9] != said[:9]: log('等：' + why); said = why
+            time.sleep(120); continue
         mem = int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) // 1024
         try: until = int(open(H + '/.claude/channels/telegram-kaohero/paused-until').read().strip() or 0)
         except Exception: until = 0
@@ -104,6 +130,7 @@ def opened(): return [c for c in (jload(CHECK) or {}).get('list', []) if c['stat
 def hold():
     """開新的一卷之前：抽驗沒簽、讀數太舊。要等回原因，可以開回空字串。週額度到上限是收工不是等，在 spent()。"""
     if len(opened()) >= 2: return f'抽驗第 {"、".join(str(c["id"]) for c in opened())} 份還沒簽'
+    if engine() != 'claude': return ''
     t, L = tpe(), marks()
     return '週額度讀數超過 90 分鐘沒更新，等 tg-autoswitch.log' if not L or t - when(L[-1][:11], t) > datetime.timedelta(minutes=90) else ''
 def duty():
@@ -240,6 +267,28 @@ def rare(pairs):
     return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
 NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
 def ref(pairs): return hbook(pairs) + prules(pairs) + juds(pairs) + rare(pairs) + laws(pairs)
+def remote(eng, p, T, sub, outs, tpl, web):
+    """送到 runner 給 codex／gemini 答（tools/exp-ask-remote.py）。回 (各檔內容, 錯誤訊息, 用量)。題目的圖和詳解檔一起打包過去，路徑換成那邊的。"""
+    D = tempfile.mkdtemp(prefix='kh-rv-', dir=T); RD = '/var/tmp/' + os.path.basename(D); imgs = []
+    try:
+        for f in filter(os.path.isfile, dict.fromkeys(re.findall(r'圖檔：(\S+)', p))):   # 說明文字也有「圖檔：」三個字
+            n = f'img{len(imgs) + 1}{os.path.splitext(f)[1]}'; shutil.copy(f, f'{D}/{n}'); imgs.append(n); p = p.replace(f, f'{RD}/{n}（附圖 {len(imgs)}）')
+        fs = [os.path.basename(f) for f in sub.get('EXPFILES', '').split('、') if f]
+        for n in fs: shutil.copy(f'{T}/{n}', f'{D}/{n}')
+        open(f'{D}/prompt.md', 'w', encoding='utf-8').write(p.replace(T + '/', RD + '/'))
+        shape = lambda o: 'web' if o == 'web' else 'blankjudge' if tpl.startswith('blank-judge') else re.sub(r'\d*\.json$', '', o)
+        jsave(f'{D}/job.json', {'engine': eng, 'outs': [[re.sub(r'\.json$', '', o), shape(o)] for o in outs], 'web': web, 'images': imgs, 'files': fs,
+                                'model': os.environ.get('EXP_CODEX_MODEL' if eng == 'codex' else 'EXP_AGY_MODEL', ''), 'effort': os.environ.get('EXP_EFFORT', 'medium')})
+        shutil.copy('tools/exp-ask-remote.py', D)
+        cmd = os.environ.get('EXP_REMOTE_SH', 'ssh -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=30 tonychuangtw@192.168.1.173').split()
+        sh = f"export PATH=$HOME/.npm-global/bin:$HOME/.local/bin:$PATH; mkdir -p {RD} && trap 'rm -rf {RD}' EXIT && tar xf - -C {RD} && python3 {RD}/exp-ask-remote.py {RD}"
+        tar = subprocess.run(['tar', 'cf', '-', '-C', D, '.'], capture_output=True).stdout
+        try: r = subprocess.run([*cmd, sh], input=tar, capture_output=True, timeout=3400); so, se = r.stdout.decode('utf-8', 'replace'), r.stderr.decode('utf-8', 'replace')
+        except subprocess.TimeoutExpired: so, se = '', 'timeout'
+        try: d = json.loads(so.strip().splitlines()[-1])
+        except (ValueError, IndexError): return [None] * len(outs), se[-900:] or '沒有輸出', {}
+        return [d['result'].get(re.sub(r'\.json$', '', o)) for o in outs], '', d['use']
+    finally: shutil.rmtree(D, ignore_errors=True)
 class Blocked(Exception): pass     # 兩顆模型的安全防護都擋：列進 blocked.json，不自動重送
 FLAG = re.compile(r'safeguards flagged', re.I)
 def blocked(): return jload(f'{ST}/blocked.json') or {}
@@ -250,12 +299,25 @@ def ask(tpl, T, sub, outs, turns, need=(), part=1.0, web=False):
     p = open('tools/' + tpl, encoding='utf-8').read()
     for k, v in {**sub, 'T': T}.items(): p = p.replace(f'__{k}__', v)
     use = {'cost': 0, 'sec': 0, 'out': 0, 'calls': 0, 'models': {}}; mdl = MODEL     # models＝實際回答的模型與輸出字數（claude 被擋時會自己換一顆）
-    for i in range(3):
+    i = n = 0
+    while i < 3 and n < 40:           # 撞 codex／gemini 額度不算一次，等到有額度；最多 40 輪
+        n += 1
         for o in outs:
             if os.path.exists(f'{T}/{o}'): os.remove(f'{T}/{o}')
         with GL:                      # 每開一個 session 前都看額度與記憶體；錯開 4 秒，讓前一個吃的記憶體先算進來
             if not gate(): return None, use
             time.sleep(0 if FAST else 4)
+        eng = engine()
+        if eng != 'claude':
+            t0 = time.time(); res, msg, u = remote(eng, p, T, sub, outs, tpl, web)
+            use['sec'] += time.time() - t0; use['calls'] += 1; use['out'] += u.get('out', 0); add(use['models'], {eng: u.get('out', 0)}); add(use, {'in': u.get('in', 0)})
+            got = {x.get('k') for x in res[0] if isinstance(x, dict)} if need and isinstance(res[0], list) else set()
+            if all(isinstance(x, list) for x in res) and len(got & set(need)) >= part * len(set(need)): return res, use
+            hit = QUOTA.search(msg) or re.search(r'quota|RESOURCE_EXHAUSTED|\b429\b', msg, re.I)
+            log(f'  {sub.get("TITLE", tpl)} {eng} {"撞額度" if hit else f"第 {i + 1} 次沒寫齊"}：{" ".join(msg.split())[:500] or f"題號只有 {len(got & set(need))}/{len(set(need))}"}')
+            if hit: HOLDQ[eng] = time.time() + (0 if FAST else 900)
+            else: i += 1
+            continue
         t0 = time.time(); env = {**os.environ, 'CLAUDE_CREDIT': 'off', 'CLAUDE_CREDIT_TAG': 'kaohero-exp-review', 'DISABLE_AUTOUPDATER': '1'}
         env.pop('TELEGRAM_STATE_DIR', None)
         try:
@@ -275,8 +337,9 @@ def ask(tpl, T, sub, outs, turns, need=(), part=1.0, web=False):
         flag = FLAG.search(se + str(d.get('result', ''))); log(f'  {sub.get("TITLE", tpl)} 第 {i + 1} 次沒寫齊（送 {mdl}，實際 {"、".join(mu) or "不明"}）：{msg if flag else msg[:600]}')
         if flag:                      # 被安全防護擋：同一顆不再送，原文照送另一顆一次；⛔ 不改寫題目或提示詞
             if mdl == ALT: raise Blocked(msg)
-            mdl = ALT; continue
+            mdl = ALT; i += 1; continue
         if QUOTA.search(se + str(d.get('result', ''))): time.sleep(900 if not os.path.exists(STOP) else 0)
+        i += 1
     return None, use
 def jarr(t):
     try: return json.loads(t[t.index('['):t.rindex(']') + 1])
@@ -614,7 +677,7 @@ def _apply(mode, recs):
             web = {'web': [{'q': f'{f["pid"]}#{f["n"]}', 'end': f['end'], 'src': [{k: s.get(k) for k in ('url', 'quote')} for s in f['web']['src']]} for f in fs if f['end'] in ('new', 'old', 'both')]} if mode == 'verify' else {}
             h.write(json.dumps({'mode': mode, **web, 'pid': rec['pid'], 'at': rec['at'], 'n': rec['n'], 'changed': ch, 'doubt': sum(isdoubt(f) for f in fs),
                                 'cats': collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take']),
-                                'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
+                                'by': '、'.join(rec['use'].get('models') or {}), 'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
         paths = [DOUBTS, HIST, *(own if pids or sks else [])]
         mv = sorted({'exam/' + p for p, *_ in marked() ^ hv0 if os.path.isdir('exam/' + p)})
         if marked() != hv0:   # 存疑變了，站上的警語（noexp.js 的 dbt／adbt／dlt）與靜態頁跟著重產（2026-12-25 夜檢）
@@ -624,7 +687,8 @@ def _apply(mode, recs):
             paths += [*GEN, *mv]
         r = run('bash', 'tools/gadd.sh', *paths)
         tn = sum(x['n'] for x in recs); what = f'詳解複查 {recs[0]["title"]}{" 等 %d 卷" % len(recs) if len(recs) > 1 else ""}：{tn} 題改 {len(ex)} 題' if mode == 'review' else f'存疑上網查證 {tn} 題：改 {len(ex)} 題、舊的沒錯移出 {sum(r["end"] in ("old", "both") for r in rs)} 題' if mode == 'verify' else f'空白題補寫 {name}（{tn} 題）：詳解 {len(ex)}、勘誤 {len(nt)}、跳過 {len(sks)}'
-        c = run('git', 'commit', '-q', '-m', f'[kaohero/claude] {what}，存疑 {len(db)}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
+        by = {m for x in recs for m in x['use'].get('models') or {}}; who = '+'.join(sorted(by & {'codex', 'gemini'})) or 'claude'
+        c = run('git', 'commit', '-q', '-m', f'[kaohero/{who}] {what}，存疑 {len(db)}' + ('\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>' if who == 'claude' else ''))
         if r.returncode or c.returncode: log(f'🔴 {name} commit 失敗：{(r.stderr + c.stdout + c.stderr)[-250:]}'); tg(f'🔴 複查批次停下：{name} commit 失敗，看 ~/.claude/exp-review.log'); open(STOP, 'w').close(); return []
         for _ in range(3):
             if run('git', 'push', '-q').returncode == 0: break
@@ -830,7 +894,6 @@ def main():
         key, lst = job; f = f'{ST}/{a.mode}/{key}.json'; rec = jload(f)
         try:
             if rec is None:
-                if duty() not in ('claude', ''): return halt('本線當班換成別家，這支只用 claude')
                 s0 = time.time(); rec = review(key) if a.mode == 'review' else verify(key, lst) if a.mode == 'verify' else blank(key, lst)
                 if rec is None:
                     if not os.path.exists(STOP): tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 沒做完，留著下次補')
@@ -854,7 +917,7 @@ def main():
             with al: b = blocked(); b[f'{a.mode}/{key}'] = {'mode': a.mode, 'key': key, 'lst': lst, 'at': now('%Y-%m-%d %H:%M'), 'models': list(dict.fromkeys([MODEL, ALT])), 'msg': str(e)}; jsave(f'{ST}/blocked.json', b)
             tot['擋'] += 1; log(f'{key} 被安全防護擋住（{ALT} 也擋），列進 blocked.json、不再自動重送')
         except Exception as e:
-            tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r}')
+            tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r} @ {traceback.extract_tb(e.__traceback__)[-1][:3]}←{[x.lineno for x in traceback.extract_tb(e.__traceback__) if "exp-review" in x.filename]}')
             if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
     q = collections.deque(jobs); full = ['']
     def worker(i):
@@ -863,7 +926,7 @@ def main():
             if time.time() - t0 > 600 + 60 * (i - a.par) and int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) > 5000 * 1024: log(f'加開第 {i + 1} 條'); break
             time.sleep(0.2 if FAST else 30)
         while not os.path.exists(STOP) and not full[0]:
-            e = '' if FAST and not MARKS else spent()
+            e = '' if FAST and not MARKS or engine() != 'claude' else spent()
             if e:                     # 手上的做完就收工；停檔最後才放，先放的話審到一半的會變成 .part
                 with al:
                     if not full[0]: full[0] = e; log(f'收工：{e}。手上的做完就結束，不開新卷')
