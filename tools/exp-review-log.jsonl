@@ -4482,3 +4482,4 @@
 {"mode": "review", "pid": "cus-114-1-cusb027", "at": "2026-12-29 23:42", "n": 49, "changed": [], "doubt": 1, "cats": {}, "by": "gemini、switching、codex", "usd": 0, "min": 6.1}
 {"mode": "review", "pid": "cus-114-1-cusc006", "at": "2026-12-29 23:43", "n": 47, "changed": ["cus-114-1-cusc006#45", "cus-114-1-cusc006#46"], "doubt": 0, "cats": {"法條": 2}, "by": "switching、codex", "usd": 0, "min": 3.6}
 {"mode": "review", "pid": "cus-114-1-cusc001", "at": "2026-12-29 23:43", "n": 50, "changed": [], "doubt": 0, "cats": {}, "by": "switching、codex", "usd": 0, "min": 2.1}
+{"mode": "review", "pid": "cus-114-1-cusc010", "at": "2026-12-29 23:44", "n": 50, "changed": ["cus-114-1-cusc010#32"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "switching、codex", "usd": 0, "min": 2.9}
