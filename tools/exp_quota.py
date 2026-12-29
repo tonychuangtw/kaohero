@@ -91,6 +91,13 @@ def week_why(eng, agy_out=None):
             if m and int(m.group(1)) >= WEEK_MAX:
                 return line.strip()
         return ''
+    if eng == 'agy-claude':
+        out = agy_usage() if agy_out is None else agy_out
+        for line in out.splitlines():
+            m = re.match(r'^Claude/GPT.*週限：.*已用\s+(\d+)%', line)
+            if m and int(m.group(1)) >= WEEK_MAX:
+                return line.strip()
+        return ''
     if eng == 'claude':
         r = _run('bash', qok_cmd(), 'claude', env=_qok_env())
         return (r.stdout.strip() or 'claude 沒額度') if r.returncode == 1 else ''
@@ -117,18 +124,25 @@ def h5_why(eng, is_duty=False, agy_out=None, now=None):
             if m and int(m.group(1)) >= H5_GEM:
                 return f'gemini 5 小時額度 {m.group(1)}%，等重置'
         return ''
+    if eng == 'agy-claude':
+        out = agy_usage() if agy_out is None else agy_out
+        for line in out.splitlines():
+            m = re.match(r'^Claude/GPT.*5小時：.*已用\s+(\d+)%', line)
+            if m and int(m.group(1)) >= H5_GEM:
+                return f'agy-claude 5 小時額度 {m.group(1)}%，等重置'
+        return ''
     return ''
 
 def both_why(eng, is_duty=False, now=None):
     t = now_ts() if now is None else now
-    ao = agy_usage() if eng == 'gemini' else None
+    ao = agy_usage() if eng in ('gemini', 'agy-claude') else None
     return week_why(eng, agy_out=ao) or h5_why(eng, is_duty=is_duty, agy_out=ao, now=t)
 
 def main():
     args = [a for a in sys.argv[1:] if a != '--duty']
     is_duty = '--duty' in sys.argv[1:]
-    if len(args) != 2 or args[0] not in ('week', 'h5', 'both') or args[1] not in ('codex', 'gemini', 'claude'):
-        sys.exit('用法：exp_quota.py week|h5|both codex|gemini|claude [--duty]')
+    if len(args) != 2 or args[0] not in ('week', 'h5', 'both') or args[1] not in ('codex', 'gemini', 'agy-claude', 'claude'):
+        sys.exit('用法：exp_quota.py week|h5|both codex|gemini|agy-claude|claude [--duty]')
     kind, eng = args
     fn = {'week': lambda: week_why(eng),
           'h5': lambda: h5_why(eng, is_duty=is_duty),

@@ -73,17 +73,17 @@ while [ $# -gt 0 ]; do case "$1" in
   --pid) ONE_PID="$2"; ONCE=1; shift 2 ;; --redo) export EXP_REDO="$2"; shift 2 ;; --dry) DRY=1; ONCE=1; shift ;;
   *) echo "用法見檔頭" >&2; exit 2 ;; esac; done
 [ -n "${EXP_REDO:-}" ] && { [ "$DRY" = 1 ] && [ -n "$ONE_PID" ] || { echo "--redo 只能配 --pid 與 --dry" >&2; exit 2; }; }
-PAR="${EXP_PAR:-1}"; INST="${EXP_INST:-}"
+PAR="${EXP_PAR:-1}"; INST="${EXP_INST:-}"; TAG="${EXP_TAG:-}"
 case "$PAR" in ''|*[!0-9]*) PAR=1 ;; esac
-LOG="$HOME/.claude/exp-worker.log"
-FAILED="$HOME/.claude/exp-worker.failed"
+LOG="$HOME/.claude/exp-worker${TAG:+-$TAG}.log"
+FAILED="$HOME/.claude/exp-worker${TAG:+-$TAG}.failed"
 DRYDIR="$HOME/.cache/exp-dry"
 if [ "$DRY" = 1 ]; then mkdir -p "$DRYDIR"; rm -f "$DRYDIR"/*; LOG="$DRYDIR/worker.log"; FAILED="$DRYDIR/failed"; fi
-STOP="$HOME/.claude/exp-worker.stop"
-LOCK="$HOME/.claude/exp-worker${INST:+.$INST}.lock"
+STOP="$HOME/.claude/exp-worker${TAG:+-$TAG}.stop"
+LOCK="$HOME/.claude/exp-worker${TAG:+-$TAG}${INST:+.$INST}.lock"
 CLAIMS="$HOME/.cache/exp-claims"; MYCLAIMS=()
 CLOCK="$HOME/.cache/kaohero-exp-commit.lock"
-SUMDIR="$HOME/.cache/exp-par"
+SUMDIR="$HOME/.cache/exp-par${TAG:+-$TAG}"
 WARN_FILE="$HOME/.cache/kaohero-exp-warn.ts"
 WARN_COOL="${EXP_WARN_COOL:-3600}"
 if [ -n "${EXP_STATE:-}" ]; then   # 測試：狀態檔全放這個目錄，不碰正式 worker 的
@@ -144,6 +144,7 @@ PY
 
 duty_engine() {   # 印出本線當班的引擎；查不到就什麼都不印
   if [ -n "${EXP_ENGINE:-}" ] && { [ "$DRY" = 1 ] || [ -n "${EXP_STATE:-}" ]; }; then echo "$EXP_ENGINE"; return; fi
+  if [ -n "${EXP_AGY_MODEL:-}" ]; then echo agy; return; fi   # 明講指定 agy 模型（如 agy-claude）的獨立批次，不隨線切換
   case "$(timeout 90 bash "$LINE_ENGINE" kaohero --check 2>/dev/null </dev/null | grep -oP '現在由：\K[a-z]+' | head -1)" in
     claude) echo claude ;; codex) echo codex ;; gemini) echo agy ;; esac
 }
@@ -203,14 +204,23 @@ ${left}（範圍 ${MATCH}）"
 fi
 
 codex_hold() { [ "$ENGINE" = codex ] && ! "${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" >/dev/null 2>&1; }   # codex 週額度 98% 存檔暫停中？
-wait_quota() {   # 額度守門：codex／gemini 共用 tools/exp_quota.py（codex 80%、gemini 95%、週 98%、quota-until）
-  local last_q="" q="" qeng=""
+wait_quota() {   # 額度守門：codex／gemini／agy-claude 共用 tools/exp_quota.py（codex 80%、gemini/agy-claude 95%、週 98%、quota-until）
+  local last_q="" q="" qeng="" duty_flag=(--duty)
   while :; do
     [ -f "$STOP" ] && return 0
     if { [ "$ENGINE" = codex ] || [ "$ENGINE" = agy ]; } && [ -z "${EXP_STATE:-}" ]; then
-      qeng="$ENGINE"; [ "$ENGINE" = agy ] && qeng=gemini
-      if q=$(python3 "$ROOT/tools/exp_quota.py" both "$qeng" --duty 2>/dev/null); then
+      qeng="$ENGINE"; duty_flag=(--duty)
+      if [ "$ENGINE" = agy ]; then
+        if [[ "${AGY_MODEL:-}" == claude-* ]]; then qeng=agy-claude; duty_flag=()
+        else qeng=gemini; fi
+      fi
+      if q=$(python3 "$ROOT/tools/exp_quota.py" both "$qeng" "${duty_flag[@]}" 2>/dev/null); then
         return 0
+      fi
+      if [ "${EXP_STOP_ON_QUOTA:-0}" = 1 ]; then
+        log "${qeng} 額度已滿（${q:-額度滿}），收工"
+        report_warn "quota-${TAG:-worker}" "⏸ $(now) 詳解批次${TAG:+（${TAG}）}額度已滿收工：${q:-額度滿}"
+        return 1
       fi
       [ "$q" != "$last_q" ] && { log "wait $qeng 額度（${q:-額度滿}）"; last_q="$q"; }
     elif codex_hold; then
@@ -304,7 +314,7 @@ can_mix() { [ "$1" -lt 6 ] && [[ "$ENGINE" = claude || "$ENGINE" = codex || "$EN
 
 while :; do
   [ -f "$STOP" ] && { log "stop 記號，收工"; break; }
-  pick_engine && wait_quota
+  pick_engine && { wait_quota || break; }
   [ -f "$STOP" ] && continue
   if [ -n "$ONE_PID" ]; then
     n1=$(node tools/exp-dump.js "$ONE_PID" --list | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')
@@ -369,9 +379,14 @@ cost=f" cost=${c:.2f}" if isinstance(c,(int,float)) else ""
 print(f"in={i//1000}k out={u.get('output_tokens',0)//1000}k{cost} turns={d.get('num_turns','?')}")
 PY
 )
-  # 撞額度／登入問題：不算失敗，等 30 分再試同一卷
+  # 撞額度／登入問題：不算失敗，等 30 分再試同一卷（EXP_STOP_ON_QUOTA=1 則直接收工）
   if grep -qiE 'usage limit|rate limit|overloaded|login|credit balance|insufficient balance|HTTP 40[12]|authentication|resource_exhausted|quota|permission denied|connection (refused|closed)' "$T/err.txt" "$T/out.json" 2>/dev/null && [ ! -s "$T/patch.json" ]; then
     why=$(err_reason "$T/err.txt" "$(err_reason "$T/out.json" "額度或連線錯誤 rc=$rc")")
+    if [ "${EXP_STOP_ON_QUOTA:-0}" = 1 ] && grep -qiE 'quota|usage limit|rate limit|resource_exhausted' "$T/err.txt" "$T/out.json" 2>/dev/null; then
+      log "$pid 額度已滿（rc=$rc）：${why}，收工"
+      report_warn "quota-${TAG:-worker}" "⏸ $(now) 詳解批次${TAG:+（${TAG}）}額度已滿收工。原因：${why}"
+      break
+    fi
     log "$pid 額度或連線問題（rc=$rc）：${why}，等 30 分"
     [ "$DRY" = 1 ] && break
     consec_fail=$((consec_fail+1)); [ "$consec_fail" -ge 6 ] && { report_warn "quota" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 6 次撞額度／連線問題，先停。原因：${why}"; break; }
