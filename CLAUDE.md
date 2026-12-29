@@ -112,6 +112,7 @@ codex／agy 在 runner 讀圖，新卷的圖剛 push、runner 的 clone 還沒 p
 **症狀 F：多條模式其中一條提早「收工：… 失敗 3」，log 是同一卷連 3 次「timed out after 2400 seconds」**（2026-12-03 第 1 條卡 vet-114-2-vet5 兩小時後收工，Tony 以為停了）：
 codex 讀圖的 80 題卷要 37～40 分，舊逾時 2400 秒太緊；`tools/exp-codex.py` 已改 3600。同卷後來被別條寫完就不用補。
 **codex 週限**：log 一整排「codex failed rc=1」、每次只花 4～5 秒＝額度用完，runner 上 `codex exec "reply ok" </dev/null` 會印 `try again at <UTC 時間>`；線被切回 Claude 時 worker 會跟著換，沒切就等重置。
+- 12/29 補三道防線：`tools/exp-codex.py` 失敗時從 `events.jsonl` 帶出最後錯誤訊息到 stderr（不印 traceback，讓 worker 認得出 `usage limit`）；`tools/exp-worker.sh` 同原因告警 6 條共用 `~/.cache/kaohero-exp-warn.ts` 一小時最多一則並直接寫原因；`tools/engine-relay.sh` 發現連續 2 輪都是 0 卷就先停 30 分（`~/.cache/kaohero-relay-worker.backoff`）再試並報一則原因（測試：`bash test/exp-worker-warn-test.sh`、`bash test/engine-relay-test.sh`）。
 
 **每卷啟動瘦身（2026-11-06 主線查帳）**：claude 引擎帶 `--setting-sources "" --exclude-dynamic-system-prompt-sections --max-turns 1`（有圖 2），
 不載 shared.md／本檔／MEMORY.md（每卷省約 43k token 快取寫入），寫完兩個檔就停。40 題卷 US$0.77–0.95 → US$0.41，格式與品質不變；細節與實測在 `tools/exp-worker.sh` 檔頭。

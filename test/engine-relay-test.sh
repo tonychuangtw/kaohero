@@ -108,4 +108,63 @@ ok 'grep -qx "SWITCH:claude" "$LAST_D/switches" && grep -q "兩家額度都用�
 run_case 9 gemini 30 79 20 94 "" ""
 ok '[ ! -s "$LAST_D/switches" ]' "9. gemini 94% 未滿、codex 79% 未滿 → 不切換"
 
+# 10. 批次順序：連續 2 輪 0 卷 → 乾跑會停下且不重開、不寫檔、不送 TG
+run_relay_batch() {
+  local D="$1" dry="${2:-0}" now_t="${3:-$NOW}"
+  mkdir -p "$D"
+  touch "$D/switches" "$D/sent" "$D/relay.log" "$D/started" "$D/expand.go"
+  local args=()
+  [ "$dry" = 1 ] && args=(--dry)
+  FAKE_DIR="$D" FAKE_DUTY="codex" FAKE_CODEX_WEEK=20 FAKE_CODEX_H5=20 \
+  FAKE_GEM_WEEK=20 FAKE_GEM_H5=20 FAKE_NOW="$now_t" FAKE_FUTURE="$FUTURE" \
+  RELAY_LOG="$D/relay.log" RELAY_LOCK="$D/relay.lock" RELAY_OFF="$D/relay.off" \
+  RELAY_ENGINE="$T/le.sh" RELAY_QOK="$T/qok.sh" RELAY_CODEX="$T/codex.sh" RELAY_AGY="$T/agy.sh" \
+  RELAY_SEND="$T/send.sh" RELAY_QUOTA_UNTIL="$D/quota-until" RELAY_LAST_SWITCH="$D/last" \
+  RELAY_COOLDOWN=3600 RELAY_NOW="$now_t" \
+  RELAY_WORKER_LOG="$D/worker.log" RELAY_WORKER_BACKOFF="$D/backoff" RELAY_WORKER_BACKOFF_SEC=1800 \
+  RELAY_EXPAND_GO="$D/expand.go" RELAY_WORKER_STOP="$D/worker.stop" \
+  RELAY_REVIEW_GO="$D/review.go" RELAY_REVIEW_STOP="$D/review.stop" \
+  RELAY_ACTIVE_CMD="$T/inactive.sh" RELAY_NEXT_LEFT="arc-113-1-arc001 79 測試" \
+  RELAY_START_WORKER="$T/start-worker.sh" \
+  bash "$ROOT/tools/engine-relay.sh" "${args[@]}"
+  LAST_D="$D"
+}
+cat > "$T/inactive.sh" <<'EOF'
+#!/usr/bin/env bash
+exit 1
+EOF
+cat > "$T/start-worker.sh" <<'EOF'
+#!/usr/bin/env bash
+echo "STARTED" >> "$FAKE_DIR/started"
+EOF
+chmod +x "$T/inactive.sh" "$T/start-worker.sh"
+
+D10="$T/b-10"; mkdir -p "$D10"
+cat > "$D10/worker.log" <<'EOF'
+12/29 20:03 [1] arc-113-1-arc003 失敗：模型沒寫 patch/skip（rc=1）codex failed rc=1: You've hit your usage limit
+12/29 20:05 全部收工（6 條）：0 卷、0 題、跳 0、失敗 18
+12/29 20:08 [1] arc-113-1-arc003 失敗：模型沒寫 patch/skip（rc=1）codex failed rc=1: You've hit your usage limit
+12/29 20:10 全部收工（6 條）：0 卷、0 題、跳 0、失敗 18
+EOF
+run_relay_batch "$D10" 1 "$NOW"
+ok '[ ! -s "$LAST_D/started" ] && [ ! -s "$LAST_D/sent" ] && [ ! -f "$LAST_D/backoff" ] && grep -q "連續 2 輪都是 0 卷，先停 30 分" "$LAST_D/relay.log" && grep -q "usage limit" "$LAST_D/relay.log"' "10a. 連續 2 輪 0 卷（--dry）→ 停下不重開、不寫檔、不送 TG，log 含原因"
+
+run_relay_batch "$D10" 0 "$NOW"
+ok '[ ! -s "$LAST_D/started" ] && [ -f "$LAST_D/backoff" ] && [ "$(grep -c "^⏸" "$LAST_D/sent")" -eq 1 ] && grep -q "usage limit" "$LAST_D/sent"' "10b. 連續 2 輪 0 卷（實跑）→ 停 30 分並報 1 則原因"
+
+run_relay_batch "$D10" 0 $(( NOW + 600 ))
+ok '[ ! -s "$LAST_D/started" ] && [ "$(grep -c "^⏸" "$LAST_D/sent")" -eq 1 ] && grep -q "暫停中（剩 20 分再試）" "$LAST_D/relay.log"' "10c. 暫停 30 分內 → 不重開、不重複通知"
+
+run_relay_batch "$D10" 0 $(( NOW + 1800 ))
+ok 'grep -qx "STARTED" "$LAST_D/started" && grep -q "暫停 30 分已滿，重試啟動" "$LAST_D/relay.log"' "10d. 暫停滿 30 分 → 放行重試啟動"
+
+# 11. 上一輪有寫出卷（非連續 2 輪 0 卷）→ 正常重開
+D11="$T/b-11"; mkdir -p "$D11"
+cat > "$D11/worker.log" <<'EOF'
+12/29 20:05 全部收工（6 條）：0 卷、0 題、跳 0、失敗 18
+12/29 20:10 全部收工（6 條）：3 卷、120 題、跳 1、失敗 0
+EOF
+run_relay_batch "$D11" 0 "$NOW"
+ok 'grep -qx "STARTED" "$LAST_D/started" && [ ! -s "$LAST_D/sent" ]' "11. 上一輪有寫出卷 → 正常重開不退避"
+
 echo "engine-relay 測試全過（${PASS} 項）"

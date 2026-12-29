@@ -84,9 +84,11 @@ LOCK="$HOME/.claude/exp-worker${INST:+.$INST}.lock"
 CLAIMS="$HOME/.cache/exp-claims"; MYCLAIMS=()
 CLOCK="$HOME/.cache/kaohero-exp-commit.lock"
 SUMDIR="$HOME/.cache/exp-par"
+WARN_FILE="$HOME/.cache/kaohero-exp-warn.ts"
+WARN_COOL="${EXP_WARN_COOL:-3600}"
 if [ -n "${EXP_STATE:-}" ]; then   # 測試：狀態檔全放這個目錄，不碰正式 worker 的
   mkdir -p "$EXP_STATE"; LOG="$EXP_STATE/worker.log"; FAILED="$EXP_STATE/failed"; STOP="$EXP_STATE/stop"
-  LOCK="$EXP_STATE/lock${INST:+.$INST}"; CLAIMS="$EXP_STATE/claims"; CLOCK="$EXP_STATE/commit.lock"; SUMDIR="$EXP_STATE/par"
+  LOCK="$EXP_STATE/lock${INST:+.$INST}"; CLAIMS="$EXP_STATE/claims"; CLOCK="$EXP_STATE/commit.lock"; SUMDIR="$EXP_STATE/par"; WARN_FILE="$EXP_STATE/warn.ts"
 fi
 TGSEND="${EXP_TGSEND:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh}"
 PAUSED="$HOME/.claude/channels/telegram-kaohero/paused-until"
@@ -101,6 +103,44 @@ unset TELEGRAM_STATE_DIR
 now() { TZ=Asia/Taipei date '+%m/%d %H:%M'; }
 log() { printf '%s %s\n' "$(now)" "${INST:+[$INST] }$1" >> "$LOG"; }
 report() { if [ "$DRY" = 1 ]; then printf '[dry 不送 TG] %s\n' "$1" >&2; else printf '%s\n' "$1" | "$TGSEND" kaohero >/dev/null 2>&1 || true; fi; }
+err_reason() {   # $1=錯誤檔  $2=備用字串；抽最清楚的一行原因（單行、上限 160 字）
+  python3 - "$1" "${2:-}" <<'PY' 2>/dev/null
+import re, sys, os
+p, fb = sys.argv[1], sys.argv[2]
+lines = []
+if os.path.isfile(p):
+    lines = [' '.join(l.split()) for l in open(p, encoding='utf-8', errors='replace').read().splitlines() if l.strip()]
+pat = re.compile(r'codex failed|usage limit|rate limit|quota|overloaded|authentication|permission denied|error|failed|exception', re.I)
+chosen = next((l for l in reversed(lines) if pat.search(l)), lines[-1] if lines else fb)
+print((chosen or fb)[:160])
+PY
+}
+report_warn() {   # $1=原因鍵  $2=通知全文；6 條共用一個時間戳檔，同原因 1 小時最多 1 則
+  local key="$1" msg="$2" now_s="${EXP_NOW:-$(date +%s)}" send=0
+  mkdir -p "$(dirname "$WARN_FILE")"
+  exec 7>"${WARN_FILE}.lock"; flock -x 7
+  if python3 - "$WARN_FILE" "$key" "$now_s" "$WARN_COOL" <<'PY' 2>/dev/null
+import os, sys
+f, k, now_s, cool = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+d = {}
+if os.path.isfile(f):
+    for line in open(f, encoding='utf-8', errors='replace'):
+        parts = line.rstrip('\n').split('\t', 1)
+        if len(parts) == 2 and parts[1].isdigit():
+            d[parts[0]] = int(parts[1])
+if k in d and now_s - d[k] < cool:
+    sys.exit(1)
+d[k] = now_s
+tmp = f + '.tmp'
+with open(tmp, 'w', encoding='utf-8') as out:
+    for kk, vv in sorted(d.items()):
+        out.write(f'{kk}\t{vv}\n')
+os.replace(tmp, f)
+PY
+  then send=1; fi
+  flock -u 7; exec 7>&-
+  if [ "$send" = 1 ]; then report "$msg"; else log "略過重複告警（1 小時內已報：$key）"; fi
+}
 
 duty_engine() {   # 印出本線當班的引擎；查不到就什麼都不印
   if [ -n "${EXP_ENGINE:-}" ] && { [ "$DRY" = 1 ] || [ -n "${EXP_STATE:-}" ]; }; then echo "$EXP_ENGINE"; return; fi
@@ -121,7 +161,13 @@ pick_engine() {   # 更新 ENGINE 與跟著它走的路徑；查不到就等，�
   fi
   ENGINE="$e"; P_ROOT="$ROOT"; P_T="$T"
   case "$ENGINE" in   # prompt 裡的路徑要填模型看得到的那一台：claude 跑本機，codex／agy 跑 runner
-    codex) P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; REMOTE=1; ENGINE_NAME="codex/${EXP_CODEX_MODEL:-default}（訂閱）" ;;
+    codex)
+      if [ -n "${EXP_STATE:-}" ] && [ "${EXP_CODEX_LOCAL:-0}" = 1 ]; then
+        P_ROOT="$ROOT"; P_T="$T"; REMOTE=0
+      else
+        P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; REMOTE=1
+      fi
+      ENGINE_NAME="codex/${EXP_CODEX_MODEL:-default}（訂閱）" ;;
     agy) P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; REMOTE=1; ENGINE_NAME="agy/${AGY_MODEL:-default}" ;;
     deepseek) ENGINE_NAME="deepseek/${EXP_DS_MODEL:-deepseek-flash}" ;;
     openai) ENGINE_NAME="openai/${EXP_OA_MODEL:-gpt-6-astra}" ;;
@@ -142,7 +188,7 @@ if [ -z "$INST" ] && [ "$PAR" -gt 1 ] && [ -z "$ONE_PID" ] && [ "$DRY" = 0 ] && 
   kids=()
   for i in $(seq 1 "$PAR"); do
     EXP_INST=$i bash "$0" --match "$MATCH" ${LIMIT:+--limit "$LIMIT"} & kids+=($!)
-    sleep 20      # 錯開啟動，免得第一輪同時 ssh、同時搶鎖
+    sleep "${EXP_STAGGER:-20}"      # 錯開啟動，免得第一輪同時 ssh、同時搶鎖
   done
   trap 'kill "${kids[@]}" 2>/dev/null; cleanup' TERM INT
   log "開 $PAR 條同時寫（引擎跟當班走，範圍 $MATCH）"
@@ -188,6 +234,10 @@ wait_quota() {   # 額度守門：codex／gemini 共用 tools/exp_quota.py（cod
 run_model() {   # $1=prompt 檔（本機）  $2=out.json 落點（本機）；patch/skip 一律回到 $T
   local pf="$1" of="$2" rc=0
   if [ "$ENGINE" = codex ]; then
+    if [ -n "${EXP_STATE:-}" ] && [ "${EXP_CODEX_LOCAL:-0}" = 1 ]; then
+      python3 "$ROOT/tools/exp-codex.py" "$pf" "$T" > "$of" 2>> "$T/err.txt"
+      return $?
+    fi
     ssh "${SSHOPT[@]}" "$AGY_HOST" "mkdir -p $AGY_T" || return 1
     scp -q "${SSHOPT[@]}" "$pf" "$AGY_HOST:$AGY_T/prompt.md" || return 1
     timeout 3700 ssh "${SSHOPT[@]}" "$AGY_HOST" "export PATH=\$HOME/.npm-global/bin:\$HOME/bin:\$PATH; python3 $AGY_ROOT/tools/exp-codex.py $AGY_T/prompt.md $AGY_T" > "$of" 2>> "$T/err.txt"
@@ -285,7 +335,7 @@ while :; do
   last_year="$year"
   rm -f "$T"/patch.json "$T"/skip.json "$T"/out.json; : > "$T/err.txt"
   # agy／codex 是在 runner 上讀題庫的圖檔，clone 要先跟上（題庫本體沒圖就不影響，純保險）
-  [[ "$ENGINE" = agy || "$ENGINE" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
+  [[ "$ENGINE" = agy || "$ENGINE" = codex ]] && [ "$REMOTE" = 1 ] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
   if [ "$MIX" = 1 ]; then EXP_FIG_ROOT="$P_ROOT" node tools/exp-mix.js dump "$T/map.json" "${PIDS[@]}" > "$T/q.txt" 2>/dev/null
   else EXP_FIG_ROOT="$P_ROOT" node tools/exp-dump.js "$pid" > "$T/q.txt" 2>/dev/null; fi
   # 法條題：把題目引到的現行條文附進 prompt（2026-12-11 夜檢，E7）——模型憑記憶寫的條號常是錯的。
@@ -321,10 +371,11 @@ PY
 )
   # 撞額度／登入問題：不算失敗，等 30 分再試同一卷
   if grep -qiE 'usage limit|rate limit|overloaded|login|credit balance|insufficient balance|HTTP 40[12]|authentication|resource_exhausted|quota|permission denied|connection (refused|closed)' "$T/err.txt" "$T/out.json" 2>/dev/null && [ ! -s "$T/patch.json" ]; then
-    log "$pid 額度或連線問題（rc=$rc）：$(tr '\n' ' ' < "$T/err.txt" | cut -c1-160)，等 30 分"
+    why=$(err_reason "$T/err.txt" "$(err_reason "$T/out.json" "額度或連線錯誤 rc=$rc")")
+    log "$pid 額度或連線問題（rc=$rc）：${why}，等 30 分"
     [ "$DRY" = 1 ] && break
-    consec_fail=$((consec_fail+1)); [ "$consec_fail" -ge 6 ] && { report "⚠️ $(now) 詳解 worker 連續 6 次撞額度／連線問題，先停。查 ~/.claude/exp-worker.log"; break; }
-    sleep 1800; continue
+    consec_fail=$((consec_fail+1)); [ "$consec_fail" -ge 6 ] && { report_warn "quota" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 6 次撞額度／連線問題，先停。原因：${why}"; break; }
+    sleep "${EXP_QUOTA_SLEEP:-1800}"; continue
   fi
   # codex 週額度暫停：跑到一半被主線停掉的那卷不算失敗，回頭等（wait_quota），解除後重寫
   if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ] && codex_hold; then
@@ -338,10 +389,11 @@ PY
   fi
   imgwait=0
   if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ]; then
-    log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）$(tail -c 200 "$T/err.txt" | tr '\n' ' ')"
+    why=$(err_reason "$T/err.txt" "模型沒寫 patch/skip（rc=$rc）")
+    log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）${why}"
     fails=$((fails+1)); consec_fail=$((consec_fail+1))
     if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
-    [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷失敗（最後 $pid），先停。查 ~/.claude/exp-worker.log"; break; }
+    [ "$consec_fail" -ge 3 ] && { report_warn "nopatch" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷失敗（最後 $pid），先停。原因：${why}"; break; }
     [ "$ONCE" = 1 ] && break; continue
   fi
   [ -s "$T/patch.json" ] || echo '[]' > "$T/patch.json"
@@ -356,9 +408,10 @@ PY
     { cat "$T/prompt.md"; printf '\n\n=== 上一次的 patch.json 被退回，錯誤如下，請修正後重新寫 patch.json 與 skip.json ===\n'; cat "$T/chk.txt"; printf '\n=== 上一次的 patch.json ===\n'; cat "$T/patch.json"; } > "$T/prompt2.md"
     run_model "$T/prompt2.md" "$T/out2.json"
     if ! node tools/set-exp.js "$T/patch.json" > "$T/chk.txt" 2>&1; then
-      log "$pid 失敗：格式兩次不過 $(head -3 "$T/chk.txt" | tr '\n' ' ')"
+      why=$(head -2 "$T/chk.txt" 2>/dev/null | tr '\n' ' ' | cut -c1-160)
+      log "$pid 失敗：格式兩次不過 ${why}"
       fails=$((fails+1)); consec_fail=$((consec_fail+1)); printf '%s\n' "$pid" >> "$FAILED"
-      [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷失敗（最後 $pid），先停"; break; }
+      [ "$consec_fail" -ge 3 ] && { report_warn "fmt" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷格式驗證不過（最後 $pid），先停。原因：${why:-格式驗證失敗}"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi
   fi
@@ -377,12 +430,13 @@ PY
     node tools/set-exp.js "$T/patch.json" --write > /dev/null 2>&1
     node tools/build-index.js --write > /dev/null 2>&1
     if ! node test/test.js > "$T/test.txt" 2>&1; then
-      log "$pid 失敗：test.js 不過，還原 $(tail -2 "$T/test.txt" | tr '\n' ' ')"
+      why=$(tail -2 "$T/test.txt" 2>/dev/null | tr '\n' ' ' | cut -c1-160)
+      log "$pid 失敗：test.js 不過，還原 ${why}"
       for p in "${PIDS[@]}"; do git checkout -- "js/data/exam/$p.js"; done 2>/dev/null; git checkout -- js/data/exams.js js/data/noexp.js index.html llms.txt 2>/dev/null; for p in "${PIDS[@]}"; do git checkout -- "exam/$p" 2>/dev/null; done
       flock -u 9
       fails=$((fails+1)); consec_fail=$((consec_fail+1))
       if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
-      [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷 test 不過（最後 $pid），先停"; break; }
+      [ "$consec_fail" -ge 3 ] && { report_warn "test" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷測試不過（最後 $pid），先停。原因：${why:-test.js 失敗}"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi
     for p in "${PIDS[@]}"; do node tools/build-pages.js --only "$p" --write > /dev/null 2>&1; done
