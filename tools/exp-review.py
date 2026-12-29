@@ -56,7 +56,7 @@ def jsave(f, o):
     os.makedirs(os.path.dirname(f) or '.', exist_ok=True); t = f'{f}.{os.getpid()}.{threading.get_ident()}'
     json.dump(o, open(t, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); os.replace(t, f)
 
-ENG = {'at': 0, 'v': 'claude' if FAST else ''}; HOLDQ = {}; AGY = {'at': 0, 'v': 0}; EL = threading.Lock(); H5 = 80; GWAIT = ['']     # H5＝codex／gemini 5 小時窗用到這裡就先等，留給線本身回訊息
+ENG = {'at': 0, 'v': 'claude' if FAST else ''}; HOLDQ = {}; AGY = {'at': 0, 'v': 0}; EL = threading.Lock(); H5 = 80; H5_GEM = 95; GWAIT = ['']     # 5 小時窗上限：codex 80%、gemini 95%（12/29 Tony 定案）
 def engine():
     """這一刻用哪家＝線的當班引擎（shared.md §13），兩分鐘查一次；查不到（切換中）沿用上次的。"""
     if FAST or 'REVIEW_ENGINE' in os.environ and '--apply' not in sys.argv: return os.environ.get('REVIEW_ENGINE', 'claude')   # 指定引擎只准試跑用
@@ -75,7 +75,7 @@ def far(eng):
     if eng == 'gemini':
         with EL:                       # 問一次要幾秒，五分鐘內共用同一個讀數
             if time.time() - AGY['at'] > 300: AGY['v'] = int((re.search(r'Gemini 5小時：已用 (\d+)%', run('bash', SH + '/tools/agy-usage.sh').stdout) or [0, 0])[1]); AGY['at'] = time.time()
-        if AGY['v'] >= H5: return f'gemini 5 小時額度 {AGY["v"]}%，等重置'
+        if AGY['v'] >= H5_GEM: return f'gemini 5 小時額度 {AGY["v"]}%，等重置'
     return ''
 def gate():
     """可以開下一卷就回 True；要停回 False。額度暫停、記憶體不足時在這裡等。"""
