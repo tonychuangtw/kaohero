@@ -17,11 +17,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'index-baseline.json')
 SAMPLE = os.path.join(HERE, 'index-sample.json')
 # 考後答案頁（H4）另外列，不混入上面 30 頁的判定
-ANSWERS = ['https://kaohero.com/answer/pha-115-2/', 'https://kaohero.com/answer/pha-116-1/']
+ANSWERS = [f'https://kaohero.com/answer/{x}/' for x in ('pha-115-2', 'pha-116-1', 'mlt-116-1', 'pt-116-1')]   # 後兩頁 12/29 才放行（#EBI3）
 # 線在 Search Console 按過「要求建立索引」的 14 頁（12/20 按 5 頁、12/24 按 9 頁），另外列。
 # 這組是人工送審的，被收只能說「開始被收」，不能算 H1 瘦身的成效；兩個答案頁兩邊都會出現（2026-12-26 夜檢）
 B = 'https://kaohero.com/'
-MANUAL = [B, B + 'exam/pharm/', B + 'mock/pharm/', *ANSWERS] + [B + f'exam/pha-115-2-ph{n}/' for n in (1, 2, 3, 4, 6)] + [B + f'exam/pha-115-1-ph{n}/' for n in (1, 2, 3, 4)]
+MANUAL = [B, B + 'exam/pharm/', B + 'mock/pharm/', *ANSWERS[:2]] + [B + f'exam/pha-115-2-ph{n}/' for n in (1, 2, 3, 4, 6)] + [B + f'exam/pha-115-1-ph{n}/' for n in (1, 2, 3, 4)]
 START, JUDGE = datetime.date(2026, 12, 16), datetime.date(2027, 1, 13)
 H1 = '2026-12-16T16:00:00'   # lastCrawlTime 是 UTC；12/16 當天上線，從台北 12/17 00:00 起才算「看過瘦身後的站」
 

@@ -5,6 +5,8 @@
    環境變數 KH_INDEX_KEEP／KH_INDEX_ESSAY 只給試跑用，拿它重產會被 test.js 擋下。 */
 module.exports = {
   EXAMS: ['pharm'],
+  // 考試本身不給 Google 收、但考後答案頁要放行的（2026-12-29 Tony #EBI3 選 A：考後會有人搜答案）
+  ANSWERS: ['mlt-116-1', 'pt-116-1'],
   ESSAY: false,
   NOINDEX: '<meta name="googlebot" content="noindex,follow">',
 };

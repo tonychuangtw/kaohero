@@ -88,6 +88,8 @@ isans = lambda p: '/answer/' in (p or '')
 ansv = {(d, v) for d, v, p, e, ref, m in rows if isans(p)}
 ansn = {k for k in ansv if k[1] not in bot.get(k[0], ()) and k[1] not in tab.get(k[0], ())}
 print(f"考後答案頁：訪客 {len(ansv)}（扣掉疑似爬蟲與重開分頁 {len(ansn)}）、輸入滿 5 題對分 {len({(r[0], r[1]) for r in rows if r[3] == 'answer_score'})}（12/27 前是整科打完才記）")
+hit = lambda e: len({(r[0], r[1]) for r in rows if r[3] == e})   # 訪客代號每天換，跨日同一人會算兩次
+print(f"先存作答：公布前存滿 5 題 {hit('answer_save')} 人次、公布後帶回來對分 {hit('answer_back')} 人次（12/29 上線）")
 spr = lambda f: len({(r[0], r[1]) for r in rows if f(r)})
 print(f"藥師衝刺卷：進頁訪客 {spr(lambda r: SPRINT.search(r[2] or ''))}、做完 50 題 {spr(lambda r: r[3] == 'sprint_done')}（2027/01/22 前不到 20 人做完就不擴到別科，#YORZ）")
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))

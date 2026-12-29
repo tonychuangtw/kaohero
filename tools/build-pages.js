@@ -28,6 +28,7 @@ const KEEPCFG = require('./index-keep.js');
 const INDEX_KEEP = process.env.KH_INDEX_KEEP === undefined ? KEEPCFG.EXAMS
   : process.env.KH_INDEX_KEEP.split(',').map(x => x.trim()).filter(Boolean);
 const keepExam = id => !INDEX_KEEP.length || INDEX_KEEP.indexOf(id) >= 0;
+const keepAns = a => keepExam(a.exam) || KEEPCFG.ANSWERS.includes(a.id);
 const NOINDEX = KEEPCFG.NOINDEX;
 
 /* 寫頁但保留舊日期：內容（日期以外）沒變就不重寫、沿用舊的「最後更新」，sitemap 的 lastmod 也跟著用它。
@@ -290,7 +291,7 @@ CATS.forEach(c => (c.exams || []).forEach(x => {
 }));
 
 /* 考後答案頁 answer/<id>/（推廣企劃 H4）：版型與資料在 tools/answer-pages.js */
-const ANSWERS = require('./answer-pages.js')({ EXAMS, EXAM, SUBJS: window.APP_SUBJECTS || {}, SITE, TODAY, esc, shellHead, shellFoot, keepExam, loadPaper, hubName });
+const ANSWERS = require('./answer-pages.js')({ EXAMS, EXAM, SUBJS: window.APP_SUBJECTS || {}, SITE, TODAY, esc, shellHead, shellFoot, keepAns, loadPaper, hubName });
 
 /* 卷頁總覽 exam/index.html：讓爬蟲不必只靠 sitemap 就能走到每一卷 */
 function indexHtml() {
@@ -541,6 +542,7 @@ if (WRITE && !ONLY && !LIMIT) {
     const dir = path.join(ROOT, a.loc);
     fs.mkdirSync(dir, { recursive: true });
     put(path.join(dir, 'index.html'), a.html(), a.loc);
+    if (a.ics) fs.writeFileSync(path.join(dir, 'remind.ics'), a.ics, 'utf8');
   });
   const LM = Object.values(LASTMOD).sort().pop() || TODAY;   // 首頁跟著最新一頁走
   const u = (loc, pri) => '  <url><loc>' + SITE + loc + '</loc><lastmod>' + (LASTMOD[loc] || LM) + '</lastmod><priority>' + pri + '</priority></url>';
@@ -549,7 +551,7 @@ if (WRITE && !ONLY && !LIMIT) {
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
   urls.push(u('/mock/', '0.9'));
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));
-  ANSWERS.filter(a => keepExam(a.exam)).forEach(a => urls.push(u(a.loc, '0.8')));
+  ANSWERS.filter(keepAns).forEach(a => urls.push(u(a.loc, '0.8')));
   EXAMS.filter(e => keepExam(e.exam)).forEach(e => urls.push(u('/exam/' + e.id + '/', '0.7')));
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

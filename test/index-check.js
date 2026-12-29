@@ -18,7 +18,7 @@ module.exports = function (ROOT, EXAMS) {
   // 該收的：首頁、兩個總覽、保留考試的考試頁＋模考頁＋每一卷
   const want = new Set(['/', '/exam/', '/mock/', '/exam/explanations/', '/exam/pharm/disputed/']);
   EXAMS.filter(e => kept(e.exam)).forEach(e => ['/exam/' + e.exam + '/', '/mock/' + e.exam + '/', '/exam/' + e.id + '/'].forEach(x => want.add(x)));
-  require(path.join(ROOT, 'tools/answer-pages.js')).locs().filter(a => kept(a.exam)).forEach(a => want.add(a.loc));
+  require(path.join(ROOT, 'tools/answer-pages.js')).locs().filter(a => kept(a.exam) || KEEP.ANSWERS.includes(a.id)).forEach(a => want.add(a.loc));
   say([...want].filter(x => !inMap.has(x)), '該給 Google 收卻不在 sitemap.xml');
   say([...inMap].filter(x => !want.has(x)), '不在保留範圍卻列在 sitemap.xml');
   if (locs.length !== inMap.size) bad.push('sitemap.xml 有重複網址' + FIX);

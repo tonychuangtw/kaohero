@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kaohero//ans
+ wer//ZH
+BEGIN:VEVENT
+UID:answer-pha-116-1@k
+ aohero.com
+DTSTAMP:20270119T00000
+ 0Z
+DTSTART:20270119T04000
+ 0Z
+DTEND:20270119T043000Z
+SUMMARY:對答案：116 年第一次藥師
+ 國考
+DESCRIPTION:答案公布後打開這一頁
+ ，會自動帶入你存的作答並對分：https:/
+ /kaohero.com/answer/ph
+ a-116-1/ 。對答案有疑義，1/21 
+ 前到考選部報名系統提出（以應考須知為準）。
+URL:https://kaohero.co
+ m/answer/pha-116-1/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:對答案：116 年第
+ 一次藥師國考
+END:VALARM
+END:VEVENT
+END:VCALENDAR
