@@ -487,7 +487,7 @@ PY
   git diff --cached --quiet || git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
 
 worker: $usage ${secs}s engine=$ENGINE_NAME" 2> "$T/git.err" || gitfail commit
-  pushed=0; for i in 1 2 3; do git push -q 2> "$T/git.err" && { pushed=1; break; }; git pull --rebase -q 2>> "$T/git.err"; sleep 5; done
+  pushed=0; for i in 1 2 3; do git push -q 2> "$T/git.err" && { pushed=1; break; }; git pull --rebase --autostash -q 2>> "$T/git.err"; sleep 5; done
   [ "$pushed" = 1 ] || gitfail push
   # Promote complete years only. Serialize queue changes with the daily release.
   if ! (

@@ -172,7 +172,7 @@ PY
 import json,sys;print(len({p['pid'] for p in json.load(open(sys.argv[1]))+json.load(open(sys.argv[2]))}))" "$T/patch.json" "$T/skip.json" 2>/dev/null) 卷
 
 exp-batch: $usage ${secs}s match=$MATCH" 2>/dev/null
-    for i in 1 2 3; do git push -q 2>/dev/null && break; git pull --rebase -q 2>/dev/null; sleep 5; done
+    for i in 1 2 3; do git push -q 2>/dev/null && break; git pull --rebase --autostash -q 2>/dev/null; sleep 5; done
   fi
   log "mode=$MODE 批 ${nq} 題 → 寫 $n_written 跳 $n_skip $usage ${secs}s"
   done_batches=$((done_batches+1)); done_q=$((done_q+n_written)); done_skip=$((done_skip+n_skip)); consec_fail=0
