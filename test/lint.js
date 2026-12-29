@@ -2,7 +2,8 @@
    單獨看全站（含待上架）：node test/lint.js [--all 列出每一筆] */
 // 看過原卷、確定沒錯的題：<pid>#<題號>
 const OK_SAME = new Set(('tou-104-1-d016#41 tou-103-1-d007#22 soc-107-2-s005#19 tou-103-1-l006#21 tou-109-1-l007#7 ' +
-  'phs-112-1-phs005#9 rai-108-1-raia011#2 loc-109-1-c023#20 tou-109-1-d007#49 mid-113-2-mid2#41 acc-106-1-k002#17 loc-113-1-b023#30').split(' '));
+  'phs-112-1-phs005#9 rai-108-1-raia011#2 loc-109-1-c023#20 tou-109-1-d007#49 mid-113-2-mid2#41 acc-106-1-k002#17 loc-113-1-b023#30 ' +
+  'ins-114-1-ins001#17 ins-114-1-ins005#17').split(' '));
 const ns = s => (s || '').replace(/\s+/g, '');
 // 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
