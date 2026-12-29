@@ -6943,6 +6943,26 @@
    "at": "2026-12-20"
   }
  ],
+ "ins-114-1-ins007": [
+  {
+   "n": 14,
+   "kind": "dispute",
+   "reason": "依[保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)的複保險定義，D明確具備同一利益、同一事故、數保險人及期間重疊等要件。C未指明第二家保險人，無法排除D，單選",
+   "at": "2026-12-29"
+  },
+  {
+   "n": 30,
+   "kind": "dispute",
+   "reason": "依[保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)，A的超齡無效退費正確。事故後僅在年齡錯誤不可歸責於保險人時禁止要求補繳，故C所述可歸責於保險人時亦得補繳，",
+   "at": "2026-12-29"
+  },
+  {
+   "n": 31,
+   "kind": "law",
+   "reason": "[保險業資本適足性管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390051)自民國115年1月1日起採新制，風險資本分為保險、市場、信用、作業及其他風險。題目沿用舊制分",
+   "at": "2026-12-29"
+  }
+ ],
  "ins-114-1-ins011": [
   {
    "n": 10,
