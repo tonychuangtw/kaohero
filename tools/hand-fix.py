@@ -100,7 +100,9 @@ with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
         sys.exit(f'🔴 沒寫成，已還原：{e}')
     sh('bash', 'tools/gadd.sh', *own, m.DOUBTS, m.HIST, 'docs/answer-doubt.md')
     cnt = '、'.join(f'{t} {len(G[k])}' for k, t in (('exp', '改詳解'), ('note', '改勘誤'), ('drop', '撤回勘誤'), ('ok', '沒錯'), ('open', '查過仍存疑')) if G[k])
-    sh('git', 'commit', '-q', '-m', f'[kaohero/claude] 手查 {len(P)} 題（{cnt}）：{A[1]}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
+    tag = os.environ.get('HAND_COMMIT_TAG', 'kaohero/claude')
+    msg = f'[{tag}] 手查 {len(P)} 題（{cnt}）：{A[1]}' + ('\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>' if tag == 'kaohero/claude' else '')
+    sh('git', 'commit', '-q', '-m', msg)
     if sh('git', 'push', '-q', die=False).returncode: sh('git', 'pull', '--rebase', '--autostash', '-q'); sh('git', 'push', '-q')
 if live:   # 部署上線後由 cf-deploy.sh 通知搜尋引擎（2026-12-28 夜檢 seo 3）
     c = sh('git', 'rev-parse', 'HEAD').stdout.strip(); q = os.path.expanduser('~/.cache/kaohero/indexnow-queue')
