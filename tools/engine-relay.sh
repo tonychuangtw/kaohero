@@ -74,6 +74,10 @@ if ! why=$(q_check week "$now"); then
   if bash "$LE" kaohero "$next" --by Tony >>"$LOG" 2>&1; then
     mkdir -p "$(dirname "$LAST")"; echo "$NOW_S" > "$LAST"
     rm -f "$WBACKOFF"
+    if [ "$next" != claude ]; then
+      batch_note=$(ensure_batch "$next")
+      say "週額度切換後續接批次：$batch_note"
+    fi
   else
     say "🔴 切換指令失敗"
   fi
