@@ -136,11 +136,11 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據米契爾（Peter Mitchell）提出的化學滲透假說（chemiosmotic hypothesis） ＿＿＿ ，在粒線體內膜或類囊體膜（thylakoid membrane）上驅動 ATP 合成酶（ATP synthase）製造 ATP 的直接動力來源為下列何者？",
+   "q": "根據米契爾（Peter Mitchell）提出的化學滲透假說（chemiosmotic hypothesis），在粒線體內膜或類囊體膜（thylakoid membrane）上驅動 ATP 合成酶（ATP synthase）製造 ATP 的直接動力來源為下列何者？",
    "o": [
     "細胞質中進行的受質（substrate）濃度磷酸化",
-    "跨膜累積的鉀離子(K+)電化學梯度",
-    "跨膜累積的質子(H+)電化學梯度",
+    "跨膜累積的鉀離子(K⁺)電化學梯度",
+    "跨膜累積的質子(H⁺)電化學梯度",
     "高能電子直接傳遞給氧氣(O₂)產生的化學能"
    ],
    "a": 2
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 C4 作物在光合作用路徑需要的有益元素？",
+   "q": "下列何者是 C₄ 作物在光合作用路徑需要的有益元素？",
    "o": [
     "矽",
     "硒",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "植物累積過量的 NH4+會導致植物生病，因此植物將 NH4+ 同化成可利用的胺基酸過程稱為何？",
+   "q": "植物累積過量的 NH₄⁺會導致植物生病，因此植物將 NH₄⁺ 同化成可利用的胺基酸過程稱為何？",
    "o": [
     "硝化作用（Nitrification）",
     "固氮作用（Nitrogen fixation）",
@@ -424,10 +424,10 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "type": "single",
    "q": "下列何者反應式說明豆科作物利用根瘤菌將大氣中的氮固定成植物可以吸收銨的過程？",
    "o": [
-    "NO3- → NO₂-→NH₃",
-    "NO₂- or NO3- →N2",
-    "N2→ NH₃",
-    "NH₃ → NO₂- → NO3-"
+    "NO₃⁻ → NO₂⁻→NH₃",
+    "NO₂⁻ or NO₃⁻ →N₂",
+    "N₂→ NH₃",
+    "NH₃ → NO₂⁻ → NO₃⁻"
    ],
    "a": 2
   },
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "當 C3 植物（如水稻）長期處於高溫且炎熱的環境下，通常會活化下列那一種生化代謝途徑，進而導致其光合作用的碳固定效率顯著降低？",
+   "q": "當 C₃ 植物（如水稻）長期處於高溫且炎熱的環境下，通常會活化下列那一種生化代謝途徑，進而導致其光合作用的碳固定效率顯著降低？",
    "o": [
     "固氮作用",
     "光呼吸作用",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "o": [
     "細胞色素 c 氧化酶（cytochrome c oxidase）",
     "細胞色素 c 還原酶（cytochrome c reductase）",
-    "細胞色素 bc1 複合體（cytochrome bc1 complex）",
+    "細胞色素 bc₁ 複合體（cytochrome bc₁ complex）",
     "替代氧化酶（alternative oxidase）"
    ],
    "a": 3
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt003'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "當鹽敏感植物（glycophyte）根系遭受高濃度鈉離子(Na+)與氯離子(Cl-)環境逆境初期，其外觀最常出現葉片萎凋與生長受阻現象。下列何者是導致此一初期形態徵狀的最主要生理機制？",
+   "q": "當鹽敏感植物（glycophyte）根系遭受高濃度鈉離子(Na⁺)與氯離子(Cl⁻)環境逆境初期，其外觀最常出現葉片萎凋與生長受阻現象。下列何者是導致此一初期形態徵狀的最主要生理機制？",
    "o": [
     "維管束導管發生鹽結晶栓塞（embolism），導致水分無法向上輸送",
     "根部細胞因溶質濃度降低，導致水分向細胞外流失而質壁分離（plasmolysis）",

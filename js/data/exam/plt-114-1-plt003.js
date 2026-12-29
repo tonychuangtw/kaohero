@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt003'] = {
    "o": [
     "轉運蛋白（Transporter）",
     "鈉鉀幫浦（Sodium-Potassium pump）",
-    "蔗糖-氫離子共同運輸蛋白（Sucrose-H+ cotransporter）",
+    "蔗糖-氫離子共同運輸蛋白（Sucrose-H⁺ cotransporter）",
     "通道蛋白（Channel proteins）"
    ],
    "a": 3
@@ -520,8 +520,8 @@ window.APP_EXAM_PAPERS['plt-114-1-plt003'] = {
    "o": [
     "會造成植物產生滲透壓逆境、離子毒害及氧化逆境",
     "植物遭遇鹽分逆境一般的定義為電導度（EC 值）> 4",
-    "有些耐鹽植物可透過細胞膜隔離 Na+，減輕 Na+毒害",
-    "耐鹽植物一般有較佳的 Na+/K+自我調節機制"
+    "有些耐鹽植物可透過細胞膜隔離 Na⁺，減輕 Na⁺毒害",
+    "耐鹽植物一般有較佳的 Na⁺/K⁺自我調節機制"
    ],
    "a": 1,
    "alt": [
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt003'] = {
    "o": [
     "次級代謝物主要參與能量產生與細胞結構建構",
     "讓植物產生了具有香味、避敵、植物間、植物與微生物溝通，亦為初級代謝物的功能",
-    "次級代謝物的分類中，植物中的黃酮類（Flavonoid） ＿＿＿ ，為一種重要的 Terpenoid 化合物",
+    "次級代謝物的分類中，植物中的黃酮類（Flavonoid），為一種重要的 Terpenoid 化合物",
     "木質素（Lignin）主要由苯丙烯酸（Cinnamic acid）衍生的酚類化合物，為一種植物次級代謝物，是影響木材分解的重要因子"
    ],
    "a": 3

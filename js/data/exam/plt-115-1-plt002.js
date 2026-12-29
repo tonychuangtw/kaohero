@@ -466,10 +466,10 @@ window.APP_EXAM_PAPERS['plt-115-1-plt002'] = {
    "type": "single",
    "q": "昆蟲成蟲之觸角型式不一，椿象、粉白蝶及切葉蜂的觸角型式分別為下列何種排列？",
    "o": [
-    "棒狀（Clavate） ＿＿＿ 、膝狀（Geniculate） ＿＿＿ 、絲狀（Filiform）",
-    "棒狀（Clavate） ＿＿＿ 、絲狀（Filiform）、膝狀（Geniculate）",
-    "絲狀（Filiform）、膝狀（Geniculate） ＿＿＿ 、棒狀（Clavate）",
-    "絲狀（Filiform）、棒狀（Clavate） ＿＿＿ 、膝狀（Geniculate）"
+    "棒狀（Clavate）、膝狀（Geniculate）、絲狀（Filiform）",
+    "棒狀（Clavate）、絲狀（Filiform）、膝狀（Geniculate）",
+    "絲狀（Filiform）、膝狀（Geniculate）、棒狀（Clavate）",
+    "絲狀（Filiform）、棒狀（Clavate）、膝狀（Geniculate）"
    ],
    "a": 3
   },
@@ -532,12 +532,12 @@ window.APP_EXAM_PAPERS['plt-115-1-plt002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "昆蟲具不同蛹的型式，番茄斑潛蠅（Liriomyza bryoniae） ＿＿＿ 、香蕉球莖象鼻蟲（Cosmopolites sordidus）及紋白蝶（Pieris rapae）的蛹期分別為何種型式？",
+   "q": "昆蟲具不同蛹的型式，番茄斑潛蠅（Liriomyza bryoniae）、香蕉球莖象鼻蟲（Cosmopolites sordidus）及紋白蝶（Pieris rapae）的蛹期分別為何種型式？",
    "o": [
-    "被蛹（Obtect pupa）、離蛹（Exarate pupa） ＿＿＿ 、圍蛹（Coarctate pupa）",
+    "被蛹（Obtect pupa）、離蛹（Exarate pupa）、圍蛹（Coarctate pupa）",
     "被蛹（Obtect pupa）、圍蛹（Coarctate pupa）、離蛹（Exarate pupa）",
-    "圍蛹（Coarctate pupa） ＿＿＿ 、離蛹（Exarate pupa）、被蛹（Obtect pupa）",
-    "圍蛹（Coarctate pupa） ＿＿＿ 、被蛹（Obtect pupa）、離蛹（Exarate pupa）"
+    "圍蛹（Coarctate pupa）、離蛹（Exarate pupa）、被蛹（Obtect pupa）",
+    "圍蛹（Coarctate pupa）、被蛹（Obtect pupa）、離蛹（Exarate pupa）"
    ],
    "a": 2
   },

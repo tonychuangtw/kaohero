@@ -113,8 +113,8 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "q": "衛生福利部公告食品中殘留農藥檢驗方法—殺菌劑二硫代胺基甲酸鹽類之檢驗（二），是測定檢體中什麼成分的生成？",
    "o": [
     "二氧化硫（SO₂）",
-    "二硫化碳（CS2）",
-    "硫代硫酸鈉（Na2S2O3）",
+    "二硫化碳（CS₂）",
+    "硫代硫酸鈉（Na₂S₂O₃）",
     "胺基甲酸鹽（Carbamate）"
    ],
    "a": 1
@@ -205,8 +205,8 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "o": [
     "致變異性試驗或文獻報告之結果為陰性反應",
     "新開發之合成化學物質",
-    "水生物急性毒性半數致死濃度（LC50）大於 100 mg/L 之物質",
-    "哺乳動物口服急性毒性試驗或文獻報告半數致死劑量（LD50）大於 2,000 mg/kg"
+    "水生物急性毒性半數致死濃度（LC₅₀）大於 100 mg/L 之物質",
+    "哺乳動物口服急性毒性試驗或文獻報告半數致死劑量（LD₅₀）大於 2,000 mg/kg"
    ],
    "a": 1
   },
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "膜之固醇生合成（sterol biosynthesis in membranes）抑制劑（SBI） ＿＿＿ ，主要是抑制何種固醇生合成，所以又稱 EBIs 殺菌劑？",
+   "q": "膜之固醇生合成（sterol biosynthesis in membranes）抑制劑（SBI），主要是抑制何種固醇生合成，所以又稱 EBIs 殺菌劑？",
    "o": [
     "蛻皮甾酮 Ecdysone",
     "麥角固醇 Ergosterol",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "被禁用的殺蟲劑滴滴涕（DDT）作用於鈉離子通道調節（Sodium channel modulators） ＿＿＿ ，與下列何種藥劑的作用機制相似？",
+   "q": "被禁用的殺蟲劑滴滴涕（DDT）作用於鈉離子通道調節（Sodium channel modulators），與下列何種藥劑的作用機制相似？",
    "o": [
     "除蟲菊類（pyrethroids）",
     "苯吡唑類（phenylpyrazoles）",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "type": "single",
    "q": "人工合成新類尼古丁殺蟲劑（neonicotinoids）施用時對哺乳動物比天然來源的尼古丁（nicotine）較安全原因為何？",
    "o": [
-    "咪唑（Imidazole）環上接陰電性高之官能基（例如硝基-NO2）",
+    "咪唑（Imidazole）環上接陰電性高之官能基（例如硝基-NO₂）",
     "吡啶（Pyridine）環接氯原子",
     "咪唑（Imidazole）與吡啶（Pyridine）環上的氮原子間距離為 5.9 埃（Å）",
     "人工合成不含雜質，天然來源不純物含量較高"
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
    "q": "下列何者不是最大殘留容許量（Maximum residual level）標準評估三要件之一？",
    "o": [
     "每日可接受攝取量（Acceptable daily intake, ADI）",
-    "農藥對大鼠之半致死劑量（Median Lethal Dose, LD50）",
+    "農藥對大鼠之半致死劑量（Median Lethal Dose, LD₅₀）",
     "農藥田間消退試驗實際殘留量",
     "各類作物取食量（Food intake）"
    ],

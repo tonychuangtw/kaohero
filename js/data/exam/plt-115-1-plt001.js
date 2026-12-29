@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "白粉病菌屬於絕對活體營養型病原菌（obligate biotrophs） ＿＿＿ ，多數具有高度寄主專一性。下列何者為專一寄生於禾本科（Poaceae）植物之白粉病菌屬？",
+   "q": "白粉病菌屬於絕對活體營養型病原菌（obligate biotrophs），多數具有高度寄主專一性。下列何者為專一寄生於禾本科（Poaceae）植物之白粉病菌屬？",
    "o": [
     "Phyllactinia",
     "Oidiopsis",

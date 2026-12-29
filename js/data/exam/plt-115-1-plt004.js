@@ -542,8 +542,8 @@ window.APP_EXAM_PAPERS['plt-115-1-plt004'] = {
    "type": "single",
    "q": "通氣良好的土壤中下列那一種物質相對豐富？",
    "o": [
-    "NH4+",
-    "NO3-",
+    "NH₄⁺",
+    "NO₃⁻",
     "CH₄",
     "Mn²⁺"
    ],
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt004'] = {
     "NO",
     "NH₃",
     "N₂O",
-    "N2"
+    "N₂"
    ],
    "a": 1
   },

@@ -202,9 +202,9 @@ window.APP_EXAM_PAPERS['plt-115-1-plt005'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "衛生福利部公告「食品中殘留農藥檢驗方法－多重殘留分析方法（五） ＿＿＿ 」（MOHWP0055.05）可以檢驗多達 410 個農藥品項，其中主要使用的分析儀器為何？",
+   "q": "衛生福利部公告「食品中殘留農藥檢驗方法－多重殘留分析方法（五）」（MOHWP0055.05）可以檢驗多達 410 個農藥品項，其中主要使用的分析儀器為何？",
    "o": [
-    "液相層析串聯質譜儀（Liquid Chromatograph/tandem Mass Spectrometer, LC-MS/MS）及傅立葉轉換紅外光譜儀（Fourier- transform infrared spectroscopy, FTIR）",
+    "液相層析串聯質譜儀（Liquid Chromatograph/tandem Mass Spectrometer, LC-MS/MS）及傅立葉轉換紅外光譜儀（Fourier-transform infrared spectroscopy, FTIR）",
     "氣相層析串聯質譜儀（Gas Chromatograph/tandem Mass Spectrometer, GCMS/MS）及表面增強拉曼光譜（Surface-Enhanced Raman Spectroscopy, SERS）",
     "液相層析串聯質譜儀（Liquid Chromatograph/tandem Mass Spectrometer, LC-MS/MS）及氣相層析串聯質譜儀（Gas Chromatograph/tandem Mass Spectrometer, GCMS/MS）",
     "氣相層析儀（Gas Chromatograph, GC）配合頂空進樣器（Headspace Sampler）"
@@ -574,8 +574,8 @@ window.APP_EXAM_PAPERS['plt-115-1-plt005'] = {
    "o": [
     "巴克素使用於落花生田抑制徒長，促進成熟，並無防治病蟲害的效果，不屬於農藥",
     "克美素使用於葡萄生長調節，使用時期為萌芽後，此時葡萄尚未開花結果，所以葡萄未訂定克美素殘留容許量",
-    "克美素殘留檢驗方法為「食品中殘留農藥檢驗方法–多重殘留分析方法（六） ＿＿＿ 」（TFDAP0007.05）",
-    "巴克素殘留檢驗方法為「食品中殘留農藥檢驗方法–多重殘留分析方法（六） ＿＿＿ 」（TFDAP0007.05）"
+    "克美素殘留檢驗方法為「食品中殘留農藥檢驗方法–多重殘留分析方法（六）」（TFDAP0007.05）",
+    "巴克素殘留檢驗方法為「食品中殘留農藥檢驗方法–多重殘留分析方法（六）」（TFDAP0007.05）"
    ],
    "a": 2
   },

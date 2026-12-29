@@ -1,4 +1,4 @@
-# 原卷有上標、題庫沒有的題。輸出 json {pid:{n:[上標清單]}}
+# 原卷有上標、題庫沒有的題。輸出 json {pid:{n:[上標清單]}} 用法：supmiss.py out.json [pid…]（不給＝全站，約 3 分）
 import sys,os,re,json,subprocess
 from collections import Counter
 from multiprocessing import Pool
@@ -44,6 +44,7 @@ if __name__=='__main__':
     os.chdir(R);M=json.load(open('tools/pid-pdf.json'))
     js=("global.window={};const fs=require('fs');const o={};for(const f of fs.readdirSync('js/data/exam')){const p=f.slice(0,-3);require(process.cwd()+'/js/data/exam/'+f);o[p]=window.APP_EXAM_PAPERS[p].qs.map(q=>[q.n,q.q,q.o,!!q.needfig])}process.stdout.write(JSON.stringify(o))")
     Q=json.loads(subprocess.run(['node','-e',js],capture_output=True,check=True).stdout)
+    if sys.argv[2:]:Q={p:v for p,v in Q.items() if p in sys.argv[2:]}   # 只查指定卷
     res={}
     with Pool(6) as ex:
         for p,o in ex.imap_unordered(one,[(p,M[p],v) for p,v in Q.items() if p in M],chunksize=8):
