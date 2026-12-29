@@ -108,7 +108,7 @@ function qHtml(q, paperLabel, idx) {
   } else if (q.exp) {
     parts.push(doubt(q) + '<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>' + lawAmend(q));
   } else if (q.note && !q.nosrc) {
-    parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + expHtml(q.note) + '</div>');
+    parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + lawAmend(q) + expHtml(q.note) + '</div>');
   } else {
     const has = k => ((window.APP_NOEXP[k] || {})[q.pid] || []).includes(q.n);
     const why = q.void ? '' : q.nosrc || has('dispute') ? '本題有爭議或依據不足，暫不提供詳解。' : has('damaged') ? '本題的圖或文字不清楚或不完整，暫不提供詳解。' : '';
