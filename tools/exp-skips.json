@@ -173,6 +173,20 @@
    "at": "2026-12-10"
   }
  ],
+ "arc-114-1-arc004": [
+  {
+   "n": 8,
+   "kind": "dispute",
+   "reason": "A、D 均明確錯誤。[環境部教材](https://record.moenv.gov.tw/neraweb/Voucher/TrainExDownload/304#page=13)指出事務機常見污染物為臭氧等，非一氧化氮。另據[美國 CDC",
+   "at": "2026-12-29"
+  },
+  {
+   "n": 18,
+   "kind": "basis",
+   "reason": "板材背後留空氣層具有低頻共振吸音特性，但吸音與隔音是不同性能。依[建築物理環境基本教材〈板狀材料與雙層牆隔音〉](https://ws.moi.gov.tw/Download.ashx?n=Y29tcGxldGUucGRm&u=LzAwMS",
+   "at": "2026-12-29"
+  }
+ ],
  "arc-115-1-arc002": [
   {
    "n": 33,
