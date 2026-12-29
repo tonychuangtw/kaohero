@@ -376,7 +376,8 @@ def main():
             qs_raw = G.parse_questions(qp, expect=len(ans))
         except Exception as ex:
             skipped.append([roc, code, s, sn, '解析失敗：%s' % ex]); continue
-        if len(qs_raw) != len(ans) and SPEC.get('cloze'): qs_raw = cloze.bymark(qp, len(ans)) or qs_raw
+        if len(qs_raw) != len(ans) and (SPEC.get('cloze') or (spec_name == 'arc' and code == '103170' and s == '0103')):  # 建築構造與施工第 50 題題號獨占一行
+            qs_raw = cloze.bymark(qp, len(ans)) or qs_raw
         if len(qs_raw) != len(ans):
             skipped.append([roc, code, s, sn, '題數 %d≠答案 %d' % (len(qs_raw), len(ans))]); continue
         for q in qs_raw:             # 國文卷題號在文字層多一個造字（題號 1～10）

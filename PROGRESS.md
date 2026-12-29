@@ -1,6 +1,6 @@
 STATUS: in-progress
 OBJECTIVE: Tony 12/29 09:40（TG 2301）：切 codex 開 6 條，把之前沒弄好的詳解和還沒擴的新題都做下去；codex 週額度到 98% 停，換 Gemini 接著做。兩件：① 詳解總複查（rest → held，含存疑題）② 擴題（還沒收、有選擇題答案的考試，清單見【擴題】）。每天 07:00 自動上架 2 組照常。寫作由本線當班的引擎寫、走訂閱。題數一律跑 `node tools/exp-stats.js`。
-NEXT_ACTION: ① 複查批次在 brain 自己跑（unit exp-review，6 條，紀錄 brain ~/.claude/exp-review.log），不用盯、不用另外開；停了由 kaohero-relay.timer 每 5 分重開。線要做的：看到「抽驗單」就逐題查證後簽（沒簽的卷不會上架）、每 2 小時在頻道報一次進度（做完幾份、改幾題、剩幾份）。② 同時做【擴題】，從建築師開始，一種考試一種考試收，收好放 release-queue.json 的 preparing，再用 exp-worker 寫詳解。【停在哪】12/24 收工時合計做完 3,279 份 181,824 題、改 16,426 題；pha、jan、blank、law 做完，rest 剩 1,757 份、held 剩 2,180 份；rest 段存疑 19 題沒上網查（verify 會自動挑）。抽驗第 1～131 份都簽過。
+NEXT_ACTION: ① 複查批次在 brain 自己跑（unit exp-review，6 條，紀錄 brain ~/.claude/exp-review.log），不用盯、不用另外開；停了由 kaohero-relay.timer 每 5 分重開。線要做的：看到「抽驗單」就逐題查證後簽（沒簽的卷不會上架）、每 2 小時在頻道報一次進度（做完幾份、改幾題、剩幾份）。② 同時做【擴題】，下一種專責報關人員，一種考試一種考試收，收好放 release-queue.json 的 preparing，再用 exp-worker 寫詳解。【12/29 10:14】複查 10:08 起跑，先補 1 月考科 70 份，log 已跑 13 份、取 7 題（不等於已提交），無待簽單。五小時窗達 80% 正等 13:30 重置，複查會自續。建築師已在 preparing，exp-next 56 卷待寫、無同題可套用。exp-worker 未開，等額度恢復且六路有空位再接，不能疊開超過 6 條。【上次基準】12/24 收工時合計做完 3,279 份 181,824 題、改 16,426 題；pha、jan、blank、law 做完，rest 剩 1,757 份、held 剩 2,180 份；rest 段存疑 19 題沒上網查（verify 會自動挑）。抽驗第 1～131 份都簽過。
 【每天】手改存疑詳解 20 題照做（12/30 起先初等考 chu 剩的 67 題輕級，1/9 考，約 1/2 改完；再照 `node tools/exp-stats.js --plan` 的順序做重級）。當天做過就不再做：看 git log 有沒有當天的「手查 … 今日手改」。查不到可靠出處的句子刪掉，刪了不成五行詳解就改寫勘誤。逐題對條文或教科書後用 python3 tools/hand-fix.py 寫入（每題要帶 ev，見 CLAUDE.md）。滿 40 題自動開抽驗單，簽核：python3 tools/exp-review.py check ok N 證據.json "備註"。空檔再做：cite-check.py 的 A 類、已上架沒出處的勘誤（note-src.py list）。
 【例行】（週日 09:30 由 kaohero-weekly-review.timer 叫醒；只做這裡列的）① 未來 7 天要上架的卷引到的修過法條：python3 tools/law-review.py --week，逐條核。② node tools/exp-stats.js：站上「詳解待複核」「勘誤待看」不是 0 就清（python3 tools/law-review.py --live --count；node tools/note-targets.js --only-live --list）。③ python3 tools/blockers-check.py 全過。④ 01/03 一次：關務 111～110 年引到修過法條的題核完（112 年已核完）；修法月檢後：法規改名補 law.ALIAS、施行日 ask 的人工看；就業保險法、性別平等工作法 12/02 的修正施行日還沒定，定了才改詳解；請假規則、留職停薪 7 題 1/1 施行後補一句新制。⑤ 部署檔數看 ~/.claude/cf-deploy.log，現在檔數達 17,000 或離 19,500 的餘量低於 1,500 就處理搬 R2（#DE4Q，見 daily-update 案子頁；19,500 會停止部署）。⑥ 上架前抽驗：python3 tools/cite-check.py <未來 7 天要上的卷> 先掃條號，再 python3 tools/exp-review.py check pre 抽 40 題，每題附出處與原句才能簽；錯 0～1 題改好照放，錯 2 題以上改好後用 check pre more N "pid#n pid#n" 加抽、那幾組先不上，並帶數字列待確認。⑦ 01/03 一次：python3 tools/traffic.py 7 看 utm:medium 人數（同一天同一訪客只算一次，扣疑似爬蟲前後各列一個數），不到 20 人就不再寫 Medium，結果記 promotion.md 並回 Tony，做完刪這條。
 VALIDATION: node test/test.js 全過、node test/lint.js 沒有輸出、bash test/release-test.sh 10 情境全過、python3 test/essay-grade-test.py、bash test/essay-resume-test.sh、python3 test/answer-test.py、bash test/answer-watch-test.sh、python3 test/index-watch-test.py、python3 tools/blockers-check.py、python3 test/exp-review-test.py（自己拿提交鎖，不可在持鎖中跑）、node test/clarity-leak.mjs（改 app.js 換頁或 clarity.js 時）、node test/clarity-mask.mjs（暱稱遮蔽；js/ 有改時 test.js 會自動跑）、node test/smoke-login.mjs（改 sync.js 或送分流程時）；每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js 的輸出，不在這裡寫死（test.js 會擋）。
@@ -23,9 +23,9 @@ UPDATED: 2026-12-29 10:15 (台北，三題「全照建議」做完；總複查�
 
 盤點結果（各場考試、類科、有沒有答案檔）在 brain ~/.cache/kaohero/work/expand/inv.json，不用重掃。
 做法照 CLAUDE.md「備一種新考試」：codes.json → inv-full.py → moex-sweep.py → gen_civil spec → 裁圖、補圖 → test/lint.js 沒輸出 → 抄進站 → moex-kw.json、corr-watch.json → preparing → exp-reuse.js → exp-worker。原始檔與工具在 brain（~/exam-pdfs、~/.venvs/pdf），一種考試一個工作目錄。做完一種勾一種、回報一則。
-部署檔數停止線 19,500，現有待上架全放完估 17,576：收到估計超過 19,000 前先處理搬 R2（#DE4Q），不要硬塞。
+部署檔數停止線 19,500，12/29 含建築師全放完估 18,134（release-next 17,691 另加 preparing 443 張圖）：收到估計超過 19,000 前先處理搬 R2（#DE4Q），不要硬塞。
 
-- [ ] 建築師（營建法規與實務、建築結構、建築環境控制、建築構造與施工；115180 場）
+- [x] 建築師（12/29 收卷完成，brain ~/exam-pdfs/arc，102～115 年 14 組、56 卷、443 張圖，103 年 0103 第 50 題用選項分題；營建法規與實務、建築結構、建築環境控制、建築構造與施工；115180 場）
 - [ ] 專責報關人員 4 科（115050 場）
 - [ ] 保險代理人、經紀人、公證人（保險法規概要、保險學概要、各實務／經營概要；115050 場）
 - [ ] 會計師（審計學、成本會計與管理會計、稅務法規、高等會計學、中級會計學、公司法證交法商會法；115130 場）

@@ -40,6 +40,7 @@ SOURCES = [
     ('vtr', 'pol', 'civil', 'vtr'),
     ('jud', 'jud', 'civil', 'jud'),
     ('cus', 'cus', 'civil', 'cus'),
+    ('arc', 'arc', 'civil', 'arc'),
     ('rea', 'rea', 'civil', 'rea'),
     ('acc', 'rea', 'civil', 'acc'),
     ('soc', 'sw', 'civil', 'sw'),
