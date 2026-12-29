@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp1'] = {
    "q": "下列有關神經及神經傳導物質敘述何者錯誤？",
    "o": [
     "樹突（dendrite）是將自其他神經細胞接收的訊息，傳送至細胞體（cell body）",
-    "反射是往脊椎的感覺神經元（sensory neuron）傳遞，經脊椎灰質的背角（dorsal horn）到腹角（ventralhorn），再由運動神經元（motor neuron）傳到肌肉",
+    "反射是往脊椎的感覺神經元（sensory neuron）傳遞，經脊椎灰質的背角（dorsal horn）到腹角（ventral horn），再由運動神經元（motor neuron）傳到肌肉",
     "迷走神經（vagus nerve）經頸靜脈孔穿出",
     "巴金森氏症（Parkison’s disease）機轉是因腦中多巴胺（dopamine）累積太多"
    ],

@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu berkata kepada pelancong, \" ＿＿＿ berkumpul di hadapan pintu utama sebelum pukuldua belas.\"",
+   "q": "Pemandu berkata kepada pelancong, \" ＿＿＿ berkumpul di hadapan pintu utama sebelum pukul dua belas.\"",
    "o": [
     "minta",
     "usah",

@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "中心視網膜靜脈（central retinal vein）由視神經路徑進入眼球內，若其發生阻塞可能會出現何種臨床表徵？①視網膜大範圍的火焰狀出血（flame-shaped hemorrhages） ②視野缺損 ③黃斑部櫻桃紅斑（cherry redspot） ④視盤與黃斑部視網膜蒼白",
+   "q": "中心視網膜靜脈（central retinal vein）由視神經路徑進入眼球內，若其發生阻塞可能會出現何種臨床表徵？①視網膜大範圍的火焰狀出血（flame-shaped hemorrhages） ②視野缺損 ③黃斑部櫻桃紅斑（cherry red spot） ④視盤與黃斑部視網膜蒼白",
    "o": [
     "僅①②",
     "①②③",

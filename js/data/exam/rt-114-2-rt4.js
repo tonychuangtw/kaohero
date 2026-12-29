@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "SIMV模式時在CPAP期間可以增設下列何者？①volume support ②pressure support ③tidalvolume ④rise time ⑤flow termination criteria",
+   "q": "SIMV模式時在CPAP期間可以增設下列何者？①volume support ②pressure support ③tidal volume ④rise time ⑤flow termination criteria",
    "o": [
     "①④⑤",
     "②③⑤",

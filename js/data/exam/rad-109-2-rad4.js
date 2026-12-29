@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "腦部的動靜脈畸形在T1-weighted image上可能呈現下列何種血流現象？①flow related enhancement ②flowvoid",
+   "q": "腦部的動靜脈畸形在T1-weighted image上可能呈現下列何種血流現象？①flow related enhancement ②flow void",
    "o": [
     "只有①會出現",
     "只有②會出現",

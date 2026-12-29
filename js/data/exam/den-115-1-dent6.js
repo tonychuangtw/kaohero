@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
    "q": "關於恆牙第一大臼齒萌發為安格氏一級咬合的敘述，下列何者錯誤？",
    "o": [
     "乳臼齒呈近心階（mesial step）關係，恆牙萌發後較常轉變為安格氏一級咬合狀況",
-    "乳臼齒呈齊平式（flush terminal plane）關係，因 Leeway space 及恆牙萌發形成晚期近心位移（latemesial shift）較常轉變為安格氏一級咬合",
+    "乳臼齒呈齊平式（flush terminal plane）關係，因 Leeway space 及恆牙萌發形成晚期近心位移（late mesial shift）較常轉變為安格氏一級咬合",
     "乳齒列呈遠心階（distal step）關係時，合併晚期近心位移（late mesial shift）較常轉變為安格氏一級咬合",
     "乳齒列呈遠心階（distal step）關係時，將來恆牙臼齒相對關係較常轉變為安格氏二級咬合關係"
    ],

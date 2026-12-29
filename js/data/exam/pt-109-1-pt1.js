@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "腕關節做橈側偏移動作時，雙V韌帶系統的那二條韌帶會被拉緊？①掌側腕間韌帶內側肢（medial leg ofpalmar intercarpal ligament） ②掌側腕間韌帶外側肢（lateral leg of palmar intercarpal ligament） ③掌側橈月韌帶（radiolunate ligament） ④掌側尺月韌帶（ulnolunate ligament）",
+   "q": "腕關節做橈側偏移動作時，雙V韌帶系統的那二條韌帶會被拉緊？①掌側腕間韌帶內側肢（medial leg of palmar intercarpal ligament） ②掌側腕間韌帶外側肢（lateral leg of palmar intercarpal ligament） ③掌側橈月韌帶（radiolunate ligament） ④掌側尺月韌帶（ulnolunate ligament）",
    "o": [
     "僅①③",
     "僅②③",

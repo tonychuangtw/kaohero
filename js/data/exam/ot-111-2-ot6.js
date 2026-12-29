@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "根據社會認知理論（Social Cognitive Theory），若希望居家失能長者對於確實執行居家活動計畫（homeprogram）的效益有正確的了解與信心，下列何者是最無說服力的面向？",
+   "q": "根據社會認知理論（Social Cognitive Theory），若希望居家失能長者對於確實執行居家活動計畫（home program）的效益有正確的了解與信心，下列何者是最無說服力的面向？",
    "o": [
     "執行此計畫對於生理健康的好處與壞處",
     "執行此計畫可以得到的社會贊許（social approval）",

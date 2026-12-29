@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "外來病原體進入人體後，會啟動免疫系統，引發以下系列的細胞反應，在此過程中正確之先後順序為何？①Bcells ②Macrophage ③T cells",
+   "q": "外來病原體進入人體後，會啟動免疫系統，引發以下系列的細胞反應，在此過程中正確之先後順序為何？①B cells ②Macrophage ③T cells",
    "o": [
     "①②③",
     "①③②",

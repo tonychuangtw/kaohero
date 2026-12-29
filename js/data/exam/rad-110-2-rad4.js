@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "使用一個柵比為8：1的平行光柵（parallel grid），已知在進行胸腔攝影時，SID為180 cm，則光柵截止（gridcutoff）至影像接收器中央軸線的距離為多少cm？",
+   "q": "使用一個柵比為8：1的平行光柵（parallel grid），已知在進行胸腔攝影時，SID為180 cm，則光柵截止（grid cutoff）至影像接收器中央軸線的距離為多少cm？",
    "o": [
     "14.4",
     "18",

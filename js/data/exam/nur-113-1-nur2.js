@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "病人罹患急性結膜炎，醫囑開立Emadine® oph. solution. 1gtt. O.U. QID及Devirus® oph. oint. O.U.QID，給眼藥過程下列措施何者錯誤？",
+   "q": "病人罹患急性結膜炎，醫囑開立Emadine® oph. solution. 1gtt. O.U. QID及Devirus® oph. oint. O.U. QID，給眼藥過程下列措施何者錯誤？",
    "o": [
     "點藥時，請病人眼睛往上看",
     "將藥物滴在下結膜囊內",

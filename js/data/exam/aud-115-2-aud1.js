@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "骨螺旋板（osseous spiral lamina）在耳蝸基底部（basal end）最寬",
     "基底膜（basilar membrane）在最頂部（top end）的寬度約是基底部的3倍",
     "介於賴斯納膜（Reissner's membrane）與基底膜之間所存在的液體皆為內淋巴（endolymph）",
-    "柯蒂氏器（organ of Corti）中，分隔外毛細胞與內毛細胞的是支柱細胞（rod cells of Cortior pillar cells of Corti）"
+    "柯蒂氏器（organ of Corti）中，分隔外毛細胞與內毛細胞的是支柱細胞（rod cells of Corti or pillar cells of Corti）"
    ],
    "a": 2,
    "exp": "✅ (C) 中間階主要含內淋巴，但柯蒂氏隧道位於這兩層膜之間，內含成分類似外淋巴的柯蒂氏淋巴，因此「皆為內淋巴」有誤。\n❌ (A) 骨螺旋板在耳蝸基底部較寬，往蝸頂逐漸變窄。\n❌ (B) 人體基底膜曾測得基部寬約126 µm、頂部約418 µm，約為三倍。\n❌ (D) 內、外支柱細胞構成柯蒂氏隧道，位於內毛細胞與外毛細胞之間。\n📚 出處：柯蒂氏器、柯蒂氏淋巴與[人體基底膜形態研究](https://link.springer.com/article/10.1007/s00441-014-2098-z)"

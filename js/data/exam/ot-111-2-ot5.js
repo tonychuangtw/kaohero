@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "有關以家庭為中心的指導（coaching）介入模式，下列何步驟不屬於自我探索與個人發展（self-discovery andpersonal development）階段？",
+   "q": "有關以家庭為中心的指導（coaching）介入模式，下列何步驟不屬於自我探索與個人發展（self-discovery and personal development）階段？",
    "o": [
     "決議（resolution）",
     "反思（reflection）",

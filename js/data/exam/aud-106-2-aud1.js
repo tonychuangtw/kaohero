@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "假設 c 為聲速（speed of sound），L 為繩子的長度（the length of the string），λ 為繩子的波長（the lengthof wavelength），則此繩子的駐波（standing wave）的基頻（fundamental frequency）f 為：",
+   "q": "假設 c 為聲速（speed of sound），L 為繩子的長度（the length of the string），λ 為繩子的波長（the length of wavelength），則此繩子的駐波（standing wave）的基頻（fundamental frequency）f 為：",
    "o": [
     "1/2 L",
     "c/2 L",

@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['plt-114-1-plt005'] = {
     "加普胺作用機制為抑制水稻稻熱病原菌 DOPA pathway 之黑色素生合成路徑",
     "加普胺是抑制黑色素生合成過程的脫水酶",
     "acetyl-CoA 及 malonyl CoA 是水稻稻熱病原菌生合成黑色素的前驅物",
-    "加普胺主要抑制 scytalone 轉換為 1,3,8-trihydroxy naphthaline 及 vermelone 轉換為 1,8-dihydroxynaphthaline 之過程"
+    "加普胺主要抑制 scytalone 轉換為 1,3,8-trihydroxy naphthaline 及 vermelone 轉換為 1,8-dihydroxy naphthaline 之過程"
    ],
    "a": 0
   },

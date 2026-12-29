@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
    "o": [
     "腎外背景活度不影響腎功能（GFR）的計算，因此非 ROI 必要圈選的範圍",
     "依據 ROI 圈選後產生的 TAC（time-activity curve, TAC），也稱為腎圖（renogram）",
-    "腎圖（renogram）通常需標示兩側腎臟活度到達最高時間點（the time to peak）及半高時間點（time tohalf peak）的活性",
+    "腎圖（renogram）通常需標示兩側腎臟活度到達最高時間點（the time to peak）及半高時間點（time to half peak）的活性",
     "不管使用 ⁹⁹ᵐTc-DTPA 或 ⁹⁹ᵐTc-MAG3，ROI 的圈選方式的原則都是一樣"
    ],
    "a": 0,

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關眼瞼緣敘述，下列何者正確？①淚小孔（lacrimal punctum）位於上下眼瞼近鼻側處，收集位於淚湖（lacus lacrimalis）中的淚水，所以鼻側下眼瞼全層撕裂傷不需要考慮淚管接合，因為會自行結疤不會產生溢淚後遺症 ②瞼板腺（meibomian glands）的開口位於眼瞼的後層（posterior lamina） ③灰線（grayline）為眼瞼的中層，為肌肉（muscle of Riolan）組成，負責眼瞼閉合時眼瞼緣與眼球的貼合及眼皮眨動時瞼板腺分泌物排出 ④眼睫毛為眼瞼的中層",
+   "q": "有關眼瞼緣敘述，下列何者正確？①淚小孔（lacrimal punctum）位於上下眼瞼近鼻側處，收集位於淚湖（lacus lacrimalis）中的淚水，所以鼻側下眼瞼全層撕裂傷不需要考慮淚管接合，因為會自行結疤不會產生溢淚後遺症 ②瞼板腺（meibomian glands）的開口位於眼瞼的後層（posterior lamina） ③灰線（gray line）為眼瞼的中層，為肌肉（muscle of Riolan）組成，負責眼瞼閉合時眼瞼緣與眼球的貼合及眼皮眨動時瞼板腺分泌物排出 ④眼睫毛為眼瞼的中層",
    "o": [
     "①②",
     "②③",

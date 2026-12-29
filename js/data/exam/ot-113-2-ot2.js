@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是前美國職能治療學會主席Carolyn Baum所指稱職能治療的新興實務領域（emerging areas ofpractice）？①在地老化 ②燒燙傷復健 ③駕駛評估及訓練計畫 ④社區健康與安適",
+   "q": "下列那些是前美國職能治療學會主席Carolyn Baum所指稱職能治療的新興實務領域（emerging areas of practice）？①在地老化 ②燒燙傷復健 ③駕駛評估及訓練計畫 ④社區健康與安適",
    "o": [
     "①②③",
     "①③④",

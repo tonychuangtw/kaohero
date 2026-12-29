@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "王女士的處方如下：fenofibrate 100 mg qd；warfarin 5 mg qd；allopurinol 100 mg bid；meloxicam 7.5 mgqd。下列敘述何者正確？",
+   "q": "王女士的處方如下：fenofibrate 100 mg qd；warfarin 5 mg qd；allopurinol 100 mg bid；meloxicam 7.5 mg qd。下列敘述何者正確？",
    "o": [
     "fenofibrate會減少warfarin的吸收，降低warfarin的藥效",
     "allopurinol會抑制warfarin的代謝，延長INR",

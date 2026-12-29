@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "關於肺動脈導管的敘述，下列何者錯誤？（CVP= central venous pressure；RAP= right atrial pressure；LAP= left atrial pressure；RVEDP=RV end-diastolic pressure；LVEDP=LV end-diastolic pressure；PVRI=pulmonary vascular resistance index；PAP=pulmonary arterial pressure；PAWP=pulmonary arterywedge pressure；CI=cardiac index；CO=cardiac output；BW= body weight）",
+   "q": "關於肺動脈導管的敘述，下列何者錯誤？（CVP= central venous pressure；RAP= right atrial pressure；LAP= left atrial pressure；RVEDP=RV end-diastolic pressure；LVEDP=LV end-diastolic pressure；PVRI=pulmonary vascular resistance index；PAP=pulmonary arterial pressure；PAWP=pulmonary artery wedge pressure；CI=cardiac index；CO=cardiac output；BW= body weight）",
    "o": [
     "CVP=RAP=RVEDP",
     "PAWP=LAP=LVEDP",

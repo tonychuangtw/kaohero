@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種元素參與超氧化物歧化酶（superoxide dismutase）抗氧化、細胞色素氧化酶（cytochrome coxidase）協同製造 ATP，與結締組織的形成？",
+   "q": "下列何種元素參與超氧化物歧化酶（superoxide dismutase）抗氧化、細胞色素氧化酶（cytochrome c oxidase）協同製造 ATP，與結締組織的形成？",
    "o": [
     "鐵",
     "銅",

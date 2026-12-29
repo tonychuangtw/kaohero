@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A : Comment ça va la taille ?\nB : La taille, ça va, mais je n’aime pas la forme, je trouve qu’elle ne me va pas dutout. Je vais essayer ＿＿＿ .",
+   "q": "A : Comment ça va la taille ?\nB : La taille, ça va, mais je n’aime pas la forme, je trouve qu’elle ne me va pas du tout. Je vais essayer ＿＿＿ .",
    "o": [
     "celui-ci",
     "celle-ci",

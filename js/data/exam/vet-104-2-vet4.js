@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一隻犬因為腫瘤而使用doxorubicin治療後，心電圖如下。你的判讀為何？（from smallanimal internal medicine，lead I，lead II， 25mm/sec）",
+   "q": "一隻犬因為腫瘤而使用doxorubicin治療後，心電圖如下。你的判讀為何？（from small animal internal medicine，lead I，lead II， 25mm/sec）",
    "o": [
     "心室期外收縮（ventricular premature complex，VPC）",
     "心房提早收縮（atrial premature complex，APC）",

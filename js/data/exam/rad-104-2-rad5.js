@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "對一6 MV的直線加速器配有傳統45度楔形濾片，45度enhanced dynamic wedge與強度調控放射治療（IMRT）等3種治療模式。若強度調控放射治療（IMRT）技術使得3種技術在同照野與相同水下特定深度有相同的dose profile，何者治療模式在水中深處其射束最硬（beamharden）？",
+   "q": "對一6 MV的直線加速器配有傳統45度楔形濾片，45度enhanced dynamic wedge與強度調控放射治療（IMRT）等3種治療模式。若強度調控放射治療（IMRT）技術使得3種技術在同照野與相同水下特定深度有相同的dose profile，何者治療模式在水中深處其射束最硬（beam harden）？",
    "o": [
     "45度楔形濾片",
     "45度enhanced dynamic wedge",

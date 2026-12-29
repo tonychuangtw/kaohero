@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['arc-115-1-arc003'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "有關金屬帷幕牆防水設計的雨屏原理（Rain Screen Principle）及等壓系統設計（Pressure-EqualizedSystem Design）之敘述，下列何者最不恰當？",
+   "q": "有關金屬帷幕牆防水設計的雨屏原理（Rain Screen Principle）及等壓系統設計（Pressure-Equalized System Design）之敘述，下列何者最不恰當？",
    "o": [
     "外牆雨屏的外層板（cladding）是用來遮擋大部分的雨水，其接縫部分可以採用空縫，不一定需要加以填縫",
     "外露的填縫材料可能因材料壽命或施工瑕疵而使雨水侵入，設置中空層（Cavity）或等壓空間的目的是為了將侵入的雨水排除",

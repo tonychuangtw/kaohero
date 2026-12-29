@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "4歲混種犬於股骨骨幹骨折手術復位後14天拍攝X光，下列何者為預期可見的次級骨癒合（secondary bonehealing）？",
+   "q": "4歲混種犬於股骨骨幹骨折手術復位後14天拍攝X光，下列何者為預期可見的次級骨癒合（secondary bone healing）？",
    "o": [
     "骨痂出現重塑（remodel）",
     "骨膜內及骨膜外骨痂形成（formation of endosteal and periosteal callus）",

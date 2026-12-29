@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列病毒引發的疾病，何者以侵犯中樞神經系統（central nervous system）為主？①腺病毒（adenovirus） ②小兒麻痺病毒（poliovirus） ③輪狀病毒（rotavirus） ④麻疹病毒（measles virus） ⑤狂犬病病毒（rabiesvirus）",
+   "q": "下列病毒引發的疾病，何者以侵犯中樞神經系統（central nervous system）為主？①腺病毒（adenovirus） ②小兒麻痺病毒（poliovirus） ③輪狀病毒（rotavirus） ④麻疹病毒（measles virus） ⑤狂犬病病毒（rabies virus）",
    "o": [
     "①③",
     "②⑤",

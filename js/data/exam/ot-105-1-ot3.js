@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關於老人的步態敘述，下列何者正確？①站立期（stance phase）時間增加 ②雙腳支撐期（double support）時間縮短 ③步伐寬度（stride width）變寬 ④出現足部平放（footflat）的頻率增加",
+   "q": "有關於老人的步態敘述，下列何者正確？①站立期（stance phase）時間增加 ②雙腳支撐期（double support）時間縮短 ③步伐寬度（stride width）變寬 ④出現足部平放（foot flat）的頻率增加",
    "o": [
     "僅①②",
     "僅②③④",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "o": [
     "感受肩關節提舉至最大關節角度時之終端感覺（end feel）為hard",
     "將患者手臂被動平舉至外展90度，再緩緩放下手臂，評量其疼痛程度",
-    "患者平躺將患側上肢擺位在一極限伸展（outstretch）姿勢執行一上肢張力測試（upperlimb tension test），觀察患側狀態",
+    "患者平躺將患側上肢擺位在一極限伸展（outstretch）姿勢執行一上肢張力測試（upper limb tension test），觀察患側狀態",
     "觀察患側上肢主動或被動提舉過程中在80～100度時是否出現疼痛且具阻力的動作弧（motion arc）"
    ],
    "a": 3,

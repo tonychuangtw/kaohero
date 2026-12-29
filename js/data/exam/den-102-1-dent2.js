@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association）1984年的合金分類，高貴合金（high noblealloy）中所含有的金（Au）元素不可低於多少重量百分比（wt%）？",
+   "q": "根據美國牙醫學會（American Dental Association）1984年的合金分類，高貴合金（high noble alloy）中所含有的金（Au）元素不可低於多少重量百分比（wt%）？",
    "o": [
     "25",
     "35",

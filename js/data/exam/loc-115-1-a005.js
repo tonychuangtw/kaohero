@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a005'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "如果一產出函數（production function）含勞動與資本兩種投入，若資本為規模報酬不變（constantreturns to scale for capital），則：",
+   "q": "如果一產出函數（production function）含勞動與資本兩種投入，若資本為規模報酬不變（constant returns to scale for capital），則：",
    "o": [
     "不會再有技術進步之可能",
     "當所有投入因素加倍時，產出會超出加倍之量",
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "假設某國目前的產出低於其充分就業產出水準且不考慮通貨緊縮情境，依據菲利浦曲線（Phillipscurve）和歐肯法則（Okun's law），該國目前最可能出現下列何種現象？",
+   "q": "假設某國目前的產出低於其充分就業產出水準且不考慮通貨緊縮情境，依據菲利浦曲線（Phillips curve）和歐肯法則（Okun's law），該國目前最可能出現下列何種現象？",
    "o": [
     "失業率不變，通貨膨脹率不變",
     "失業率低於自然失業率，但薪資增加推升通貨膨脹率",

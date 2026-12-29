@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下表是一個電生理檢查，在給予有訊號的刺激音（stimulus trial）100 次以及沒有訊號的刺激音（catchtrial）100 次時受測者的反應（response）統計。受試者有反應（次數） 受試者無反應（次數）\n有訊號的刺激音（次數）｜80｜20\n無訊號刺激音（次數）｜10｜90\n根據訊號偵測理論（theory of signal detection）的計算，請問該檢查的修正後正確率（corrected hit rate）是下列何者？",
+   "q": "下表是一個電生理檢查，在給予有訊號的刺激音（stimulus trial）100 次以及沒有訊號的刺激音（catch trial）100 次時受測者的反應（response）統計。受試者有反應（次數） 受試者無反應（次數）\n有訊號的刺激音（次數）｜80｜20\n無訊號刺激音（次數）｜10｜90\n根據訊號偵測理論（theory of signal detection）的計算，請問該檢查的修正後正確率（corrected hit rate）是下列何者？",
    "o": [
     "0.90",
     "0.80",

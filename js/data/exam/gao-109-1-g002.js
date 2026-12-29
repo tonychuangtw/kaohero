@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The victim said, “If the police want to keep me in jail, they will _____ a case of keeping a weapon without a licenseor just anything.”",
+   "q": "The victim said, “If the police want to keep me in jail, they will _____ a case of keeping a weapon without a license or just anything.”",
    "o": [
     "turn up",
     "trump up",

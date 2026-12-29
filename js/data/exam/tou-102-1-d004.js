@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "In the story about belling the cat, the mice know that life would be much safer if the cat were stuck with a bellaround its neck. The problem is, who will ＿＿＿ his life to bell the cat?",
+   "q": "In the story about belling the cat, the mice know that life would be much safer if the cat were stuck with a bell around its neck. The problem is, who will ＿＿＿ his life to bell the cat?",
    "o": [
     "achieve",
     "resolve",

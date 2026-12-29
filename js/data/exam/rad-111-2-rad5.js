@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "X光刀立體定位放射治療，若圓形腫瘤直徑為1.5 cm，則其治療計畫劑量計算點距（dose calculation gridsize），下列何者最適當（mm）？",
+   "q": "X光刀立體定位放射治療，若圓形腫瘤直徑為1.5 cm，則其治療計畫劑量計算點距（dose calculation grid size），下列何者最適當（mm）？",
    "o": [
     "4",
     "3",

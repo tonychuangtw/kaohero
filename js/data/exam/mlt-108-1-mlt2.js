@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是人類初級（primary）的淋巴細胞生成器官？①bone marrow ②thymus ③spleen ④lymphnodes ⑤liver",
+   "q": "下列那些是人類初級（primary）的淋巴細胞生成器官？①bone marrow ②thymus ③spleen ④lymph nodes ⑤liver",
    "o": [
     "③⑤",
     "①④",

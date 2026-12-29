@@ -5,7 +5,7 @@
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from clean_compat import fix
-LAT = r"A-Za-zÀ-ÖØ-öø-ÿĀ-žḀ-ỹ"
+LAT = r"A-Za-zÀ-ÖØ-öø-ÿĀ-ɏЀ-ӿḀ-ỹ"
 PUA = re.compile('[-]')
 
 
@@ -32,21 +32,23 @@ def mend(s, ps):
 
 
 if __name__ == '__main__':
-    R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    R = os.environ.get('KH_ROOT') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     pm = json.load(open(R + '/tools/pid-pdf.json'))
     only = sys.argv[2:]
     res, miss = {}, 0
-    for pid, v in pm.items():
-        if only and pid not in only: continue
+    part = os.environ.get('KH_PART')  # 例 0/4：分四份同時跑
+    k, m = map(int, (part or '0/1').split('/'))
+    for i, (pid, v) in enumerate(pm.items()):
+        if (only and pid not in only) or i % m != k: continue
         f, pdf = R + '/js/data/exam/%s.js' % pid, os.path.expanduser('%s/pdf/%s_q.pdf' % (v[0], v[1]))
         if not os.path.exists(f): continue
         if not os.path.exists(pdf): miss += 1; continue
         t = open(f).read()
-        if not re.search('[a-z]{4}', t): continue
+        if not re.search('[%s]{4}' % LAT, t[t.index('= {'):]): continue
         p = json.loads(t[t.index('= {') + 2:].strip().rstrip(';'))
         ps = None
         for q in p['qs']:
-            if not re.search('[%s]{12}|[a-z][,.;:][A-Za-z]|[a-z][A-Z]' % LAT, q['q'] + '\n'.join(q['o']) + q.get('psg', '')): continue
+            if not re.search('[%s]{4}' % LAT, q['q'] + '\n'.join(q['o']) + q.get('psg', '')): continue
             if ps is None: ps = pairs(pdf)
             n = {'q': mend(q['q'], ps), 'o': [mend(o, ps) for o in q['o']]}
             if q.get('psg'): n['psg'] = mend(q['psg'], ps)

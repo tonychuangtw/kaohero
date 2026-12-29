@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列局部麻醉劑中，何者具有最高的水溶性，但作用強度（potency）最低且作用時間（duration ofaction）最短？",
+   "q": "下列局部麻醉劑中，何者具有最高的水溶性，但作用強度（potency）最低且作用時間（duration of action）最短？",
    "o": [
     "procaine",
     "tetracaine",

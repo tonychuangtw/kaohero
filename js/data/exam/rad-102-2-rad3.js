@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "多切片螺旋式電腦斷層攝影，當螺距比（spiral pitch ratio）為2.0：1時，其與傳統的電腦斷層攝影的截面靈敏度側圖（section sensitivity profile；SSP）的半高全寬（full width at halfmaximum；FWHM）相比（z軸）共增加了多少%？",
+   "q": "多切片螺旋式電腦斷層攝影，當螺距比（spiral pitch ratio）為2.0：1時，其與傳統的電腦斷層攝影的截面靈敏度側圖（section sensitivity profile；SSP）的半高全寬（full width at half maximum；FWHM）相比（z軸）共增加了多少%？",
    "o": [
     "10%",
     "20%",

@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb028'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列有機分子的路易斯結構（Lewis structure）何者不具有孤對電子（lonepair electrons）？",
+   "q": "下列有機分子的路易斯結構（Lewis structure）何者不具有孤對電子（lone pair electrons）？",
    "o": [
     "(C₂H₅)₃N",
     "C₆H₅OH",

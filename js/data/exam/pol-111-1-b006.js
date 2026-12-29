@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "For a domestic violence incident, if a police officer has probable cause to believe that a crime hasbeen committed, the officer must attempt to identify and arrest the _____.",
+   "q": "For a domestic violence incident, if a police officer has probable cause to believe that a crime has been committed, the officer must attempt to identify and arrest the _____.",
    "o": [
     "jury",
     "perpetrator",

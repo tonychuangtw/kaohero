@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Mi camisa de seda está sucia, voy a hacer una llamada a la recepción del hotel a ver si tiene serviciode ___________.",
+   "q": "Mi camisa de seda está sucia, voy a hacer una llamada a la recepción del hotel a ver si tiene servicio de ___________.",
    "o": [
     "floristería",
     "ferretería",

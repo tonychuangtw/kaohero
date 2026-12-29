@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following measures allows the Customs Administration to impose additional tariffs oncertain agricultural products (e.g. fruits and vegetables) when accumulative import volume exceeds thetrigger quantity, or when import prices are lower than trigger prices?",
+   "q": "Which of the following measures allows the Customs Administration to impose additional tariffs on certain agricultural products (e.g. fruits and vegetables) when accumulative import volume exceeds the trigger quantity, or when import prices are lower than trigger prices?",
    "o": [
     "safeguard measures",
     "countervailing measures",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "To circumvent the high anti-dumping or countervailing duties imposed by the U.S. or the EU on Chinesegoods, many China-based companies export Chinese manufactured goods to Taiwan, just for changingthe country of origin labels to \"Made in Taiwan,\" and then further export them to the U.S. or the EU,which has been called ＿＿＿ .",
+   "q": "To circumvent the high anti-dumping or countervailing duties imposed by the U.S. or the EU on Chinese goods, many China-based companies export Chinese manufactured goods to Taiwan, just for changing the country of origin labels to \"Made in Taiwan,\" and then further export them to the U.S. or the EU, which has been called ＿＿＿ .",
    "o": [
     "illicit transshipment",
     "interdict smuggling",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "U.S. President Donald Trump imposed additional tariffs on Chinese imported products, and Chinaretaliated with ＿＿＿ tariffs on American imports.",
+   "q": "U.S. President Donald Trump imposed additional tariffs on Chinese imported products, and China retaliated with ＿＿＿ tariffs on American imports.",
    "o": [
     "reciprocal",
     "deminis",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "refers to goods that are illegal to import or export, such as narcotics, weapons, and counterfeititems.",
+   "q": "refers to goods that are illegal to import or export, such as narcotics, weapons, and counterfeit items.",
    "o": [
     "Contraband",
     "Legitimacy",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Detector dogs are conducive to ＿＿＿ drug smuggling due to their smell sensitivity, fast hunting skills,and high flexibility for checking inbound or outbound passengers, luggage, postal parcels, and expressconsignments.",
+   "q": "Detector dogs are conducive to ＿＿＿ drug smuggling due to their smell sensitivity, fast hunting skills, and high flexibility for checking inbound or outbound passengers, luggage, postal parcels, and express consignments.",
    "o": [
     "getting along with",
     "coming up with",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The global stock market ＿＿＿ after President Donald Trump announced the imposition of reciprocaltariffs on U.S. trading partners worldwide. The Dow Jones Industrial Average and the S&P 500 shed 1.6%and 1.2%, respectively.",
+   "q": "The global stock market ＿＿＿ after President Donald Trump announced the imposition of reciprocal tariffs on U.S. trading partners worldwide. The Dow Jones Industrial Average and the S&P 500 shed 1.6%and 1.2%, respectively.",
    "o": [
     "skyrocketed",
     "surged",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "If the customs value of a shipment of imported goods is no more than ＿＿＿ , then such goods are exemptfrom customs duty, commodity tax, and business tax. However, the said low-value duty exemption doesnot apply to tobacco, alcohol, or agricultural products subject to tariff quota.",
+   "q": "If the customs value of a shipment of imported goods is no more than ＿＿＿ , then such goods are exempt from customs duty, commodity tax, and business tax. However, the said low-value duty exemption does not apply to tobacco, alcohol, or agricultural products subject to tariff quota.",
    "o": [
     "NT$5,000",
     "NT$3,000",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Bringing in or importing pork and its products from African Swine Fever (ASF) infected areas are banned.A passenger who has a first violation of this rule will be fined ＿＿＿ , regardless of nationality.",
+   "q": "Bringing in or importing pork and its products from African Swine Fever (ASF) infected areas are banned. A passenger who has a first violation of this rule will be fined ＿＿＿ , regardless of nationality.",
    "o": [
     "NT$200,000",
     "NT$300,000",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "With cutting-edge technology on the horizon, ＿＿＿ trained by a bunch of data might be applied to tariffclassification, the case selection of post-clearance audits, and identifying potential risks of cargo,containers, and passenger luggage.",
+   "q": "With cutting-edge technology on the horizon, ＿＿＿ trained by a bunch of data might be applied to tariff classification, the case selection of post-clearance audits, and identifying potential risks of cargo, containers, and passenger luggage.",
    "o": [
     "internet of things",
     "artificial intelligence",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "According to the Tobacco Hazards Prevention Act, imitation tobacco products or their components areprohibited from importation. Which of the following items is classified as an imitation tobacco product?",
+   "q": "According to the Tobacco Hazards Prevention Act, imitation tobacco products or their components are prohibited from importation. Which of the following items is classified as an imitation tobacco product?",
    "o": [
     "cigarettes",
     "tobacco cuts",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "The imposition of a ＿＿＿ anti-dumping duty is a temporary measure during the investigation period ofan anti-dumping case before the final duty rate is determined.",
+   "q": "The imposition of a ＿＿＿ anti-dumping duty is a temporary measure during the investigation period of an anti-dumping case before the final duty rate is determined.",
    "o": [
     "definitive",
     "provisional",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The Customs officers and the brokers don't see eye to eye on the items' HS codes of this import declaration.What does the idiom \"eye to eye\" mean?",
+   "q": "The Customs officers and the brokers don't see eye to eye on the items' HS codes of this import declaration. What does the idiom \"eye to eye\" mean?",
    "o": [
     "on the same page",
     "on the same boat",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "According to the Regulations Governing Customs Clearance Procedures for Maritime ExpressConsignments, goods subject to import or export regulations may not be cleared through ＿＿＿ .",
+   "q": "According to the Regulations Governing Customs Clearance Procedures for Maritime Express Consignments, goods subject to import or export regulations may not be cleared through ＿＿＿ .",
    "o": [
     "online declaration",
     "general declaration",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "If the customs value of imported goods cannot be determined based on the transaction value method, thenthe ＿＿＿ method shall be considered first before any other valuation method.",
+   "q": "If the customs value of imported goods cannot be determined based on the transaction value method, then the ＿＿＿ method shall be considered first before any other valuation method.",
    "o": [
     "transaction value of similar goods",
     "deductive value",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "To prevent taxpayers who are subject to penalties for hiding or transferring property to evade execution,Customs may apply to the court for provisional ＿＿＿ or other preservation measures on the taxpayer'sassets.",
+   "q": "To prevent taxpayers who are subject to penalties for hiding or transferring property to evade execution, Customs may apply to the court for provisional ＿＿＿ or other preservation measures on the taxpayer's assets.",
    "o": [
     "detachment",
     "attachment",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Signing a Mutual Recognition Arrangement on Authorized Economic Operator (AEO) programs betweentwo countries could facilitate ＿＿＿ trade.",
+   "q": "Signing a Mutual Recognition Arrangement on Authorized Economic Operator (AEO) programs between two countries could facilitate ＿＿＿ trade.",
    "o": [
     "bilateral",
     "multilateral",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Security and safety Authorized Economic Operators should submit a self-assessment table and otherrequired documents with the customs every three years to apply for ＿＿＿ the AEO status.",
+   "q": "Security and safety Authorized Economic Operators should submit a self-assessment table and other required documents with the customs every three years to apply for ＿＿＿ the AEO status.",
    "o": [
     "terminating",
     "cancelling",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 13 of the Foreign Trade Act, the specific ＿＿＿ destined for the restricted regionsshall not be allowed to transit, transship, or be stored in bonded warehouses, logistics centers, or free tradezones via any commercial ports in Taiwan without authorization.",
+   "q": "According to Article 13 of the Foreign Trade Act, the specific ＿＿＿ destined for the restricted regions shall not be allowed to transit, transship, or be stored in bonded warehouses, logistics centers, or free trade zones via any commercial ports in Taiwan without authorization.",
    "o": [
     "sensitive goods",
     "contraband",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "When bonded goods are to be moved out of a bonded warehouse for export, they should be sealed undercustoms supervision. Moreover, foreign tobacco and alcohol, goods subject to tariff quotas, etc., mustbe ＿＿＿ by Customs officers.",
+   "q": "When bonded goods are to be moved out of a bonded warehouse for export, they should be sealed under customs supervision. Moreover, foreign tobacco and alcohol, goods subject to tariff quotas, etc., must be ＿＿＿ by Customs officers.",
    "o": [
     "released",
     "seized",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "According to Regulations Governing Customs Clearance Procedures for Air or for Maritime ExpressConsignments, what kind of imported goods shall not be cleared at Express Handling Units in anycircumstances?",
+   "q": "According to Regulations Governing Customs Clearance Procedures for Air or for Maritime Express Consignments, what kind of imported goods shall not be cleared at Express Handling Units in any circumstances?",
    "o": [
     "fresh apple",
     "sport shirts",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Live animals and plants are not allowed to be included in maritime express consignments. However,Customs has pointed out that many cases of live animal and plant ＿＿＿ have recently been uncoveredat Express Handling Units.",
+   "q": "Live animals and plants are not allowed to be included in maritime express consignments. However, Customs has pointed out that many cases of live animal and plant ＿＿＿ have recently been uncovered at Express Handling Units.",
    "o": [
     "trafficking",
     "buying",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "According to the Regulations for the examination of Import and Export Goods, such examinations shallbe conducted primarily on a ＿＿＿ basis. The number of packages to be examined may be adjustedbased on factors such as the nature and type of the goods.",
+   "q": "According to the Regulations for the examination of Import and Export Goods, such examinations shall be conducted primarily on a ＿＿＿ basis. The number of packages to be examined may be adjusted based on factors such as the nature and type of the goods.",
    "o": [
     "temporary",
     "trial sampling",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "As seizures of cannabis and its related products increased, the Customs ＿＿＿ the public not to bringthem in to avoid penalties.",
+   "q": "As seizures of cannabis and its related products increased, the Customs ＿＿＿ the public not to bring them in to avoid penalties.",
    "o": [
     "forced",
     "limited",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Imported goods that are damaged and therefore have no value due to ＿＿＿ or other force majeure afterunloading and before customs examination and release may be exempt from customs duties.",
+   "q": "Imported goods that are damaged and therefore have no value due to ＿＿＿ or other force majeure after unloading and before customs examination and release may be exempt from customs duties.",
    "o": [
     "improper storage conditions",
     "natural disaster",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Raw materials imported for use in manufacturing articles intended for export may be exempt from duty ifthey are re-exported within ＿＿＿ following the date of release for entry or the re-exportation areapproved by the Ministry of Finance.",
+   "q": "Raw materials imported for use in manufacturing articles intended for export may be exempt from duty if they are re-exported within ＿＿＿ following the date of release for entry or the re-exportation are approved by the Ministry of Finance.",
    "o": [
     "ninety days",
     "three years",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "According to the Customs Act, if imported goods receive financial subsidies during the manufacturingand sales process in the exporting country, Which of the following duties can be imposed in addition tonormal customs duty?",
+   "q": "According to the Customs Act, if imported goods receive financial subsidies during the manufacturing and sales process in the exporting country, Which of the following duties can be imposed in addition to normal customs duty?",
    "o": [
     "countervailing duty",
     "antidumping duty",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "When entrusted by the shipper to deliver imported express goods door-to-door, express consignmentoperators may declare the consignments to Customs as the ＿＿＿ of the consignments and pay dutiesand charges in accordance with related regulations.",
+   "q": "When entrusted by the shipper to deliver imported express goods door-to-door, express consignment operators may declare the consignments to Customs as the ＿＿＿ of the consignments and pay duties and charges in accordance with related regulations.",
    "o": [
     "owner",
     "holder",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Suppose customs issues a written notice stating that the documents submitted by an applicant for anadvance ruling on customs valuation are incomplete. Within how many days should the applicant providethe required supplemental documents from the day following the date of receiving the notice mentionedabove?",
+   "q": "Suppose customs issues a written notice stating that the documents submitted by an applicant for an advance ruling on customs valuation are incomplete. Within how many days should the applicant provide the required supplemental documents from the day following the date of receiving the notice mentioned above?",
    "o": [
     "ten days",
     "thirty days",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Generally speaking, dutiable imported goods shall be released after the duty has been paid. However, ifa ＿＿＿ , as authorized by customs, is provided, the imported goods shall be released prior to dutypayment.",
+   "q": "Generally speaking, dutiable imported goods shall be released after the duty has been paid. However, if a ＿＿＿ , as authorized by customs, is provided, the imported goods shall be released prior to duty payment.",
    "o": [
     "application",
     "guarantee",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Customs may verify the declared customs value when handling the application for customs valuedetermination of One-Time Transfer Pricing in a fiscal year if there is doubt regarding the ＿＿＿ .",
+   "q": "Customs may verify the declared customs value when handling the application for customs value determination of One-Time Transfer Pricing in a fiscal year if there is doubt regarding the ＿＿＿ .",
    "o": [
     "uniform invoice",
     "interim invoice",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "If a discrepancy in the quantity or amount of bonded goods stored in a logistics center is found, and suchdiscrepancy is due to ＿＿＿ , the goods may be approved by customs for an accounting write-off.",
+   "q": "If a discrepancy in the quantity or amount of bonded goods stored in a logistics center is found, and such discrepancy is due to ＿＿＿ , the goods may be approved by customs for an accounting write-off.",
    "o": [
     "the nature of goods",
     "mismanagement",

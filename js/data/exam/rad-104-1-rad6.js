@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "以⁹⁹ᵐTc-RBCs進行肝臟腫瘤掃描時，何者正確？①血管瘤在早期血流相（blood flowphase）呈現高活性聚集 ②肝癌或轉移癌在早期血流相（blood flow phase）呈現高活性聚集 ③血管瘤在延遲相（delayed phase）呈現高活性聚集 ④肝癌或轉移癌在延遲相（delayed phase）呈現高活性聚集",
+   "q": "以⁹⁹ᵐTc-RBCs進行肝臟腫瘤掃描時，何者正確？①血管瘤在早期血流相（blood flow phase）呈現高活性聚集 ②肝癌或轉移癌在早期血流相（blood flow phase）呈現高活性聚集 ③血管瘤在延遲相（delayed phase）呈現高活性聚集 ④肝癌或轉移癌在延遲相（delayed phase）呈現高活性聚集",
    "o": [
     "①②",
     "②③",

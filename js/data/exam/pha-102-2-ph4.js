@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "藥師於2011年7月31日由瓶裝藥品分裝28顆captopril錠劑給與張先生，錠劑原包裝之有效期限（expiration date）至2013年7月31日，依USP規定，應標示之最大使用期限（beyond-usedate）至何時？",
+   "q": "藥師於2011年7月31日由瓶裝藥品分裝28顆captopril錠劑給與張先生，錠劑原包裝之有效期限（expiration date）至2013年7月31日，依USP規定，應標示之最大使用期限（beyond-use date）至何時？",
    "o": [
     "2011年10月31日",
     "2012年1月31日",

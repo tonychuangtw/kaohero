@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Por favor, los pasajeros con destino a Madrid, diríjanse a la puerta de embarque número 67. Elavión va a ＿＿＿ .",
+   "q": "Por favor, los pasajeros con destino a Madrid, diríjanse a la puerta de embarque número 67. El avión va a ＿＿＿ .",
    "o": [
     "despegar",
     "desplazar",

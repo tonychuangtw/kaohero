@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Although there is an intentional absence of maintenance, the garden remains a pleasing sightto ＿＿＿ .",
+   "q": "Although there is an intentional absence of maintenance, the garden remains a pleasing sight to ＿＿＿ .",
    "o": [
     "besiege",
     "behave",

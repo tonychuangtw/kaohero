@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['soc-111-2-s004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Congress（2000）建議社會工作者在面臨倫理難題時，可採用 ETHIC 五項倫理決策（ETHICmodel of decision making）來輔助思考。對於 ETHIC 五項倫理決策的意涵，下列何者正確？",
+   "q": "Congress（2000）建議社會工作者在面臨倫理難題時，可採用 ETHIC 五項倫理決策（ETHIC model of decision making）來輔助思考。對於 ETHIC 五項倫理決策的意涵，下列何者正確？",
    "o": [
     "E 是 examine，指社會工作者需檢視倫理守則中有沒有相關的標準可參考運用",
     "T 是 think，指社會工作者需想想不同的決策帶來那些不同的後果",

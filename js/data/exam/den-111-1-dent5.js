@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒（removable partial denture）製作時析量器（surveyor）的操作，尋找置入及取出途徑（path ofinsertion and removal）時，下列何者為最正確的考量步驟？ ①鈎靠（rest）位置的考慮 ②固位倒凹（retentive undercut）的提供 ③引導面（guiding plane）的考量 ④軟組織及硬組織的干擾",
+   "q": "可撤式局部義齒（removable partial denture）製作時析量器（surveyor）的操作，尋找置入及取出途徑（path of insertion and removal）時，下列何者為最正確的考量步驟？ ①鈎靠（rest）位置的考慮 ②固位倒凹（retentive undercut）的提供 ③引導面（guiding plane）的考量 ④軟組織及硬組織的干擾",
    "o": [
     "③→②→④→①",
     "③→④→①→②",
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於異位痛（heterotopic pain）的概念在臨床上的應用，下列何者正確？①治療時應著重在痛源（source ofpain）而非痛處（site of pain） ②對痛源進行局部刺激（local provocation），往往可見疼痛經驗明顯升高。另一方面，刺激痛處的影響則較不大 ③對痛處（而非痛源）進行局部麻醉，對減緩疼痛的效果不大",
+   "q": "關於異位痛（heterotopic pain）的概念在臨床上的應用，下列何者正確？①治療時應著重在痛源（source of pain）而非痛處（site of pain） ②對痛源進行局部刺激（local provocation），往往可見疼痛經驗明顯升高。另一方面，刺激痛處的影響則較不大 ③對痛處（而非痛源）進行局部麻醉，對減緩疼痛的效果不大",
    "o": [
     "僅①②",
     "僅②③",

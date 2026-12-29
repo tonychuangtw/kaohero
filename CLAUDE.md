@@ -254,6 +254,7 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 **整站比對原卷的工具**（新收考試 gen 之後依序跑，都用 `~/.venvs/pdf/bin/python`）：
 - `python3 tools/corr-check.py [pid…]`：更正答案檔對題庫，列出漏標送分（void）或多答案（alt）的題；12/07 抓到 36 題，備註寫「除未作答者不給分外，其餘均給分」也是送分
 - `tools/supmiss.py out.json`：列出原卷有上標、題庫沒有的題（Qᴰ、血型 Jkᵃ、e^(−t) 這類 supfix 放不回去的），逐題對原卷用 set-img2t 改
+- `tools/joinfix.py out.json [pid…]` → `node tools/set-join.js out.json --write`：外文換行少空格（「inventionwas」），**收外文卷 gen 完必跑**；全站跑用 `KH_PART=0/6`～`5/6` 分六份。公式、造字旁的空格會誤補，套用前看一下非外文卷的清單（12/30 補 3,840 處）
 - `tools/supfix.py`：上下標還原（m2 → m²）。`tools/psg-miss.py out.json [pid…]`：題組缺文章
 - `tools/fig2text.py out.json [pid…]` → `node tools/set-fig2text.js out.json --write`：整題是圖、其實是純文字的題還原成文字
 - `tools/tabfix.py out.json [pid…]` → `node tools/set-tab.js out.json [--figs <目錄>] --write`：題幹裡被壓成一行的表格照原卷分列
@@ -569,6 +570,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - **一年兩次的考試**（社會工作師 `sw`，2026-11-06）：rows 檔一個考試代碼一個 `rows-<roc>-<code>.json`，裡面帶 `"nth"`；spec 設 `multi: True`，
     pid 第三段＝次別、標題「114 年第二次　科目」。考試代碼用 `moexlib.year_codes` 找，標題關鍵字要兩種寫法都試（105 年寫「社工師」）。
     同場的花東補辦（106111）不收。工作目錄 `~/exam-pdfs/sw`
+  - ⛔ 抓考選部全機最多 2 條、同一條連線重複用（`moexlib` 已內建）：開 6～8 條會占滿對外連線，全線查不到網址、連不出去；要快就放 runner 跑
   - gen_civil 切出 0 題或少一截、PDF 明明有字＝題號是小圖，或題號單獨一行被當頁碼丟掉：`~/.venvs/pdf/bin/python tools/numimg.py <題本.pdf> <題數> --write` 補上題號再重轉（原檔留 `.orig.pdf`）
   - 題本放進 `js/data/exam/` 到測試通過、提交為止，整段要握住 `~/.cache/kaohero-exp-commit.lock`：12/30 中途放掉，6 條 worker 有 5 卷因全站測試不過被退回重寫
   - 裁圖 `cropfig` 回「找不到第 N 題」而 PDF 確實存在＝那卷題號是圖片（102 年第一次國文），整卷不收

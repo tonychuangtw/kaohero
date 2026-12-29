@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "依據美國牙科協會 ADA（American Dental Association）分類之牙科用石膏中，調拌所需水粉比（W/Pratio）最大的為第幾類？",
+   "q": "依據美國牙科協會 ADA（American Dental Association）分類之牙科用石膏中，調拌所需水粉比（W/P ratio）最大的為第幾類？",
    "o": [
     "第二類型，模型用熟石膏（plaster, model）",
     "第三類型，硬石膏（dental stone）",

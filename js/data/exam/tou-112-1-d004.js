@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Most foreigners find Taipei summertime intolerable because the majority of summer daysare ＿＿＿ .",
+   "q": "Most foreigners find Taipei summertime intolerable because the majority of summer days are ＿＿＿ .",
    "o": [
     "placid",
     "muggy",

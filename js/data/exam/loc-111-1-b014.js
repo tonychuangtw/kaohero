@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "甲：哈柏格模型（Harberger model）、乙：林達爾模型（Lindahl model）、丙：波文模型（Bowenmodel）。上述那些模型旨在探討公共財數量之決定？",
+   "q": "甲：哈柏格模型（Harberger model）、乙：林達爾模型（Lindahl model）、丙：波文模型（Bowen model）。上述那些模型旨在探討公共財數量之決定？",
    "o": [
     "甲與乙",
     "乙與丙",

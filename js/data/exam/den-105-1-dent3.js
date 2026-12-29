@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "牙釉質被酸蝕過後，會呈現多種不同的結構型態（pattern），第二種結構型態（type IIpattern）指的是下列何者？",
+   "q": "牙釉質被酸蝕過後，會呈現多種不同的結構型態（pattern），第二種結構型態（type II pattern）指的是下列何者？",
    "o": [
     "只有牙釉質柱周圍（prism peripheries）被溶解，牙釉質柱中心（prism core）則無",
     "只有牙釉質柱中心（prism core）被溶解，牙釉質柱周圍（prism peripheries）則無",

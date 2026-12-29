@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Every city has a/an ＿＿＿ telephone number for people to ask immediate helps from the police department. Inthe US, people call 911, here in Taiwan the number people dial in that case is 110.",
+   "q": "Every city has a/an ＿＿＿ telephone number for people to ask immediate helps from the police department. In the US, people call 911, here in Taiwan the number people dial in that case is 110.",
    "o": [
     "insurance",
     "rescue",

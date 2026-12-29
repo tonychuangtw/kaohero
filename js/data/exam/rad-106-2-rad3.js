@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "若在一長且直的血管中，血管流動阻力（flow resistance）變成二倍，則血流體積流率（volumetric flowrate）為何？",
+   "q": "若在一長且直的血管中，血管流動阻力（flow resistance）變成二倍，則血流體積流率（volumetric flow rate）為何？",
    "o": [
     "減半",
     "不變",

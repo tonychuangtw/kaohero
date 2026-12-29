@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "No human being has ever seen a real, live dinosaur because the last of these incredible creatures died about 65million years ago, long before the first humans ＿＿＿ .",
+   "q": "No human being has ever seen a real, live dinosaur because the last of these incredible creatures died about 65 million years ago, long before the first humans ＿＿＿ .",
    "o": [
     "appeared",
     "destroyed",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A tour bus carrying many foreign tourists crashed into a highway railing and burst into fire, resulting ingreat ___________.",
+   "q": "A tour bus carrying many foreign tourists crashed into a highway railing and burst into fire, resulting in great ___________.",
    "o": [
     "actualities",
     "casualties",

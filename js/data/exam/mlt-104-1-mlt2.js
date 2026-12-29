@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "親子鑑定案例：父A type，MM，Jk（a－b＋）；母A type，NN，Jk（a＋b＋）；子ABtype，NN，Jk（a＋b－），則下列何者正確？",
+   "q": "親子鑑定案例：父A type，MM，Jk（a－b＋）；母A type，NN，Jk（a＋b＋）；子AB type，NN，Jk（a＋b－），則下列何者正確？",
    "o": [
     "Kidd血型結果為間接排除",
     "MN血型結果不具排除能力",

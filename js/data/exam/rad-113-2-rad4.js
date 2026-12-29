@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一快速自旋回波（fast spin echo）波序使用下列參數：TR=2000 ms、TE=80 ms、echo train length=8、echo spacing=20 ms、相位編碼數目（phase-encoding steps）=256，NEX=2，掃描時間是128秒，則echotrain length（ETL）為多少？",
+   "q": "一快速自旋回波（fast spin echo）波序使用下列參數：TR=2000 ms、TE=80 ms、echo train length=8、echo spacing=20 ms、相位編碼數目（phase-encoding steps）=256，NEX=2，掃描時間是128秒，則echo train length（ETL）為多少？",
    "o": [
     "4",
     "8",

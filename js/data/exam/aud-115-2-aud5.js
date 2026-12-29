@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那些現象可能干擾電氣眼震圖（ENG）測試數據的取得？①過度眨眼 ②Alexander's Law ③Bell'sphenomenon ④視網膜病變",
+   "q": "下列那些現象可能干擾電氣眼震圖（ENG）測試數據的取得？①過度眨眼 ②Alexander's Law ③Bell's phenomenon ④視網膜病變",
    "o": [
     "僅①②",
     "①③④",

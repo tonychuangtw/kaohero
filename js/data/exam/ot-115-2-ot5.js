@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "文傑被篩選為高風險心理健康問題之個案，在多層次教育模式（multitiered public health model ofschool mental health）中，文傑最可能被安排在那一層級的教育下接受職能治療服務？",
+   "q": "文傑被篩選為高風險心理健康問題之個案，在多層次教育模式（multitiered public health model of school mental health）中，文傑最可能被安排在那一層級的教育下接受職能治療服務？",
    "o": [
     "早期區辨層級（層級 1）",
     "目標性介入層級（層級 2）",

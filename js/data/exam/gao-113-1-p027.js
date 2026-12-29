@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    "type": "single",
    "q": "下列有關計算機記憶體階層（memory hierarchy）結構的敘述，何者錯誤？",
    "o": [
-    "依據單位記憶體容量的價格排序：暫存器（register）＞快取記憶體（cache memory）＞主記憶體（mainmemory）＞磁碟（magnetic disks）",
+    "依據單位記憶體容量的價格排序：暫存器（register）＞快取記憶體（cache memory）＞主記憶體（main memory）＞磁碟（magnetic disks）",
     "依據容量大小排序：磁碟＞主記憶體＞快取記憶體＞暫存器",
     "L1 快取記憶體的設置目的著重在存取速度",
     "相鄰的兩個記憶體階層間的最小資料傳輸單位是位元組（byte）"

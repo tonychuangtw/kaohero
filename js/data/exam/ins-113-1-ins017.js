@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['ins-113-1-ins017'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "某商業銀行的信用卡申請書提到「貴行及上開公司依法得進行交叉運用之資料範圍限於申請人之基本資料內」 ，如該關係企業的壽險公司運用該資料行銷，該行銷最符合顧客關係管理（CustomerRelationship Management）中的：",
+   "q": "某商業銀行的信用卡申請書提到「貴行及上開公司依法得進行交叉運用之資料範圍限於申請人之基本資料內」 ，如該關係企業的壽險公司運用該資料行銷，該行銷最符合顧客關係管理（Customer Relationship Management）中的：",
    "o": [
     "向上銷售（Up-Sell）",
     "交叉銷售（Cross-Sell）",

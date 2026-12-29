@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "患者主訴頸部主動關節活動度（active range of motion）受限，X光顯示頸椎鈎狀關節（uncinate joints or jointsof Luschka）有增生性骨刺之退化變化，則其頸部活動度受限最大的動作最可能是下列何者？",
+   "q": "患者主訴頸部主動關節活動度（active range of motion）受限，X光顯示頸椎鈎狀關節（uncinate joints or joints of Luschka）有增生性骨刺之退化變化，則其頸部活動度受限最大的動作最可能是下列何者？",
    "o": [
     "屈曲",
     "伸直",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "If a company exports a product at a price lower than the price it normally charges on its own home market, it issaid to be ＿＿＿ the product.",
+   "q": "If a company exports a product at a price lower than the price it normally charges on its own home market, it is said to be ＿＿＿ the product.",
    "o": [
     "discharging",
     "wholesaling",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A country can launch its own investigation and ultimately charge ＿＿＿ on subsidized imports that are foundto be hurting domestic producers.",
+   "q": "A country can launch its own investigation and ultimately charge ＿＿＿ on subsidized imports that are found to be hurting domestic producers.",
    "o": [
     "countervailing duties",
     "retaliatory duties",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Although ＿＿＿ are areas within the physical territory of Taiwan, they are regarded as outside our Customsterritory.",
+   "q": "Although ＿＿＿ are areas within the physical territory of Taiwan, they are regarded as outside our Customs territory.",
    "o": [
     "Export Processing Zones",
     "Free Trade Zones",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Goods ＿＿＿ from import duties and taxes are goods to be cleared by the Customs free of import duties andtaxes.",
+   "q": "Goods ＿＿＿ from import duties and taxes are goods to be cleared by the Customs free of import duties and taxes.",
    "o": [
     "exempt",
     "except",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Samples of no commercial value are articles regarded by the Customs to be of ＿＿＿ value and which are tobe used only for soliciting orders for goods of the kind they represent.",
+   "q": "Samples of no commercial value are articles regarded by the Customs to be of ＿＿＿ value and which are to be used only for soliciting orders for goods of the kind they represent.",
    "o": [
     "considerable",
     "calculable",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Rules of origin, such as the Regulations Governing the Determination of Country of Origin of Import Goods, arethe criteria used to define where an imported product was ＿＿＿ .",
+   "q": "Rules of origin, such as the Regulations Governing the Determination of Country of Origin of Import Goods, are the criteria used to define where an imported product was ＿＿＿ .",
    "o": [
     "made",
     "consumed",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "All articles which a traveler may reasonably require for his or her personal use during the journey are referred toas personal ＿＿＿ .",
+   "q": "All articles which a traveler may reasonably require for his or her personal use during the journey are referred to as personal ＿＿＿ .",
    "o": [
     "affects",
     "reflects",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ is the person actually transporting goods or in charge of or responsible for the operation of the meansof transport.",
+   "q": "A ＿＿＿ is the person actually transporting goods or in charge of or responsible for the operation of the means of transport.",
    "o": [
     "carrier",
     "consignor",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Money ＿＿＿ is the process by which the illegal source of proceeds is concealed by means of financialtransactions or any other means to make it appear legitimate.",
+   "q": "Money ＿＿＿ is the process by which the illegal source of proceeds is concealed by means of financial transactions or any other means to make it appear legitimate.",
    "o": [
     "transfer",
     "payment",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Drug ＿＿＿ is closely linked to other illegal activities, and its proceeds are used by organized criminal groupsand terrorists.",
+   "q": "Drug ＿＿＿ is closely linked to other illegal activities, and its proceeds are used by organized criminal groups and terrorists.",
    "o": [
     "enforcement",
     "detection",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Non-tariff measures, such as ＿＿＿ standards for manufactured and agricultural goods, can have a significantimpact on trade - possibly even more than tariffs.",
+   "q": "Non-tariff measures, such as ＿＿＿ standards for manufactured and agricultural goods, can have a significant impact on trade - possibly even more than tariffs.",
    "o": [
     "regulatory",
     "flexible",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Where an appeal to the Customs is ＿＿＿ , the appellant shall have the right of a further appeal to an authorityindependent of the Customs authority.",
+   "q": "Where an appeal to the Customs is ＿＿＿ , the appellant shall have the right of a further appeal to an authority independent of the Customs authority.",
    "o": [
     "accepted",
     "dismissed",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Some governments of importing countries assert that ＿＿＿ inspections ensure that the price charged by theexporter reflects the true value of the goods and prevent substandard goods from entering their country.",
+   "q": "Some governments of importing countries assert that ＿＿＿ inspections ensure that the price charged by the exporter reflects the true value of the goods and prevent substandard goods from entering their country.",
    "o": [
     "transhipment",
     "overshipment",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "shall be granted where it is established that duties and taxes have been overcharged as a result of anerror in their assessment.",
+   "q": "shall be granted where it is established that duties and taxes have been overcharged as a result of an error in their assessment.",
    "o": [
     "Restorement",
     "Repayment",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Non-Intrusive Inspection systems enable customs officers to examine sea containers for the presence ofcontraband without physically opening or ＿＿＿ them.",
+   "q": "Non-Intrusive Inspection systems enable customs officers to examine sea containers for the presence of contraband without physically opening or ＿＿＿ them.",
    "o": [
     "checking",
     "unchecking",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Prior to importation, the duty-payer may apply to Customs for an ＿＿＿ tariff classification ruling of thegoods and Customs shall reply in writing.",
+   "q": "Prior to importation, the duty-payer may apply to Customs for an ＿＿＿ tariff classification ruling of the goods and Customs shall reply in writing.",
    "o": [
     "advance",
     "advanced",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The GATT (General Agreement on Tariffs and Trade)/WTO would go down in history as a 70-year experimentwhere world trade was rules-based ＿＿＿ power-based.",
+   "q": "The GATT (General Agreement on Tariffs and Trade)/WTO would go down in history as a 70-year experiment where world trade was rules-based ＿＿＿ power-based.",
    "o": [
     "instead",
     "insteading",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Regional and multilateral trade agreements dealt primarily with barriers to goods ＿＿＿ borders – especiallytariffs.",
+   "q": "Regional and multilateral trade agreements dealt primarily with barriers to goods ＿＿＿ borders – especially tariffs.",
    "o": [
     "cross",
     "crossed",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The Taipei Customs Office was ＿＿＿ the top ten rating for the 2010 Global Airport Service Quality Surveyfor Customs.",
+   "q": "The Taipei Customs Office was ＿＿＿ the top ten rating for the 2010 Global Airport Service Quality Survey for Customs.",
    "o": [
     "awarded",
     "awarding",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In order to ＿＿＿ the ECFA to implement the preferential tariffs, all Mainland Chinese products imported by amanufacturer must be declared in accordance with the regulations, in order to speed up the customs clearanceprocess and thereby share preferential tariff benefits.",
+   "q": "In order to ＿＿＿ the ECFA to implement the preferential tariffs, all Mainland Chinese products imported by a manufacturer must be declared in accordance with the regulations, in order to speed up the customs clearance process and thereby share preferential tariff benefits.",
    "o": [
     "comply to",
     "comply with",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Any duty leviable under this Act (Customs Act, Article 99) that is under the amount announced by the Ministryof Finance may be ＿＿＿ .",
+   "q": "Any duty leviable under this Act (Customs Act, Article 99) that is under the amount announced by the Ministry of Finance may be ＿＿＿ .",
    "o": [
     "collectable",
     "collected",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The commodity tax collected by the Customs ＿＿＿ the authorities concerned shall be offset or refundedalong with the customs duties.",
+   "q": "The commodity tax collected by the Customs ＿＿＿ the authorities concerned shall be offset or refunded along with the customs duties.",
    "o": [
     "in terms of",
     "in the light of",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The Harmonized System is used by more than 200 countries and ＿＿＿ as a basis for their Customs tariffs andfor the collection of international trade statistics.",
+   "q": "The Harmonized System is used by more than 200 countries and ＿＿＿ as a basis for their Customs tariffs and for the collection of international trade statistics.",
    "o": [
     "economics",
     "economical",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The role of Customs enforcement is to effectively protect society and secure the collection of legally due revenueby ＿＿＿ cross-border crimes.",
+   "q": "The role of Customs enforcement is to effectively protect society and secure the collection of legally due revenue by ＿＿＿ cross-border crimes.",
    "o": [
     "fight against",
     "fighting against",

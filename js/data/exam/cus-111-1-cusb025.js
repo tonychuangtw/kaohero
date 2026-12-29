@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式的執行結果為何？\nint fn(char s[])\n{\n int i=0, num=0;\n while (s[i])\n   if (str[i++]=='e')\n    num++;\n return num;\n}\nint main()\n{\n char c[]=\"To be or not to be, that's the question\";printf(\"%d\", fn(c));\n return 0;\n}",
+   "q": "下列 C 程式的執行結果為何？\nint fn(char s[])\n{\n int i=0, num=0;\n while (s[i])\n   if (str[i++]=='e')\n    num++;\n return num;\n}\nint main()\n{\n char c[]=\"To be or not to be, that's the question\"; printf(\"%d\", fn(c));\n return 0;\n}",
    "o": [
     "1",
     "2",
@@ -476,7 +476,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "依順序插入下列整數以建立一棵二元搜尋樹（Binary search tree）：51，16，63，6，21，59，92，4，9，則該二元搜尋樹的樹根（Root）的左子樹（Leftsubtree）、右子樹（Right subtree）各有多少個節點？",
+   "q": "依順序插入下列整數以建立一棵二元搜尋樹（Binary search tree）：51，16，63，6，21，59，92，4，9，則該二元搜尋樹的樹根（Root）的左子樹（Left subtree）、右子樹（Right subtree）各有多少個節點？",
    "o": [
     "（5, 3）",
     "（4, 4）",

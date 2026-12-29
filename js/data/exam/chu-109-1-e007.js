@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "艾斯平－安德森（Esping-Andersen）提出西方「福利體制（welfare regimes）」的概念，歸納出自由的（theliberal）、歷史組合國家主義的（the historical corporatist-statist）以及社會民主的（the social democratic）三種類型，請問下列何國屬於歷史組合國家主義，強調福利是基於職業和地位？",
+   "q": "艾斯平－安德森（Esping-Andersen）提出西方「福利體制（welfare regimes）」的概念，歸納出自由的（the liberal）、歷史組合國家主義的（the historical corporatist-statist）以及社會民主的（the social democratic）三種類型，請問下列何國屬於歷史組合國家主義，強調福利是基於職業和地位？",
    "o": [
     "美國",
     "德國",

@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "若一檢查者的血容比（hematocrit）為40%，血液體積為4,000 ml，校正因子為0.92，其紅血球體積（redblood cell volume）為多少ml？",
+   "q": "若一檢查者的血容比（hematocrit）為40%，血液體積為4,000 ml，校正因子為0.92，其紅血球體積（red blood cell volume）為多少ml？",
    "o": [
     "1,472",
     "1,739",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Achetez vos billets dès maintenant : vous pouvez payer jusqu’à 35% ＿＿＿ par rapport au prixinitial. C’est intéressant !",
+   "q": "Achetez vos billets dès maintenant : vous pouvez payer jusqu’à 35% ＿＿＿ par rapport au prix initial. C’est intéressant !",
    "o": [
     "de remise",
     "de réduction",

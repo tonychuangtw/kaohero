@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Banyak jajanan pasar khas Taiwan yang sangat digemari banyak orang, berikut adalah daftar jajananyang sering ditemukan di pasar malam Taiwan, kecuali ＿＿＿ .",
+   "q": "Banyak jajanan pasar khas Taiwan yang sangat digemari banyak orang, berikut adalah daftar jajanan yang sering ditemukan di pasar malam Taiwan, kecuali ＿＿＿ .",
    "o": [
     "omelet tiram",
     "tahu bau",

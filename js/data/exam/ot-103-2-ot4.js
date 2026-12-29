@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "王小姐是17歲憂鬱症個案，與父母同住。近幾個月來因家人生活事件產生壓力，個案對平日活動失去興趣且感到無價值感，近日更服用大量安眠藥並嘗試自殺，醫師建議住院治療。從上面訊息，個案因壓力增加為精神疾病診斷和統計手冊（Diagnostic and Statistical Manualof Mental Disorders-IV-TR， DSM-IV-TR）的那一軸？",
+   "q": "王小姐是17歲憂鬱症個案，與父母同住。近幾個月來因家人生活事件產生壓力，個案對平日活動失去興趣且感到無價值感，近日更服用大量安眠藥並嘗試自殺，醫師建議住院治療。從上面訊息，個案因壓力增加為精神疾病診斷和統計手冊（Diagnostic and Statistical Manual of Mental Disorders-IV-TR， DSM-IV-TR）的那一軸？",
    "o": [
     "第一軸",
     "第二軸",

@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following products, according to Article 11 of the Fire Services Act, is allowed to be used in anybuilding of eleven floors or taller without a flame-proof label attached?",
+   "q": "Which of the following products, according to Article 11 of the Fire Services Act, is allowed to be used in any building of eleven floors or taller without a flame-proof label attached?",
    "o": [
     "Sofa",
     "Drape",

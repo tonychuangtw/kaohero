@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "依據 2017 World Workshop 公布的牙周病新分類，牙周炎診斷為 3 期局部 A 級（localized Stage III,Grade A），下列敘述何者正確？",
+   "q": "依據 2017 World Workshop 公布的牙周病新分類，牙周炎診斷為 3 期局部 A 級（localized Stage III, Grade A），下列敘述何者正確？",
    "o": [
     "中度疾病，侵犯的牙齒少於 30%、疾病進展是慢速的",
     "中度疾病，侵犯的牙齒超過 30%、疾病進展是慢速的",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Khoảng từ đầu tháng 9 đến tháng 11 là mùa của các loài hoa _____, vì vậy du lịch Đài Loan vào mùathu, du khách sẽ có cơ hội được thưởng thức trọn vẹn thiên đường hoa ở nơi đây. Đài Loan trongnhững ngày đầu của mùa thu có không khí _____.",
+   "q": "Khoảng từ đầu tháng 9 đến tháng 11 là mùa của các loài hoa _____, vì vậy du lịch Đài Loan vào mùa thu, du khách sẽ có cơ hội được thưởng thức trọn vẹn thiên đường hoa ở nơi đây. Đài Loan trong những ngày đầu của mùa thu có không khí _____.",
    "o": [
     ".....nở ra.....lạnh buốt",
     ".....nở to......giá lạnh",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Càng về khuya không khí ở chợ đêm Thụy Phong (Ruifeng) càng trở nên nhộn nhịp, đông đúc; đặcbiệt là vào cuối tuần. Đến chợ đêm ăn uống, mua sắm ________ là trải nghiệm mà du khách _____không thể bỏ qua khi ghé thăm thành phố cảng Cao Hùng xinh đẹp.",
+   "q": "Càng về khuya không khí ở chợ đêm Thụy Phong (Ruifeng) càng trở nên nhộn nhịp, đông đúc; đặc biệt là vào cuối tuần. Đến chợ đêm ăn uống, mua sắm ________ là trải nghiệm mà du khách _____không thể bỏ qua khi ghé thăm thành phố cảng Cao Hùng xinh đẹp.",
    "o": [
     "...........thả gà..........tuyệt vời............",
     "...........thả ga..........tuyệt đối............",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Sát hai bên đường ray xe lửa ở Thập Phần là một dãy cửa hiệu lồng đèn, đồ lưu niệm san sát khá thúvị, nhưng cũng khiến du khách hơi bị 【“thót tim”】(★). Tuy vậy chủ các cửa hàng luôn nhắc nhở dukhách mỗi khi tàu đến, có cả chuông và đèn báo hiệu nữa nên cũng không quá nguy hiểm.",
+   "q": "Sát hai bên đường ray xe lửa ở Thập Phần là một dãy cửa hiệu lồng đèn, đồ lưu niệm san sát khá thú vị, nhưng cũng khiến du khách hơi bị 【“thót tim”】(★). Tuy vậy chủ các cửa hàng luôn nhắc nhở du khách mỗi khi tàu đến, có cả chuông và đèn báo hiệu nữa nên cũng không quá nguy hiểm.",
    "o": [
     "(★) Có ý muốn nói là: “trái tim tan vỡ”.",
     "(★) Có ý muốn nói là: “không thở được”.",
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "type": "single",
    "q": "Khi đi du lịch Đài Loan có thể sử dụng Đô la Mỹ (USD) để mua hàng hóa ở mọi nơi đúng không ạ?",
    "o": [
-    "Dạ, đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng nói chung ở đâu cũng có thể chấpnhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) có thể mang theo tiền Đô la Mỹ để sử dụngkhông sao ạ.",
-    "Dạ, tuy đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng nói chung nhiều cửa hàng họthích nhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) có thể mang theo tiền Đô la Mỹ để thanhtoán cho tiện ạ.",
-    "Dạ, đồng tiền chính thức của Đài Loan là Đài tệ (NT), chỉ có ở những cửa hàng lớn mới chấpnhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) nên đổi tiền trước từ Việt Nam để thuận tiệncho việc thanh toán ạ.",
-    "Dạ, tuy đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng chỉ có ở những cửa hàng lớnmới chấp nhận thanh toán bằng Đài tệ. Vì vậy anh (chị) không cần đổi tiền trước vẫn có thể dùngngoại tệ thanh toán ở mọi nơi ạ."
+    "Dạ, đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng nói chung ở đâu cũng có thể chấp nhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) có thể mang theo tiền Đô la Mỹ để sử dụng không sao ạ.",
+    "Dạ, tuy đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng nói chung nhiều cửa hàng họ thích nhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) có thể mang theo tiền Đô la Mỹ để thanh toán cho tiện ạ.",
+    "Dạ, đồng tiền chính thức của Đài Loan là Đài tệ (NT), chỉ có ở những cửa hàng lớn mới chấp nhận thanh toán bằng Đô la Mỹ. Vì vậy anh (chị) nên đổi tiền trước từ Việt Nam để thuận tiện cho việc thanh toán ạ.",
+    "Dạ, tuy đồng tiền chính thức của Đài Loan là Đài tệ (NT), nhưng chỉ có ở những cửa hàng lớn mới chấp nhận thanh toán bằng Đài tệ. Vì vậy anh (chị) không cần đổi tiền trước vẫn có thể dùng ngoại tệ thanh toán ở mọi nơi ạ."
    ],
    "a": 2,
    "exp": "✅ (C) 台灣法定貨幣為新台幣（NTD），通常僅大型百貨或免稅店提供美元結帳，建議出發前先行在越南換好新台幣最為便利。\n❌ (A) 誤稱台灣到處都能直接使用美元付款，與實際情況不符。\n❌ (B) 宣稱一般店家偏好收取美元現鈔，與事實相反。\n❌ (D) 宣稱僅大型店家接受新台幣、到處可用外幣付款，敘述完全顛倒荒謬。\n📚 出處：導遊實務（台灣外幣兌換與消費支付規範）"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Du khách đến hồ Nhật Nguyệt vào mỗi thời điểm đều được _____ những sắc màu khác nhau của mặthồ. Vào mùa xuân mặt hồ phản lên sắc hồng của những đóa hoa Anh Đào, đến vào dịp mùa thu thìmặt hồ lại _____ dưới sắc màu vàng, màu đỏ của rừng cây thay lá.",
+   "q": "Du khách đến hồ Nhật Nguyệt vào mỗi thời điểm đều được _____ những sắc màu khác nhau của mặt hồ. Vào mùa xuân mặt hồ phản lên sắc hồng của những đóa hoa Anh Đào, đến vào dịp mùa thu thì mặt hồ lại _____ dưới sắc màu vàng, màu đỏ của rừng cây thay lá.",
    "o": [
     "........chiêm ngưỡng .......khoe mình...........",
     "........chiêm bao ..............khoe sắc...........",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Khi qua cổng Hải quan để xuất cảnh, chúng tôi cần phải xuất trình hộ chiếu, thị thực thôi hay cònphải xuất trình cả thẻ lên máy bay nữa ạ?",
+   "q": "Khi qua cổng Hải quan để xuất cảnh, chúng tôi cần phải xuất trình hộ chiếu, thị thực thôi hay còn phải xuất trình cả thẻ lên máy bay nữa ạ?",
    "o": [
     "Dạ, chỉ cần xuất trình hộ chiếu và thị thực thôi ạ.",
     "Dạ, chỉ cần xuất trình hộ chiếu và thẻ lên máy bay thôi ạ.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Phim trường Miaoli (Miêu Lật) với rất nhiều khung cảnh lãng mạn để chụp ảnh, và còn có cả mộtvườn hoa oải hương _____ du khách _____.",
+   "q": "Phim trường Miaoli (Miêu Lật) với rất nhiều khung cảnh lãng mạn để chụp ảnh, và còn có cả một vườn hoa oải hương _____ du khách _____.",
    "o": [
     ".......để ...........sống ảo",
     "......giúp.........xả láng",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Vườn Bách Thảo Đài Bắc có diện tích khoảng 8 ha và bao gồm khoảng 2.000 loài thực vật, trong đócó rất nhiều _____quý hiếm và lạ mắt. Đây là nơi rất phù hợp với những du khách thích _____ vớithiên nhiên và cây cỏ.",
+   "q": "Vườn Bách Thảo Đài Bắc có diện tích khoảng 8 ha và bao gồm khoảng 2.000 loài thực vật, trong đó có rất nhiều _____quý hiếm và lạ mắt. Đây là nơi rất phù hợp với những du khách thích _____ với thiên nhiên và cây cỏ.",
    "o": [
     ".....loại thực vật........hóa mình.......",
     ".....loài động vật........hòa mình........",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Chỉ 3 ngày sau khi Tổ chức Y tế Thế giới (WHO) xác định biến thể mới được đặt tên là Omicron làbiến thể đáng 【quan ngại】 (★), các nước trên thế giới đều nâng cao cảnh giác hơn trước diễn biến mớicủa dịch bệnh.",
+   "q": "Chỉ 3 ngày sau khi Tổ chức Y tế Thế giới (WHO) xác định biến thể mới được đặt tên là Omicron là biến thể đáng 【quan ngại】 (★), các nước trên thế giới đều nâng cao cảnh giác hơn trước diễn biến mới của dịch bệnh.",
    "o": [
     "(★) Có nghĩa là: quan tâm và ngại ngùng.",
     "(★) Có nghĩa là: quan sát và lo sợ.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Làn sóng COVID-19 lần thứ ba và thứ tư trong năm 2021 đã khiến ngành du lịch trên khắp thế giới tiếptục chịu ảnh hưởng nặng nề, nhiều doanh nghiệp phá sản, số còn lại thì hoạt động 【cầm chừng】 (★).",
+   "q": "Làn sóng COVID-19 lần thứ ba và thứ tư trong năm 2021 đã khiến ngành du lịch trên khắp thế giới tiếp tục chịu ảnh hưởng nặng nề, nhiều doanh nghiệp phá sản, số còn lại thì hoạt động 【cầm chừng】 (★).",
    "o": [
     "(★) Đồng nghĩa với: mục đích để chờ đợi.",
     "(★) Đồng nghĩa với: cầm không chặt.",
@@ -413,10 +413,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "type": "single",
    "q": "Chị ơi, nghe nói khi du lịch ở Đài Loan không được hút thuốc ở nơi công cộng phải không ạ?",
    "o": [
-    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hànhchính 10.000 Đài tệ ạ.",
-    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hànhchính 10.000 Đô la Mỹ.",
-    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hànhchính 15.000 Đài tệ ạ.",
-    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hànhchính 15.000 Đô la Mỹ."
+    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hành chính 10.000 Đài tệ ạ.",
+    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hành chính 10.000 Đô la Mỹ.",
+    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hành chính 15.000 Đài tệ ạ.",
+    "Dạ vâng, nếu hút thuốc ở nơi công cộng, phòng máy lạnh hoặc trong thang máy sẽ bị phạt hành chính 15.000 Đô la Mỹ."
    ],
    "a": 0,
    "exp": "✅ (A) 依台灣《菸害防制法》規定，於室內公共場所、冷氣空調室內或電梯內違規吸菸，可處新台幣2,000元以上10,000元以下罰鍰，最高可罰10,000新台幣。\n❌ (B) 罰鍰法定計價幣別為新台幣（NTD），而非美元（USD）。\n❌ (C) 法定違規吸菸罰鍰上限為新台幣10,000元，而非15,000元。\n❌ (D) 金額與幣別皆屬錯誤。\n📚 出處：菸害防制法第15條及第31條（禁菸場所與罰則）"
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Xin hỏi, tôi muốn mang theo bàn là xách tay (bàn ủi xách tay) khi đi du lịch Đài Loan có tiện sử dụngkhông ạ?",
+   "q": "Xin hỏi, tôi muốn mang theo bàn là xách tay (bàn ủi xách tay) khi đi du lịch Đài Loan có tiện sử dụng không ạ?",
    "o": [
-    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm dẹt, điện sử dụng là 220V. Vậynên nếu chị có nhu cầu sử dụng thì cứ mang theo ạ!",
-    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm dẹt, điện sử dụng là 110V. Vậynên nếu chị có nhu cầu sử dụng hãy chuẩn bị cho mình một chiếc giắc (cái phích) cắm nối nhé!",
-    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm tròn, điện sử dụng là 220V.Vậy nên nếu chị có nhu cầu sử dụng thì cứ mang theo ạ!",
-    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm tròn, điện sử dụng là 110V. Vậynên nếu chị có nhu cầu sử dụng hãy chuẩn bị cho mình một chiếc giắc (cái phích) cắm nối nhé!"
+    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm dẹt, điện sử dụng là 220V. Vậy nên nếu chị có nhu cầu sử dụng thì cứ mang theo ạ!",
+    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm dẹt, điện sử dụng là 110V. Vậy nên nếu chị có nhu cầu sử dụng hãy chuẩn bị cho mình một chiếc giắc (cái phích) cắm nối nhé!",
+    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm tròn, điện sử dụng là 220V. Vậy nên nếu chị có nhu cầu sử dụng thì cứ mang theo ạ!",
+    "Ở các khách sạn Đài Loan, ổ cắm điện được sử dụng là chân cắm tròn, điện sử dụng là 110V. Vậy nên nếu chị có nhu cầu sử dụng hãy chuẩn bị cho mình một chiếc giắc (cái phích) cắm nối nhé!"
    ],
    "a": 1,
    "exp": "✅ (B) 台灣飯店普遍採用雙扁平插孔（chân cắm dẹt，美規Type A），電壓為110V，越南旅客使用220V雙圓腳插頭電器時須準備轉接插頭（giắc cắm nối）並注意電壓。\n❌ (A) 誤稱台灣電壓為220V（台灣標準市電電壓為110V）。\n❌ (C) 誤稱台灣插座為雙圓腳插孔（chân cắm tròn）且電壓為220V。\n❌ (D) 誤稱台灣插座規格為雙圓腳插孔。\n📚 出處：導遊實務（台灣電力系統規格與電器使用注意事項）"
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Phố cổ Thập Phần là một trong những địa điểm tham quan ở Đài Bắc mà du khách nhất định phải xếptrong lịch trình. Đây cũng là quê hương của thác Thập Phần–Tiểu Niagara của Đài Loan. Ghé thăm phốcổ, là dịp hiếm hoi để du khách được ... những cảnh quan ... của Đài Loan trong quá khứ. Đây cũng làdịp để du khách trải nghiệm tục thả đèn trời Pingxi (Bình Khê) ở bên đường ray xe lửa cũ.",
+   "q": "Phố cổ Thập Phần là một trong những địa điểm tham quan ở Đài Bắc mà du khách nhất định phải xếp trong lịch trình. Đây cũng là quê hương của thác Thập Phần–Tiểu Niagara của Đài Loan. Ghé thăm phố cổ, là dịp hiếm hoi để du khách được ... những cảnh quan ... của Đài Loan trong quá khứ. Đây cũng là dịp để du khách trải nghiệm tục thả đèn trời Pingxi (Bình Khê) ở bên đường ray xe lửa cũ.",
    "o": [
     "nhìn ngó ... đặc biệt",
     "chiêm ngưỡng ... đặc trưng",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Din Tai Fung là chuỗi nhà hàng nổi tiếng ở Đài Loan, dù nhà hàng này đã có nhiều chi nhánh, tuynhiên chi nhánh tại Taipei 101 vẫn đông đúc hơn cả. Để vào ăn, du khách cần phải xếp hàng chờ tớilượt. Các món ăn nổi tiếng của nhà hàng là món …",
+   "q": "Din Tai Fung là chuỗi nhà hàng nổi tiếng ở Đài Loan, dù nhà hàng này đã có nhiều chi nhánh, tuy nhiên chi nhánh tại Taipei 101 vẫn đông đúc hơn cả. Để vào ăn, du khách cần phải xếp hàng chờ tới lượt. Các món ăn nổi tiếng của nhà hàng là món …",
    "o": [
     "cơm chiên thịt heo, tiểu long bao, đậu phụ thối ...",
     "bánh bao hấp, súp nấm gà, trà sữa trân châu ...",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Taipei 101 là tên gọi của toà nhà Trung tâm Tài chính thế giới Đài Bắc, đây từng là toà nhà cao nhấtthế giới từ năm ..., hiện Taipei 101 vẫn là một trong những điểm tham quan hấp dẫn nhất tại Đài Bắc,Đài Loan.",
+   "q": "Taipei 101 là tên gọi của toà nhà Trung tâm Tài chính thế giới Đài Bắc, đây từng là toà nhà cao nhất thế giới từ năm ..., hiện Taipei 101 vẫn là một trong những điểm tham quan hấp dẫn nhất tại Đài Bắc, Đài Loan.",
    "o": [
     "2006 đến năm 2012",
     "2005 đến năm 2011",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Núi Ali (Alishan) nổi tiếng với khung cảnh bình minh tuyệt đẹp và là địa điểm săn mây có một khônghai ở Đài Loan. Ngoài ra, khu phong cảnh núi rừng còn nổi tiếng với những cây cổ thụ hàng ngànnăm tuổi và con tàu gỗ màu đỏ xuyên rừng huyền thoại. Với vẻ đẹp của mình, núi Ali trở thành mộttrong những danh lam thắng cảnh nổi tiếng nhất Đài Loan, xếp cùng ...",
+   "q": "Núi Ali (Alishan) nổi tiếng với khung cảnh bình minh tuyệt đẹp và là địa điểm săn mây có một không hai ở Đài Loan. Ngoài ra, khu phong cảnh núi rừng còn nổi tiếng với những cây cổ thụ hàng ngàn năm tuổi và con tàu gỗ màu đỏ xuyên rừng huyền thoại. Với vẻ đẹp của mình, núi Ali trở thành một trong những danh lam thắng cảnh nổi tiếng nhất Đài Loan, xếp cùng ...",
    "o": [
     "Núi Taroko và hồ Nhật Nguyệt.",
     "Sông Tình yêu và nông trường Thanh Cảnh.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Nicaragua là quốc gia ... chấm dứt quan hệ với Đài Loan từ khi bà Thái Anh Văn, người từ chối côngnhận chính sách “Một Trung Quốc”, trở thành lãnh đạo năm 2016.",
+   "q": "Nicaragua là quốc gia ... chấm dứt quan hệ với Đài Loan từ khi bà Thái Anh Văn, người từ chối công nhận chính sách “Một Trung Quốc”, trở thành lãnh đạo năm 2016.",
    "o": [
     "Thứ năm",
     "Thứ sáu",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Với những tín đồ làm đẹp, Đài Loan không chỉ là thiên đường ẩm thực với những quán xá trải dàitrong từng góc phố mà còn là thiên đường mỹ phẩm, nơi có những món đồ hay ho, xinh xắn với giábán phải chăng nhưng chất lượng rất đáng để ngợi khen, đặc biệt là ...",
+   "q": "Với những tín đồ làm đẹp, Đài Loan không chỉ là thiên đường ẩm thực với những quán xá trải dài trong từng góc phố mà còn là thiên đường mỹ phẩm, nơi có những món đồ hay ho, xinh xắn với giá bán phải chăng nhưng chất lượng rất đáng để ngợi khen, đặc biệt là ...",
    "o": [
     "trà sữa trân châu",
     "quần áo thể thao",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Bánh bột gạo nếp Daifuku có nhân đậu đỏ hoặc trái cây xay nhuyễn là một trong các món ăn màkhách du lịch đến Đài Loan nhất định phải thử. Bánh này hơi ...",
+   "q": "Bánh bột gạo nếp Daifuku có nhân đậu đỏ hoặc trái cây xay nhuyễn là một trong các món ăn mà khách du lịch đến Đài Loan nhất định phải thử. Bánh này hơi ...",
    "o": [
     "Giống với bánh mì Việt Nam",
     "Giống với Mochi Nhật Bản",
@@ -734,9 +734,9 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Dự kiến từ 01/01/2022, các chuyến bay thương mại thường lệ từ Đài Loan về Việt Nam sẽ được khaithác trở lại. Nếu có lịch, thì công dân Việt Nam, thân nhân và chuyên gia nước ngoài sẽ có thêm nhiềulựa chọn để bay về Việt Nam, bao gồm: ....",
+   "q": "Dự kiến từ 01/01/2022, các chuyến bay thương mại thường lệ từ Đài Loan về Việt Nam sẽ được khai thác trở lại. Nếu có lịch, thì công dân Việt Nam, thân nhân và chuyên gia nước ngoài sẽ có thêm nhiều lựa chọn để bay về Việt Nam, bao gồm: ....",
    "o": [
-    "Chuyến bay giải cứu, chuyến bay thương mại, chuyến bay charter (đặc biệt) và chuyến baychuyên gia.",
+    "Chuyến bay giải cứu, chuyến bay thương mại, chuyến bay charter (đặc biệt) và chuyến bay chuyên gia.",
     "Chuyến bay thương mại, chuyến bay du lịch, chuyến bay hồi hương và chuyến bay chuyên gia.",
     "Chuyến bay thương mại, chuyến bay giải cứu, chuyến bay thăm thân và chuyến bay charter.",
     "Chuyến bay giải cứu, chuyến bay charter, chuyến bay du lịch và chuyến bay thương mại."
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Trung Đài Thiền Tự là ngôi chùa tọa lạc tại thị trấn Phổ Lý huyện Nam Đầu, suốt hai thập kỉ qua lànơi hành hương của Phật tử trong và ngoài nước. Được biết đến như ....",
+   "q": "Trung Đài Thiền Tự là ngôi chùa tọa lạc tại thị trấn Phổ Lý huyện Nam Đầu, suốt hai thập kỉ qua là nơi hành hương của Phật tử trong và ngoài nước. Được biết đến như ....",
    "o": [
     "ngôi chùa cao nhất, rộng thứ nhất ở Đài Loan",
     "ngôi chùa cao thứ hai, rộng thứ nhất ở Đài Loan",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Rất đông thực khách du lịch Đài Loan thích thú với loại bánh mỏng có lớp bột bên ngoài giòn, nhồibột lúa mì, mật ong và khoai môn ở bên trong này. Hãy ghé qua các khu phố ở Đài Trung để thưởngthức ... nhé!",
+   "q": "Rất đông thực khách du lịch Đài Loan thích thú với loại bánh mỏng có lớp bột bên ngoài giòn, nhồi bột lúa mì, mật ong và khoai môn ở bên trong này. Hãy ghé qua các khu phố ở Đài Trung để thưởng thức ... nhé!",
    "o": [
     "bánh mặt trăng",
     "bánh dứa",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Thái Anh Văn sinh ngày 31 tháng 8 năm 1956 ở huyện Bình Đông, Đài Loan. Bà hiện là ... (hay còn gọilà tổng thống Đài Loan) và Chủ tịch của Đảng Dân Tiến (DPP). Bà làm Tổng thống từ năm 2016 và ...",
+   "q": "Thái Anh Văn sinh ngày 31 tháng 8 năm 1956 ở huyện Bình Đông, Đài Loan. Bà hiện là ... (hay còn gọi là tổng thống Đài Loan) và Chủ tịch của Đảng Dân Tiến (DPP). Bà làm Tổng thống từ năm 2016 và ...",
    "o": [
     "đương thời Tổng thống Trung Hoa Dân Quốc ... tái bầu cử năm 2020",
     "đương làm Tổng thống Trung Hoa Dân Quốc ... tái đề bạt năm 2020",
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Người Đài Loan biết tận dụng những gì thiên nhiên ban tặng cho họ để tạo ra những đặc sản chỉ córiêng nơi đây, ... là một trong số đó, nó còn có một tên gọi khác rất hoa mỹ là “rượu mùa xuân”.",
+   "q": "Người Đài Loan biết tận dụng những gì thiên nhiên ban tặng cho họ để tạo ra những đặc sản chỉ có riêng nơi đây, ... là một trong số đó, nó còn có một tên gọi khác rất hoa mỹ là “rượu mùa xuân”.",
    "o": [
     "Rượu Whisky Kavala",
     "Rượu Thiệu Hưng",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Để lên núi Dương Minh bạn sẽ phải men theo con đường mòn nhỏ bên sườn núi, sẽ khá mệt với nhữngai không quen đi bộ nhưng bù lại hành trình này sẽ là cơ hội để bạn chiêm ngưỡng được rất nhiềucảnh đẹp thiên nhiên ở đây, nơi có những ...., nếu đến đây vào khoảng tháng 5 tới tháng 7 bạn sẽ đượcthấy những cánh ... vô cùng thơ mộng.",
+   "q": "Để lên núi Dương Minh bạn sẽ phải men theo con đường mòn nhỏ bên sườn núi, sẽ khá mệt với những ai không quen đi bộ nhưng bù lại hành trình này sẽ là cơ hội để bạn chiêm ngưỡng được rất nhiều cảnh đẹp thiên nhiên ở đây, nơi có những ...., nếu đến đây vào khoảng tháng 5 tới tháng 7 bạn sẽ được thấy những cánh ... vô cùng thơ mộng.",
    "o": [
     "đồng lúa xanh ngút ngàn ... đồng hoa hồng",
     "đồng thạch thảo ngút ngàn ... đồng hoa loa kèn",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Do ảnh hưởng của Đại dịch COVID-19, chỉ trong ba tháng đầu năm 2020, lượng khách nước ngoàiđến Đài Loan đã giảm bao nhiêu?",
+   "q": "Do ảnh hưởng của Đại dịch COVID-19, chỉ trong ba tháng đầu năm 2020, lượng khách nước ngoài đến Đài Loan đã giảm bao nhiêu?",
    "o": [
     "57%",
     "66%",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Dưới sự tác động của Đại dịch COVID-19 nhiều ngành nghề đã hứng chịu thiệt hại tài chính đáng kể,không ít khách sạn địa phương đã lâm vào tìng trạng như thế nào?",
+   "q": "Dưới sự tác động của Đại dịch COVID-19 nhiều ngành nghề đã hứng chịu thiệt hại tài chính đáng kể, không ít khách sạn địa phương đã lâm vào tìng trạng như thế nào?",
    "o": [
     "Không thể đóng cửa vì sợ thua lỗ.",
     "Không thể thuê nhân công nước ngoài.",
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Nhờ hiệu ứng của các chính sách gì mà các ngành dịch vụ ở Đài Loan vẫn hoạt động tốt hơn nhiềunền kinh tế khác?",
+   "q": "Nhờ hiệu ứng của các chính sách gì mà các ngành dịch vụ ở Đài Loan vẫn hoạt động tốt hơn nhiều nền kinh tế khác?",
    "o": [
     "Hiệu ứng của các chính sách miễn thuê.",
     "Hiệu ứng của các chính sách giảm giá thuê mặt bằng.",
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan đã xúc tiến nhiều chương trình khuyến mãi du lịch nội địa, nhằm dùng thị trường nội địacứu lấy các ngành nghề nào?",
+   "q": "Đài Loan đã xúc tiến nhiều chương trình khuyến mãi du lịch nội địa, nhằm dùng thị trường nội địa cứu lấy các ngành nghề nào?",
    "o": [
     "Ngành dịch vụ và vận chuyển hàng hóa.",
     "Ngành hàng không và du lịch.",
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Quá trình oxy hóa ngắn chuyển đổi các nguyên liệu trong trà xanh và tạo ra sự hòa trộn hoàn hảo củahương thơm và hương vị khiến trà Cao Sơn khác biệt với tất cả các loại trà khác => câu này có nghĩa là:",
+   "q": "Quá trình oxy hóa ngắn chuyển đổi các nguyên liệu trong trà xanh và tạo ra sự hòa trộn hoàn hảo của hương thơm và hương vị khiến trà Cao Sơn khác biệt với tất cả các loại trà khác => câu này có nghĩa là:",
    "o": [
     "Trà Cao Sơn có hương vị gần giống với tất cả các loại trà khác.",
     "Trà Cao Sơn có hương vị tương tự với tất cả các loại trà khác.",
@@ -1107,10 +1107,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "type": "single",
    "q": "Vì sao người ta yêu thích trà Cao Sơn?",
    "o": [
-    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, cóhương thơm nhẹ nhàng như trái cây và đôi khi là cả mùi hoa lá.",
-    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, cóhương thơm nhẹ nhàng như hoa lá và đôi khi là cả mùi trái cây.",
-    "Vì tiện ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà đỏ và trà xanh, cóhương thơm nhẹ nhàng như trái cây và đôi khi là cả mùi hoa lá.",
-    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, cóhương thơm nhẹ nhàng như thuốc bắc và đôi khi là cả mùi thuốc nam."
+    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, có hương thơm nhẹ nhàng như trái cây và đôi khi là cả mùi hoa lá.",
+    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, có hương thơm nhẹ nhàng như hoa lá và đôi khi là cả mùi trái cây.",
+    "Vì tiện ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà đỏ và trà xanh, có hương thơm nhẹ nhàng như trái cây và đôi khi là cả mùi hoa lá.",
+    "Vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, có hương thơm nhẹ nhàng như thuốc bắc và đôi khi là cả mùi thuốc nam."
    ],
    "a": 1,
    "psg": "Đọc đoạn văn dưới đây và trả lời các câu hỏi từ 76 đến 80:\nDaniel Reid, chủ nhân của “Zen Trà”, đã mô tả trà Cao Sơn như sau: Một loại trà bán oxy hóa mà vẫn giữ được tất cả các giá trị dinh dưỡng và đặc tính chữa bệnh tự nhiên có trong trà xanh nguyên chất, nhưng lại không có hương vị như trà thô và các tác dụng phụ khó chịu cho dạ dày. Quá trình oxy hóa ngắn chuyển đổi các nguyên liệu trong trà xanh và tạo ra sự hòa trộn hoàn hảo của hương thơm và hương vị khiến cho trà Cao Sơn khác biệt với tất cả các loại trà khác. Việc trồng trọt và đánh giá cao trà Ô long Cao Sơn là gần tương tự như rượu vang. Với mỗi mùa vụ và mỗi ngọn núi lại cho ra một loại trà với hương vị độc đáo khác nhau, và mỗi năm thu hoạch cũng cho năng suất khác nhau.\nNhững người yêu thích uống trà Cao Sơn không chỉ vì lợi ích sức khỏe tuyệt vời của nó do được pha trộn các đặc tính của trà xanh và trà đen, nhưng nhiều hơn vậy trà Cao Sơn còn có hương thơm nhẹ nhàng như hoa lá và đôi khi là cả mùi trái cây. Cả hương thơm và mùi vị riêng của trà Cao Sơn được thấm đẫm nhuần nhuyễn khiến người thưởng trà được thư giãn và nâng cao tinh thần. Vì địa hình trồng trọt là núi cao, dốc và các trang trại trà thường nhỏ nên lượng thu hoạch không lớn và đó là lý do để tìm thấy được trà Cao Sơn chất lượng cao là điều không dễ dàng khi mà nhu cầu vô cùng lớn về dòng trà này tại Đài Loan.\nTrà Ô long bây giờ đang tràn ngập thị trường khiến cho việc lựa chọn của những người thưởng trà cũng khó khăn hơn. Nhưng với những ai đam mê uống trà, tuy có những sự khó khăn như vậy nhưng trà Cao Sơn chính cống sẽ không khiến cho bất cứ ai phải thất vọng.",

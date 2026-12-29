@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "South Korean ferry Sewol: “Our ship is listing.” Jindo VTS: “How are the passengers doing?” Sewol: “They arenot able to move.” What is happening to the vessel?",
+   "q": "South Korean ferry Sewol: “Our ship is listing.” Jindo VTS: “How are the passengers doing?” Sewol: “They are not able to move.” What is happening to the vessel?",
    "o": [
     "The vessel is capsizing.",
     "The vessel is cruising.",

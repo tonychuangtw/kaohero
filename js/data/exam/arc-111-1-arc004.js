@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['arc-111-1-arc004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "某個室內無風的空間，溫度為 20℃，平均輻射溫度為 26℃，該空間的作用溫度（operativetemperature）最接近多少℃？",
+   "q": "某個室內無風的空間，溫度為 20℃，平均輻射溫度為 26℃，該空間的作用溫度（operative temperature）最接近多少℃？",
    "o": [
     "20",
     "26",

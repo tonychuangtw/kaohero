@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Bạn ＿＿＿ sự yêu thích, lòng say mê, sức khỏe, kiến thức và kỹ năng, lòng yêu nghề và cáitâm cho nghề.",
+   "q": "Bạn ＿＿＿ sự yêu thích, lòng say mê, sức khỏe, kiến thức và kỹ năng, lòng yêu nghề và cái tâm cho nghề.",
    "o": [
     "hôm qua",
     "lịch sử",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan được thiên nhiên ưu đãi và ban tặng cho vùng khí hậu cận nhiệt đới có nhiệt độ dao độngtừ 25 tới 28 độ C. ＿＿＿ một trong những điều kiện thuận lợi trong việc trồng và sản xuất cácloại trà.",
+   "q": "Đài Loan được thiên nhiên ưu đãi và ban tặng cho vùng khí hậu cận nhiệt đới có nhiệt độ dao động từ 25 tới 28 độ C. ＿＿＿ một trong những điều kiện thuận lợi trong việc trồng và sản xuất các loại trà.",
    "o": [
     "Các bạn là",
     "Chúng tôi là",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Hướng dẫn viên du lịch là người đại diện của đơn vị kinh doanh du lịch thực hiện hợp đồng vớikhách du lịch theo tour mà khách đã ＿＿＿ .",
+   "q": "Hướng dẫn viên du lịch là người đại diện của đơn vị kinh doanh du lịch thực hiện hợp đồng với khách du lịch theo tour mà khách đã ＿＿＿ .",
    "o": [
     "khóc",
     "cười",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Mời các bạn hãy ＿＿＿ tôi khám phá sự đa dạng của văn hóa Đài Loan với chuyến du lịchvòng quanh hòn đảo Formosa xinh đẹp này nhé!",
+   "q": "Mời các bạn hãy ＿＿＿ tôi khám phá sự đa dạng của văn hóa Đài Loan với chuyến du lịch vòng quanh hòn đảo Formosa xinh đẹp này nhé!",
    "o": [
     "cũng",
     "và",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan là ＿＿＿ của những người mua sắm với vô số các trung tâm thương mại, chợ vàsiêu thị.",
+   "q": "Đài Loan là ＿＿＿ của những người mua sắm với vô số các trung tâm thương mại, chợ và siêu thị.",
    "o": [
     "mơ hồ",
     "mộng mơ",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan không chỉ nổi tiếng với nhiều địa danh ＿＿＿ cùng với sự đa dạng về văn hóa tạonên bức tranh phong cảnh hữu tình nên thơ mà còn lôi cuốn du khách bởi những món quà đặc sảnnhư rượu, sản phẩm thủ công, mỹ phẩm và đồ điện tử.",
+   "q": "Đài Loan không chỉ nổi tiếng với nhiều địa danh ＿＿＿ cùng với sự đa dạng về văn hóa tạo nên bức tranh phong cảnh hữu tình nên thơ mà còn lôi cuốn du khách bởi những món quà đặc sản như rượu, sản phẩm thủ công, mỹ phẩm và đồ điện tử.",
    "o": [
     "lạnh",
     "gần",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Cảng biển lớn nhất Đài Loan, phụ trách lượng vận chuyển thương mại đối ngoại chiếm 2/3 cảnước là cảng: ＿＿＿ .",
+   "q": "Cảng biển lớn nhất Đài Loan, phụ trách lượng vận chuyển thương mại đối ngoại chiếm 2/3 cả nước là cảng: ＿＿＿ .",
    "o": [
     "Cảng Cơ Long",
     "Cảng Tô Áo",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Hoạt động kinh doanh du lịch của Bành Hồ chỉ có thể diễn ra nửa năm, còn nghỉ nửa năm chủ yếulà vì ＿＿＿ .",
+   "q": "Hoạt động kinh doanh du lịch của Bành Hồ chỉ có thể diễn ra nửa năm, còn nghỉ nửa năm chủ yếu là vì ＿＿＿ .",
    "o": [
     "các chuyến tàu thuyền ít",
     "yếu tố thời tiết",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Công viên quốc gia nào dưới đây lấy khu dân cư và di tích lịch sử làm nguồn tài nguyên du lịchchính?",
+   "q": "Công viên quốc gia nào dưới đây lấy khu dân cư và di tích lịch sử làm nguồn tài nguyên du lịch chính?",
    "o": [
     "Công viên quốc gia núi Ngọc",
     "Công viên quốc gia núi Dương Minh",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Khu thắng cảnh quốc gia nào dưới đây khi xây dựng đã xây hệ thống cáp treo để làm giãn bớt sựdồn tụ khách du lịch?",
+   "q": "Khu thắng cảnh quốc gia nào dưới đây khi xây dựng đã xây hệ thống cáp treo để làm giãn bớt sự dồn tụ khách du lịch?",
    "o": [
     "Hồ Nhật Nguyệt",
     "Ô Lai",
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "o": [
     "Pháo đài An Bình do người Tây Ban Nha xây",
     "Đá xây dựng pháo đài được chở từ Phúc Kiến sang",
-    "Pháo đài này được xây dựng để thống trị khống chế toàn bộ đảo Đài Loan và phòng thủ đối vớibên ngoài",
+    "Pháo đài này được xây dựng để thống trị khống chế toàn bộ đảo Đài Loan và phòng thủ đối với bên ngoài",
     "Pháo đài An Bình là di tích cũ của thành Zeelandia"
    ],
    "a": 3,
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Để thúc đẩy kinh tế địa phương phát triển, khu thắng cảnh quốc gia nào dưới đây có mở cửa hàngmiễn thuế?",
+   "q": "Để thúc đẩy kinh tế địa phương phát triển, khu thắng cảnh quốc gia nào dưới đây có mở cửa hàng miễn thuế?",
    "o": [
     "Khu thắng cảnh quốc gia hồ Nhật Nguyệt",
     "Khu thắng cảnh quốc gia núi Ali",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Trong nhiều đền miếu của Đài Loan có thờ Văn Xương đế quân, miêu tả nào dưới đây khôngđúng?",
+   "q": "Trong nhiều đền miếu của Đài Loan có thờ Văn Xương đế quân, miêu tả nào dưới đây không đúng?",
    "o": [
     "Văn Xương đế quân là vị chủ thần của cầu xin thi cử thuận lợi",
     "Ngày sinh của Văn Xương đế quân là 23 tháng 3 âm lịch",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Lễ dâng hương rước kiệu Ma Tổ của Đền Trấn Lan ở Đại Giáp là lễ lớn trọng đại trong năm, đíchđến của lễ rước là: ＿＿＿ .",
+   "q": "Lễ dâng hương rước kiệu Ma Tổ của Đền Trấn Lan ở Đại Giáp là lễ lớn trọng đại trong năm, đích đến của lễ rước là: ＿＿＿ .",
    "o": [
     "Miếu Thiên Hậu ở Lộc Cảng",
     "Miếu Phúc Hưng ở Tây La",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Trước khi đi đến Lộc Cảng, bạn dùng địa danh nào của Việt Nam giúp khách Việt hình dung kiếntrúc nơi đây?",
+   "q": "Trước khi đi đến Lộc Cảng, bạn dùng địa danh nào của Việt Nam giúp khách Việt hình dung kiến trúc nơi đây?",
    "o": [
     "Phố cổ Hà Nội",
     "Khu phố người Hoa Sài Gòn",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Ngâm suối nước nóng rất tốt cho sức khỏe, nhưng đối tượng nào dưới đây không nên ngâm suốinước nóng?",
+   "q": "Ngâm suối nước nóng rất tốt cho sức khỏe, nhưng đối tượng nào dưới đây không nên ngâm suối nước nóng?",
    "o": [
     "Trẻ em dưới 3 tuổi",
     "Người già",

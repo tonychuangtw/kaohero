@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "科林菲特氏症（Klinefelter's syndrome）患者的白血球細胞核旁，最多可以看到幾個巴氏體（barrbody）？",
+   "q": "科林菲特氏症（Klinefelter's syndrome）患者的白血球細胞核旁，最多可以看到幾個巴氏體（barr body）？",
    "o": [
     "0",
     "1",

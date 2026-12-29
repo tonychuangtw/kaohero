@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有一匹馬集訓時，出現前肢掌骨腹側肌腱腫脹疼痛，觸感溫熱，超音波檢查可見此肌腱出現 central corelesion，下列敘述何者最適當？",
+   "q": "有一匹馬集訓時，出現前肢掌骨腹側肌腱腫脹疼痛，觸感溫熱，超音波檢查可見此肌腱出現 central core lesion，下列敘述何者最適當？",
    "o": [
     "總趾伸肌肌腱（common digital extensor tendon）受傷的可能性高",
     "若是淺趾屈肌肌腱（superficial digital flexor tendon）受傷，則最常見於 fetlock 的位置",

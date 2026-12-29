@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "對身體臆形症（body dysmorphic disorder）患者採用暴露及儀式行為防止法（exposure andresponse prevention）時，當患者暴露於最害怕的情境中，例如與可能評價他們長相的人互動，最需禁止患者進行下列何種儀式行為？",
+   "q": "對身體臆形症（body dysmorphic disorder）患者採用暴露及儀式行為防止法（exposure and response prevention）時，當患者暴露於最害怕的情境中，例如與可能評價他們長相的人互動，最需禁止患者進行下列何種儀式行為？",
    "o": [
     "照鏡子確認自己的長相",
     "詢問他人對自己長相的評價",

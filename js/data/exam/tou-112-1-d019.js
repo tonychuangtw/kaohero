@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Yanlışlık olmasın! Küçük torba içindeki ilaç, günde üç defa ılık suyla alınır, kırmızı şişedeki ilaç iseyara yerine ＿＿＿ .",
+   "q": "Yanlışlık olmasın! Küçük torba içindeki ilaç, günde üç defa ılık suyla alınır, kırmızı şişedeki ilaç ise yara yerine ＿＿＿ .",
    "o": [
     "koyulur",
     "çekilir",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Beş ay sonra tatile çıkacak olmasına rağmen Ayşe Hanım uçak biletini aldı çünkü bu sezondadaha ＿＿＿ ve bilet de açık ＿＿＿ .",
+   "q": "Beş ay sonra tatile çıkacak olmasına rağmen Ayşe Hanım uçak biletini aldı çünkü bu sezonda daha ＿＿＿ ve bilet de açık ＿＿＿ .",
    "o": [
     "ucuz / tarihlidir",
     "pahalı / tarihsizdir",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Benim adım Wang Cheng. Ben Tayvanlıyım. İstanbul’da yaşıyorum. Türkiye’yi çok seviyorum. Ensevdiğim Türk yemeği ＿＿＿ .",
+   "q": "Benim adım Wang Cheng. Ben Tayvanlıyım. İstanbul’da yaşıyorum. Türkiye’yi çok seviyorum. En sevdiğim Türk yemeği ＿＿＿ .",
    "o": [
     "rendevu",
     "fatura",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "① Şehir merkezine yakın. ② Doğalgazlı. ③ 3 oda 1 salon, 5. katta. ④ Aylık kira 650 TL.Ev ilanı ile ilgili hangi bilgi 【yoktur】?",
+   "q": "① Şehir merkezine yakın. ② Doğalgazlı. ③ 3 oda 1 salon, 5. katta. ④ Aylık kira 650 TL. Ev ilanı ile ilgili hangi bilgi 【yoktur】?",
    "o": [
     "Katı",
     "Oda sayısı",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Temmuz ayının gelmesini 【dört gözle bekliyorum】, çünkü o zaman Türkiye’ye gideceğim. Altı çizilideyim hangi duyguyu ifade eder?",
+   "q": "Temmuz ayının gelmesini 【dört gözle bekliyorum】, çünkü o zaman Türkiye’ye gideceğim. Altı çizili deyim hangi duyguyu ifade eder?",
    "o": [
     "öfke",
     "endişe",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pemberenkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.\nMetinde ayakkabı ile ilgili hangi sorunun cevabı 【yoktur】?",
+   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pembe renkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.\nMetinde ayakkabı ile ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Fiyatı nedir?",
     "Rengi nedir?",

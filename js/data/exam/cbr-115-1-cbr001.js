@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "“Substantial transformation” for the determination of the origin of general imported goods refers tocircumstances where the _____ -digit Customs Import Tariff heading of the goods produced afterprocessing or manufacturing differs from that of the raw materials. Alternatively, even if suchprocessing or manufacturing does not result in a change in the aforementioned tariff heading, it isrecognized if an essential manufacturing process has been completed or the value-added rate exceeds_____ %.",
+   "q": "“Substantial transformation” for the determination of the origin of general imported goods refers to circumstances where the _____ -digit Customs Import Tariff heading of the goods produced after processing or manufacturing differs from that of the raw materials. Alternatively, even if such processing or manufacturing does not result in a change in the aforementioned tariff heading, it is recognized if an essential manufacturing process has been completed or the value-added rate exceeds_____ %.",
    "o": [
     "6；25",
     "6；35",
@@ -49,8 +49,8 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "type": "single",
    "q": "Regarding the Incoterms 2020 trade terms, which of the following statements is incorrect?",
    "o": [
-    "If the importer can negotiate a freight rate higher than the market level, it is advisable to importgoods under FOB or FCA terms.",
-    "If the importer cannot handle the export customs clearance procedures themselves or send someoneto do so, it is not advisable to purchase goods under EXW terms.",
+    "If the importer can negotiate a freight rate higher than the market level, it is advisable to import goods under FOB or FCA terms.",
+    "If the importer cannot handle the export customs clearance procedures themselves or send someone to do so, it is not advisable to purchase goods under EXW terms.",
     "FAS and FOB terms are only applicable to sea or inland waterway transport.",
     "DPU terms are applicable to sea, air, land, or multimodal transportation."
    ],
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "On February 28, 2026, a war broke out in Iran, and the Strait of Hormuz was partially blockaded,severely impacting global oil supplies. Which of the following items will NOT increase in price as aresult?",
+   "q": "On February 28, 2026, a war broke out in Iran, and the Strait of Hormuz was partially blockaded, severely impacting global oil supplies. Which of the following items will NOT increase in price as a result?",
    "o": [
     "War Risk Surcharge",
     "Bunker Adjustment Fee",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Regarding the “C” in the CPT terms and the “C” in the CFR terms as explained in Incoterms 2020,what is the difference between the two?",
+   "q": "Regarding the “C” in the CPT terms and the “C” in the CFR terms as explained in Incoterms 2020, what is the difference between the two?",
    "o": [
     "The former refers to “carriage”; the latter refers to “cost”.",
     "The former refers to “cost”; the latter refers to “carriage”.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "If the bill of lading indicates “on board” but does not specify the loading date, only the date ofissuance, according to UCP 600, what date should be considered as the loading date?",
+   "q": "If the bill of lading indicates “on board” but does not specify the loading date, only the date of issuance, according to UCP 600, what date should be considered as the loading date?",
    "o": [
     "Date of bill of lading issuance",
     "Actual loading date of the goods",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "When the goods arrive before the shipping documents sent through the bank, if the importer wantsto collect the goods in a timely manner, which of the following is NOT a workaround for the situationof “goods arriving before documents”?",
+   "q": "When the goods arrive before the shipping documents sent through the bank, if the importer wants to collect the goods in a timely manner, which of the following is NOT a workaround for the situation of “goods arriving before documents”?",
    "o": [
     "Guarantee for collection",
     "Telegraphic release",
@@ -117,10 +117,10 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "If the carrier issues a “clean bill of lading,” under which of the following circumstances can theconsignee file a claim against the carrier?",
+   "q": "If the carrier issues a “clean bill of lading,” under which of the following circumstances can the consignee file a claim against the carrier?",
    "o": [
     "The goods are damaged during transportation due to natural disasters.",
-    "The goods were already damaged at the time of loading, but the bill of lading indicates they areclean.",
+    "The goods were already damaged at the time of loading, but the bill of lading indicates they are clean.",
     "The consignee failed to collect the goods within the agreed timeframe.",
     "The damage to the goods is due to inherent defects in the packaging."
    ],
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "According to The Reciprocal Trade Agreement signed between Taiwan and USA on Feb 2026, whichof the following is「TECRO」?",
+   "q": "According to The Reciprocal Trade Agreement signed between Taiwan and USA on Feb 2026, which of the following is「TECRO」?",
    "o": [
     "Taiwan Economic and Climate Representative Office",
     "Taipei Economic and Cultural Representative Office",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "An Import Permit (I/P) is valid for six months. The expiration date of this six-month period is definedas the “date of shipment.” As long as the goods are loaded and shipped from the exporting countrybefore the permit’s expiration date (including the expiration date itself), the permit remains valid.Which of the following dates is considered the “date of shipment”?",
+   "q": "An Import Permit (I/P) is valid for six months. The expiration date of this six-month period is defined as the “date of shipment.” As long as the goods are loaded and shipped from the exporting country before the permit’s expiration date (including the expiration date itself), the permit remains valid. Which of the following dates is considered the “date of shipment”?",
    "o": [
     "The date of issue stated on the invoice at the port of shipment",
     "The date of issue stated on the bill of lading at the port of shipment",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "The buyer and seller agree to make payment via Documents Against Acceptance (D/A). When shouldthe importer make the payment for the goods?",
+   "q": "The buyer and seller agree to make payment via Documents Against Acceptance (D/A). When should the importer make the payment for the goods?",
    "o": [
     "When the collecting bank presents the documentary bill of exchange to the importer",
     "When the importer accepts the bill of exchange",
@@ -228,11 +228,11 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "In international trade dispute resolution, which of the following statements regarding mediation andarbitration is incorrect?",
+   "q": "In international trade dispute resolution, which of the following statements regarding mediation and arbitration is incorrect?",
    "o": [
-    "Mediation is conducted by a third party who assists both parties in reaching an agreement, and itis usually non-binding.",
-    "Arbitration occurs when both parties agree to have an arbitration institution or arbitrator make adecision, and the award is legally binding.",
-    "In arbitration proceedings, the parties cannot choose the arbitrator or arbitration institution, andthe court must appoint them.",
+    "Mediation is conducted by a third party who assists both parties in reaching an agreement, and it is usually non-binding.",
+    "Arbitration occurs when both parties agree to have an arbitration institution or arbitrator make a decision, and the award is legally binding.",
+    "In arbitration proceedings, the parties cannot choose the arbitrator or arbitration institution, and the court must appoint them.",
     "Mediation can help both parties resolve disputes quickly and save litigation costs."
    ],
    "a": 2,
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Imported advertising materials and samples with a dutiable value (CIF) not exceeding NT$_____ areexempt from import duties.",
+   "q": "Imported advertising materials and samples with a dutiable value (CIF) not exceeding NT$_____ are exempt from import duties.",
    "o": [
     "6,000",
     "10,000",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Which section of the US Trade Act of 1974 authorizes the President to take all appropriate action toobtain the removal of any act of a foreign government that violates an international trade agreementthat restricts US commerce?",
+   "q": "Which section of the US Trade Act of 1974 authorizes the President to take all appropriate action to obtain the removal of any act of a foreign government that violates an international trade agreement that restricts US commerce?",
    "o": [
     "Section 122",
     "Section 121",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The duty-payer shall declare imported good to Customs within A days following the arrival date ofgoods, in the case the duty-payer fails to apply for clearance within the time period, a late fee of Bper day shall be levied beginning from the date following the time period expires. Which of thefollowing one is correct?",
+   "q": "The duty-payer shall declare imported good to Customs within A days following the arrival date of goods, in the case the duty-payer fails to apply for clearance within the time period, a late fee of B per day shall be levied beginning from the date following the time period expires. Which of the following one is correct?",
    "o": [
     "A is 10 days and B is NT$150",
     "A is 15 days and B is NT$200",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following Incoterms mean “the seller bears all risks involved in bringing the goods toand unloading them at the named place of destination”?",
+   "q": "Which of the following Incoterms mean “the seller bears all risks involved in bringing the goods to and unloading them at the named place of destination”?",
    "o": [
     "Delivered Duty Paid",
     "Delivered at Place Unloaded",
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following Incoterms mean “the seller delivers the goods and transfers the risk to thebuyer by handing them over to the carrier”?",
+   "q": "Which of the following Incoterms mean “the seller delivers the goods and transfers the risk to the buyer by handing them over to the carrier”?",
    "o": [
     "Cost and Freight",
     "Delivered Duty Paid",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A reference to an Incoterms 2020 rule in a sales contract clearly outlines the obligations of bothparties concerning several key topics, such as:",
+   "q": "A reference to an Incoterms 2020 rule in a sales contract clearly outlines the obligations of both parties concerning several key topics, such as:",
    "o": [
     "Risks, profits, transportation and customs clearance",
     "Risks, cost, transportation and security clearance",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "How many days should containers carrying maritime express consignments be dismantled anddelivered to the warehouse after being stored in the temporary container storage area?",
+   "q": "How many days should containers carrying maritime express consignments be dismantled and delivered to the warehouse after being stored in the temporary container storage area?",
    "o": [
     "Two calendar days",
     "Two working days",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "For imported goods subject to manual inspection, the number of cartons opened for examinationshall, in principle, be limited to less than _____ % of the total. However, if _____ cartons have alreadybeen opened and no discrepancies are found, further inspection may be waived.",
+   "q": "For imported goods subject to manual inspection, the number of cartons opened for examination shall, in principle, be limited to less than _____ % of the total. However, if _____ cartons have already been opened and no discrepancies are found, further inspection may be waived.",
    "o": [
     "5；10",
     "10；20",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "There are several modes of import and export declarations used in Customs declarations. Which ofthe following is correct?",
+   "q": "There are several modes of import and export declarations used in Customs declarations. Which of the following is correct?",
    "o": [
     "G1 for Import, G5 for Export and F5 is Import for Free Trade Zone",
     "G1 for Export, G5 for Import and F5 is Export for Free Trade Zone",
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Which government agency defines the types and formats of application forms for Certificates ofOrigin and Certificates of processing?",
+   "q": "Which government agency defines the types and formats of application forms for Certificates of Origin and Certificates of processing?",
    "o": [
     "The International Trade Administration, Ministry of Economic Affairs",
     "Customs Administration, Ministry of Finance",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "According to the regulations regarding Certificates of Origin, which of the following will beconsidered a substantial transformation?",
+   "q": "According to the regulations regarding Certificates of Origin, which of the following will be considered a substantial transformation?",
    "o": [
     "Processing operations involving simple assembling",
     "Procedures for concentration but do not change the original nature of the product",
@@ -427,8 +427,8 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "q": "What are the differences between a logistics center and a bonded warehouse?",
    "o": [
     "Both the bonded warehouse and logistics center can simple processing the goods.",
-    "A logistics center can only perform reconditioning, while a bonded warehouse can simpleprocessing the goods.",
-    "A bonded warehouse can only perform reconditioning, while a logistics center can simpleprocessing the goods.",
+    "A logistics center can only perform reconditioning, while a bonded warehouse can simple processing the goods.",
+    "A bonded warehouse can only perform reconditioning, while a logistics center can simple processing the goods.",
     "Both the bonded warehouse and logistics center cannot simple processing the goods."
    ],
    "a": 2,
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Prior to the airplane or vessel’s arrival, how many hours should both air and sea forwarders submitthe import cargo manifest to Customs?",
+   "q": "Prior to the airplane or vessel’s arrival, how many hours should both air and sea forwarders submit the import cargo manifest to Customs?",
    "o": [
     "For the air forwarder is 2 hours and for the sea forwarder is 6 hours",
     "For the air forwarder is 2 hours and for the sea forwarder is 5 hours",
@@ -454,10 +454,10 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "type": "single",
    "q": "What is the required guarantee deposit, a sea forwarder must submit for registration with Customs?",
    "o": [
-    "The deposit amount is TWD 600,000, but for those certified with security and Safety AEO, it dropsto TWD 300,000.",
-    "The deposit amount is TWD 600,000, but for those certified with security and Safety AEO, it dropsto TWD 400,000.",
-    "The deposit amount is TWD 500,000, but for those certified with security and Safety AEO, it dropsto TWD 250,000.",
-    "The deposit amount is TWD 500,000, but for those certified with security and Safety AEO, it dropsto TWD 300,000."
+    "The deposit amount is TWD 600,000, but for those certified with security and Safety AEO, it drops to TWD 300,000.",
+    "The deposit amount is TWD 600,000, but for those certified with security and Safety AEO, it drops to TWD 400,000.",
+    "The deposit amount is TWD 500,000, but for those certified with security and Safety AEO, it drops to TWD 250,000.",
+    "The deposit amount is TWD 500,000, but for those certified with security and Safety AEO, it drops to TWD 300,000."
    ],
    "a": 2,
    "exp": "✅ (C) 依我國海關管理承攬業相關規定，海運承攬業向海關申請登記時，應繳納保證金新臺幣「50 萬元（TWD 500,000）」；若經認證為安全認證優質企業（AEOS）者，保證金得減半為新臺幣「25 萬元（TWD 250,000）」。\n❌ (A) 一般承攬業保證金為 50 萬元非 60 萬元，AEOS 減半為 25 萬元非 30 萬元。\n❌ (B) 保證金金額與 AEOS 減徵金額皆與規定不符。\n❌ (D) AEOS 減徵幅度為減半（25 萬元），並非降至 30 萬元。\n📚 出處：海關管理承攬業辦法－承攬業登記保證金與 AEOS 減半優惠"
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "When declaring online, if the import cargoes carried are not included in the cargo manifest, themanifest may be corrected at Customs with a justifiable reason within which time period after thevessel or plane has arrived?",
+   "q": "When declaring online, if the import cargoes carried are not included in the cargo manifest, the manifest may be corrected at Customs with a justifiable reason within which time period after the vessel or plane has arrived?",
    "o": [
     "By shipping, within 120 hours, by air transport, within 72 hours",
     "By shipping, within 72 hours, by air transport, also within 72 hours",
@@ -480,11 +480,11 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The bonding operations of Science Parks(A), Bonded Warehouse(B) and Logistics Center(C) weresupervised by which government agency?",
+   "q": "The bonding operations of Science Parks(A), Bonded Warehouse(B) and Logistics Center(C) were supervised by which government agency?",
    "o": [
     "A: National Science and Technology Council, B: Ministry of Finance, C: Ministry of Finance",
     "A: Ministry of Finance, B: Ministry of Finance, C: Ministry of Finance",
-    "A: National Science and Technology Council, B: Ministry of Finance, C: National Science andTechnology Council",
+    "A: National Science and Technology Council, B: Ministry of Finance, C: National Science and Technology Council",
     "A: Ministry of Finance, B: National Science and Technology Council, C: Ministry of Finance"
    ],
    "a": 0,
@@ -494,12 +494,12 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "What preferential measures can Customs adopt for goods imported by a duty-payer with AEOSstatus?",
+   "q": "What preferential measures can Customs adopt for goods imported by a duty-payer with AEOS status?",
    "o": [
-    "Goods with a declared Customs Value less than NTD 10 million may be released withoutdocumentation examination.",
-    "Goods with a declared Customs Value more than NTD 10 million may be released without bothdocumentation examination and physical inspection.",
-    "Goods with a declared Customs Value less than NTD 100 million may be released withoutdocumentation examination.",
-    "Goods with a declared Customs Value more than NTD 100 million may be released without bothdocumentation examination and physical inspection."
+    "Goods with a declared Customs Value less than NTD 10 million may be released without documentation examination.",
+    "Goods with a declared Customs Value more than NTD 10 million may be released without both documentation examination and physical inspection.",
+    "Goods with a declared Customs Value less than NTD 100 million may be released without documentation examination.",
+    "Goods with a declared Customs Value more than NTD 100 million may be released without both documentation examination and physical inspection."
    ],
    "a": 3,
    "exp": "✅ (D) 依我國優質企業認證及管理相關規定，安全認證優質企業（AEOS）進口貨物時享有多項通關優惠，包括申報完稅價格「逾新臺幣 1 億元（more than NTD 100 million）」之貨物，仍得享「免審免驗（C1）」通關放行，不受一般高價貨物須抽核或查驗之限制。\n❌ (A) 金額門檻為逾 1 億元而非低於 1,000 萬元，且優惠內容包含免審免驗。\n❌ (B) 金額門檻為逾新臺幣 1 億元，而非 1,000 萬元。\n❌ (C) 規定係針對「超過」1 億元仍得免審免驗，非僅限低於 1 億元且僅免書審。\n📚 出處：優質企業認證及管理辦法－安全認證優質企業（AEOS）進口通關優惠措施"
@@ -508,11 +508,11 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Which government agency is responsible for the “Act for the Establishment and Management of FreeTrade Zones” and the “Regulations Governing Customs Clearance for Goods in Free Trade Zones”?",
+   "q": "Which government agency is responsible for the “Act for the Establishment and Management of Free Trade Zones” and the “Regulations Governing Customs Clearance for Goods in Free Trade Zones”?",
    "o": [
     "The first is the Ministry of Foreign Affairs and the second is the Ministry of Finance.",
     "The first is the Ministry of Economics and the second is the Ministry of Finance.",
-    "The first is the Ministry of Transportation and Communications and the second is the Ministry ofFinance.",
+    "The first is the Ministry of Transportation and Communications and the second is the Ministry of Finance.",
     "The first is the Ministry of Finance and the second is also the Ministry of Finance."
    ],
    "a": 2,
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "What is the term commonly used to refer to the International Convention on the simplification andharmonization of customs procedures, which was adopted by the Customs Co-operation Council in1973?",
+   "q": "What is the term commonly used to refer to the International Convention on the simplification and harmonization of customs procedures, which was adopted by the Customs Co-operation Council in1973?",
    "o": [
     "Kyoto Convention",
     "Tokyo Convention",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 18 of the Customs Act, when the concerned duty-payer provides a pre-entrydeclaration along with all required documentation, which imported air cargo may be examined andreleased alongside the aircraft by Customs with special consideration?",
+   "q": "According to Article 18 of the Customs Act, when the concerned duty-payer provides a pre-entry declaration along with all required documentation, which imported air cargo may be examined and released alongside the aircraft by Customs with special consideration?",
    "o": [
     "frozen foods, computer chips, live animals and hazardous goods",
     "fresh foods, perishable goods, electronic equipment and auto parts",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Import samples shall be retained for _____ from the date the sample receipt is issued. In contrast,export samples shall be retained for _____ from the date the sample receipt is issued.",
+   "q": "Import samples shall be retained for _____ from the date the sample receipt is issued. In contrast, export samples shall be retained for _____ from the date the sample receipt is issued.",
    "o": [
     "1 month；5 days",
     "2 months；10 days",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to the “ATA Carnet Regulations” established by our country, which of the following goodsare NOT eligible for temporary admission?",
+   "q": "According to the “ATA Carnet Regulations” established by our country, which of the following goods are NOT eligible for temporary admission?",
    "o": [
     "Professional equipment and apparatus",
     "Perishable goods",

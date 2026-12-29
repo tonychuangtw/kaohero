@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "若病患接受結腸鏡（colonoscopy）檢查，內視鏡會由肛門（anus）穿入，之後依序會經過：①肛管（analcanal） ②乙狀結腸（sigmoid colon） ③直腸（rectum） ④降結腸（descending colon） ⑤橫結腸（transverse colon） ⑥升結腸（ascending colon）",
+   "q": "若病患接受結腸鏡（colonoscopy）檢查，內視鏡會由肛門（anus）穿入，之後依序會經過：①肛管（anal canal） ②乙狀結腸（sigmoid colon） ③直腸（rectum） ④降結腸（descending colon） ⑤橫結腸（transverse colon） ⑥升結腸（ascending colon）",
    "o": [
     "③①②④⑤⑥",
     "①②③⑥④⑤",

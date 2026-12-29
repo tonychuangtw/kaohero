@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Lors de la réservation d’une table, la serveuse demande aux clients : c’est pourcombien de ＿＿＿ ?",
+   "q": "Lors de la réservation d’une table, la serveuse demande aux clients : c’est pour combien de ＿＿＿ ?",
    "o": [
     "prix",
     "couverts",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Je n’ai pas envie de prendre de la viande maintenant. Est-ce qu’il est possible decommander un plat ＿＿＿ ?",
+   "q": "Je n’ai pas envie de prendre de la viande maintenant. Est-ce qu’il est possible de commander un plat ＿＿＿ ?",
    "o": [
     "carnassier",
     "végétarien",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Le code du wifi est marqué sur la couverture du dossier, posé ＿＿＿ la table de lachambre.",
+   "q": "Le code du wifi est marqué sur la couverture du dossier, posé ＿＿＿ la table de la chambre.",
    "o": [
     "à travers",
     "sur",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Excusez-moi, j’ai oublié mon téléphone portable aujourd’hui. Pourriez-vousme ＿＿＿ le vôtre ?",
+   "q": "Excusez-moi, j’ai oublié mon téléphone portable aujourd’hui. Pourriez-vous me ＿＿＿ le vôtre ?",
    "o": [
     "rendre",
     "emprunter",

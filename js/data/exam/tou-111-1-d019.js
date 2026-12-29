@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "“Her önüne gelene inanma ve güvenme. ____ nezaket başka, insanın içinden geçenler başka.”Yukarıdaki boşluk için hangi söz uygun değildir?",
+   "q": "“Her önüne gelene inanma ve güvenme. ____ nezaket başka, insanın içinden geçenler başka.” Yukarıdaki boşluk için hangi söz uygun değildir?",
    "o": [
     "Çünkü",
     "Dolayısıyla",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Biz bunca yıl omuz omuza çalıştık, savaştık. Elbette bu kez de bütün engelleri aşacağız. ____ seninancını kaybetme.",
+   "q": "Biz bunca yıl omuz omuza çalıştık, savaştık. Elbette bu kez de bütün engelleri aşacağız. ____ sen inancını kaybetme.",
    "o": [
     "İyi ki",
     "Yeter ki",

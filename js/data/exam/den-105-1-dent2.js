@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "若降低石膏結合包埋材料（gypsum-bonded investments）的水粉比例（water / powderratio），包埋材料的性質會發生何種變化？",
+   "q": "若降低石膏結合包埋材料（gypsum-bonded investments）的水粉比例（water / powder ratio），包埋材料的性質會發生何種變化？",
    "o": [
     "可減小包埋材料的吸濕性膨脹",
     "可增加包埋材料的硬化膨脹（setting expansion）",

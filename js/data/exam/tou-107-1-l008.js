@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "En España, cuando usted va a un lugar público y hay mucha gente esperando, ¿qué tiene que hacerpara que le atiendan? ＿＿＿ .",
+   "q": "En España, cuando usted va a un lugar público y hay mucha gente esperando, ¿qué tiene que hacer para que le atiendan? ＿＿＿ .",
    "o": [
     "Dar un abrazo",
     "Tomar una copa",

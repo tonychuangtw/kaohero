@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "The _____ of pizza really exploded in the USA when American soldiers returned from Italy after World War IIand raved about “that great Italian dish”.",
+   "q": "The _____ of pizza really exploded in the USA when American soldiers returned from Italy after World War II and raved about “that great Italian dish”.",
    "o": [
     "simplicity",
     "originality",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The EU’s chief foreign policy official called on the Iranian regime authorities “to fully respect and protect therights of their citizens, including freedom of expression and the right to _______ in public peacefully.”",
+   "q": "The EU’s chief foreign policy official called on the Iranian regime authorities “to fully respect and protect the rights of their citizens, including freedom of expression and the right to _______ in public peacefully.”",
    "o": [
     "assemble",
     "resume",

@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些名詞與空間解析度有關？①MTF（modulation transfer function） ②CNR（contrast to noise ratio） ③PSF（pointspread function） ④ lp/cm（line pair /cm）",
+   "q": "下列那些名詞與空間解析度有關？①MTF（modulation transfer function） ②CNR（contrast to noise ratio） ③PSF（point spread function） ④ lp/cm（line pair /cm）",
    "o": [
     "僅①④",
     "僅①③④",

@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，左邊是肝臟小葉（lobule）的組織切片，右邊是示意圖。若（甲）代表中央靜脈（centralvein），則下列敘述何者錯誤？",
+   "q": "如圖所示，左邊是肝臟小葉（lobule）的組織切片，右邊是示意圖。若（甲）代表中央靜脈（central vein），則下列敘述何者錯誤？",
    "o": [
     "（乙）會匯流到肝靜脈（hepatic vein）",
     "（丙）區域含有門靜脈（portal vein）分枝",

@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
     "下齒槽神經（inferior alveolar nerve）與舌神經（lingual nerve）",
     "下齒槽神經（inferior alveolar nerve），下顎舌骨神經（mylohyoid nerve）與長頰神經（long buccal nerve）",
     "長頰神經（long buccal nerve）與下齒槽神經（inferior alveolar nerve）",
-    "下齒槽神經（inferior alveolar nerve），舌神經（lingual nerve）與長頰神經（long buccalnerve）"
+    "下齒槽神經（inferior alveolar nerve），舌神經（lingual nerve）與長頰神經（long buccal nerve）"
    ],
    "a": 3,
    "exp": "✅ (D) 拔除下顎智齒需要麻醉下齒槽神經（牙齒與骨）、舌神經（舌側牙齦與翻瓣）與長頰神經（頰側牙齦與翻瓣）三條。\n❌ (A) 漏掉頰側翻瓣所需的長頰神經。\n❌ (B) 下顎舌骨神經是運動神經，不是必要的麻醉對象。\n❌ (C) 漏掉舌側的舌神經。\n📚 出處：Malamed, Handbook of Local Anesthesia；口腔外科學"

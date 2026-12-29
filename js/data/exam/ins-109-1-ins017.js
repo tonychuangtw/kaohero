@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['ins-109-1-ins017'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "金融服務業因商品特性不同於一般商品，因此其行銷組合一般採用 7P 模式。除了傳統行銷組合的 4P 之外，另外還有下列那 3P？①實體環境（Physical Environment） ②服務人員（ServicePersonnel） ③服務過程（Service Process） ④商品定位（Product Position）",
+   "q": "金融服務業因商品特性不同於一般商品，因此其行銷組合一般採用 7P 模式。除了傳統行銷組合的 4P 之外，另外還有下列那 3P？①實體環境（Physical Environment） ②服務人員（Service Personnel） ③服務過程（Service Process） ④商品定位（Product Position）",
    "o": [
     "①②③",
     "①③④",

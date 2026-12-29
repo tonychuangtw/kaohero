@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "佳佳，2 歲，患有心室中隔缺損（Ventricular Septal Defect, VSD），合併艾森曼格氏徵候群（Eisenmenger'ssyndrome），此次因上呼吸道感染而入院治療，下列護理措施何者不適當？",
+   "q": "佳佳，2 歲，患有心室中隔缺損（Ventricular Septal Defect, VSD），合併艾森曼格氏徵候群（Eisenmenger's syndrome），此次因上呼吸道感染而入院治療，下列護理措施何者不適當？",
    "o": [
     "儘可能採集中護理",
     "運用遊戲設計靜態活動",

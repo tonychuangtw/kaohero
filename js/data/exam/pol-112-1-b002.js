@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Icarus was the son of the ancient Greek architect, Daedalus, whose flying experience of being too close to the sunended in a _____.",
+   "q": "Icarus was the son of the ancient Greek architect, Daedalus, whose flying experience of being too close to the sun ended in a _____.",
    "o": [
     "category",
     "catalogue",

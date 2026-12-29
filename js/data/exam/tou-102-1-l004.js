@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Recently, extreme weather and climate events in the form of heat waves, droughts and floods seem to have becomethe norm rather than the ＿＿＿ .",
+   "q": "Recently, extreme weather and climate events in the form of heat waves, droughts and floods seem to have become the norm rather than the ＿＿＿ .",
    "o": [
     "condition",
     "objection",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "We have seen a marked increase in the number of visitors to the theme park, but cannot understand why the totalincome indicates ＿＿＿ .",
+   "q": "We have seen a marked increase in the number of visitors to the theme park, but cannot understand why the total income indicates ＿＿＿ .",
    "o": [
     "a demand",
     "a decline",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "How ＿＿＿ you feel if your best friends from high school mistook you for someone thirty years older at thereunion?",
+   "q": "How ＿＿＿ you feel if your best friends from high school mistook you for someone thirty years older at the reunion?",
    "o": [
     "would",
     "would have",

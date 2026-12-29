@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "dogs can assist customs officers in checking illegal drugs in the luggage of the passengers at theairport.",
+   "q": "dogs can assist customs officers in checking illegal drugs in the luggage of the passengers at the airport.",
    "o": [
     "Guide",
     "Hunting",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The customs value of imported goods subject to ad valorem duties will be determined and calculated onthe basis of the ＿＿＿ value.",
+   "q": "The customs value of imported goods subject to ad valorem duties will be determined and calculated on the basis of the ＿＿＿ value.",
    "o": [
     "transmission",
     "transparence",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "inspection technology uses technical machines such as X-ray imaging equipment to inspect cargowithout unloading the cargo.",
+   "q": "inspection technology uses technical machines such as X-ray imaging equipment to inspect cargo without unloading the cargo.",
    "o": [
     "Non-intensive",
     "Non-intrusive",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A passenger carrying luggage or goods for home and personal use into Taiwan is allowed to bring amaximum amount of ＿＿＿ alcoholic beverages.",
+   "q": "A passenger carrying luggage or goods for home and personal use into Taiwan is allowed to bring a maximum amount of ＿＿＿ alcoholic beverages.",
    "o": [
     "1 liter",
     "2 liters",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Arriving passengers shall ＿＿＿ to Customs via the Red Channel if they carry dutiable goods exceedingtheir duty-free exemption.",
+   "q": "Arriving passengers shall ＿＿＿ to Customs via the Red Channel if they carry dutiable goods exceeding their duty-free exemption.",
    "o": [
     "discuss",
     "defy",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Any person who smuggles import shall be imposed with a fine no more than ＿＿＿ the value of thecargoes in question.",
+   "q": "Any person who smuggles import shall be imposed with a fine no more than ＿＿＿ the value of the cargoes in question.",
    "o": [
     "twice",
     "three times",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "The duty-payer shall declare imported goods to Customs within ＿＿＿ days following the arrival date ofthe transportation means carrying such goods.",
+   "q": "The duty-payer shall declare imported goods to Customs within ＿＿＿ days following the arrival date of the transportation means carrying such goods.",
    "o": [
     "5",
     "10",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The duty-payer of the customs duty shall be the ＿＿＿ of the imported goods, the bearer of the bill oflanding, or the holder of the imported goods.",
+   "q": "The duty-payer of the customs duty shall be the ＿＿＿ of the imported goods, the bearer of the bill of landing, or the holder of the imported goods.",
    "o": [
     "consumer",
     "consignee",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "The articles imported for official use by diplomatic officials of foreign embassies stationed in the Republicof China are ＿＿＿ from customs duty.",
+   "q": "The articles imported for official use by diplomatic officials of foreign embassies stationed in the Republic of China are ＿＿＿ from customs duty.",
    "o": [
     "examined",
     "executed",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "For the necessity of suppressing smuggling, Customs may ＿＿＿ the suspect, witness and other personsconcerned.",
+   "q": "For the necessity of suppressing smuggling, Customs may ＿＿＿ the suspect, witness and other persons concerned.",
    "o": [
     "insure",
     "interpret",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "If the export price of a company’s product is lower than the price sold on the domestic market, then it iscalled ＿＿＿ .",
+   "q": "If the export price of a company’s product is lower than the price sold on the domestic market, then it is called ＿＿＿ .",
    "o": [
     "bribing",
     "dumpling",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "In the event that the untaxed goods carried by transports, the firm operating such a business shall beresponsible to ＿＿＿ any shortfall of the imported duty payable.",
+   "q": "In the event that the untaxed goods carried by transports, the firm operating such a business shall be responsible to ＿＿＿ any shortfall of the imported duty payable.",
    "o": [
     "make sure",
     "make after",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "arranges transport of goods as a carrier and issues own bills of lading but does not own or operatea major means of transport.",
+   "q": "arranges transport of goods as a carrier and issues own bills of lading but does not own or operate a major means of transport.",
    "o": [
     "The Carrier",
     "The Seller",
@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "the importers in the EU have to report the embedded emissions in goods imported during theprevious assigned time period of the calendar year, declaring direct and indirect emissions as well as anycarbon price effectively paid abroad.",
+   "q": "the importers in the EU have to report the embedded emissions in goods imported during the previous assigned time period of the calendar year, declaring direct and indirect emissions as well as any carbon price effectively paid abroad.",
    "o": [
     "On a daily basis",
     "On a weekly basis",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following Incoterms 2020 rule states that “the seller delivers the goods to the buyer whenthe goods are placed at the disposal of the buyer and cleared the taxes and duties of both export andimport”.",
+   "q": "Which of the following Incoterms 2020 rule states that “the seller delivers the goods to the buyer when the goods are placed at the disposal of the buyer and cleared the taxes and duties of both export and import”.",
    "o": [
     "Delivered at Place",
     "Delivered at Place Unloaded",
@@ -454,10 +454,10 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "type": "single",
    "q": "Which of following descriptions on CIF of Incoterms 2020 is correct?",
    "o": [
-    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading only,and seller should also clear the goods for export, but no obligation to clear the goods for import.",
-    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading tothe port of destination, and seller should also clear the goods for export, but no obligation to clear thegoods for import.",
-    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading tothe port of destination, and seller should also clear the goods for both export and import.",
-    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading tothe port of destination, and seller should not clear the goods for both export and import."
+    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading only, and seller should also clear the goods for export, but no obligation to clear the goods for import.",
+    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading to the port of destination, and seller should also clear the goods for export, but no obligation to clear the goods for import.",
+    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading to the port of destination, and seller should also clear the goods for both export and import.",
+    "The seller must buy insurance cover the risk of buyer of loss to the goods from the port of loading to the port of destination, and seller should not clear the goods for both export and import."
    ],
    "a": 1,
    "exp": "✅ (B) 依 Incoterms 2020，「CIF」（Cost, Insurance and Freight，運保費在內條件）規定賣方須替買方投保貨物自裝運港至目的港期間之滅失或毀損風險，並負責辦理出口通關，但無義務辦理進口通關。\n❌ (A) 保險保障範圍須涵蓋自裝運港「至目的港」，而非僅止於裝運港（from the port of loading only）。\n❌ (C) CIF 條件下賣方僅負責出口通關，不負責進口通關。\n❌ (D) CIF 條件下賣方必須負責辦理出口通關，並非進出口通關皆不負責。\n📚 出處：國貿條規 Incoterms 2020－運保費在內條件（CIF）"
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Customs Administration plays a vital role in expediting the international movement of goods. ＿＿＿ helpsthe Customs Administration in collaboration with relevant government agencies to assess the efficiency andeffectiveness of border clearance processes and to optimize trade facilitation.",
+   "q": "Customs Administration plays a vital role in expediting the international movement of goods. ＿＿＿ helpsthe Customs Administration in collaboration with relevant government agencies to assess the efficiency and effectiveness of border clearance processes and to optimize trade facilitation.",
    "o": [
     "World Meteorological Organization",
     "World Health Organization",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "gives the commercial particulars of the goods, such as transport document numbers, consignors,consignees, marks and numbers, number and kind of packages, descriptions and quantities of the goods,and may be used in place of the Cargo Declaration.",
+   "q": "gives the commercial particulars of the goods, such as transport document numbers, consignors, consignees, marks and numbers, number and kind of packages, descriptions and quantities of the goods, and may be used in place of the Cargo Declaration.",
    "o": [
     "Cargo Manifest",
     "Crew List",
@@ -496,10 +496,10 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "type": "single",
    "q": "Regarding “Import Duties and Taxes”, which of the following descriptions is correct?",
    "o": [
-    "Customs duties and all other taxes are collected on or in connection with the importation of goods, andalso including any charges collected by the Customs on behalf of other national authorities.",
-    "Customs duties and all other taxes are collected on or in connection with the exportation of goods, butnot including any charges collected by the Customs on behalf of other national authorities.",
-    "Customs duties and all other taxes are collected on or in connection with the exportation of goods, butalso including any charges collected by the Customs on behalf of other national authorities.",
-    "Customs duties and all other taxes are collected on or in connection with the importation of goods, butnot including any charges collected by the Customs on behalf of other national authorities."
+    "Customs duties and all other taxes are collected on or in connection with the importation of goods, and also including any charges collected by the Customs on behalf of other national authorities.",
+    "Customs duties and all other taxes are collected on or in connection with the exportation of goods, but not including any charges collected by the Customs on behalf of other national authorities.",
+    "Customs duties and all other taxes are collected on or in connection with the exportation of goods, but also including any charges collected by the Customs on behalf of other national authorities.",
+    "Customs duties and all other taxes are collected on or in connection with the importation of goods, but not including any charges collected by the Customs on behalf of other national authorities."
    ],
    "a": 3,
    "exp": "✅ (D) 依 WCO 國際關務詞彙表定義，「Import Duties and Taxes」（進口關稅及稅費）指因貨物進口或與進口相關而徵收之關稅及一切其他稅捐，但不包含海關代其他國家機關徵收之規費或費用。\n❌ (A) 錯誤在於將「海關代其他國家機關徵收之費用」計入進口關稅及稅費。\n❌ (B) 進口關稅及稅費係針對「進口」（importation）徵收，而非出口（exportation）。\n❌ (C) 同時誤寫為出口徵收且誤納代徵費用，兩項皆錯。\n📚 出處：WCO 國際關務詞彙表－進口關稅及稅費（Import Duties and Taxes）定義"
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "European Union introduces an environmental policy instrument designed to support the EU climateambitions of achieving a net reduction of greenhouse gas emissions of at least 55% by 2030 and ofreaching climate neutrality by 2050. Which of the followings is this policy instrument?",
+   "q": "European Union introduces an environmental policy instrument designed to support the EU climate ambitions of achieving a net reduction of greenhouse gas emissions of at least 55% by 2030 and of reaching climate neutrality by 2050. Which of the followings is this policy instrument?",
    "o": [
     "The Carton Binder Adjustment Mechanism (CBAM)",
     "The Carbon Binder Allocation Mechanism (CBAM)",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Article 15, Regulations Governing the Establishment and Management of Customs Brokers: In case ofthe cargoes eligible to be released through “C1” customs clearance mode, the hard copy of the CustomsDeclaration and its supporting documents should be properly filed in the customs broker's records withinthe required “preservation period”. How long is this “preservation period”?",
+   "q": "Article 15, Regulations Governing the Establishment and Management of Customs Brokers: In case of the cargoes eligible to be released through “C1” customs clearance mode, the hard copy of the Customs Declaration and its supporting documents should be properly filed in the customs broker's records within the required “preservation period”. How long is this “preservation period”?",
    "o": [
     "Six months",
     "Twelve months",
@@ -536,12 +536,12 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "According to the Articles 3 and 5, Regulations Governing Issuance of Certificates of Origin andCertificates of Processing, which of the followings is used to calculate the added value of products?",
+   "q": "According to the Articles 3 and 5, Regulations Governing Issuance of Certificates of Origin and Certificates of Processing, which of the followings is used to calculate the added value of products?",
    "o": [
     "(Export price of product - Prices of directly and indirectly imported raw materials and components) ÷Export price of product.",
-    "(Export price of product - Prices of directly and indirectly imported raw materials and components andlabor cost) ÷ Market price of product.",
-    "(Export price of product and freight - Prices of directly and indirectly imported raw materials andcomponents and freight) ÷ Export price of product.",
-    "(Export price of product and insurance - Prices of directly and indirectly imported raw materials andcomponents) ÷ Market price of product."
+    "(Export price of product - Prices of directly and indirectly imported raw materials and components and labor cost) ÷ Market price of product.",
+    "(Export price of product and freight - Prices of directly and indirectly imported raw materials and components and freight) ÷ Export price of product.",
+    "(Export price of product and insurance - Prices of directly and indirectly imported raw materials and components) ÷ Market price of product."
    ],
    "a": 0,
    "exp": "✅ (A) 依原產地證明書及加工證明書管理辦法規定，認定輸出貨品實質轉型之附加價值率計算公式為：「（貨品出口價格 FOB － 直、間接進口原材料及零件價格 CIF）÷ 貨品出口價格 FOB」，與 (A) 完全一致。\n❌ (B) 公式分子不扣除人工成本（labor cost），且分母為出口價格而非市場價格（market price）。\n❌ (C) 分子不額外加計或扣除運費（freight），出口價格採 FOB、進口料件採 CIF 計價。\n❌ (D) 分子不另加保險費（insurance），且分母應為出口價格而非市場價格。\n📚 出處：原產地證明書及加工證明書管理辦法－實質轉型附加價值率公式"
@@ -550,12 +550,12 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Article 11 of Regulations Governing Customs Clearance Procedures for Air Express Consignmentsregulates that the Import express consignments shall be classified according to their natures and values.Which of the followings is correct?",
+   "q": "Article 11 of Regulations Governing Customs Clearance Procedures for Air Express Consignments regulates that the Import express consignments shall be classified according to their natures and values. Which of the followings is correct?",
    "o": [
-    "The import low-value duty-free consignment: with a Customs value not more than 4,000 NT; Theimport high-value: exceeding 30,000 NT",
-    "The import low-value duty-free consignment: with a Customs value not more than 3,000 NT; Theimport high-value: exceeding 40,000 NT",
-    "The import low-value duty-free consignment: with a Customs value not more than 2,000 NT; Theimport high-value: exceeding 50,000 NT",
-    "The import low-value duty-free consignment: with a Customs value not more than 1,000 NT; Theimport high-value: exceeding 60,000 NT"
+    "The import low-value duty-free consignment: with a Customs value not more than 4,000 NT; The import high-value: exceeding 30,000 NT",
+    "The import low-value duty-free consignment: with a Customs value not more than 3,000 NT; The import high-value: exceeding 40,000 NT",
+    "The import low-value duty-free consignment: with a Customs value not more than 2,000 NT; The import high-value: exceeding 50,000 NT",
+    "The import low-value duty-free consignment: with a Customs value not more than 1,000 NT; The import high-value: exceeding 60,000 NT"
    ],
    "a": 2,
    "exp": "✅ (C) 依空運快遞貨物通關辦法進口快遞貨物分類規定，進口低價免稅快遞貨物（X2）為完稅價格新臺幣「2,000 元以下」，進口高價快遞貨物（X4）為完稅價格「超過新臺幣 50,000 元」（須採一般正式報單通關）。\n❌ (A) 低價免稅門檻並非 4,000 元，高價門檻亦非 30,000 元。\n❌ (B) 免稅門檻已由過去 3,000 元調降為 2,000 元，且高價門檻為 50,000 元而非 40,000 元。\n❌ (D) 低價免稅門檻非 1,000 元，高價門檻亦非 60,000 元。\n📚 出處：空運快遞貨物通關辦法－進口快遞貨物分類與完稅價格門檻"
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['cbr-113-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to Regulations Governing Customs Clearance Procedures for Maritime Express Consignments,shipments with gross weight of more than ＿＿＿ kg packed in a single package is not allowed to be clearedthrough the Maritime Express Consignments; and containers loaded with maritime express consignmentsshall be unloaded and warehoused within ＿＿＿ working days.",
+   "q": "According to Regulations Governing Customs Clearance Procedures for Maritime Express Consignments, shipments with gross weight of more than ＿＿＿ kg packed in a single package is not allowed to be cleared through the Maritime Express Consignments; and containers loaded with maritime express consignments shall be unloaded and warehoused within ＿＿＿ working days.",
    "o": [
     "60 kg and 2 working days",
     "60 kg and 3 working days",

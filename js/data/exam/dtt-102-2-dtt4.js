@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下顎由乳齒列進入到恆齒列後，不足之空間在多少毫米（mm）以內，便可利用舌側弧線（lingual holdingarch）觀察？",
+   "q": "下顎由乳齒列進入到恆齒列後，不足之空間在多少毫米（mm）以內，便可利用舌側弧線（lingual holding arch）觀察？",
    "o": [
     "2",
     "4",

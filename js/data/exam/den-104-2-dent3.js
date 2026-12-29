@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "依據Löe and Silness（1965）對gingival index的定義，當有牙周探測流血（bleeding onprobing）的分數為？",
+   "q": "依據Löe and Silness（1965）對gingival index的定義，當有牙周探測流血（bleeding on probing）的分數為？",
    "o": [
     "0",
     "1",

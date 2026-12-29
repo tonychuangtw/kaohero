@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "¿Cuál es el nombre de la siguiente actividad: moverse por el agua moviendo los brazos y laspiernas y sin tocar el fondo?",
+   "q": "¿Cuál es el nombre de la siguiente actividad: moverse por el agua moviendo los brazos y las piernas y sin tocar el fondo?",
    "o": [
     "Pescar.",
     "Broncear.",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "-¿Vas a acostarte ya? Si es muy temprano...\n-Es que me he levantado a las seis, he tenido dos exámenes y cuatro horas de clase. ¡ Estoy hechopolvo!",
+   "q": "-¿Vas a acostarte ya? Si es muy temprano...\n-Es que me he levantado a las seis, he tenido dos exámenes y cuatro horas de clase. ¡ Estoy hecho polvo!",
    "o": [
     "Estoy agotado.",
     "Estoy furioso.",

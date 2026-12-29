@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "某人對他的醫師相當依賴，覺得自己的健康主要掌控在醫師手中，此人之健康決控（healthlocus of control, HLOC）屬於下列那一種？",
+   "q": "某人對他的醫師相當依賴，覺得自己的健康主要掌控在醫師手中，此人之健康決控（health locus of control, HLOC）屬於下列那一種？",
    "o": [
     "內在的健康決控（internal HLOC）",
     "權力他人的健康決控（powerful other HLOC）",

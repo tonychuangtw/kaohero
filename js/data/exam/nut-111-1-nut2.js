@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "若一份水煮 red potato 於熱的時候食用，其升糖指數（glycemic index, GI）為 80，則同樣水煮 redpotato 冷藏後食用，其 GI 值較可能為下列何者？",
+   "q": "若一份水煮 red potato 於熱的時候食用，其升糖指數（glycemic index, GI）為 80，則同樣水煮 red potato 冷藏後食用，其 GI 值較可能為下列何者？",
    "o": [
     "30",
     "60",

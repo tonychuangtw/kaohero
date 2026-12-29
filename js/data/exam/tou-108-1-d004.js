@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Brilliant sunshine, strong wind, and sapphire oceans create an ideal environment for a variety ofwater activities, except ＿＿＿ .",
+   "q": "Brilliant sunshine, strong wind, and sapphire oceans create an ideal environment for a variety of water activities, except ＿＿＿ .",
    "o": [
     "windsurfing",
     "snorkeling",

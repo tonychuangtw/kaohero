@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "o": [
     "周圍界線清楚之放射線透過性病變（well-defined radiolucent lesion）",
     "周圍界線不清楚之放射線透過性病變（ill-defined radiolucent lesion）",
-    "周圍界線清楚之放射線透過性及不透過性混合病變（well-defined radiolucent and radiopaque mixedlesion）",
+    "周圍界線清楚之放射線透過性及不透過性混合病變（well-defined radiolucent and radiopaque mixed lesion）",
     "周圍界線清楚之放射線不透過性病變（well-defined radiopaque lesion）"
    ],
    "a": 0,

@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt5'] = {
    "o": [
     "新生兒的夾角約為150度～160度",
     "隨著年齡增長，此夾角在成人時期較孩童時期小",
-    "此夾角若太大（>135度）則為髖內翻（coxa vara），若太小（<120度）則為髖外翻（coxavalga）",
+    "此夾角若太大（>135度）則為髖內翻（coxa vara），若太小（<120度）則為髖外翻（coxa valga）",
     "若兩側夾角不同時，將會出現結構性長短腳，常以測量髂嵴（iliac crest）至股骨大轉子的距離來比較兩側的差異"
    ],
    "a": 2,
@@ -922,9 +922,9 @@ window.APP_EXAM_PAPERS['pt-114-1-pt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "足底筋膜炎與足跟墊症候群（heel pad syndrome）患者的主訴都是足跟蹠部疼痛（plantar heelpain）；其壓痛點（tender point）分別靠近何處？",
+   "q": "足底筋膜炎與足跟墊症候群（heel pad syndrome）患者的主訴都是足跟蹠部疼痛（plantar heel pain）；其壓痛點（tender point）分別靠近何處？",
    "o": [
-    "跟骨內粗隆（medial tuberosity of calcaneus）；跟骨下粗隆（inferior tuberosity ofcalcaneus）",
+    "跟骨內粗隆（medial tuberosity of calcaneus）；跟骨下粗隆（inferior tuberosity of calcaneus）",
     "跟骨內粗隆（medial tuberosity of calcaneus）；足跟墊中心點（center of heel pad）",
     "足跟墊中心點（center of heel pad）；跟骨內粗隆（medial tuberosity of calcaneus）",
     "足跟墊中心點（center of heel pad）；跟骨下粗隆（inferior tuberosity of calcaneus）"

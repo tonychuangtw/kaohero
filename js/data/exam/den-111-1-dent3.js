@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "以直接複合樹脂貼面復形上顎門牙時，若牙齒齒頸部(下圖１處)有明顯變色情形，使用不透明色澤（opaqueshade），齒頸部色澤（cervical shade），主體色澤（body shade）和半透明色澤（translucent shade）等複合樹脂，應採用下列何者選擇以達美觀效果？",
+   "q": "以直接複合樹脂貼面復形上顎門牙時，若牙齒齒頸部(下圖１處)有明顯變色情形，使用不透明色澤（opaque shade），齒頸部色澤（cervical shade），主體色澤（body shade）和半透明色澤（translucent shade）等複合樹脂，應採用下列何者選擇以達美觀效果？",
    "o": [
     "2：齒頸部色澤，3：不透明色澤，4：主體色澤，5：半透明色澤",
     "2：不透明色澤，3：齒頸部色澤，4：主體色澤，5：半透明色澤",

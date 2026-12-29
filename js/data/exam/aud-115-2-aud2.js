@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "承上題 ，接下來聽力師可進行那些聽力學測驗組合以證實心中假設？①ABR ②OAE ③speechtest ④Stenger test",
+   "q": "承上題 ，接下來聽力師可進行那些聽力學測驗組合以證實心中假設？①ABR ②OAE ③speech test ④Stenger test",
    "o": [
     "僅①③",
     "僅②③",

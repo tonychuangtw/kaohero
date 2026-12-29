@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['tcm-107-1-cmc3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "梨狀肌症候群（Piriformis syndrome）為髂部扭閃時，髖關節急劇外旋，梨狀肌猛烈收縮，或髖關節突然內收、內旋，使梨狀肌受牽拉，均可使梨狀肌受傷。對於梨狀肌症候群的理學檢查法，下列選項何者正確？①Lasegue Sign ②SLRT（Straight Leg Raising Test） ③Freiberg Sign ④Pacesign ⑤FAIR test",
+   "q": "梨狀肌症候群（Piriformis syndrome）為髂部扭閃時，髖關節急劇外旋，梨狀肌猛烈收縮，或髖關節突然內收、內旋，使梨狀肌受牽拉，均可使梨狀肌受傷。對於梨狀肌症候群的理學檢查法，下列選項何者正確？①Lasegue Sign ②SLRT（Straight Leg Raising Test） ③Freiberg Sign ④Pace sign ⑤FAIR test",
    "o": [
     "僅①②③④",
     "僅②④⑤",

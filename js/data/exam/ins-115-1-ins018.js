@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['ins-115-1-ins018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "財產保險標的建築物投保時，查勘人員會對建築物最大可能的損失加以估計。關於 ProbableMaximum Loss（可能最大損失）與 Maximum Possible Loss（最大可能損失），下列敘述何者正確？①Probable Maximum Loss 是主觀性可能最大損失，Maximum Possible Loss 是客觀性最大可能損失 ②以損失金額加以區別，Maximum Possible Loss 損失金額較小，Probable Maximum Loss 損失金額較大 ③Probable Maximum Loss 是假定建物自有的防護系統和外在公設消防設施正常運作下的可能最大損失 ④Maximum Possible Loss 是假定建物自有的防護系統和外在公設消防設施均無法正常操作而未發揮預期功能下的最大可能損失",
+   "q": "財產保險標的建築物投保時，查勘人員會對建築物最大可能的損失加以估計。關於 Probable Maximum Loss（可能最大損失）與 Maximum Possible Loss（最大可能損失），下列敘述何者正確？①Probable Maximum Loss 是主觀性可能最大損失，Maximum Possible Loss 是客觀性最大可能損失 ②以損失金額加以區別，Maximum Possible Loss 損失金額較小，Probable Maximum Loss 損失金額較大 ③Probable Maximum Loss 是假定建物自有的防護系統和外在公設消防設施正常運作下的可能最大損失 ④Maximum Possible Loss 是假定建物自有的防護系統和外在公設消防設施均無法正常操作而未發揮預期功能下的最大可能損失",
    "o": [
     "①③",
     "②④",

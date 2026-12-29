@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列措施何者有助於增進成果研究（outcome research）的品質？①採用病例控制研究設計（case-control studydesign） ②給予各研究變項之操作型定義 ③使用良好效度之評估工具",
+   "q": "下列措施何者有助於增進成果研究（outcome research）的品質？①採用病例控制研究設計（case-control study design） ②給予各研究變項之操作型定義 ③使用良好效度之評估工具",
    "o": [
     "①②③",
     "僅①②",

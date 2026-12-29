@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依據聯合國大會決議通過《安全、有序及正常移徙之全球契約》（Global Compact for Safe, Orderlyand Regular Migration）的要求，在收集和利用準確分類資料作為基於證據政策的依據方面，要求及時提供移民各個階段的準確資訊，下列何項不屬於此等要求的作為？",
+   "q": "依據聯合國大會決議通過《安全、有序及正常移徙之全球契約》（Global Compact for Safe, Orderly and Regular Migration）的要求，在收集和利用準確分類資料作為基於證據政策的依據方面，要求及時提供移民各個階段的準確資訊，下列何項不屬於此等要求的作為？",
    "o": [
     "推廣一個集中和公開的國家網站，提供正常移民管道資訊",
     "通過聯合資料庫、線上平臺等交流移民趨勢的資訊",

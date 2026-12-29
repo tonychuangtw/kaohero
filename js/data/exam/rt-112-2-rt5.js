@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "何者不是急性呼吸窘迫症候群病人在加護病房治療後，發生重症神經或肌肉病變（critical illness neuropathy ormyopathy）的危險因子？",
+   "q": "何者不是急性呼吸窘迫症候群病人在加護病房治療後，發生重症神經或肌肉病變（critical illness neuropathy or myopathy）的危險因子？",
    "o": [
     "長期臥床",
     "革蘭氏陰性菌血症",

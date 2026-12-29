@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "The top-rated luxury hotel is located in downtown Chicago, so it is very convenient and is equipped with allof the _____.",
+   "q": "The top-rated luxury hotel is located in downtown Chicago, so it is very convenient and is equipped with all of the _____.",
    "o": [
     "creatures",
     "amenities",

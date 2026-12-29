@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Gentamicin 如依傳統給藥方式，有關 loading dose 之敘述，下列何者正確？〔註：IBW: ideal bodyweight；TBW: total body weight〕",
+   "q": "Gentamicin 如依傳統給藥方式，有關 loading dose 之敘述，下列何者正確？〔註：IBW: ideal body weight；TBW: total body weight〕",
    "o": [
     "須依照腎功能調整",
     "體重過輕者需要依照 IBW",

@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "根據 Natalie Rogers（1993）的整理，下列何者屬於個人中心表達性藝術治療（person-centered expressive artstherapy）的要素？",
+   "q": "根據 Natalie Rogers（1993）的整理，下列何者屬於個人中心表達性藝術治療（person-centered expressive arts therapy）的要素？",
    "o": [
     "人生動盪（vicissitude in life）",
     "有限的條件（limited conditions）",

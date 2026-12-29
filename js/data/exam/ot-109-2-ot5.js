@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列針對美國雙層次教育模式（two-tiered model of education）與多層次教育模式（multitiered model ofeducation）之描述，何者錯誤？",
+   "q": "下列針對美國雙層次教育模式（two-tiered model of education）與多層次教育模式（multitiered model of education）之描述，何者錯誤？",
    "o": [
     "雙層次教育模式所提及的雙層次分別是普通教育層級與特殊教育層級",
     "雙層次教育模式中的兩個層級，學生比率分別為85%與15%",

@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一名60歲左側偏癱中風個案，於Fugl-Meyer Motor Assessment中的「手部握拳（handmass flexion）」 項目，左手僅能些微握拳，無法完全握緊。此一項目評定為幾分？",
+   "q": "一名60歲左側偏癱中風個案，於Fugl-Meyer Motor Assessment中的「手部握拳（hand mass flexion）」 項目，左手僅能些微握拳，無法完全握緊。此一項目評定為幾分？",
    "o": [
     "0",
     "1",

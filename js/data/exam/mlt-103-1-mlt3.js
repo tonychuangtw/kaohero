@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在一個典型之酵素反應之受質或反應物吸光值與反應時間的關係圖中，會先後有遲滯期（lagphase）、直線期（linear phase）及受質耗盡期（substrate-depletion phase）三個區間。欲測定酵素之活性，應求得那一個區間之吸光值的變化速率以計算之？",
+   "q": "在一個典型之酵素反應之受質或反應物吸光值與反應時間的關係圖中，會先後有遲滯期（lag phase）、直線期（linear phase）及受質耗盡期（substrate-depletion phase）三個區間。欲測定酵素之活性，應求得那一個區間之吸光值的變化速率以計算之？",
    "o": [
     "遲滯期（lag phase）",
     "直線期（linear phase）",

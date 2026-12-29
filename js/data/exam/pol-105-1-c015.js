@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "One of the duties that the R.O.C. Coast Guard has to carry out in R.O.C. Exclusive Economic Zone (E.E.Z.) is tostop illegal activities of ＿＿＿ waste in E.E.Z.",
+   "q": "One of the duties that the R.O.C. Coast Guard has to carry out in R.O.C. Exclusive Economic Zone (E.E.Z.) is to stop illegal activities of ＿＿＿ waste in E.E.Z.",
    "o": [
     "collecting",
     "containing",

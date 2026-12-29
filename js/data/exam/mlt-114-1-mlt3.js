@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "採取血液進行下列那一種檢測時，常使用酸洗管（acid-washed containers）及矽鋼針頭（silanized steelneedle）？",
+   "q": "採取血液進行下列那一種檢測時，常使用酸洗管（acid-washed containers）及矽鋼針頭（silanized steel needle）？",
    "o": [
     "錳",
     "鈣",

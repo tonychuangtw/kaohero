@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於嗓音的客觀性評量？①Voice Outcome Survey（VOS） ②GRBAS scale ③meanairflow rate ④harmonics-to-noise ratio（HNR） ⑤shimmer ⑥phonation threshold pressure（PTP）",
+   "q": "下列何者屬於嗓音的客觀性評量？①Voice Outcome Survey（VOS） ②GRBAS scale ③mean airflow rate ④harmonics-to-noise ratio（HNR） ⑤shimmer ⑥phonation threshold pressure（PTP）",
    "o": [
     "①②④⑥",
     "③④⑤⑥",

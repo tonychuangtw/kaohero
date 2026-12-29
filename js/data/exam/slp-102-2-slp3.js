@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "根據 Klee（1992）、Watkins, Kelly, Harbers 與 Hollis（1995）的研究，如欲了解語言障礙兒童的詞彙多樣性，下列何種測量指標最具敏感性？①總句數（number of total sentences） ②平均語段長度（meanlength of utterances） ③總詞數（number of total words） ④相異詞數（number of different words） ⑤總迷走語數（total number of mazes）",
+   "q": "根據 Klee（1992）、Watkins, Kelly, Harbers 與 Hollis（1995）的研究，如欲了解語言障礙兒童的詞彙多樣性，下列何種測量指標最具敏感性？①總句數（number of total sentences） ②平均語段長度（mean length of utterances） ③總詞數（number of total words） ④相異詞數（number of different words） ⑤總迷走語數（total number of mazes）",
    "o": [
     "①②",
     "③④",
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "o": [
     "兩者都屬於「情境教學法」（milieu teaching）",
     "在「隨機教學法」中，兒童須先以口語或非口語的形式開啟話題；「指示引導法」則由語言治療師針對兒童感興趣的環境事物開啟話題",
-    "無論使用「隨機教學法」或「指示引導法」，語言治療師只須以兒童為中心為治療導向（follow thechild’s lead）即可，不須刻意控制或安排治療情境",
+    "無論使用「隨機教學法」或「指示引導法」，語言治療師只須以兒童為中心為治療導向（follow the child’s lead）即可，不須刻意控制或安排治療情境",
     "「隨機教學法」的治療目標比「指示引導法」的治療目標訂定得更為明確"
    ],
    "a": 2,

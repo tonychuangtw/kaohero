@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Khi bạn giới thiệu với khách du lịch rằng “Chợ Wufenpu Đài Bắc là chợ bán buôn quần áo từ bình dân chođến cao cấp, chủng loại rất phong phú.”, và khách nói rằng “Phong với phú gì.”, thì có nghĩa là khách chorằng ＿＿＿ .",
+   "q": "Khi bạn giới thiệu với khách du lịch rằng “Chợ Wufenpu Đài Bắc là chợ bán buôn quần áo từ bình dân cho đến cao cấp, chủng loại rất phong phú.”, và khách nói rằng “Phong với phú gì.”, thì có nghĩa là khách cho rằng ＿＿＿ .",
    "o": [
     "rất phong phú",
     "không phong phú",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Trong giờ ăn, hướng dẫn viên du lịch thường “chạy đôn chạy đáo” như nhân viên của quán, xem còn thiếumón gì chưa bưng lên, rồi phải để mắt coi khách ăn có ngon miệng không. “Chạy đôn chạy đáo.” có nghĩalà ＿＿＿ .",
+   "q": "Trong giờ ăn, hướng dẫn viên du lịch thường “chạy đôn chạy đáo” như nhân viên của quán, xem còn thiếu món gì chưa bưng lên, rồi phải để mắt coi khách ăn có ngon miệng không. “Chạy đôn chạy đáo.” có nghĩa là ＿＿＿ .",
    "o": [
     "chạy ngược chạy xuôi",
     "chạy thầy chạy thuốc",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Năm ＿＿＿ , Việt Nam bắt đầu thực hiện chính sách đổi mới, và Đài Loan đã trở thành nhà đầu tư nướcngoài đầu tiên tại Việt Nam.",
+   "q": "Năm ＿＿＿ , Việt Nam bắt đầu thực hiện chính sách đổi mới, và Đài Loan đã trở thành nhà đầu tư nước ngoài đầu tiên tại Việt Nam.",
    "o": [
     "1976",
     "1981",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Trong những năm cuối thập kỷ 1990, chính phủ Đài Loan đã đưa ra “chính sách hướng Nam”, chính sáchnày nhằm tăng cường quan hệ thương mại và đầu tư với ＿＿＿ .",
+   "q": "Trong những năm cuối thập kỷ 1990, chính phủ Đài Loan đã đưa ra “chính sách hướng Nam”, chính sách này nhằm tăng cường quan hệ thương mại và đầu tư với ＿＿＿ .",
    "o": [
     "Nam Mỹ",
     "Nam Phi",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "“Thành phố Cao Hùng không chỉ là một thành phố công nghiệp, mà còn là một thành phố du lịch xinh đẹp.”có nghĩa là:",
+   "q": "“Thành phố Cao Hùng không chỉ là một thành phố công nghiệp, mà còn là một thành phố du lịch xinh đẹp.” có nghĩa là:",
    "o": [
     "Thành phố Cao Hùng chỉ là một thành phố công nghiệp.",
     "Thành phố Cao Hùng chỉ là một thành phố du lịch.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "“Trái đất là ngôi nhà chung của chúng ta, bảo vệ môi trường chính là đang bảo vệ bản thân chúng ta, đểgiảm thiểu ô nhiễm môi trường, chúng ta nên tập thói quen tiết kiệm, tiết kiệm nước, tiết kiệm giấy …….”,tiết kiệm dùng giấy chủ yếu là vì:",
+   "q": "“Trái đất là ngôi nhà chung của chúng ta, bảo vệ môi trường chính là đang bảo vệ bản thân chúng ta, để giảm thiểu ô nhiễm môi trường, chúng ta nên tập thói quen tiết kiệm, tiết kiệm nước, tiết kiệm giấy …….”,tiết kiệm dùng giấy chủ yếu là vì:",
    "o": [
     "Hạn chế dùng nước",
     "Thay đổi trái đất",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Dù phải thi đấu trên sân khách nhưng đội tuyển Việt Nam đã đánh bại đối thủ ở những phút cuối cùng củatrận đấu.",
+   "q": "Dù phải thi đấu trên sân khách nhưng đội tuyển Việt Nam đã đánh bại đối thủ ở những phút cuối cùng của trận đấu.",
    "o": [
     "儘管必須在客場比賽，但是越南代表隊已經在比賽的最後幾分鐘輸給了對手。",
     "儘管必須跟客人在場上比賽，但是越南代表隊已經在比賽最後幾分鐘打敗對手。",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Từ khi Việt Nam và Đài Loan ký kết Bản ghi nhớ về hợp tác trong lĩnh vực du lịch đến nay, số lượng dukhách Việt Nam tới Đài Loan tham quan, du lịch ＿＿＿ .",
+   "q": "Từ khi Việt Nam và Đài Loan ký kết Bản ghi nhớ về hợp tác trong lĩnh vực du lịch đến nay, số lượng du khách Việt Nam tới Đài Loan tham quan, du lịch ＿＿＿ .",
    "o": [
     "đã giảm mạnh",
     "đã tăng mạnh",

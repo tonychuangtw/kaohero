@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "以3碼方式標示的牙科切削型的手動器械，各碼依序代表下列何者？ ①刃寬（blade width） ② 刃長（bladelength） ③刃角（blade angle） ④切緣角（cutting edge angle）",
+   "q": "以3碼方式標示的牙科切削型的手動器械，各碼依序代表下列何者？ ①刃寬（blade width） ② 刃長（blade length） ③刃角（blade angle） ④切緣角（cutting edge angle）",
    "o": [
     "①②③",
     "②③①",

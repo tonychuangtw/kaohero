@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psya001'] = {
    "o": [
     "錯誤信念作業（false-belief task）的結果發現，3 歲兒童還不能理解他人關於物體的欲求（desire）",
     "6 歲自閉症兒童具有基本的心智理論能力，能夠理解他人表情和內心情緒感受可能會不一致",
-    "5 歲兒童能理解他人找尋物體時，是依據個人對物體的欲求（desire）而非物體位置的信念（truebelief）",
+    "5 歲兒童能理解他人找尋物體時，是依據個人對物體的欲求（desire）而非物體位置的信念（true belief）",
     "使用違反預期（violation-of-expectation paradigm）的研究發現，15 個月大嬰兒理解他人具有錯誤信念（false belief）"
    ],
    "a": 3,

@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5thed., WHO, 2013）中，使用之 Community Periodontal Index（CPI）modified，下列敘述那些正確？①檢查所有牙齒 ②只檢查6顆指標牙齒 ③分別記錄牙齦出血與牙周囊袋深度 ④記錄牙結石",
+   "q": "有關世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed., WHO, 2013）中，使用之 Community Periodontal Index（CPI）modified，下列敘述那些正確？①檢查所有牙齒 ②只檢查6顆指標牙齒 ③分別記錄牙齦出血與牙周囊袋深度 ④記錄牙結石",
    "o": [
     "①③",
     "①④",

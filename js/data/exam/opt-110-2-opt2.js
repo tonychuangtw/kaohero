@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "若一平行光源由一鏡片之左方發出，此鏡片之度數為+5.00DS/-2.00DC×090，則其最小模糊圈（circle ofleast confusion）應位於下列何處？",
+   "q": "若一平行光源由一鏡片之左方發出，此鏡片之度數為+5.00DS/-2.00DC×090，則其最小模糊圈（circle of least confusion）應位於下列何處？",
    "o": [
     "鏡片右方 33.33 cm 處",
     "鏡片左方 33.33 cm 處",

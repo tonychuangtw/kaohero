@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['psy-105-1-psya003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在心理衡鑑報告中，呈現何種功能可作為評估個案各項人格變項的整體性參考架構（general frame ofreference）？",
+   "q": "在心理衡鑑報告中，呈現何種功能可作為評估個案各項人格變項的整體性參考架構（general frame of reference）？",
    "o": [
     "社交",
     "智力",

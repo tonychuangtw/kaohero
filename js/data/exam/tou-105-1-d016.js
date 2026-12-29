@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Kalau berlakunya kemalangan jalan raya di Taiwan, saya harus menelefon kepada pihak polis, saya harustekan digit ＿＿＿ .",
+   "q": "Kalau berlakunya kemalangan jalan raya di Taiwan, saya harus menelefon kepada pihak polis, saya harus tekan digit ＿＿＿ .",
    "o": [
     "sembilan dua satu",
     "kosong lapan kosong",

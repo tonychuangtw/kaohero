@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "“You violate the rule of the ____ into the ROC territorial sea. By law, I will have you arrested and seize theship. ”",
+   "q": "“You violate the rule of the ____ into the ROC territorial sea. By law, I will have you arrested and seize the ship. ”",
    "o": [
     "illegal entry",
     "innocent passage",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A vessel engaged in laying, servicing or picking up a navigation mark, submarine cable, or pipe line shallbe regarded as a vessel _____.",
+   "q": "A vessel engaged in laying, servicing or picking up a navigation mark, submarine cable, or pipe line shall be regarded as a vessel _____.",
    "o": [
     "underway",
     "restricted in her ability to maneuver",

@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於算術式 5－4／（3＊2）＋1 的二元樹表示法（expression tree），其樹根（root）、樹根左子（root's leftchild）及樹根右子（root's right child）等節點所存之值分別為何？",
+   "q": "關於算術式 5－4／（3＊2）＋1 的二元樹表示法（expression tree），其樹根（root）、樹根左子（root's left child）及樹根右子（root's right child）等節點所存之值分別為何？",
    "o": [
     "樹根為＋，樹根左子為／，樹根右子為 1",
     "樹根為－，樹根左子為 5，樹根右子為／",

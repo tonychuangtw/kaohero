@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nur-114-1-nur2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為執行一次就自動失效的醫囑？①Dulcolax 1 # supp. HS ②Ketoprofen 1 amp. I.M.STAT ③Valium 1 # P.O. HS SOS ④Demerol 40 mg I.M. Q6H PRN",
+   "q": "下列何者為執行一次就自動失效的醫囑？①Dulcolax 1 # supp. HS ②Ketoprofen 1 amp. I.M. STAT ③Valium 1 # P.O. HS SOS ④Demerol 40 mg I.M. Q6H PRN",
    "o": [
     "①③",
     "①④",

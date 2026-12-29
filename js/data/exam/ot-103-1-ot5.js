@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot5'] = {
     "最常見的手動輪椅是後輪較大的輪椅",
     "後輪較大的手推輪椅比前輪較大的手推輪椅推起來省力",
     "前輪較大的輪椅比後輪較大的輪椅更容易接近環境（access of the environment）",
-    "若輪椅的椅子太深，會造成骨盆前傾的姿勢（anterior tilt position），而出現圓背（roundback）坐姿"
+    "若輪椅的椅子太深，會造成骨盆前傾的姿勢（anterior tilt position），而出現圓背（round back）坐姿"
    ],
    "a": 0,
    "exp": "✅ (A) 臨床上最常見的手動輪椅為後輪較大（後輪驅動）型式，兼顧推動效率與操控。\n❌ (B) 前輪較大的輪椅在一般平面推起來較省力，敘述相反。\n❌ (C) 後輪較大的輪椅軸距與迴轉半徑較小，反而較易接近環境。\n❌ (D) 椅座太深會造成骨盆後傾（posterior tilt）與圓背，而非前傾。\n📚 出處：小兒職能治療學；兒童手動輪椅選用與坐姿生物力學"
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是職能治療正規工具（legitimate tool）中，意識的運用自我（conscious use ofself）的原則？",
+   "q": "下列何者不是職能治療正規工具（legitimate tool）中，意識的運用自我（conscious use of self）的原則？",
    "o": [
     "建立愉快的治療關係",
     "治療師將自己視為擺位的輔具之一",

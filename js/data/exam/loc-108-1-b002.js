@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Although wearable devices like smart watches and fitness wristbands are cool, they may be hackedand ＿＿＿ information of users’ ATM passwords or PIN.",
+   "q": "Although wearable devices like smart watches and fitness wristbands are cool, they may be hacked and ＿＿＿ information of users’ ATM passwords or PIN.",
    "o": [
     "flee",
     "kick",

@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psyb001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某男士正在戒菸，一直還沒有成功，對於自身抽菸的行為感到困擾，他知道抽菸是不利健康的習慣。他的配偶、孩子和家庭醫師都明確對他表示戒菸對自身和家人的健康非常重要。根據規畫行為論（theory ofplanned behavior，Ajzen，1985），干擾此男士戒菸行為意圖（behavioral intention）的可能原因為下列何者？",
+   "q": "某男士正在戒菸，一直還沒有成功，對於自身抽菸的行為感到困擾，他知道抽菸是不利健康的習慣。他的配偶、孩子和家庭醫師都明確對他表示戒菸對自身和家人的健康非常重要。根據規畫行為論（theory of planned behavior，Ajzen，1985），干擾此男士戒菸行為意圖（behavioral intention）的可能原因為下列何者？",
    "o": [
     "主觀規範（subjective norms）",
     "知覺到的行為控制力（perceived behavioral control）",

@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一個電壓 v 對時間 t 的函數為 v(t) = 20 + 5 sin(2πft) V，f=60 Hz。求其 AC 信號的均方根值（root meansquare value）：",
+   "q": "一個電壓 v 對時間 t 的函數為 v(t) = 20 + 5 sin(2πft) V，f=60 Hz。求其 AC 信號的均方根值（root mean square value）：",
    "o": [
     "3.54 伏特",
     "5 伏特",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "正常情況下，有關肺特異順應性（specific compliance）的敘述，何者正確？①以其功能肺餘量（functional residual capacity）為校正值 ②以其肺活量（vital capacity）為校正值 ③成人與嬰兒的肺特異順應性相同 ④成人肺特異順應性大於嬰兒 ⑤以其潮氣容積（tidalvolume）為校正值 ⑥成人肺特異順應性小於嬰兒",
+   "q": "正常情況下，有關肺特異順應性（specific compliance）的敘述，何者正確？①以其功能肺餘量（functional residual capacity）為校正值 ②以其肺活量（vital capacity）為校正值 ③成人與嬰兒的肺特異順應性相同 ④成人肺特異順應性大於嬰兒 ⑤以其潮氣容積（tidal volume）為校正值 ⑥成人肺特異順應性小於嬰兒",
    "o": [
     "僅⑤⑥",
     "僅②④",

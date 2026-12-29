@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "正常人在呼吸 room air 時，抽動脈血做氣體分析，但抽血針筒（syringe）內有明顯大氣泡（airbubble），對結果有何影響？①PCO₂偏高 ②PCO₂偏低 ③PO₂偏高 ④PO₂偏低",
+   "q": "正常人在呼吸 room air 時，抽動脈血做氣體分析，但抽血針筒（syringe）內有明顯大氣泡（air bubble），對結果有何影響？①PCO₂偏高 ②PCO₂偏低 ③PO₂偏高 ④PO₂偏低",
    "o": [
     "僅①③",
     "僅①④",

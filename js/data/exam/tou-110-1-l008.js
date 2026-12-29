@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "En Nochebuena mucha gente celebra con una cena especial en casa con los familiares, después va ala iglesia y canta ＿＿＿ .",
+   "q": "En Nochebuena mucha gente celebra con una cena especial en casa con los familiares, después va a la iglesia y canta ＿＿＿ .",
    "o": [
     "zarzuela",
     "sevillanas",

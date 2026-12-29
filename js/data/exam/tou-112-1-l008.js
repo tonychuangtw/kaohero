@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A: Buenas tardes, quería reservar una mesa para esta noche. B: Sí, ¿____ nombre de quién, porfavor?",
+   "q": "A: Buenas tardes, quería reservar una mesa para esta noche. B: Sí, ¿____ nombre de quién, por favor?",
    "o": [
     "a",
     "de",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "q": "A: Perdone, ¿sabe dónde hay una tienda de recuerdos por aquí cerca? B: ____________________",
    "o": [
     "Puede coger el 56 para llegar al centro. Es la última parada.",
-    "No, cerca no hay ninguna. Tiene que seguir todo recto por esta calle hasta llegar al centro y allíhay varias.",
+    "No, cerca no hay ninguna. Tiene que seguir todo recto por esta calle hasta llegar al centro y allí hay varias.",
     "Tiene que cruzar la calle. Allí tiene información de los lugares que puede visitar en la ciudad.",
     "Lo siento, los museos no abren los lunes."
    ],

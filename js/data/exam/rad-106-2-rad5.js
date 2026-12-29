@@ -780,12 +780,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "若TSET（total skin electron therapy）採用modified Stanford治療技術，每一面向的治療範圍採用dual fieldangle的方式。關於dual field angle的說明，下列何者正確？",
+   "q": "若TSET（total skin electron therapy）採用modified Stanford治療技術，每一面向的治療範圍採用dual field angle的方式。關於dual field angle的說明，下列何者正確？",
    "o": [
     "使用最大的electron cone，調整二電子射束的角度使得二射束照野邊緣相接，形成一特大的照野",
     "使用最大的electron cone，調整二電子射束的角度使得二射束的50%與50%的dose profile相接，形成一特大的照野",
     "無須使用electron cone，照野設定為40×40 cm²， 調整二電子射束的角度使得二射束光照野邊緣相接，形成一特大的照野",
-    "無須使用electron cone，照野設定為40×40 cm²， 調整二電子射束的角度使得二射束的50%與50%的doseprofile相接，形成一特大的照野"
+    "無須使用electron cone，照野設定為40×40 cm²， 調整二電子射束的角度使得二射束的50%與50%的dose profile相接，形成一特大的照野"
    ],
    "a": 3,
    "exp": "✅ (D) 題述配置取下電子錐筒，開至 40×40 cm²，調整上下兩束的角度，使兩束各約 50% 的劑量區疊加，並以實測合成劑量確認均勻度。\n❌ (A) 最大錐筒仍限制照野，僅對齊幾何邊緣也不能確認接合劑量。\n❌ (B) 以劑量剖面配對的觀念正確，但題述大照野配置不裝錐筒。\n❌ (C) 光照野邊界不能代表電子在延長距離下的實際劑量邊界。\n📚 出處：[改良 Stanford 全皮膚電子治療的雙照野劑量剖面與均勻度](https://pmc.ncbi.nlm.nih.gov/articles/PMC5714578/)"

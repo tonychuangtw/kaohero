@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Several crew members were badly injured in the crash and rushed to the hospital. It might take a long time beforethey can be ＿＿＿ .",
+   "q": "Several crew members were badly injured in the crash and rushed to the hospital. It might take a long time before they can be ＿＿＿ .",
    "o": [
     "eradicated",
     "evacuated",

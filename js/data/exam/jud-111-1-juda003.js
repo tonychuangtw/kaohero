@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "In order to prove that he was not inside the house when his wife was killed last night, Jack tried to offeran ＿＿＿ .",
+   "q": "In order to prove that he was not inside the house when his wife was killed last night, Jack tried to offer an ＿＿＿ .",
    "o": [
     "alibi",
     "altitude",

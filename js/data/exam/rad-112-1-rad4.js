@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一病患在距離前側胸壁8 cm處有一鈣化病灶，如利用一有效焦斑為0.6 mm的X光機進行胸腔X光攝影（PAview），SID為180 cm，且檢查台面到影像接受器之距離為5 cm，則此條件下造成之焦斑模糊（focal-spotblur）之尺寸為多少mm？",
+   "q": "一病患在距離前側胸壁8 cm處有一鈣化病灶，如利用一有效焦斑為0.6 mm的X光機進行胸腔X光攝影（PA view），SID為180 cm，且檢查台面到影像接受器之距離為5 cm，則此條件下造成之焦斑模糊（focal-spot blur）之尺寸為多少mm？",
    "o": [
     "0.018",
     "0.027",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "患者接受 CT angiography檢查，操作者使用bolus tracking造影追蹤技術，下圖白色圓圈處ROI（reigon ofinterest）所指為何？",
+   "q": "患者接受 CT angiography檢查，操作者使用bolus tracking造影追蹤技術，下圖白色圓圈處ROI（reigon of interest）所指為何？",
    "o": [
     "肺動脈（pulmonary artery）",
     "升主動脈（ascending aorta）",

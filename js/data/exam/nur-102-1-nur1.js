@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "舒張末期心室的總血量（end-diastolic volume）愈多，所造成的心臟收縮愈大（史達林定律，Starlinglaw of the heart），其機制為何？",
+   "q": "舒張末期心室的總血量（end-diastolic volume）愈多，所造成的心臟收縮愈大（史達林定律，Starling law of the heart），其機制為何？",
    "o": [
     "進入心肌細胞中的鈣離子增加",
     "肌漿內質網釋放出的鈣離子增加",

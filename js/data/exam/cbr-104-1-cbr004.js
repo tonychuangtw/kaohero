@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "世界關務組織為確保各國海關分類一致性，乃編纂「商品名稱及編碼調和制度」（The HarmonizedCommodity Description and Coding System），簡稱 HS，我國稱為「國際商品統一分類制度」。下列何者非屬 HS 之法定規範？",
+   "q": "世界關務組織為確保各國海關分類一致性，乃編纂「商品名稱及編碼調和制度」（The Harmonized Commodity Description and Coding System），簡稱 HS，我國稱為「國際商品統一分類制度」。下列何者非屬 HS 之法定規範？",
    "o": [
     "解釋準則",
     "註解",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-104-1-cbr004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "出口新鮮香蕉至日本，依輸出規定代號「446」其重量在幾公斤以下且以樣品方式（例如標示 SAMPLE OFNO COMMERCIAL VALUE）出口，免檢附行政院農業委員會農糧署之同意文件？",
+   "q": "出口新鮮香蕉至日本，依輸出規定代號「446」其重量在幾公斤以下且以樣品方式（例如標示 SAMPLE OF NO COMMERCIAL VALUE）出口，免檢附行政院農業委員會農糧署之同意文件？",
    "o": [
     "13 公斤",
     "5 公斤",

@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['cpa-114-1-cpa006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "甲公司實行標準成本制度，下列那一因素最可能發生有利的直接人工效率差異（favorableefficiency variance for direct labor）？",
+   "q": "甲公司實行標準成本制度，下列那一因素最可能發生有利的直接人工效率差異（favorable efficiency variance for direct labor）？",
    "o": [
     "低品質的直接材料",
     "工廠人員流動率高",

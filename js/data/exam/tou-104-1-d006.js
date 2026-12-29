@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Je vais faire des crêpes. J'ai besoin de lait, de sucre, de farine, de rhum et d'oeufs. Dans quel rayon je doisaller pour acheter ces produits?",
+   "q": "Je vais faire des crêpes. J'ai besoin de lait, de sucre, de farine, de rhum et d'oeufs. Dans quel rayon je dois aller pour acheter ces produits?",
    "o": [
     "Dans le rayon boisson",
     "Dans le rayon bio",

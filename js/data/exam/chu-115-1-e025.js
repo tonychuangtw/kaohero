@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e025'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "題名「雲端上的歌者」之並列題名為「The singer on the top of clouds」，除了在題名著者敘述項著錄「Thesinger on the top of clouds」外，要為該並列題名建立檢索款目，依 MARC 21 著錄規範應採用下列那一個欄位？",
+   "q": "題名「雲端上的歌者」之並列題名為「The singer on the top of clouds」，除了在題名著者敘述項著錄「The singer on the top of clouds」外，要為該並列題名建立檢索款目，依 MARC 21 著錄規範應採用下列那一個欄位？",
    "o": [
     "240",
     "246",

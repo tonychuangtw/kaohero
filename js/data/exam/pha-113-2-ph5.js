@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性，170 cm，60 kg，肝腎功能正常。因車禍右大腿骨折開刀住院後出現deep vein thrombosis inthe lower extremity，下列何者為最適當的起始治療組合？",
+   "q": "50歲男性，170 cm，60 kg，肝腎功能正常。因車禍右大腿骨折開刀住院後出現deep vein thrombosis in the lower extremity，下列何者為最適當的起始治療組合？",
    "o": [
     "aspirin併用warfarin",
     "enoxaparin併用warfarin",

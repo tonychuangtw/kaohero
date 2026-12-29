@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Coastal barriers islands serve as coastal mainland's first line of defense against the impacts ofsevere storms and ＿＿＿ .",
+   "q": "Coastal barriers islands serve as coastal mainland's first line of defense against the impacts of severe storms and ＿＿＿ .",
    "o": [
     "rain",
     "erosion",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "When a ship runs ＿＿＿ , it is important to know: Is the ship taking on water? How fast is theflooding? Are there any pumps onboard?",
+   "q": "When a ship runs ＿＿＿ , it is important to know: Is the ship taking on water? How fast is the flooding? Are there any pumps onboard?",
    "o": [
     "onboard",
     "onward",

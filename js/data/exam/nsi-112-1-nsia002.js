@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Record Store Day will have music fans ＿＿＿ this weekend – but how do these shops survive, and whatdo they bring to the high street in 2023?",
+   "q": "Record Store Day will have music fans ＿＿＿ this weekend – but how do these shops survive, and what do they bring to the high street in 2023?",
    "o": [
     "getting up",
     "showing off",

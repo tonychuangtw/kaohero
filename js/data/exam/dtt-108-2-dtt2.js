@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['dtt-108-2-dtt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "針對不同的橋體形態，自潔作用由難至易排列順序為下列何者？①嵴疊型（ridge lap type） ②板式（platetype） ③衛生型（sanitary type）",
+   "q": "針對不同的橋體形態，自潔作用由難至易排列順序為下列何者？①嵴疊型（ridge lap type） ②板式（plate type） ③衛生型（sanitary type）",
    "o": [
     "①→②→③",
     "①→③→②",

@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "對於受訓學員參與程度及對課程滿意度的評量，依據克伯屈（Donald P.Kirkpatrick）的四層次評估模式，屬於那一層次的評量？",
+   "q": "對於受訓學員參與程度及對課程滿意度的評量，依據克伯屈（Donald P. Kirkpatrick）的四層次評估模式，屬於那一層次的評量？",
    "o": [
     "反應層次",
     "學習層次",

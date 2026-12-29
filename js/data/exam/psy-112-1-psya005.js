@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya005'] = {
    "type": "single",
    "q": "DSM-5關於精神病的前驅症狀（prodromal symptoms in psychotics）的敘述，下列何者最恰當？",
    "o": [
-    "不管何種思覺失調類群的診斷類別，都一定會先有前驅症狀（prodromal symptoms），再出現活躍期（activephase）症狀，最後呈現殘餘症狀（residual symptoms）",
+    "不管何種思覺失調類群的診斷類別，都一定會先有前驅症狀（prodromal symptoms），再出現活躍期（active phase）症狀，最後呈現殘餘症狀（residual symptoms）",
     "不會出現退縮、情緒低落、動機低落等負性症狀",
     "是輕微的妄想和幻覺，所以是短暫精神病症（brief psychotic disorder）的主要症狀",
     "會出現不尋常或奇特的信念或知覺經驗，也會出現不尋常的行為或模糊的語句"

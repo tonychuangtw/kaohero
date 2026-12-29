@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某日職棒球賽，外野手阿閔為接殺一記深遠飛球而躍起飛撲，落地時反射性以手腕撐地而造成腕關節（wristjoint）受傷。經X光檢查發現腕骨（carpal bones）骨折，最有可能是下列何者骨折？①頭狀骨（capitate） ②三角骨（triquetrum） ③舟狀骨（scaphoid） ④月狀骨（lunate） ⑤豆狀骨（pisiform） ⑥鉤狀骨（hamate）",
+   "q": "某日職棒球賽，外野手阿閔為接殺一記深遠飛球而躍起飛撲，落地時反射性以手腕撐地而造成腕關節（wrist joint）受傷。經X光檢查發現腕骨（carpal bones）骨折，最有可能是下列何者骨折？①頭狀骨（capitate） ②三角骨（triquetrum） ③舟狀骨（scaphoid） ④月狀骨（lunate） ⑤豆狀骨（pisiform） ⑥鉤狀骨（hamate）",
    "o": [
     "①⑥",
     "②⑤",

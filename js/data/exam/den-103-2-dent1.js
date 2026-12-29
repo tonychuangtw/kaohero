@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent1'] = {
    "q": "有關上顎乳犬齒的特徵，下列何者錯誤？",
    "o": [
     "近心接觸區（contact area）比遠心接觸區偏向齒頸部",
-    "在咬頭（cusp）完整未磨損的情形下，近心斜坡（mesial slope）比遠心斜坡（distalslope）短",
+    "在咬頭（cusp）完整未磨損的情形下，近心斜坡（mesial slope）比遠心斜坡（distal slope）短",
     "舌面隆凸（cingulum）相對於整個牙冠，較上顎恆犬齒的舌面隆凸不明顯",
     "乳齒列中牙根最長者"
    ],

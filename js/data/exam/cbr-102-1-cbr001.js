@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The customs value of import goods shall be the ______ value, that is the price actually paid or payable for thegoods when sold for export to the country of importation.",
+   "q": "The customs value of import goods shall be the ______ value, that is the price actually paid or payable for the goods when sold for export to the country of importation.",
    "o": [
     "normal",
     "transaction",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Customs duty shall be collected by customs either on ______ basis or on a specific basis in accordance with theCustoms Import Tariff.",
+   "q": "Customs duty shall be collected by customs either on ______ basis or on a specific basis in accordance with the Customs Import Tariff.",
    "o": [
     "ad valorem",
     "property",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Customs clearance in the logistics center shall be carried out on the basis of twenty-four hours every day. Thelogistics center shall perform _______ administration, the particulars of which shall be prescribed and announcedby the Customs.",
+   "q": "Customs clearance in the logistics center shall be carried out on the basis of twenty-four hours every day. The logistics center shall perform _______ administration, the particulars of which shall be prescribed and announced by the Customs.",
    "o": [
     "automatic",
     "limit",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "If an aeroplane, a ship, or a person is given _____, they are given official permission to enter or leave an airport,harbor, or country.",
+   "q": "If an aeroplane, a ship, or a person is given _____, they are given official permission to enter or leave an airport, harbor, or country.",
    "o": [
     "transportation",
     "expansion",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Competencies are a concept taken on board by human resource departments to ____ a person’s appropriatenessfor a particular job.",
+   "q": "Competencies are a concept taken on board by human resource departments to ____ a person’s appropriateness for a particular job.",
    "o": [
     "measure",
     "memorize",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Travelers carrying luggage in excess of the respective quantity limit or luggage requiring an export certificationshould apply for export ____ in the export goods clearance unit of the customs office before departure.",
+   "q": "Travelers carrying luggage in excess of the respective quantity limit or luggage requiring an export certification should apply for export ____ in the export goods clearance unit of the customs office before departure.",
    "o": [
     "declarations",
     "decorations",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "The primary goal of a company may be to make money but some companies nowadays also recognize that theyhave a ____ towards the society in which they operate.",
+   "q": "The primary goal of a company may be to make money but some companies nowadays also recognize that they have a ____ towards the society in which they operate.",
    "o": [
     "respect",
     "respire",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Nearly 85 percent of Taiwan's middle- and senior-level managers are ____ changing jobs within the next 12months.",
+   "q": "Nearly 85 percent of Taiwan's middle- and senior-level managers are ____ changing jobs within the next 12 months.",
    "o": [
     "conceal",
     "concede",
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['cbr-102-1-cbr001'] = {
     "city",
     "territory",
     "authority",
-    "privilegeIf someone ＿＿＿ 29 goods or people into or out of a country, they take them there illegally, for examplewithout paying tax or without ＿＿＿ 30 ＿＿＿ passports or entry permits."
+    "privilegeIf someone ＿＿＿ 29 goods or people into or out of a country, they take them there illegally, for example without paying tax or without ＿＿＿ 30 ＿＿＿ passports or entry permits."
    ],
    "a": 1,
    "exp": "✅ (B) 「customs territory」（關稅領域／關境）為關務與自由貿易港區專有名詞；自由貿易區在法律上視為位於一國關境之外的管制區域，藉以吸引並促進國際貿易。\n❌ (A) 「city」意為城市，自由貿易區的法律界定是相對於全國「關境」，非單一城市。\n❌ (C) 「authority」意為當局或權限，「outside a nation's customs authority」不符國際公約對自由貿易區位於「關境之外（outside customs territory）」的標準定義。\n❌ (D) 「privilege」意為特權，與自由貿易區的地域法律定性不符。\n📚 出處：關務英文－自由貿易區與關稅領域概念"

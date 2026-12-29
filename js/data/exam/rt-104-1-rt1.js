@@ -779,10 +779,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "type": "single",
    "q": "高山住民的肺部可能有那些變化，才能適應環境？",
    "o": [
-    "瀰散量（diffusion capacity）上升、肺容積較小、肺微血管血量（capillary bloodvolume）減少",
-    "瀰散量（diffusion capacity）下降、肺容積較大、肺微血管血量（capillary bloodvolume）增加",
-    "瀰散量（diffusion capacity）上升、肺容積較大、肺微血管血量（capillary bloodvolume）增加",
-    "瀰散量（diffusion capacity）下降、肺容積較小、肺微血管血量（capillary bloodvolume）減少"
+    "瀰散量（diffusion capacity）上升、肺容積較小、肺微血管血量（capillary blood volume）減少",
+    "瀰散量（diffusion capacity）下降、肺容積較大、肺微血管血量（capillary blood volume）增加",
+    "瀰散量（diffusion capacity）上升、肺容積較大、肺微血管血量（capillary blood volume）增加",
+    "瀰散量（diffusion capacity）下降、肺容積較小、肺微血管血量（capillary blood volume）減少"
    ],
    "a": 2,
    "exp": "✅ (C) 長期居住、成長於高海拔的人，肺容積可較大，參與交換的肺微血管血量可增加，使肺瀰散量上升，有助利用較低的氧分壓差。\n❌ (A) 較小的肺容積與較少的微血管血量不符此適應型態。\n❌ (B) 肺容積與微血管血量增加時，瀰散量通常也隨之上升。\n❌ (D) 三項均下降會限制氣體交換，與題述適應方向相反。\n📚 出處：高海拔生理｜高山住民的肺發育與瀰散適應"

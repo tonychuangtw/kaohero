@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['arc-104-1-arc002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "鋼骨建築結構中，有時會考慮將箱型鋼柱內中空部分注入結構混凝土而形成 CFT 柱（concrete filledsteel tubes），除經濟性的效益外，下列各項因素中，何者並非採用 CFT 柱的可能原因？",
+   "q": "鋼骨建築結構中，有時會考慮將箱型鋼柱內中空部分注入結構混凝土而形成 CFT 柱（concrete filled steel tubes），除經濟性的效益外，下列各項因素中，何者並非採用 CFT 柱的可能原因？",
    "o": [
     "減少斷面尺寸",
     "增加承壓能力",

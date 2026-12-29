@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "可用於測定遠隔治療機所輸出輻射劑量的協定，包含下列那些？①AAPM TG-21 ②AAPM TG-43 ③AAPMTG-51 ④IAEA TRS-398",
+   "q": "可用於測定遠隔治療機所輸出輻射劑量的協定，包含下列那些？①AAPM TG-21 ②AAPM TG-43 ③AAPM TG-51 ④IAEA TRS-398",
    "o": [
     "僅①③",
     "①②",

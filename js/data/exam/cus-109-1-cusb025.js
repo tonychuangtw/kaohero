@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某處理器具有 32-bit 定址空間（addressing space），且具有一 64 KByte 的快取記憶體（cache）。此快取記憶體每個 cache block 為 16 Byte，以 4-wayset associative 的方式儲存。請問每個 cache block 的 address tag 寬度為何？",
+   "q": "某處理器具有 32-bit 定址空間（addressing space），且具有一 64 KByte 的快取記憶體（cache）。此快取記憶體每個 cache block 為 16 Byte，以 4-way set associative 的方式儲存。請問每個 cache block 的 address tag 寬度為何？",
    "o": [
     "8 bits",
     "10 bits",

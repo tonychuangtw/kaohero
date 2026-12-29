@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "患者的言語特徵如下：音調平淡缺少變化、說話音量小、說話速度時快時慢、言語短而急促（short rushof speech）、偶爾出現複語症（palilalia），該患者的吶吃種類最有可能為下列何者？",
+   "q": "患者的言語特徵如下：音調平淡缺少變化、說話音量小、說話速度時快時慢、言語短而急促（short rush of speech）、偶爾出現複語症（palilalia），該患者的吶吃種類最有可能為下列何者？",
    "o": [
     "spastic dysarthria",
     "flaccid dysarthria",

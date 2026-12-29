@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Signorina, non potrebbe continuare dopo la sua telefonata? Sono da dieci minuti qui davanti alla cassa edavvero non ho più tempo da perdere!",
+   "q": "Signorina, non potrebbe continuare dopo la sua telefonata? Sono da dieci minuti qui davanti alla cassa e davvero non ho più tempo da perdere!",
    "o": [
     "Vuoi usare un telefono pubblico ma c’è un tizio che sta parlando da dieci minuti.",
     "In un negozio ti lamenti con la cassiera perché c’è troppa gente e rischi di far tardi.",

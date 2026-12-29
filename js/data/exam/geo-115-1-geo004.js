@@ -544,7 +544,7 @@ window.APP_EXAM_PAPERS['geo-115-1-geo004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "於實獲值管理（EVM）中，若 Cost Performance Index (CPI) < 1 且 Schedule Performance Index(SPI) < 1，下列敘述何者正確？",
+   "q": "於實獲值管理（EVM）中，若 Cost Performance Index (CPI) < 1 且 Schedule Performance Index (SPI) < 1，下列敘述何者正確？",
    "o": [
     "成本節省且進度超前",
     "成本超支且進度落後",

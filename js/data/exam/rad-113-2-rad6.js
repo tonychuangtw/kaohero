@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "評估心臟疾病程度的公式，下列何者錯誤？",
    "o": [
-    "CFR（coronary flow reserve）= peak hyperemia myocardial blood flow / rest myocardial bloodflow",
+    "CFR（coronary flow reserve）= peak hyperemia myocardial blood flow / rest myocardial blood flow",
     "EF（ejection fraction）= end systolic count / end diastolic count",
     "FFR（fractional flow reserve）= distal coronary pressure / proximal coronary pressure",
     "HMR（heart mediastinum ratio）= heart mean count / mediastinal mean count"

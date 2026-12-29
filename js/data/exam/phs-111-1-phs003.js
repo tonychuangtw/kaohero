@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs003'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "COVID-19 疫情期間如果要使用快篩來管制進出，建議進行兩次快篩平行檢定（test inparallel），目的是為提高下列何者？",
+   "q": "COVID-19 疫情期間如果要使用快篩來管制進出，建議進行兩次快篩平行檢定（test in parallel），目的是為提高下列何者？",
    "o": [
     "敏感度",
     "特異度",

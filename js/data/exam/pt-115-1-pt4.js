@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "賀女士是腦創傷右側偏癱個案，其踝關節蹠屈肌有不正常肌肉張力，行走訓練時易出現腳尖著地（toefirst）步態，下列何種治療模式較適合改善其步態問題？",
+   "q": "賀女士是腦創傷右側偏癱個案，其踝關節蹠屈肌有不正常肌肉張力，行走訓練時易出現腳尖著地（toe first）步態，下列何種治療模式較適合改善其步態問題？",
    "o": [
     "行走時，利用肌電生物回饋提供踝關節蹠屈肌放鬆的聽覺回饋",
     "站姿下，利用彈力帶給與踝關節背屈與外展方向阻力",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於柏格氏平衡量表（Berg Balance Scale）與中風病患姿勢評估量表（postural assessment scale forstroke patients），下列敘述何者錯誤？",
+   "q": "關於柏格氏平衡量表（Berg Balance Scale）與中風病患姿勢評估量表（postural assessment scale for stroke patients），下列敘述何者錯誤？",
    "o": [
     "兩者均有「維持姿勢」與「改變姿勢」的測試項目",
     "兩者均有「從坐姿站起」與「從站姿坐下」的測試項目",

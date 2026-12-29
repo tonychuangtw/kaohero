@@ -1137,7 +1137,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列敘述何者正確？ ①箭號5為高原壓（plateau pressure） ②箭號5代表肺泡壓 ③箭號4為尖峰氣道壓（peakairway pressure） ④箭號4和5之間壓差與氣道阻力有關",
+   "q": "承上題，下列敘述何者正確？ ①箭號5為高原壓（plateau pressure） ②箭號5代表肺泡壓 ③箭號4為尖峰氣道壓（peak airway pressure） ④箭號4和5之間壓差與氣道阻力有關",
    "o": [
     "①②③④",
     "僅①②③",

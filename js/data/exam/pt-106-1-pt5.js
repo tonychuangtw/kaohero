@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "此姿勢與膕旁肌（hamstrings）縮短相關",
     "此姿勢與髂腰肌（iliopsoas）處於被拉長且無力相關",
     "此姿勢與臀中肌後側部分（posterior portion of the gluteus medius）處於被拉長且無力相關",
-    "下肢代償作用可包括髖部伸直、股骨內轉、膝關節過度伸直（genu recurvatum）、膝內翻（genu varum）、外翻足（pesvalgus）"
+    "下肢代償作用可包括髖部伸直、股骨內轉、膝關節過度伸直（genu recurvatum）、膝內翻（genu varum）、外翻足（pes valgus）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：低頭垂肩站姿（slouched posture）中，臀中肌後側纖維是負責髖伸展與外轉、對抗骨盆前傾與股骨內轉的重要肌群，通常處於被「抑制但非拉長」的狀態；真正被拉長無力的是髖屈肌與腹肌等，故本項敘述錯誤。\n❌ (A) 與膕旁肌縮短相關：膕旁肌為雙關節肌，骨盆後傾與膝屈曲姿勢下常縮短，正確。\n❌ (B) 髂腰肌被拉長且無力：此姿勢骨盆後傾、髖部偏向伸直，髂腰肌長期處於被拉長的位置而無力，正確。\n❌ (D) 代償作用包含髖伸直、股骨內轉、膝過度伸直、膝內翻與外翻足：為常見下肢代償鏈描述。\n📚 出處：Sahrmann, Movement System Impairment Syndromes 姿勢與肌肉失衡章節；Kendall, Muscles: Testing and Function 姿勢評估。"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些特殊測試可用來檢測肩胛穩定度（scapular stability）？①肩胛外滑測試（lateral scapular slide test） ②肩胛承重測試（scapular load test） ③牆面伏地挺身測試（wall pushup test） ④肩胛等長擠壓測試（scapular isometric pinchtest） ⑤肩胛內收測試（scapular retraction test）",
+   "q": "下列那些特殊測試可用來檢測肩胛穩定度（scapular stability）？①肩胛外滑測試（lateral scapular slide test） ②肩胛承重測試（scapular load test） ③牆面伏地挺身測試（wall pushup test） ④肩胛等長擠壓測試（scapular isometric pinch test） ⑤肩胛內收測試（scapular retraction test）",
    "o": [
     "僅①②③",
     "僅①②④⑤",

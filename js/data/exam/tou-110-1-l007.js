@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag. Hier spricht Klein von der Firma ABC. Ich möchte gern wissen, wie viel das Essenfür 25 Personen kostet. Könnten Sie mir bitte ＿＿＿ schicken?",
+   "q": "A: Guten Tag. Hier spricht Klein von der Firma ABC. Ich möchte gern wissen, wie viel das Essen für 25 Personen kostet. Könnten Sie mir bitte ＿＿＿ schicken?",
    "o": [
     "eine Anfrage",
     "ein Angebot",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Als Sie am Abreisetag im Hotel auscheckten, sagte die Dame an der Rezeption: „Auf Wiedersehen!Wir hoffen, Sie hier ＿＿＿ !“",
+   "q": "Als Sie am Abreisetag im Hotel auscheckten, sagte die Dame an der Rezeption: „Auf Wiedersehen! Wir hoffen, Sie hier ＿＿＿ !“",
    "o": [
     "nie wiedersehen",
     "bald wieder begrüßen dürfen",

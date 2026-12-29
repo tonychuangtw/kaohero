@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "唐小姐35歲，身高150公分，體重50公斤，腎功能正常。可能是感染Pseudomonas aeruginosa，接受gentamicin 80 mg IVinfusion over 30 minutes q8h治療。有關她gentamicin peak與trough濃度範圍，下列何者最適當？",
+   "q": "唐小姐35歲，身高150公分，體重50公斤，腎功能正常。可能是感染Pseudomonas aeruginosa，接受gentamicin 80 mg IV infusion over 30 minutes q8h治療。有關她gentamicin peak與trough濃度範圍，下列何者最適當？",
    "o": [
     "trough：＜2mg/L；peak：8～10mg/L",
     "trough：＜6mg/L；peak：8～10mg/L",

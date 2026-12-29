@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "此圖為數位透視攝影的示意圖，注入造影劑前先照一張影像（mask image），當造影劑注入後，連續照了影像2～6。當用影像5減去影像2，影像6減去影像4，這種DSA（digital subtraction angiography）與下列那些項目有關？①時間減贅（temporal subtraction） ②能量減贅（energy subtraction） ③遮罩模式（maskmode） ④時間差模式（time-interval difference mode）",
+   "q": "此圖為數位透視攝影的示意圖，注入造影劑前先照一張影像（mask image），當造影劑注入後，連續照了影像2～6。當用影像5減去影像2，影像6減去影像4，這種DSA（digital subtraction angiography）與下列那些項目有關？①時間減贅（temporal subtraction） ②能量減贅（energy subtraction） ③遮罩模式（mask mode） ④時間差模式（time-interval difference mode）",
    "o": [
     "①②",
     "②③",

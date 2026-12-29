@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt5'] = {
    "o": [
     "許多胺基酸可有一個以上的密碼子，稱做degeneracy",
     "UGG在人類是色胺酸（Tryptophan）的密碼子，但在真菌則是亮胺酸（Leucine）的密碼子",
-    "AGA在肝細胞中是精胺酸（Arginine）的密碼子，但在粒線體則是停止密碼（Stopcodon）",
+    "AGA在肝細胞中是精胺酸（Arginine）的密碼子，但在粒線體則是停止密碼（Stop codon）",
     "密碼子的讀取是從5' 到3' 端"
    ],
    "a": 1,

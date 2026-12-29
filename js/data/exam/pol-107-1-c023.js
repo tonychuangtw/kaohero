@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c023'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "赫胥（Hirschi）在 1969 年提出的「社會控制理論」（social control theory）亦稱「社會鍵理論」（social bondtheory），是犯罪學最具影響力的理論之一。下列有關此理論的敘述，何者正確？",
+   "q": "赫胥（Hirschi）在 1969 年提出的「社會控制理論」（social control theory）亦稱「社會鍵理論」（social bond theory），是犯罪學最具影響力的理論之一。下列有關此理論的敘述，何者正確？",
    "o": [
     "理論的重心在於探討人為何犯罪的原因",
     "赫胥認為人是道德的或是會捨己為人的動物",
@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c023'] = {
    "o": [
     "邪惡性、即時享樂性、非功利性、負面性、專業性及團體自主性等，是少年犯罪次級文化的特徵",
     "下階層的孩子難以合法的手段達到成功的目標，因此經常感到「身分挫折」（status frustration）",
-    "受到拒絕的孩子內心會產生衝突與挫折，他們會以三種不同的方式來解決：街角小孩的角色（the cornerboy role）、偏差小孩的角色（the delinquent boy role）、進取小孩的角色（the college boy role）",
+    "受到拒絕的孩子內心會產生衝突與挫折，他們會以三種不同的方式來解決：街角小孩的角色（the corner boy role）、偏差小孩的角色（the delinquent boy role）、進取小孩的角色（the college boy role）",
     "此理論最主要的貢獻在於說明犯罪次級文化產生的形成因素及得以維繫的主要原因"
    ],
    "a": 0,

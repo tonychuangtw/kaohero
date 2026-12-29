@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cpa-115-1-cpa002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列選樣方法適用於統計抽樣？①隨機抽樣（random sampling） ②判斷抽樣（directedsampling） ③分層隨機抽樣（stratified random sampling） ④集群抽樣（block sampling） ⑤隨機系統抽樣（systematic sampling） ⑥隨意抽樣（haphazard sampling）",
+   "q": "下列選樣方法適用於統計抽樣？①隨機抽樣（random sampling） ②判斷抽樣（directed sampling） ③分層隨機抽樣（stratified random sampling） ④集群抽樣（block sampling） ⑤隨機系統抽樣（systematic sampling） ⑥隨意抽樣（haphazard sampling）",
    "o": [
     "①②⑥",
     "①④⑤",

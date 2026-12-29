@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "After almost 30 years living in Boston, novelist Ha Jin still has a Chinese accent; strangers often treat him like anew ＿＿＿ .",
+   "q": "After almost 30 years living in Boston, novelist Ha Jin still has a Chinese accent; strangers often treat him like a new ＿＿＿ .",
    "o": [
     "emigrant",
     "immigrant",

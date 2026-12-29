@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g013'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "實施作業基礎成本制度時，常需將成本區分為不同之成本層級，則開機成本（setup costs）及機器維修成本分別屬於那一個成本層級？①產出單位水準成本（output unit-level costs） ②批次水準成本（batch-levelcosts） ③產品支援成本（product-sustaining costs） ④設備支援成本（facility-sustaining costs）",
+   "q": "實施作業基礎成本制度時，常需將成本區分為不同之成本層級，則開機成本（setup costs）及機器維修成本分別屬於那一個成本層級？①產出單位水準成本（output unit-level costs） ②批次水準成本（batch-level costs） ③產品支援成本（product-sustaining costs） ④設備支援成本（facility-sustaining costs）",
    "o": [
     "①、②",
     "①、④",

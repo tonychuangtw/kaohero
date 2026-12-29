@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "type": "single",
    "q": "有關血液視網膜屏障（blood-retinal barrier）的敘述，下列何者錯誤？",
    "o": [
-    "內血液視網膜屏障（inner blood-retinal barrier）的主要結構包括網膜血管內皮細胞、繆氏細胞（Müllercell），還有外被細胞（pericyte）",
+    "內血液視網膜屏障（inner blood-retinal barrier）的主要結構包括網膜血管內皮細胞、繆氏細胞（Müller cell），還有外被細胞（pericyte）",
     "外血液視網膜屏障（outer blood-retinal barrier）主要結構包括視網膜色素上皮細胞、外境界膜（external limiting membrane）",
     "視網膜色素上皮細胞病變時，可能造成視網膜下體液堆積",
     "繆氏細胞對於維持視網膜正常運作非常重要，主要集中於視網膜周邊"

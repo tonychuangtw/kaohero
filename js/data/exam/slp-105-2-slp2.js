@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "根據心理語言學的理論，圖片或物品命名由視覺分析到語音的產出要經過很多步驟。請問 tip of thetongue 現象是在那個步驟出了問題？",
+   "q": "根據心理語言學的理論，圖片或物品命名由視覺分析到語音的產出要經過很多步驟。請問 tip of the tongue 現象是在那個步驟出了問題？",
    "o": [
     "semantic activation",
     "lexical access",

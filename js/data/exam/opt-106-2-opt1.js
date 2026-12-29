@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['opt-106-2-opt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於房水排出的途徑有小樑途徑（trabecular route）、葡萄膜鞏膜途徑（uveoscleral route）和虹膜途徑（irisroute），在正常的生理狀況下何者流量最大？",
+   "q": "關於房水排出的途徑有小樑途徑（trabecular route）、葡萄膜鞏膜途徑（uveoscleral route）和虹膜途徑（iris route），在正常的生理狀況下何者流量最大？",
    "o": [
     "小樑途徑",
     "葡萄膜鞏膜途徑",

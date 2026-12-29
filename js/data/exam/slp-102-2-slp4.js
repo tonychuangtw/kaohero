@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "對於嗓音衛教治療法（hygienic voice therapy）的進行，下列相關步驟何者最適當？①確定發生的特別場合（define specific occurrence） ②鑑別造成問題的原因（identify） ③修正嗓音行為（modifythe behavior） ④描述造成的影響（describe the effect）",
+   "q": "對於嗓音衛教治療法（hygienic voice therapy）的進行，下列相關步驟何者最適當？①確定發生的特別場合（define specific occurrence） ②鑑別造成問題的原因（identify） ③修正嗓音行為（modify the behavior） ④描述造成的影響（describe the effect）",
    "o": [
     "②③①④",
     "②④①③",

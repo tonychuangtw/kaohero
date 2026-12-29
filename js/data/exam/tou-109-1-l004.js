@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Official of the Immigration Area of the airport will stamp your passport once you are approved andgranted ＿＿＿ .",
+   "q": "Official of the Immigration Area of the airport will stamp your passport once you are approved and granted ＿＿＿ .",
    "o": [
     "admission",
     "destination",

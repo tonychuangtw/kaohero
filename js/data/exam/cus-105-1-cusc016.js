@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The Nike commercial－“Jordan Flight”－was replayed often in the 1980s as Michael Jordan became ever morefamous as Air Jordan, the Nike guy who could ＿＿＿ .",
+   "q": "The Nike commercial－“Jordan Flight”－was replayed often in the 1980s as Michael Jordan became ever more famous as Air Jordan, the Nike guy who could ＿＿＿ .",
    "o": [
     "mix",
     "mask",

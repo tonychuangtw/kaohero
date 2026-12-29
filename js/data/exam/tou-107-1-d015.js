@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai seorang pemandu wisata yang profesional harus memiliki pemikiran positif dan etikakerja. Apa arti kata “profesional”pada kalimat tersebut?",
+   "q": "Sebagai seorang pemandu wisata yang profesional harus memiliki pemikiran positif dan etika kerja. Apa arti kata “profesional”pada kalimat tersebut?",
    "o": [
     "Hanya bersemangat, tetapi tidak pedulian.",
     "Bertanggung jawab dan disiplin.",

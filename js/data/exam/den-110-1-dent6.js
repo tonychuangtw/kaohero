@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5thed., WHO, 2013）公布之標準口腔檢查方法中，最舒服的檢查姿勢為何？",
+   "q": "根據世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed., WHO, 2013）公布之標準口腔檢查方法中，最舒服的檢查姿勢為何？",
    "o": [
     "受檢者躺在桌子或凳子上，檢查者坐在受檢者頭部後方",
     "受檢者躺在桌子或凳子上，檢查者面對面坐在受檢者前方",

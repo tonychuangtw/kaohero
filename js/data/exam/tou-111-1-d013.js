@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "La mia partenza era prevista tra due giorni, ma mi piace così tanto Taiwan che hodeciso di rimanere ancora per una settimana. Posso ＿＿＿ il mio biglietto d’aereo?",
+   "q": "La mia partenza era prevista tra due giorni, ma mi piace così tanto Taiwan che ho deciso di rimanere ancora per una settimana. Posso ＿＿＿ il mio biglietto d’aereo?",
    "o": [
     "anticipare",
     "postare",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Franco mi ha invitato a cena a quel ristorante italiano noto in città. Si dice che simangia molto bene ma si spende parecchio. Alla fine, ho accettato l’invito ma a pattoche facciamo alla romana. Che succede?",
+   "q": "Franco mi ha invitato a cena a quel ristorante italiano noto in città. Si dice che si mangia molto bene ma si spende parecchio. Alla fine, ho accettato l’invito ma a patto che facciamo alla romana. Che succede?",
    "o": [
     "Franco andrà da solo al ristorante.",
     "Al ristorante italiano fanno un’ottima cucina romana.",

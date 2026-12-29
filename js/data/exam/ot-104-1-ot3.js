@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列移動能力由易到難的順序為？①mat transfer ②car transfer ③bed mobility ④bedtransfer ⑤toilet and tub transfers",
+   "q": "下列移動能力由易到難的順序為？①mat transfer ②car transfer ③bed mobility ④bed transfer ⑤toilet and tub transfers",
    "o": [
     "③④①⑤②",
     "③①④⑤②",

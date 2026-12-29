@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列三種電腦記憶體裝置：①暫存器（Registers） ②主記憶體（Main Memory） ③快取記憶體（CacheMemory），根據存取速度排列出由慢到快的順序？",
+   "q": "下列三種電腦記憶體裝置：①暫存器（Registers） ②主記憶體（Main Memory） ③快取記憶體（Cache Memory），根據存取速度排列出由慢到快的順序？",
    "o": [
     "③②①",
     "①②③",

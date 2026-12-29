@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The government has posted a surprising list of new kinds of animals which may die off soon if we don’ttake ＿＿＿ .",
+   "q": "The government has posted a surprising list of new kinds of animals which may die off soon if we don’t take ＿＿＿ .",
    "o": [
     "option",
     "behavior",

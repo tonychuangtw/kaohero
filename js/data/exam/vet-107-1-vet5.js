@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些沙門氏菌均為養禽場中重要之人畜共通傳染病原？①S. Pullorum ②S. Typhimurium ③S.Gallinarum ④S. Enteritidis",
+   "q": "下列那些沙門氏菌均為養禽場中重要之人畜共通傳染病原？①S. Pullorum ②S. Typhimurium ③S. Gallinarum ④S. Enteritidis",
    "o": [
     "①②",
     "③④",

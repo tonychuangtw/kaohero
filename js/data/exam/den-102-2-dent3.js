@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "為了確保鑄造金嵌體有較佳的牙齦壁密合度，則牙齦壁邊緣應製備為下列何種完成線（finishline）？",
+   "q": "為了確保鑄造金嵌體有較佳的牙齦壁密合度，則牙齦壁邊緣應製備為下列何種完成線（finish line）？",
    "o": [
     "反向斜面邊緣（reverse bevel margin）",
     "方形接合邊緣（butt joint margin）",

@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Four days after the shallow ＿＿＿ 7.7 earthquake struck, the Myanmar government held aminute’s silence in tribute to victims on April 1, 2025.",
+   "q": "Four days after the shallow ＿＿＿ 7.7 earthquake struck, the Myanmar government held a minute’s silence in tribute to victims on April 1, 2025.",
    "o": [
     "intensity",
     "magnitude",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "At the scene of an accident, one of the first things an emergency responder does is take thevictim’s ＿＿＿ .",
+   "q": "At the scene of an accident, one of the first things an emergency responder does is take the victim’s ＿＿＿ .",
    "o": [
     "joint",
     "pulse",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc020'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "“Prepare the following exclusive tools：Feeler gauge 0.4mm thick (suction) and Feeler gauge 0.5mm thick(exhaust)”這句話是在做何種保養？",
+   "q": "“Prepare the following exclusive tools：Feeler gauge 0.4mm thick (suction) and Feeler gauge 0.5mm thick (exhaust)”這句話是在做何種保養？",
    "o": [
     "Main bearing clearance measure",
     "Piston ring groove measure",

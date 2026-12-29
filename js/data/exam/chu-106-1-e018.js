@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e018'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在程式語言中，在呼叫函數（Function）時的參數傳遞有傳值呼叫（Call by value）及傳參考呼叫（Call byreference），下列那項說明是正確的？",
+   "q": "在程式語言中，在呼叫函數（Function）時的參數傳遞有傳值呼叫（Call by value）及傳參考呼叫（Call by reference），下列那項說明是正確的？",
    "o": [
     "傳值呼叫不可以修改函數內的值，傳參考呼叫可以修改函數內的值",
     "傳值呼叫可以修改函數內的值，傳參考呼叫不可以修改函數內的值",

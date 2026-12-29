@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cpa-107-1-cpa006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列方法中，那些可用於分析成本習性？請選擇最適當的組合。①散佈圖法（scattergraphmethod）或目視法（visual-fit method） ②工業工程法（industrial engineering approach） ③線性規劃（linear programming） ④作業基礎成本制（activity-based costing） ⑤統計迴歸分析（statistical regression analysis）",
+   "q": "下列方法中，那些可用於分析成本習性？請選擇最適當的組合。①散佈圖法（scattergraph method）或目視法（visual-fit method） ②工業工程法（industrial engineering approach） ③線性規劃（linear programming） ④作業基礎成本制（activity-based costing） ⑤統計迴歸分析（statistical regression analysis）",
    "o": [
     "①②④",
     "①②⑤",

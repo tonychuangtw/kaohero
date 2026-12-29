@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列那些立體視覺測試不需要配戴偏光眼鏡（polarized glasses），以分隔兩眼所看到的影像？①提瑪斯立體測試（Titmus stereo test） ②蘭氏立體測試（Lang stereo test） ③亂點 E 立體測試（Random dot E stereotest） ④費斯比立體測試（Frisby stereo test）",
+   "q": "下列那些立體視覺測試不需要配戴偏光眼鏡（polarized glasses），以分隔兩眼所看到的影像？①提瑪斯立體測試（Titmus stereo test） ②蘭氏立體測試（Lang stereo test） ③亂點 E 立體測試（Random dot E stereo test） ④費斯比立體測試（Frisby stereo test）",
    "o": [
     "①②",
     "②④",

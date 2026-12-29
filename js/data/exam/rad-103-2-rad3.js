@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "半徑為2 cm的探頭，若其操作頻率為2 MHz，則對於人體軟組織其弗軟斯理耳帶（Fresnelzone）深度約為多少？",
+   "q": "半徑為2 cm的探頭，若其操作頻率為2 MHz，則對於人體軟組織其弗軟斯理耳帶（Fresnel zone）深度約為多少？",
    "o": [
     "4 mm",
     "20 cm",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "商業用Lipowitz metal（Cerrobend）即含鎘成分的低熔點鉛合金（low-melting pointalloy），其熔點約為：",
+   "q": "商業用Lipowitz metal（Cerrobend）即含鎘成分的低熔點鉛合金（low-melting point alloy），其熔點約為：",
    "o": [
     "70℃",
     "80℃",

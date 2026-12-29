@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb024'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "假設 A 國在 2018 年的名目 GDP 為 9,000 億元，且 GDP 平減指數（GDPdeflator）為 120。A 國的實質 GDP 為：",
+   "q": "假設 A 國在 2018 年的名目 GDP 為 9,000 億元，且 GDP 平減指數（GDP deflator）為 120。A 國的實質 GDP 為：",
    "o": [
     "7,000 億元",
     "7,500 億元",

@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5thed., WHO, 2013），未記錄下列何者？",
+   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed., WHO, 2013），未記錄下列何者？",
    "o": [
     "牙齒腐蝕（dental erosion）",
     "牙齒外傷（dental trauma）",

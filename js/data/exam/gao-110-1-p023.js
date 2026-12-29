@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有一循序電路如下圖。依據晶圓代工廠所提供的元件庫（cell library），各元件的訊號延遲時間如下：ANDgate 的延遲時間為 2 ns，XOR gate 的延遲時間為 4 ns，D flip flop 的 setup time 為 3 ns，clock-to-output time為 1 ns。該電路能正確運作的最短時脈週期（clock period time）為何？",
+   "q": "有一循序電路如下圖。依據晶圓代工廠所提供的元件庫（cell library），各元件的訊號延遲時間如下：AND gate 的延遲時間為 2 ns，XOR gate 的延遲時間為 4 ns，D flip flop 的 setup time 為 3 ns，clock-to-output time為 1 ns。該電路能正確運作的最短時脈週期（clock period time）為何？",
    "o": [
     "6 ns",
     "8 ns",

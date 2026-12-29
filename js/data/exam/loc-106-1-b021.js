@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b021'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "目錄中出現「哈利波特: 鳳凰會的密令 = Harry Potter and the order of the phoenix」，其中 Harry Potter and the orderof the phoenix 是屬於此書的什麼？",
+   "q": "目錄中出現「哈利波特: 鳳凰會的密令 = Harry Potter and the order of the phoenix」，其中 Harry Potter and the order of the phoenix 是屬於此書的什麼？",
    "o": [
     "劃一題名",
     "並列題名",

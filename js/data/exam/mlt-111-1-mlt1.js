@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列膀胱腫瘤依惡性度由低至高依序排列為：①高惡性度乳突泌尿上皮癌（papillary urothelial carcinoma, highgrade） ②低惡性度乳突泌尿上皮癌（papillary urothelial carcinoma, low grade） ③侵襲性高惡性度泌尿上皮癌（invasive urothelial carcinoma, high grade） ④低惡性潛能乳突泌尿上皮瘤（papillary urothelial neoplasmof low malignant potential）",
+   "q": "下列膀胱腫瘤依惡性度由低至高依序排列為：①高惡性度乳突泌尿上皮癌（papillary urothelial carcinoma, high grade） ②低惡性度乳突泌尿上皮癌（papillary urothelial carcinoma, low grade） ③侵襲性高惡性度泌尿上皮癌（invasive urothelial carcinoma, high grade） ④低惡性潛能乳突泌尿上皮瘤（papillary urothelial neoplasm of low malignant potential）",
    "o": [
     "②④①③",
     "④②③①",

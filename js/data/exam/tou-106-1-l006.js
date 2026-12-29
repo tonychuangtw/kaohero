@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "« Le prix comprend : le voyage Paris /Venise et Venise/Paris en wagon-lits, les transferts et la croisière 7 nuits enpension complète (cabine 2 personnes). » Ce texte est extrait : ＿＿＿ .",
+   "q": "« Le prix comprend : le voyage Paris /Venise et Venise/Paris en wagon-lits, les transferts et la croisière 7 nuits en pension complète (cabine 2 personnes). » Ce texte est extrait : ＿＿＿ .",
    "o": [
     "D’un menu",
     "D’une brochure d’un voyagiste",

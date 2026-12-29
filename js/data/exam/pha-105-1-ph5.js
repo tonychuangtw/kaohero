@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "陳女士高血壓20年，因末期腎病接受血液透析5年，以fosinopril 10 mg qd, metoprolol 100mg qd, felodipine 20 mg qd, hydralazine 150 mg bid治療其高血壓。最近出現發燒、關節痛以及全身無力，其目前用藥何者應考慮立即停藥？",
+   "q": "陳女士高血壓20年，因末期腎病接受血液透析5年，以fosinopril 10 mg qd, metoprolol 100 mg qd, felodipine 20 mg qd, hydralazine 150 mg bid治療其高血壓。最近出現發燒、關節痛以及全身無力，其目前用藥何者應考慮立即停藥？",
    "o": [
     "fosinopril",
     "metoprolol",

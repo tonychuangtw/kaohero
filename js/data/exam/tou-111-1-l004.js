@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "If your passport is lost or stolen abroad, and you need to return to Taiwan right away, you may applyfor a(n) “ ＿＿＿ Certificate for the Republic of China Nationals.”",
+   "q": "If your passport is lost or stolen abroad, and you need to return to Taiwan right away, you may apply for a(n) “ ＿＿＿ Certificate for the Republic of China Nationals.”",
    "o": [
     "Critical",
     "Joint",

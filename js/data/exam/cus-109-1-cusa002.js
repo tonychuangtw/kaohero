@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusa002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "德國政治社會學家密歇爾（R. Michels）提出組織運作的「寡頭鐵律（Iron Lawof Oligarchy）」現象，下列有關其內涵的敘述，何者正確？",
+   "q": "德國政治社會學家密歇爾（R. Michels）提出組織運作的「寡頭鐵律（Iron Law of Oligarchy）」現象，下列有關其內涵的敘述，何者正確？",
    "o": [
     "會出錯的事情一定會發生",
     "職位決定立場",

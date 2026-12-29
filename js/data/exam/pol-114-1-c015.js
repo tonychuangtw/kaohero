@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A coast guard says ＿＿＿ three times when making a distress call indicating imminent danger to life orvessel.",
+   "q": "A coast guard says ＿＿＿ three times when making a distress call indicating imminent danger to life or vessel.",
    "o": [
     "“Mayday”",
     "“Pan-Pan”",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "An instance of a ship striking a stationary object such as a pier or another unmoving vessel is referred to asa(n) ＿＿＿ .",
+   "q": "An instance of a ship striking a stationary object such as a pier or another unmoving vessel is referred to as a(n) ＿＿＿ .",
    "o": [
     "collision",
     "run dead",

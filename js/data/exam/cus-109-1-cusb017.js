@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb017'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Though we have discovered and named more than one million species, tens of millions of animals and plantshave yet to be _____.",
+   "q": "Though we have discovered and named more than one million species, tens of millions of animals and plants have yet to be _____.",
    "o": [
     "fetched",
     "implied",

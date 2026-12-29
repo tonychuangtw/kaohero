@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "L’hôtesse: Bonjour, puis-je avoir votre passeport et votre billet d’avion, s’il vousplaît?\nLe voyageur: Oui, bien sûr. ＿＿＿ voilà.",
+   "q": "L’hôtesse: Bonjour, puis-je avoir votre passeport et votre billet d’avion, s’il vous plaît?\nLe voyageur: Oui, bien sûr. ＿＿＿ voilà.",
    "o": [
     "Nous",
     "Vous",

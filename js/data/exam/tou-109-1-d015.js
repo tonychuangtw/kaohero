@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Demi menyambut turis muslim datang ke Taiwan, telah tersedia makanan yang halal, juga adatempat ＿＿＿ .",
+   "q": "Demi menyambut turis muslim datang ke Taiwan, telah tersedia makanan yang halal, juga ada tempat ＿＿＿ .",
    "o": [
     "mandi",
     "salat",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Karena perubahan iklim, sekarang di Taiwan antara bulan Desember dan Februari termasuk musimapa?",
+   "q": "Karena perubahan iklim, sekarang di Taiwan antara bulan Desember dan Februari termasuk musim apa?",
    "o": [
     "gugur",
     "dingin",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Untuk mengetahui jadwal dan rute perjalanan bis umum di Taiwan. Anda dapat mengunduh aplikasibis Taiwan atau melihat langsung di ＿＿＿ .",
+   "q": "Untuk mengetahui jadwal dan rute perjalanan bis umum di Taiwan. Anda dapat mengunduh aplikasi bis Taiwan atau melihat langsung di ＿＿＿ .",
    "o": [
     "teater",
     "halte bus",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Kami akan mengunjungi peternakan Wuling pada malam Jumat. Hari ini Hari Selasa, tanggal 21Maret 2020. Maka, tanggal berapa kita akan mengunjungi peternakan Wuling?",
+   "q": "Kami akan mengunjungi peternakan Wuling pada malam Jumat. Hari ini Hari Selasa, tanggal 21 Maret 2020. Maka, tanggal berapa kita akan mengunjungi peternakan Wuling?",
    "o": [
     "Tanggal 22 Maret 2020",
     "Tanggal 24 Maret 2020",

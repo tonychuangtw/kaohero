@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Theo quy định của luật pháp Đài Loan, khách du lịch khi nhập cảnh vào Đài Loan không được mangtheo ＿＿＿ .",
+   "q": "Theo quy định của luật pháp Đài Loan, khách du lịch khi nhập cảnh vào Đài Loan không được mang theo ＿＿＿ .",
    "o": [
     "trái cây tươi",
     "bánh kẹo",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Khách du lịch nước ngoài khi mua những vật phẩm có giá trị lớn hơn 2000NT, họ có thể yêu cầu hoàn thuếgiá trị gia tăng tại các cửa hàng có đăng kí, các trung tâm thương mại lớn hoặc tại sân bay trước khi xuấtcảnh. Nhưng trước hết họ phải điền vào: ＿＿＿ .",
+   "q": "Khách du lịch nước ngoài khi mua những vật phẩm có giá trị lớn hơn 2000NT, họ có thể yêu cầu hoàn thuế giá trị gia tăng tại các cửa hàng có đăng kí, các trung tâm thương mại lớn hoặc tại sân bay trước khi xuất cảnh. Nhưng trước hết họ phải điền vào: ＿＿＿ .",
    "o": [
     "Visa",
     "Đơn yêu cầu hoàn thuế",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Tính đến ngày 12 tháng 12 năm 2016, Vietjet đã mở nhiều đường bay từ Việt Nam đến Đài Loan nhưng vẫnchưa có đường bay ＿＿＿ .",
+   "q": "Tính đến ngày 12 tháng 12 năm 2016, Vietjet đã mở nhiều đường bay từ Việt Nam đến Đài Loan nhưng vẫn chưa có đường bay ＿＿＿ .",
    "o": [
     "Đài Bắc – Thành phố Hồ Chí Minh",
     "Đài Nam – Hà Nội",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Hệ thống giao thông của Đài Nam không tiện lợi bằng Đài Bắc hay Cao Hùng vì ở Đài Nam khôngcó ＿＿＿ .",
+   "q": "Hệ thống giao thông của Đài Nam không tiện lợi bằng Đài Bắc hay Cao Hùng vì ở Đài Nam không có ＿＿＿ .",
    "o": [
     "xe buýt",
     "tàu cao tốc",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Nếu quý khách muốn sử dụng phương tiện giao thông công cộng tới Phật Quang Sơn nhưng không muốnchuyển xe thì chỉ có thể đi bằng ＿＿＿ .",
+   "q": "Nếu quý khách muốn sử dụng phương tiện giao thông công cộng tới Phật Quang Sơn nhưng không muốn chuyển xe thì chỉ có thể đi bằng ＿＿＿ .",
    "o": [
     "máy bay",
     "tàu cao tốc",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Có một nhóm phượt bụi dự định bắt xe buýt đi du lịch dọc theo bờ biển các nước Đông Nam Á từ Thái Lanqua Việt Nam sau đó sang Trung Quốc và điểm cuối cùng là Đài Loan nhưng sau đó họ đã không thể thựchiện kế hoạch này. Tại sao?",
+   "q": "Có một nhóm phượt bụi dự định bắt xe buýt đi du lịch dọc theo bờ biển các nước Đông Nam Á từ Thái Lan qua Việt Nam sau đó sang Trung Quốc và điểm cuối cùng là Đài Loan nhưng sau đó họ đã không thể thực hiện kế hoạch này. Tại sao?",
    "o": [
     "Họ không thể nhập cảnh vào Đài Loan theo đường bộ.",
     "Họ không mang theo hộ chiếu.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan hiện cấm hút thuốc lá tại các khu vực công cộng trong nhà thuộc các nơi như viện bảo tàng, thưviện, bệnh viện, trường học v.v. Nếu khách du lịch bị phát hiện hút thuốc tại phòng trưng bày hiện vật của Cố Cung, họ sẽ bị phạt tiền cao nhất là:",
+   "q": "Đài Loan hiện cấm hút thuốc lá tại các khu vực công cộng trong nhà thuộc các nơi như viện bảo tàng, thư viện, bệnh viện, trường học v.v. Nếu khách du lịch bị phát hiện hút thuốc tại phòng trưng bày hiện vật của Cố Cung, họ sẽ bị phạt tiền cao nhất là:",
    "o": [
     "3,000NT",
     "10,000NT",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Một khách du lịch Việt Nam có thẻ xanh của Mỹ đã làm đủ thủ tục đăng kí visa qua mạng nhưng khi tới sânbay Đào Viên đã bị từ chối nhập cảnh vì:",
+   "q": "Một khách du lịch Việt Nam có thẻ xanh của Mỹ đã làm đủ thủ tục đăng kí visa qua mạng nhưng khi tới sân bay Đào Viên đã bị từ chối nhập cảnh vì:",
    "o": [
     "Anh ấy đã từng là lao động trong công xưởng tại Đài Loan.",
     "Anh ấy có vé chuyển tiếp đi Mỹ.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Quán ăn này nổi tiếng ＿＿＿ du khách nào đặt chân đến đây cũng nhất định phải ghé thăm và ăn thử mộtlần.",
+   "q": "Quán ăn này nổi tiếng ＿＿＿ du khách nào đặt chân đến đây cũng nhất định phải ghé thăm và ăn thử một lần.",
    "o": [
     "đến lúc",
     "đến nay",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "“Du khách thường thích đến chợ đêm vì ở đây có bao nhiêu là món ăn ngon để họ thưởng thức” có nghĩalà:",
+   "q": "“Du khách thường thích đến chợ đêm vì ở đây có bao nhiêu là món ăn ngon để họ thưởng thức” có nghĩa là:",
    "o": [
     "Chợ đêm không có nhiều món ăn ngon lắm nhưng du khách vẫn thích đến để thưởng thức.",
     "Chợ đêm có rất nhiều món ăn ngon nên du khách thích đến đây để thưởng thức.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：\nĐể tự mình 【khám phá】 nét đẹp thiên nhiên hoàn mỹ tại công viên quốc gia Taroko và nhiều điểm du lịch đặcsắc khác của Đài Loan, bạn hãy sớm 【lên kế hoạch】 du lịch và 【đặt ngay】 một vé máy bay đi Đài Loan nhé –chiếc vé sẽ đưa bạn đến với những điều lý thú ở xứ Đài mà có thể từ trước đến nay bạn chưa từng 【kinhnghiệm】 bao giờ.",
+   "q": "在以下句子尋找錯誤的地方：\nĐể tự mình 【khám phá】 nét đẹp thiên nhiên hoàn mỹ tại công viên quốc gia Taroko và nhiều điểm du lịch đặc sắc khác của Đài Loan, bạn hãy sớm 【lên kế hoạch】 du lịch và 【đặt ngay】 một vé máy bay đi Đài Loan nhé –chiếc vé sẽ đưa bạn đến với những điều lý thú ở xứ Đài mà có thể từ trước đến nay bạn chưa từng 【kinhnghiệm】 bao giờ.",
    "o": [
     "khám phá",
     "lên kế hoạch",

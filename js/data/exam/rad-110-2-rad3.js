@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "飛行時間（time of flight）正子斷層掃描系統中，一對偶合偵檢器（coincidence detector）之反應路徑（line ofresponse）相距 30 cm，若互毀反應發生在距離中心點 3 cm 處，則互毀產生的光子對（photon pair）到達兩邊偵檢器的時間差為多少 ns？",
+   "q": "飛行時間（time of flight）正子斷層掃描系統中，一對偶合偵檢器（coincidence detector）之反應路徑（line of response）相距 30 cm，若互毀反應發生在距離中心點 3 cm 處，則互毀產生的光子對（photon pair）到達兩邊偵檢器的時間差為多少 ns？",
    "o": [
     "0.1",
     "0.2",

@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若電腦斷層（CT）掃描其影像大小為512×512，照野大小為30 cm，則此系統空間解析度的限制為多少linepair/cm？",
+   "q": "若電腦斷層（CT）掃描其影像大小為512×512，照野大小為30 cm，則此系統空間解析度的限制為多少line pair/cm？",
    "o": [
     "1.2",
     "2.4",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "附圖為同一張X光電腦斷層影像，但以不同視窗（window）顯示，其中何者使用最大的視窗寬度（windowwidth），而何者使用最低的視窗水平（window level）？",
+   "q": "附圖為同一張X光電腦斷層影像，但以不同視窗（window）顯示，其中何者使用最大的視窗寬度（window width），而何者使用最低的視窗水平（window level）？",
    "o": [
     "甲，丙",
     "甲，乙",

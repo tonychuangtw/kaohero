@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "王先生的跟腱反射（calcaneal tendon reflex）消失，可能是椎間盤突出壓迫到那些神經根部（nerveroot）？",
+   "q": "王先生的跟腱反射（calcaneal tendon reflex）消失，可能是椎間盤突出壓迫到那些神經根部（nerve root）？",
    "o": [
     "L1、L2",
     "L3、L4",

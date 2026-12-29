@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-111-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Most parks have picnic tables, park benches, drinking fountains, and playground equipment such as swings, slidesand monkey ____.",
+   "q": "Most parks have picnic tables, park benches, drinking fountains, and playground equipment such as swings, slides and monkey ____.",
    "o": [
     "nuts",
     "suits",

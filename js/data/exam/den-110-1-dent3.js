@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "進行第二類窩洞填補時，若與鄰牙有0.5～1.0 mm 間隙，下列何種情形最容易造成與鄰牙無接觸（opencontact）的結果？",
+   "q": "進行第二類窩洞填補時，若與鄰牙有0.5～1.0 mm 間隙，下列何種情形最容易造成與鄰牙無接觸（open contact）的結果？",
    "o": [
     "使用 tofflemire-type matrix 直接填補複合樹脂",
     "使用 sectional matix 直接填補複合樹脂",
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "製備上顎小臼齒的局部覆蓋牙冠（partial-coverage crown）（如圖），最不適當的頰側咬合終接線（finishline）為何？",
+   "q": "製備上顎小臼齒的局部覆蓋牙冠（partial-coverage crown）（如圖），最不適當的頰側咬合終接線（finish line）為何？",
    "o": [
     "A",
     "B",

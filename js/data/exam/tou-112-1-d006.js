@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "« 52% du volume d’eau dans le réservoir de Shihmen est destiné à alimenter les zonesd’habitations et les industries à Taoyuan, à Hsinchu et à Nouveau Taipei. » Quel estle mot qui pourrait remplacer « le réservoir » dans cette phrase ?",
+   "q": "« 52% du volume d’eau dans le réservoir de Shihmen est destiné à alimenter les zones d’habitations et les industries à Taoyuan, à Hsinchu et à Nouveau Taipei. » Quel est le mot qui pourrait remplacer « le réservoir » dans cette phrase ?",
    "o": [
     "l’aquarium",
     "le barrage",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A l’orée d’un parc de 5 hectares doté d’un parcours sportif équipé, l’Hôtel XXX vousreçoit dans un cadre arboré et verdoyant. Un parking privé gratuit est à votre ＿＿＿ .",
+   "q": "A l’orée d’un parc de 5 hectares doté d’un parcours sportif équipé, l’Hôtel XXX vous reçoit dans un cadre arboré et verdoyant. Un parking privé gratuit est à votre ＿＿＿ .",
    "o": [
     "dispersion",
     "disposition",

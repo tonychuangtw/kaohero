@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p022'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以做為所得分配狀況的判斷指標？①吉尼係數（Gini Coefficient） ②大麥克指數（Big Macindex） ③羅倫茲曲線（Lorenz curve） ④拉弗曲線（Laffer curve） ⑤大島指數（Oshima index）",
+   "q": "下列何者可以做為所得分配狀況的判斷指標？①吉尼係數（Gini Coefficient） ②大麥克指數（Big Mac index） ③羅倫茲曲線（Lorenz curve） ④拉弗曲線（Laffer curve） ⑤大島指數（Oshima index）",
    "o": [
     "①③④",
     "①③⑤",

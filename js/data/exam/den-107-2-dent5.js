@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在全口義齒的舌側化咬合觀念（lingualized occlusion concept）中，下列何者是真正的工作側咬觸（workingside contact）？",
+   "q": "在全口義齒的舌側化咬合觀念（lingualized occlusion concept）中，下列何者是真正的工作側咬觸（working side contact）？",
    "o": [
     "上顎頰側咬頭的舌側面",
     "下顎頰側咬頭的頰側面",

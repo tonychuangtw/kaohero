@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "When the goods are packed and ready for delivery, the exporter should find a _____ agency to arrangeshipping schedule and handle export procedures.",
+   "q": "When the goods are packed and ready for delivery, the exporter should find a _____ agency to arrange shipping schedule and handle export procedures.",
    "o": [
     "forwarding",
     "travel",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "The duty-payer shall declare imported goods to Customs within fifteen days following the _____ date ofthe transportation means carrying such goods.",
+   "q": "The duty-payer shall declare imported goods to Customs within fifteen days following the _____ date of the transportation means carrying such goods.",
    "o": [
     "departure",
     "shipping",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Customs shall follow the _____ of Origin on Imported Goods, when determining the origin of importedgoods.",
+   "q": "Customs shall follow the _____ of Origin on Imported Goods, when determining the origin of imported goods.",
    "o": [
     "Roles",
     "Rolls",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "For the necessity of suppressing smuggling, Customs may _____ the suspect, witness and other personsconcerned.",
+   "q": "For the necessity of suppressing smuggling, Customs may _____ the suspect, witness and other persons concerned.",
    "o": [
     "interrogate",
     "interpret",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Any person who smuggles import or export cargoes shall be imposed with a _____ no more than threetimes the value of the cargoes in question.",
+   "q": "Any person who smuggles import or export cargoes shall be imposed with a _____ no more than three times the value of the cargoes in question.",
    "o": [
     "find",
     "file",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Where a person requests exemption, reduction or drawback of duties by any undue way, a fine no morethan five times the duties _____ or rebated shall be imposed, and the cargoes concerned may beconfiscated.",
+   "q": "Where a person requests exemption, reduction or drawback of duties by any undue way, a fine no more than five times the duties _____ or rebated shall be imposed, and the cargoes concerned may be confiscated.",
    "o": [
     "evicted",
     "estimated",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A Customs broker receiving a Customs clearance processing assignment from an importer or exporter isrequired to present a power of _____ establishing such appointment.",
+   "q": "A Customs broker receiving a Customs clearance processing assignment from an importer or exporter is required to present a power of _____ establishing such appointment.",
    "o": [
     "purchase",
     "redemption",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "The rate of the Nomenclature of Customs Import Tariff is divided into three columns. The first columnapplies to goods imported from WTO members or from countries or areas that have _____ treatment withthe Republic of China.",
+   "q": "The rate of the Nomenclature of Customs Import Tariff is divided into three columns. The first column applies to goods imported from WTO members or from countries or areas that have _____ treatment with the Republic of China.",
    "o": [
     "recession",
     "recipient",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Under the method of first-come first-serve, the tariff rate quota shall be allocated by the order of the dateof _____.",
+   "q": "Under the method of first-come first-serve, the tariff rate quota shall be allocated by the order of the date of _____.",
    "o": [
     "exportation",
     "shipping",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "All anti-dumping duty shall remain in force only as long as and to the extent necessary to counteractdumping which is causing _____.",
+   "q": "All anti-dumping duty shall remain in force only as long as and to the extent necessary to counteract dumping which is causing _____.",
    "o": [
     "injury",
     "fairness",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Customs may provide _____ measures for goods imported or exported by the Authorized EconomicOperators.",
+   "q": "Customs may provide _____ measures for goods imported or exported by the Authorized Economic Operators.",
    "o": [
     "predatory",
     "preferential",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The Customs value of imported goods shall be the _____ value, that is the price actually paid or payablefor the goods when sold for export to the country of importation adjusted in accordance with the relevantprovisions.",
+   "q": "The Customs value of imported goods shall be the _____ value, that is the price actually paid or payable for the goods when sold for export to the country of importation adjusted in accordance with the relevant provisions.",
    "o": [
     "transmission",
     "transportation",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A _____ is a reservation slip issued by the carriers to inform the exporter of the particulars of shipmentarrangement after shipping space is booked.",
+   "q": "A _____ is a reservation slip issued by the carriers to inform the exporter of the particulars of shipment arrangement after shipping space is booked.",
    "o": [
     "delivery order",
     "bill of lading",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "To pass through the _____ without declaration, the inbound passengers must not carry dutiable orprohibited items.",
+   "q": "To pass through the _____ without declaration, the inbound passengers must not carry dutiable or prohibited items.",
    "o": [
     "quarantine counter",
     "green channel",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "If the total Customs value does not exceed NT$12,000, samples carried by inbound passengers may begranted duty _____.",
+   "q": "If the total Customs value does not exceed NT$12,000, samples carried by inbound passengers may be granted duty _____.",
    "o": [
     "reimbursement",
     "remuneration",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Any exported products shall be marked itself or on its internal and external package with the _____ in aconspicuous and durable manner.",
+   "q": "Any exported products shall be marked itself or on its internal and external package with the _____ in a conspicuous and durable manner.",
    "o": [
     "country of origin",
     "packing list",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "The addressee shall file for Customs clearance within 15 days from the day he receives a notice from thepostal authority to complete the Customs examination procedure when _____ value exceeds theequivalent of US$5,000.",
+   "q": "The addressee shall file for Customs clearance within 15 days from the day he receives a notice from the postal authority to complete the Customs examination procedure when _____ value exceeds the equivalent of US$5,000.",
    "o": [
     "FAS",
     "FOB",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "An applicant, submitting _____ documents for an advance ruling on Customs valuation, shall remedysuch document within 30 days.",
+   "q": "An applicant, submitting _____ documents for an advance ruling on Customs valuation, shall remedy such document within 30 days.",
    "o": [
     "incomplete",
     "classification",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Duty and taxes on raw materials for export goods to be offset or refunded are limited to import duty,commodity tax and _____.",
+   "q": "Duty and taxes on raw materials for export goods to be offset or refunded are limited to import duty, commodity tax and _____.",
    "o": [
     "corporate tax",
     "income tax",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The collecting agencies of the tobacco and alcohol taxes shall collect the _____ on tobacco productsalong with the taxes.",
+   "q": "The collecting agencies of the tobacco and alcohol taxes shall collect the _____ on tobacco products along with the taxes.",
    "o": [
     "excise & utilities taxes",
     "wholesaler & manufacturer business licensing fees",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "_____ is a profit-making enterprise that participates in the import and export cargo Customs clearanceand tariff payment processing agency operations.",
+   "q": "_____ is a profit-making enterprise that participates in the import and export cargo Customs clearance and tariff payment processing agency operations.",
    "o": [
     "A Customs broker",
     "A freight forwarder",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A _____ bill of lading signifies that the goods received by the shipping company for shipment on boarda named vessel are in perfect condition.",
+   "q": "A _____ bill of lading signifies that the goods received by the shipping company for shipment on board a named vessel are in perfect condition.",
    "o": [
     "closed",
     "clean",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Passengers are required to declare to the Customs if they are carrying cash in New Taiwan dollars in a(an) _____ value exceeding NT$100,000.",
+   "q": "Passengers are required to declare to the Customs if they are carrying cash in New Taiwan dollars in a (an) _____ value exceeding NT$100,000.",
    "o": [
     "face",
     "aggregate",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "_____ is an electronic seal without embedded active transmitter for wireless communication and no signalis transmitted actively.",
+   "q": "_____ is an electronic seal without embedded active transmitter for wireless communication and no signal is transmitted actively.",
    "o": [
     "Passive electronic seal",
     "General mechanical seal",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Regulations regarding clearance and management of importation and exportation under Customs Actshall apply mutatis mutandis to _____ of transshipment and transited goods.",
+   "q": "Regulations regarding clearance and management of importation and exportation under Customs Act shall apply mutatis mutandis to _____ of transshipment and transited goods.",
    "o": [
     "those",
     "this",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "In order to protect local _____ development, it is forbidden to import the flora and fauna from specificareas or for certain amounts.",
+   "q": "In order to protect local _____ development, it is forbidden to import the flora and fauna from specific areas or for certain amounts.",
    "o": [
     "environment",
     "innovation",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "For containers under Customs escort transportation placed in different Customs district, the escorttransportation fee shall be assessed based on the _____ of the escort transportation.",
+   "q": "For containers under Customs escort transportation placed in different Customs district, the escort transportation fee shall be assessed based on the _____ of the escort transportation.",
    "o": [
     "distance",
     "weight",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "An applicant may apply to the inspection authority for a re-inspection at no cost within 15 days afterreceiving a (an) _____ inspection notice.",
+   "q": "An applicant may apply to the inspection authority for a re-inspection at no cost within 15 days after receiving a (an) _____ inspection notice.",
    "o": [
     "illegal",
     "periodic",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['cbr-109-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Customs personnel shall keep _____ all information transmitted through the Customs-Port-Trade (CPT)Single Window.",
+   "q": "Customs personnel shall keep _____ all information transmitted through the Customs-Port-Trade (CPT) Single Window.",
    "o": [
     "erasing",
     "confidential",

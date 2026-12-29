@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "執行骨導振動器的校準時，需要使用下列那些器材？①6-cc 耦合器（coupler） ②音壓計（sound levelmeter） ③人造乳狀突（artificial mastoid） ④2-cc coupler",
+   "q": "執行骨導振動器的校準時，需要使用下列那些器材？①6-cc 耦合器（coupler） ②音壓計（sound level meter） ③人造乳狀突（artificial mastoid） ④2-cc coupler",
    "o": [
     "①②",
     "②③",

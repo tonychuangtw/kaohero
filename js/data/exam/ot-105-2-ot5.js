@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "根據Als所提出的「同步發展理論（synactive theory of development）」，當嬰兒出現下列何種行為屬於穩定徵兆（sign ofstability）？",
+   "q": "根據Als所提出的「同步發展理論（synactive theory of development）」，當嬰兒出現下列何種行為屬於穩定徵兆（sign of stability）？",
    "o": [
     "打嗝",
     "將軀幹後拱",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在進行傑克森交叉圓柱鏡（Jackson cross-cylinder, JCC）前，必須確認患者度數已達最佳球面狀態（bestvision sphere）讓最小模糊圈在正確的位置。下列那個測試方式不適合用來測試或確認最佳球面狀態？",
+   "q": "在進行傑克森交叉圓柱鏡（Jackson cross-cylinder, JCC）前，必須確認患者度數已達最佳球面狀態（best vision sphere）讓最小模糊圈在正確的位置。下列那個測試方式不適合用來測試或確認最佳球面狀態？",
    "o": [
     "最高正度數且最佳視力測試",
     "加減度測試（plus/minus technique test）",

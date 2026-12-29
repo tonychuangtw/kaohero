@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "就預防口腔疾病之三段五級架構而言，下列何者屬於初段預防（primary prevention）？①二級窩洞（class IIcavity）填補 ②三餐五蔬果 ③不銹鋼牙套製作 ④窩溝封填",
+   "q": "就預防口腔疾病之三段五級架構而言，下列何者屬於初段預防（primary prevention）？①二級窩洞（class II cavity）填補 ②三餐五蔬果 ③不銹鋼牙套製作 ④窩溝封填",
    "o": [
     "①②",
     "①③",

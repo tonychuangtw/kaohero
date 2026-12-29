@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "那一種 CPU 排程演算法（CPU scheduling）可以對一組程序（process）產生最短的平均等待時間（waitingtime）？",
+   "q": "那一種 CPU 排程演算法（CPU scheduling）可以對一組程序（process）產生最短的平均等待時間（waiting time）？",
    "o": [
     "最短工作先做（shortest-job-first）排程演算法",
     "優先權（priority）排程演算法",

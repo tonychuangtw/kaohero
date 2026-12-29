@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "肥胖病人進行肌酸酐清除率估算時，應以下列何項體重數值計算？（IBW：Ideal bodyweight，TBW：Total body weight）",
+   "q": "肥胖病人進行肌酸酐清除率估算時，應以下列何項體重數值計算？（IBW：Ideal body weight，TBW：Total body weight）",
    "o": [
     "IBW",
     "TBW",

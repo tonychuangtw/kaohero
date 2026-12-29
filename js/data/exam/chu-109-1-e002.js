@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Among the top cell phone makers, their smart phone products have always been known for their quality designand attention to ＿＿＿ .",
+   "q": "Among the top cell phone makers, their smart phone products have always been known for their quality design and attention to ＿＿＿ .",
    "o": [
     "bill",
     "silence",

@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病的病人使用呼吸器發生支氣管痙攣時，下列那些壓力會增加？ ①吐氣末陽壓（PEEP） ②尖峰氣道壓 （peak airway pressure） ③高原壓 (plateau pressure） ④尖峰氣道壓與高原壓差 （peakairway pressure－plateau pressure） ⑤自發性吐氣末陽壓（auto-PEEP）",
+   "q": "慢性阻塞性肺疾病的病人使用呼吸器發生支氣管痙攣時，下列那些壓力會增加？ ①吐氣末陽壓（PEEP） ②尖峰氣道壓 （peak airway pressure） ③高原壓 (plateau pressure） ④尖峰氣道壓與高原壓差 （peak airway pressure－plateau pressure） ⑤自發性吐氣末陽壓（auto-PEEP）",
    "o": [
     "僅①②③",
     "僅①④⑤",

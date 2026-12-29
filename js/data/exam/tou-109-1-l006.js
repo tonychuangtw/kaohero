@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Le temps sera ensoleillé le matin sur la Côte d’Azur, mais _____ des nuages en find’après-midi.",
+   "q": "Le temps sera ensoleillé le matin sur la Côte d’Azur, mais _____ des nuages en fin d’après-midi.",
    "o": [
     "il a",
     "il y aura",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai acheté ce pull il y a deux jours, mais il est vraiment trop petit. Est-ce que jepeux le changer ?\nB : Oui, Madame, vous avez votre _____ ?",
+   "q": "A : J’ai acheté ce pull il y a deux jours, mais il est vraiment trop petit. Est-ce que je peux le changer ?\nB : Oui, Madame, vous avez votre _____ ?",
    "o": [
     "billet",
     "pièce d’identité",

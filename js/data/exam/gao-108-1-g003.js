@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "公私部門常在政策過程中形成複雜的互動關係，羅迪斯（Rhodes）就此提出權力依賴理論（Theoryof Power Dependency），下列何者不符合其理論內涵？",
+   "q": "公私部門常在政策過程中形成複雜的互動關係，羅迪斯（Rhodes）就此提出權力依賴理論（Theory of Power Dependency），下列何者不符合其理論內涵？",
    "o": [
     "每個組織都依賴其他組織提供資源",
     "為了達成自身目標，每個組織都必須相互交換資源",

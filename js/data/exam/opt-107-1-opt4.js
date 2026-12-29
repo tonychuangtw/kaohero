@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "利用角膜地形圖（corneal topography）設計硬式透氣隱形眼鏡（RGP lens）鏡片時，中心基弧（base curveradius）所形成之頂點間隙（apical clearance）一般最適當大小為何？",
+   "q": "利用角膜地形圖（corneal topography）設計硬式透氣隱形眼鏡（RGP lens）鏡片時，中心基弧（base curve radius）所形成之頂點間隙（apical clearance）一般最適當大小為何？",
    "o": [
     "10-15 微米（microns）",
     "20-30 微米",

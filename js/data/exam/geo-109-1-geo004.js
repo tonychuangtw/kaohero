@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['geo-109-1-geo004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "實獲價值專案管理中，使用實際進度之實際成本（Actual Cost of Work Performed, ACWP）、預定進度之對應預算（Budget Cost of Work Scheduled, BCWS）、實際進度之實際成本（Budget Costof Work Performed, BCWP），來描述專案在成本及進度上的表現，下列那項描述能代表「工程進度落後且成本超支」情況？",
+   "q": "實獲價值專案管理中，使用實際進度之實際成本（Actual Cost of Work Performed, ACWP）、預定進度之對應預算（Budget Cost of Work Scheduled, BCWS）、實際進度之實際成本（Budget Cost of Work Performed, BCWP），來描述專案在成本及進度上的表現，下列那項描述能代表「工程進度落後且成本超支」情況？",
    "o": [
     "ACWP > BCWS，ACWP > BCWP",
     "ACWP > BCWP，BCWS > BCWP",

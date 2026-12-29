@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The stage of fire at which all surfaces within a room reach their ignition temperature and ignite is knownas ＿＿＿ .",
+   "q": "The stage of fire at which all surfaces within a room reach their ignition temperature and ignite is known as ＿＿＿ .",
    "o": [
     "flashover",
     "flameover",

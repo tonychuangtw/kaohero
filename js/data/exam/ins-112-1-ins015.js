@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['ins-112-1-ins015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "多數保險銷售人員認為和客戶建立優質關係，和提供客戶高品質服務同等重要，請問下列何者係產物保險業務員與保戶建立優質夥伴關係的重要關鍵因素？①誠實特質（character ofintegrity） ②價值分享（shared value） ③認同願景（committed to the vision） ④支持角色（the role of supporting）",
+   "q": "多數保險銷售人員認為和客戶建立優質關係，和提供客戶高品質服務同等重要，請問下列何者係產物保險業務員與保戶建立優質夥伴關係的重要關鍵因素？①誠實特質（character of integrity） ②價值分享（shared value） ③認同願景（committed to the vision） ④支持角色（the role of supporting）",
    "o": [
     "①②③",
     "①②④",

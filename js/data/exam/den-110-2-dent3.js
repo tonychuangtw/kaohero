@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
    "q": "關於牙周炎的免疫反應中T細胞與B細胞的敘述，下列何者錯誤？",
    "o": [
     "在進展的牙周炎中，Th2產生的細胞激素會增加",
-    "B‐1細胞與T細胞相互作用後，可發展成記憶細胞（memory cells）和長壽命的漿細胞（long‐lived plasmacells）",
+    "B‐1細胞與T細胞相互作用後，可發展成記憶細胞（memory cells）和長壽命的漿細胞（long‐lived plasma cells）",
     "白細胞介素12（IL-12）的濃度較低時，T細胞將朝Th2發展",
     "在牙周炎中B細胞產生的免疫球蛋白主要是免疫球蛋白G，其次是免疫球蛋白M"
    ],

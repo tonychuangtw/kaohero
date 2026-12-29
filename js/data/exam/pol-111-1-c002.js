@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The Adventures of Nils teaches children about Sweden’s geography and presents the nation’s cultures in apositive ＿＿＿ .",
+   "q": "The Adventures of Nils teaches children about Sweden’s geography and presents the nation’s cultures in a positive ＿＿＿ .",
    "o": [
     "grip",
     "flow",

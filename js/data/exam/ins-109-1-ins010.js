@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ins-109-1-ins010'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種準備金，通常會被列為產險公司財務報告暨會計師查核報告中的關鍵查核事項（KeyAudit Matters, KAMs）？",
+   "q": "下列何種準備金，通常會被列為產險公司財務報告暨會計師查核報告中的關鍵查核事項（Key Audit Matters, KAMs）？",
    "o": [
     "責任準備金",
     "特別準備金",

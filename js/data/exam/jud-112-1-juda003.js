@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "The group consisted of people from various backgrounds, cultures, and experiences. The groupwas ＿＿＿ .",
+   "q": "The group consisted of people from various backgrounds, cultures, and experiences. The group was ＿＿＿ .",
    "o": [
     "homogeneous",
     "locomotive",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Tom rarely shares his possessions and is not known for being generous. His behavior can be describedas ＿＿＿ .",
+   "q": "Tom rarely shares his possessions and is not known for being generous. His behavior can be described as ＿＿＿ .",
    "o": [
     "altruistic",
     "grateful",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "After moving to a new country, Mark had to adapt to the local customs and way of life. The processhe went through is called ＿＿＿ .",
+   "q": "After moving to a new country, Mark had to adapt to the local customs and way of life. The process he went through is called ＿＿＿ .",
    "o": [
     "resistance",
     "mitigation",

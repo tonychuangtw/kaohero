@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "正常人的①肺活量（vital capacity） ②肺餘容積（residual volume） ③肺總容量（totallung capacity）三種體積由大至小的順序何者正確？",
+   "q": "正常人的①肺活量（vital capacity） ②肺餘容積（residual volume） ③肺總容量（total lung capacity）三種體積由大至小的順序何者正確？",
    "o": [
     "①＞②＞③",
     "①＞③＞②",

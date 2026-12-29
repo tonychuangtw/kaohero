@@ -21,9 +21,9 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "type": "single",
    "q": "針對男性腰椎攝影AP axial L5-S1 projection，其中心射束（central ray, CR）之角度對位何者正確？",
    "o": [
-    "cephalad 30°、CR to the level of the ASIS（anterior superior iliac spine）at themidline of the body",
+    "cephalad 30°、CR to the level of the ASIS（anterior superior iliac spine）at the midline of the body",
     "cephalad 15°、CR to the level of the iliac crest at the midline of the body",
-    "caudad 30°、CR to the level of the ASIS（anterior superior iliac spine） at themidline of the body",
+    "caudad 30°、CR to the level of the ASIS（anterior superior iliac spine） at the midline of the body",
     "caudad 15°、CR to the level of the iliac crest at the midline of the body"
    ],
    "a": 0,
@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "​用 一般X光素片（如站立的腹部素片、胸部X光素片）來診斷腸道破裂產生的游離空氣（freeair），下列敘述何者最不恰當？",
+   "q": "​用 一般X光素片（如站立的腹部素片、胸部X光素片）來診斷腸道破裂產生的游離空氣（free air），下列敘述何者最不恰當？",
    "o": [
     "​空 氣與軟組織的X光吸收密度不同",
     "​游 離空氣會隨身體姿勢不同，移向身體的較高部位",

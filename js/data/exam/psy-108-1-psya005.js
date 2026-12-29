@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psya005'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是第一型雙相情緒障礙症（Bipolar I Disorder）與第二型雙相情緒障礙症（Bipolar IIDisorder）之主要分別？",
+   "q": "下列何者是第一型雙相情緒障礙症（Bipolar I Disorder）與第二型雙相情緒障礙症（Bipolar II Disorder）之主要分別？",
    "o": [
     "是否曾經有輕躁狂發作",
     "是否曾經有躁狂發作",

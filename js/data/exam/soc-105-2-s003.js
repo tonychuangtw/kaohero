@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['soc-105-2-s003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "1950 年代美國學者戴明（E. Deming）提出學習自日本品質取向管理；到 1990 年代管理界費建邦（A.Feigenbaum）等人承襲品質管理概念，發展出全面品質管理（TQM），歸納了五大核心價值，下列那一核心價值，較不屬於 TQM？",
+   "q": "1950 年代美國學者戴明（E. Deming）提出學習自日本品質取向管理；到 1990 年代管理界費建邦（A. Feigenbaum）等人承襲品質管理概念，發展出全面品質管理（TQM），歸納了五大核心價值，下列那一核心價值，較不屬於 TQM？",
    "o": [
     "以客為尊",
     "按件計酬",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['soc-105-2-s003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "員工的在職訓練（in-service training）可分為職場內訓練（on-the-job training）及職場外訓練（off-the-jobtraining），下列那一個訓練屬於職場外訓練？",
+   "q": "員工的在職訓練（in-service training）可分為職場內訓練（on-the-job training）及職場外訓練（off-the-job training），下列那一個訓練屬於職場外訓練？",
    "o": [
     "工作輪調（job rotation）",
     "行為示範（behavior modeling）",

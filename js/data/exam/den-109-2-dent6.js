@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於錐狀射束電腦斷層攝影術（cone beam computed tomography）的輻射劑量，下列何者正確？①視野（fieldof view, FOV）愈大，輻射劑量愈大 ②解析度愈高，輻射劑量愈大 ③立體像素尺寸（voxel size）愈大，輻射劑量愈大",
+   "q": "關於錐狀射束電腦斷層攝影術（cone beam computed tomography）的輻射劑量，下列何者正確？①視野（field of view, FOV）愈大，輻射劑量愈大 ②解析度愈高，輻射劑量愈大 ③立體像素尺寸（voxel size）愈大，輻射劑量愈大",
    "o": [
     "僅①②",
     "僅①③",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "依據世界衛生組織於2013年發行之第五版的口腔健康調查的基本方法（Oral Health Surveys, Basic Methods 5thed., WHO 2013）所建議，為達到有效的監測，針對同一社區進行口腔健康調查的頻率為：",
+   "q": "依據世界衛生組織於2013年發行之第五版的口腔健康調查的基本方法（Oral Health Surveys, Basic Methods 5th ed., WHO 2013）所建議，為達到有效的監測，針對同一社區進行口腔健康調查的頻率為：",
    "o": [
     "不定期調查",
     "每隔1到2年定期調查",

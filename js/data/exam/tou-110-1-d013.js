@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno signora, preferisce il pollo ＿＿＿ basilico, le lasagne vegetariane, oppure i ravioli digamberi al vapore?",
+   "q": "Buongiorno signora, preferisce il pollo ＿＿＿ basilico, le lasagne vegetariane, oppure i ravioli di gamberi al vapore?",
    "o": [
     "al basilico",
     "dal basilico",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "L’orario di imbarco è variato a causa di un problema tecnico. Ci scusiamo per il ritardo. Il nuovoorario di partenza è previsto ＿＿＿ 02:25.",
+   "q": "L’orario di imbarco è variato a causa di un problema tecnico. Ci scusiamo per il ritardo. Il nuovo orario di partenza è previsto ＿＿＿ 02:25.",
    "o": [
     "per le",
     "alle",

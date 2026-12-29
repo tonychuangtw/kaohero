@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "q": "關於手掌的蚓狀肌（lumbrical muscles）敘述，下列何者錯誤？",
    "o": [
     "正常時可作出掌指關節（MP joint）屈曲和遠／近指間關節（DIP/PIP joint）伸直的姿勢",
-    "蚓狀肌受損時若欲張開手，會導致掌指關節（MP joint）伸直和遠／近端指間關節（DIP/PIPjoint）屈曲的姿勢",
+    "蚓狀肌受損時若欲張開手，會導致掌指關節（MP joint）伸直和遠／近端指間關節（DIP/PIP joint）屈曲的姿勢",
     "手背壓傷出現嚴重水腫時，可用副木將掌指關節（MP joint）固定於intrinsic-minus姿勢",
     "內在肌（intrinsic muscles）緊繃時，在掌指關節（MP joint）被動伸直姿勢下，近端指間關節（PIP joint）被動屈曲會較受限"
    ],
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是通用設計（universal design）的原則？①公平使用（equitable use） ②簡單及直覺（simple and intuitive use） ③容許錯誤（tolerance for error） ④省力（lowphysical effort）",
+   "q": "下列何者是通用設計（universal design）的原則？①公平使用（equitable use） ②簡單及直覺（simple and intuitive use） ③容許錯誤（tolerance for error） ④省力（low physical effort）",
    "o": [
     "僅①②",
     "僅③④",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "依據活動難度的需求，下列任務由易到難的正確順序為何？①toilet and tub transfer ②cartransfer ③bed rolling ④bed transfer",
+   "q": "依據活動難度的需求，下列任務由易到難的正確順序為何？①toilet and tub transfer ②car transfer ③bed rolling ④bed transfer",
    "o": [
     "③④①②",
     "③④②①",

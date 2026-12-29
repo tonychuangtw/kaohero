@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "依據協同理論（Synactive Theory），下列那一種新生兒的徵兆是屬於動作（運動）系統（motorsystem）？",
+   "q": "依據協同理論（Synactive Theory），下列那一種新生兒的徵兆是屬於動作（運動）系統（motor system）？",
    "o": [
     "呈現清醒的意識狀態",
     "連續不斷地打嗝",

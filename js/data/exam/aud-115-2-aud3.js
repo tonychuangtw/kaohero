@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "使用短聲誘發ABR評估聽覺敏感度時，使用下列那些方法可增加頻率特定性？①同側播放高通（high-pass filtered）噪音 ②同側播放帶阻（notched）噪音 ③同側播放白噪音（whitenoise） ④取得分頻反應（derived-band ABR）",
+   "q": "使用短聲誘發ABR評估聽覺敏感度時，使用下列那些方法可增加頻率特定性？①同側播放高通（high-pass filtered）噪音 ②同側播放帶阻（notched）噪音 ③同側播放白噪音（white noise） ④取得分頻反應（derived-band ABR）",
    "o": [
     "僅④",
     "僅①②③",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "進行聽性腦幹反應檢查時，若爆破音（tone burst）設定為固定的上升與下降時間（rise/falltime），下列敘述何者最適當？",
+   "q": "進行聽性腦幹反應檢查時，若爆破音（tone burst）設定為固定的上升與下降時間（rise/fall time），下列敘述何者最適當？",
    "o": [
     "低頻較高頻的頻譜擴散更廣",
     "高頻的頻譜較擴散，導致比低頻更容易低估聽覺閾值",

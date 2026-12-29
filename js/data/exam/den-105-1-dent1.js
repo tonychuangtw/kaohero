@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
     "此神經不含味覺神經纖維",
     "由顏面神經的膝（knee）處分出的第一條分枝",
     "此神經包含節前副交感神經纖維，與淚腺、某些鼻腺、和腭腺體的分泌有關",
-    "離開顱腔後會和內頸動脈周圍的交感神經叢來的岩深神經合併成為翼管神經（vidiannerve）"
+    "離開顱腔後會和內頸動脈周圍的交感神經叢來的岩深神經合併成為翼管神經（vidian nerve）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。岩大神經除了副交感節前纖維，還攜帶來自軟腭的味覺纖維（經小腭神經），並非不含味覺。\n❌ (B) 正確。它是顏面神經在膝狀神經節處分出的第一條分枝。\n❌ (C) 正確。其副交感纖維在翼腭神經節換元後支配淚腺、鼻腺與腭腺。\n❌ (D) 正確。與岩深神經合併成翼管神經。\n📚 出處：Gray's Anatomy，顏面神經章節"
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "o": [
     "近遠心徑（mesiodistal measurement）",
     "咬合面向頰側傾斜（slope buccally）",
-    "近心頰側咬頭嵴（mesiobuccal cusp ridge）較遠心頰側咬頭嵴（distobuccal cuspridge）短",
+    "近心頰側咬頭嵴（mesiobuccal cusp ridge）較遠心頰側咬頭嵴（distobuccal cusp ridge）短",
     "咬合面輪廓為六角形"
    ],
    "a": 2,
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於下圖中箭頭所指的區域，下列敘述何者正確？ ①K為造牙本質細胞層（odontoblast layer） ②K為細胞豐富區（cell-rich zone） ③L為魏爾氏區（zone of Weil） ④L為反射區（zone ofreflexion）",
+   "q": "關於下圖中箭頭所指的區域，下列敘述何者正確？ ①K為造牙本質細胞層（odontoblast layer） ②K為細胞豐富區（cell-rich zone） ③L為魏爾氏區（zone of Weil） ④L為反射區（zone of reflexion）",
    "o": [
     "①③",
     "②③",

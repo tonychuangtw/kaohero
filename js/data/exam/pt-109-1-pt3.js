@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "電動輪椅的動力底座，依不同驅動輪位置區分為後輪驅動（rear-wheel drive）、中輪驅動（middle-wheeldrive）及前輪驅動（front-wheel drive）等三種，倘若經常於狹窄室內通道行駛，且出入房門需要完成90度轉彎，你不會優先推薦下列那一種？",
+   "q": "電動輪椅的動力底座，依不同驅動輪位置區分為後輪驅動（rear-wheel drive）、中輪驅動（middle-wheel drive）及前輪驅動（front-wheel drive）等三種，倘若經常於狹窄室內通道行駛，且出入房門需要完成90度轉彎，你不會優先推薦下列那一種？",
    "o": [
     "後輪驅動",
     "中輪驅動",

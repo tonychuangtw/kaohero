@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為頭部固定可行的方法？①熱塑面模 ②部分身體模具結合上鼻橋式咬合塊系統 ③頭鉗（headclamps） ④簡易的面具膠帶（simple masking tape）",
+   "q": "下列那些為頭部固定可行的方法？①熱塑面模 ②部分身體模具結合上鼻橋式咬合塊系統 ③頭鉗（head clamps） ④簡易的面具膠帶（simple masking tape）",
    "o": [
     "僅①②",
     "僅③④",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ins-104-1-ins004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "保險商品可能經由多個通路銷售，請問下列關於獨立代理人（Independent Agent）、專屬代理人（ExclusiveAgent）與經紀人（Broker）的敘述，何者正確？",
+   "q": "保險商品可能經由多個通路銷售，請問下列關於獨立代理人（Independent Agent）、專屬代理人（Exclusive Agent）與經紀人（Broker）的敘述，何者正確？",
    "o": [
     "獨立代理人與專屬代理人均同時代理多家保險公司",
     "獨立代理人與經紀人均擁有客戶名單的所有權",

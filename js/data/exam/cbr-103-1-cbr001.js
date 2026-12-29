@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "To import alcoholic beverage, a photocopy of the business license of the importer or the ＿＿＿ issued by theMinistry of Finance is required.",
+   "q": "To import alcoholic beverage, a photocopy of the business license of the importer or the ＿＿＿ issued by the Ministry of Finance is required.",
    "o": [
     "approval",
     "affidavit",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Last week Taipei Customs seized 6,830 grams of heroin ＿＿＿ in false layer of luggage carried by two inboundMalaysian passengers.",
+   "q": "Last week Taipei Customs seized 6,830 grams of heroin ＿＿＿ in false layer of luggage carried by two inbound Malaysian passengers.",
    "o": [
     "confiscated",
     "revealed",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "If inbound passengers carry alcoholic beverage and cigarettes ＿＿＿ the duty-free amount allowed, they have topay the import tax.",
+   "q": "If inbound passengers carry alcoholic beverage and cigarettes ＿＿＿ the duty-free amount allowed, they have to pay the import tax.",
    "o": [
     "exceed",
     "to exceed",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "in your country there are no specific requirements to label goods under the Customs regulations, thecountries that you are exporting to may require that.",
+   "q": "in your country there are no specific requirements to label goods under the Customs regulations, the countries that you are exporting to may require that.",
    "o": [
     "As",
     "Provided that",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "To be ＿＿＿ to import your car free of duty, you must have owned and used it while overseas for at least 12months before departing for the country.",
+   "q": "To be ＿＿＿ to import your car free of duty, you must have owned and used it while overseas for at least 12 months before departing for the country.",
    "o": [
     "eligible",
     "legible",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A passenger, who fails to declare or makes a false or incomplete declaration to a Customs officer isprosecution.",
+   "q": "A passenger, who fails to declare or makes a false or incomplete declaration to a Customs officer is prosecution.",
    "o": [
     "responsible for",
     "prior to",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "With globalization, the tendency is for governments to ＿＿＿ restrictions on joint ventures with firms fromabroad.",
+   "q": "With globalization, the tendency is for governments to ＿＿＿ restrictions on joint ventures with firms from abroad.",
    "o": [
     "raise",
     "impose",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "The Customs strengthened the cooperation with other agencies, to ＿＿＿ the exportation of stolen cars andmotorcycles and other stolen goods.",
+   "q": "The Customs strengthened the cooperation with other agencies, to ＿＿＿ the exportation of stolen cars and motorcycles and other stolen goods.",
    "o": [
     "interact",
     "intercede",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Any fines imposed and finally determined under the Customs Act shall be paid within fourteen days followingthe date of receiving the ＿＿＿ from Customs.",
+   "q": "Any fines imposed and finally determined under the Customs Act shall be paid within fourteen days following the date of receiving the ＿＿＿ from Customs.",
    "o": [
     "note",
     "notice",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "An amount of one to three times of ＿＿＿ taxes shall be fined or the goods shall be confiscated or both shallapply if import goods declared are found involving false declaration of name, quantity, or weight of the goods.",
+   "q": "An amount of one to three times of ＿＿＿ taxes shall be fined or the goods shall be confiscated or both shall apply if import goods declared are found involving false declaration of name, quantity, or weight of the goods.",
    "o": [
     "added",
     "avoided",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Passengers carrying foreign currency more than US$10,000 (or its ＿＿＿ in other foreign currencies) must file awritten declaration and pass through the “Goods To Declare” counter (Red Lane).",
+   "q": "Passengers carrying foreign currency more than US$10,000 (or its ＿＿＿ in other foreign currencies) must file a written declaration and pass through the “Goods To Declare” counter (Red Lane).",
    "o": [
     "same",
     "similar",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "China postponed plans to send two pandas to Malaysia ＿＿＿ tensions over the disappearance of MalaysiaAirlines Flight 370.",
+   "q": "China postponed plans to send two pandas to Malaysia ＿＿＿ tensions over the disappearance of Malaysia Airlines Flight 370.",
    "o": [
     "in line with",
     "in terms of",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A drug trafficking ring’s dream of making a big fortune by smuggling drugs into Taiwan before the 2014Kenting Spring Scream Festival was ＿＿＿ by Keelung Customs on March 11, 2014.",
+   "q": "A drug trafficking ring’s dream of making a big fortune by smuggling drugs into Taiwan before the 2014 Kenting Spring Scream Festival was ＿＿＿ by Keelung Customs on March 11, 2014.",
    "o": [
     "bankrupted",
     "corrupted",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "To encourage customs brokers to use Advance Cargo Information System, a ＿＿＿ measure has been adoptedby the Customs.",
+   "q": "To encourage customs brokers to use Advance Cargo Information System, a ＿＿＿ measure has been adopted by the Customs.",
    "o": [
     "reviewing",
     "recommending",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The Customs has been promoting the use of Radio ＿＿＿ Identification (RFID) e-seals in order to make thetransportation of containerized cargo visible, interoperable and reliable.",
+   "q": "The Customs has been promoting the use of Radio ＿＿＿ Identification (RFID) e-seals in order to make the transportation of containerized cargo visible, interoperable and reliable.",
    "o": [
     "Fraction",
     "Franchise",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "The Arrangement on Mutual ＿＿＿ of the Supply Chain Security Programs between Taiwan and the UnitedStates was signed in Washington D.C., the United States, on November 26, 2012.",
+   "q": "The Arrangement on Mutual ＿＿＿ of the Supply Chain Security Programs between Taiwan and the United States was signed in Washington D.C., the United States, on November 26, 2012.",
    "o": [
     "Consolidation",
     "Coordination",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "To minimize potential ＿＿＿ in customs clearance for passengers and import/export goods during a long break,the Customs took flexible measures by providing extra officers and working hours to serve the needs of thetraders and passengers.",
+   "q": "To minimize potential ＿＿＿ in customs clearance for passengers and import/export goods during a long break, the Customs took flexible measures by providing extra officers and working hours to serve the needs of the traders and passengers.",
    "o": [
     "concession",
     "congestion",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "With the continued advancement of risk management mechanism, the Customs has partially replaced physicalexamination by the ＿＿＿ of high-tech mobile X-ray container inspection machines, starting from January 1,2011.",
+   "q": "With the continued advancement of risk management mechanism, the Customs has partially replaced physical examination by the ＿＿＿ of high-tech mobile X-ray container inspection machines, starting from January 1,2011.",
    "o": [
     "deployment",
     "appointment",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Except for the products that are subject to a tariff rate quota, dutiable miscellaneous articles besides personaleffects carried by incoming passengers and miscellaneous articles imported by postal parcels, are dutiable at therate 5% ＿＿＿ .",
+   "q": "Except for the products that are subject to a tariff rate quota, dutiable miscellaneous articles besides personal effects carried by incoming passengers and miscellaneous articles imported by postal parcels, are dutiable at the rate 5% ＿＿＿ .",
    "o": [
     "ad valorem",
     "progressive",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The butterfly effect is the idea that a butterfly ＿＿＿ its wings on one side of the world could cause a hurricaneon the other side.",
+   "q": "The butterfly effect is the idea that a butterfly ＿＿＿ its wings on one side of the world could cause a hurricane on the other side.",
    "o": [
     "flap",
     "flapped",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Coast-guard crews search for ＿＿＿ after a South Korean ferry capsized off the country’s southern coast onApril 16.",
+   "q": "Coast-guard crews search for ＿＿＿ after a South Korean ferry capsized off the country’s southern coast on April 16.",
    "o": [
     "surfers",
     "surrenders",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "With the ＿＿＿ of printing invoices, the use of electronic ones can lead to considerable savings in resources forboth enterprises and consumers.",
+   "q": "With the ＿＿＿ of printing invoices, the use of electronic ones can lead to considerable savings in resources for both enterprises and consumers.",
    "o": [
     "acquisition",
     "elimination",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "To increase the supply of ＿＿＿ rental homes for young families and the disadvantaged, the government hasbeen promoting for-rent-only social housing units.",
+   "q": "To increase the supply of ＿＿＿ rental homes for young families and the disadvantaged, the government has been promoting for-rent-only social housing units.",
    "o": [
     "affordable",
     "durable",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['cbr-103-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The fate of the Fourth Nuclear Power Plant should not be decided by a few individuals or interest groups butshould be determined by all citizens through a national ＿＿＿ .",
+   "q": "The fate of the Fourth Nuclear Power Plant should not be decided by a few individuals or interest groups but should be determined by all citizens through a national ＿＿＿ .",
    "o": [
     "collaboration",
     "conjunction",

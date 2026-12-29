@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Pelancong-pelancong yang beragama Islam hanya dibenarkan makan di kedai atau restoran yangada ＿＿＿ .",
+   "q": "Pelancong-pelancong yang beragama Islam hanya dibenarkan makan di kedai atau restoran yang ada ＿＿＿ .",
    "o": [
     "Sijil Halel",
     "Sijil Halal",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Jangan membawa pelancong-pelancong ke pantai berenang, melihat ombak, mendaki gunung danpergi tempat berbahaya semasa ＿＿＿ .",
+   "q": "Jangan membawa pelancong-pelancong ke pantai berenang, melihat ombak, mendaki gunung dan pergi tempat berbahaya semasa ＿＿＿ .",
    "o": [
     "musim sejuk",
     "hari taufan",

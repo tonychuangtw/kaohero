@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Sắp xếp các từ thành một câu đúng:①không những ②bây giờ ③Đài Bắc ④phát triển ⑤mà còn ⑥rấtsạch sẽ",
+   "q": "Sắp xếp các từ thành một câu đúng:①không những ②bây giờ ③Đài Bắc ④phát triển ⑤mà còn ⑥rất sạch sẽ",
    "o": [
     "④-③-①-②-⑥-⑤",
     "③-①-⑤-④-⑥-②",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi ngồi xe rất lâu mới được tới nhà hàng ăn cơm, khách nói “Ăn một bát cháo chạy ba quãng đồng” có nghĩalà gì?",
+   "q": "Sau khi ngồi xe rất lâu mới được tới nhà hàng ăn cơm, khách nói “Ăn một bát cháo chạy ba quãng đồng” có nghĩa là gì?",
    "o": [
     "Cơm nhà hàng rất ngon.",
     "Mệt không ăn nổi cơm.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Khi khách du lịch hỏi tại sao trong hóa đơn nhà hàng bị cộng thêm mười phần trăm số tiền, bạn sẽ trả lời như thếnào?",
+   "q": "Khi khách du lịch hỏi tại sao trong hóa đơn nhà hàng bị cộng thêm mười phần trăm số tiền, bạn sẽ trả lời như thế nào?",
    "o": [
     "Số tiền ấy là thuế GTGT do nhà nước quy định.",
     "Số tiền ấy là thuế dịch vụ do nhà nước quy định.",

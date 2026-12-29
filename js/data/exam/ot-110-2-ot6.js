@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
     "臀大肌（gluteus maximus）的功能在跑步與走路時相同，並且與跑步速度無關",
     "股四頭肌（quadriceps femoris）在擺盪期（swing phase）收縮時間比走路時要短",
     "腓肌群（calf muscle group）在走路時收縮使身體進行垂直方向移動，在跑步時收縮使身體進行較為水平方向移動",
-    "脛前肌群（anterior compartment muscle group of tibia）在走路時會在擺盪前期（preswing）、擺盪期（swingphase）及起始接觸期（initial contact）持續進行離心收縮（eccentric contraction），在跑步時則在起始接觸期、擺盪期甚至整個跑步過程中均持續進行離心收縮"
+    "脛前肌群（anterior compartment muscle group of tibia）在走路時會在擺盪前期（preswing）、擺盪期（swing phase）及起始接觸期（initial contact）持續進行離心收縮（eccentric contraction），在跑步時則在起始接觸期、擺盪期甚至整個跑步過程中均持續進行離心收縮"
    ],
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但肌電圖研究的結果與它相反。\n研究發現臀大肌在走路時活動很低，跑步時才明顯增加，而且活動量與出力時機都會隨跑步速度改變。\n所以「功能相同、與跑步速度無關」並不成立。考試以官方答案為準，讀書時請記臀大肌在跑步時負擔大得多。",

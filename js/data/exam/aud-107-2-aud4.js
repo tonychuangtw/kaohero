@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "電誘發聽性腦幹反應（EABR）及電誘發複合動作電位（ECAP）運用於閾值測量所使用的脈衝速率（pulserate）應為多少赫茲（Hz）？",
+   "q": "電誘發聽性腦幹反應（EABR）及電誘發複合動作電位（ECAP）運用於閾值測量所使用的脈衝速率（pulse rate）應為多少赫茲（Hz）？",
    "o": [
     "30-80",
     "90-120",

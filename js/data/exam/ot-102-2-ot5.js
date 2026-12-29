@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抓握方式需要拇指的對掌動作？①柱狀抓握（cylindrical grasp） ②強力抓握（powergrasp） ③鉤狀抓握（hook grasp）",
+   "q": "下列那些抓握方式需要拇指的對掌動作？①柱狀抓握（cylindrical grasp） ②強力抓握（power grasp） ③鉤狀抓握（hook grasp）",
    "o": [
     "僅①",
     "僅②",

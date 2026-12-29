@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Un client vient confirmer sa réservation. Vous lui dites : « Le ＿＿＿ total doit êtreversé un mois au plus tard avant la date du départ.»",
+   "q": "Un client vient confirmer sa réservation. Vous lui dites : « Le ＿＿＿ total doit être versé un mois au plus tard avant la date du départ.»",
    "o": [
     "prix",
     "tarif",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Le fameux restaurant Din Tai Fung attire toujours des touristes gourmets. On ne peutpas y entrer sans passer un long moment dans le ＿＿＿ .",
+   "q": "Le fameux restaurant Din Tai Fung attire toujours des touristes gourmets. On ne peut pas y entrer sans passer un long moment dans le ＿＿＿ .",
    "o": [
     "coup de fil",
     "fil d’attente",

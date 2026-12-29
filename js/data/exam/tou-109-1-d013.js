@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Ci hanno rubato i documenti. Dobbiamo chiedere dove si trova il posto di polizia piùvicino per fare la denuncia. Dobbiamo andare anche al consolato italiano perchiedere ＿＿＿ .",
+   "q": "Ci hanno rubato i documenti. Dobbiamo chiedere dove si trova il posto di polizia più vicino per fare la denuncia. Dobbiamo andare anche al consolato italiano per chiedere ＿＿＿ .",
    "o": [
     "una fotocopia",
     "una copia",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "- Buongiorno, sto ＿＿＿ il desk della China Airlines per il check-in, potrebbe indicarmiil suo numero?\n- Solo un minuto, mi faccia controllare …. Ecco, li può trovare dal numero 294 al301.",
+   "q": "- Buongiorno, sto ＿＿＿ il desk della China Airlines per il check-in, potrebbe indicarmi il suo numero?\n- Solo un minuto, mi faccia controllare …. Ecco, li può trovare dal numero 294 al301.",
    "o": [
     "cercando",
     "trovando",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Già un mese che siamo a Taipei. Dimmi un po’, ma ti ＿＿＿ le colazioni che faceviin Italia?",
+   "q": "Già un mese che siamo a Taipei. Dimmi un po’, ma ti ＿＿＿ le colazioni che facevi in Italia?",
    "o": [
     "pagano",
     "mancano",

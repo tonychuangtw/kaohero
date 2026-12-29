@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Maintenant, vous pouvez choisir votre chambre. Vous préférez ＿＿＿ donne sur la mer, oul’autre, du côté de la montagne ?",
+   "q": "Maintenant, vous pouvez choisir votre chambre. Vous préférez ＿＿＿ donne sur la mer, ou l’autre, du côté de la montagne ?",
    "o": [
     "ceux qui",
     "celui où",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Chers amis, il faut que je vous ＿＿＿ la vérité. Cela va coûter plus cher que ce qui a été prévudans le programme. Je suis désolé.",
+   "q": "Chers amis, il faut que je vous ＿＿＿ la vérité. Cela va coûter plus cher que ce qui a été prévu dans le programme. Je suis désolé.",
    "o": [
     "dis",
     "dit",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "« Il n’y a aucun problème pour changer des euros, ni pour les dollars américains. » Que veut direcette phrase ?",
+   "q": "« Il n’y a aucun problème pour changer des euros, ni pour les dollars américains. » Que veut dire cette phrase ?",
    "o": [
     "Il y a plus de problèmes pour changer des euros que des dollars américains.",
     "L’unité monétaire est le dollar américain.",

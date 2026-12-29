@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據Gershon、Barocas、Canton、Li和Vlahov（2009）提出的員警壓力模式（the effects ofpolice stress），不包括下列何因素？",
+   "q": "根據Gershon、Barocas、Canton、Li和Vlahov（2009）提出的員警壓力模式（the effects of police stress），不包括下列何因素？",
    "o": [
     "知覺工作壓力",
     "壓力因應歷程",

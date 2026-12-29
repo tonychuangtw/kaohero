@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列材料的熱膨脹係數由高到低的排列順序為何？①陶瓷（porcelain） ②第二類玻璃離子體（Type IIglass ionomer） ③汞齊（amalgam） ④小窩裂溝封閉劑（pit and fissure sealant）",
+   "q": "下列材料的熱膨脹係數由高到低的排列順序為何？①陶瓷（porcelain） ②第二類玻璃離子體（Type II glass ionomer） ③汞齊（amalgam） ④小窩裂溝封閉劑（pit and fissure sealant）",
    "o": [
     "①②③④",
     "①③④②",

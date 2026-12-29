@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Under the R.O.C. Patent Act, which of the following patent category requires the patentees to present thetechnical evaluation reports in order to warn the potential infringers?",
+   "q": "Under the R.O.C. Patent Act, which of the following patent category requires the patentees to present the technical evaluation reports in order to warn the potential infringers?",
    "o": [
     "Invention patent",
     "Utility model patent",
@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Under the R.O.C. Patent Act, which of the following patent category has primary protection on theornamental appearance and visual appeal of products?",
+   "q": "Under the R.O.C. Patent Act, which of the following patent category has primary protection on the ornamental appearance and visual appeal of products?",
    "o": [
     "Invention patent",
     "Utility model patent",
@@ -58,7 +58,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "According to the R.O.C. Patent Act, under what condition could the right to apply for a patent be assignedor abandoned while such right is jointly owned by two or more persons or entities?",
+   "q": "According to the R.O.C. Patent Act, under what condition could the right to apply for a patent be assigned or abandoned while such right is jointly owned by two or more persons or entities?",
    "o": [
     "Without any restriction",
     "Consent of half joint owners",
@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not lead to the extinguishment ofa patent right?",
+   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not lead to the extinguishment of a patent right?",
    "o": [
     "The patent term has expired",
     "The patentee has charged excessive royalties",
@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "is found where the accused subject matter falls precisely within the express boundaries of thepatent claim.",
+   "q": "is found where the accused subject matter falls precisely within the express boundaries of the patent claim.",
    "o": [
     "Doctrine of equivalents",
     "Literal infringement",
@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following issue could possibly be argued in patent litigation while the claims employ wordsof degree, such as “close to,” “approximately,” “substantially equal,” or “closely approximate”?",
+   "q": "Which of the following issue could possibly be argued in patent litigation while the claims employ words of degree, such as “close to,” “approximately,” “substantially equal,” or “closely approximate”?",
    "o": [
     "Definiteness",
     "Inventorship",
@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following requirement mandates the patentee to disclose sufficient information in the patentapplication so that a skilled artisan would be able to practice the claimed invention without undueexperimentation?",
+   "q": "Which of the following requirement mandates the patentee to disclose sufficient information in the patent application so that a skilled artisan would be able to practice the claimed invention without undue experimentation?",
    "o": [
     "Eligibility",
     "Enablement",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The court has the discretion to increase the damages up to three times the amount found or assessed. Theso-called “enhanced damages” are frequently awarded when the infringer acted in blatant disregard of thepatentee’s rights. This circumstance is termed ＿＿＿ .",
+   "q": "The court has the discretion to increase the damages up to three times the amount found or assessed. The so-called “enhanced damages” are frequently awarded when the infringer acted in blatant disregard of the patentee’s rights. This circumstance is termed ＿＿＿ .",
    "o": [
     "Divided infringement",
     "Inducing infringement",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "type": "single",
    "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
    "o": [
-    "The pledgee of the patent right shall not be allowed to exploit the right, unless the patentee confers theright.",
+    "The pledgee of the patent right shall not be allowed to exploit the right, unless the patentee confers the right.",
     "The owner of the right to apply for a patent includes an inventor, a designer, and a pledgee.",
     "The successor of the right to apply for a patent can transfer the right to the assignee.",
     "The patent right can be transferred to an assignee after the patent application has been approved."
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
    "o": [
     "A foreign applicant who is not the citizen of WTO members is unable to make a priority claim.",
-    "When the earlier patent application is a patent application for invention that has been published, itcannot be claimed as a priority case.",
+    "When the earlier patent application is a patent application for invention that has been published, it cannot be claimed as a priority case.",
     "When the earlier patent application has been withdrawn, it cannot be claimed as a priority case.",
     "For a patent application filed with priority, examination on its patentability shall be based on the priority date."
    ],
@@ -217,8 +217,8 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
    "o": [
     "Three inventions related to a single general inventive concept cannot be filed in one application.",
-    "A patent application that substantially contains two inventions may request by the applicant to bedivided into two divisional applications.",
-    "The filing date of the divisional patent application shall be the same as the filing date of the originalapplication.",
+    "A patent application that substantially contains two inventions may request by the applicant to be divided into two divisional applications.",
+    "The filing date of the divisional patent application shall be the same as the filing date of the original application.",
     "The divisional patent application shall not extend beyond the scope of content disclosed in the description of the original patent application as filed."
    ],
    "a": 0
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "According to the R.O.C. Patent Act, which of the following statements related to substantive examinationis NOT correct?",
+   "q": "According to the R.O.C. Patent Act, which of the following statements related to substantive examination is NOT correct?",
    "o": [
     "All kinds of patent applications have the procedures of substantive examination.",
     "Any person may request for a substantive examination of a patent application for invention.",
@@ -240,11 +240,11 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "According to the R.O.C. Patent Act, which of the following statements related to utility model patents isNOT correct?",
+   "q": "According to the R.O.C. Patent Act, which of the following statements related to utility model patents is NOT correct?",
    "o": [
     "Any person may file a request for a technical evaluation report of a utility model patent.",
-    "A patent application for a utility model patent will undergo administrative examination and formalityexamination procedures.",
-    "A right holder of utility model patent may not send a warning letter to an accused patent infringerwithout the technical evaluation report to the utility model patent.",
+    "A patent application for a utility model patent will undergo administrative examination and formality examination procedures.",
+    "A right holder of utility model patent may not send a warning letter to an accused patent infringer without the technical evaluation report to the utility model patent.",
     "The technical evaluation report for exercising the rights to utility model patent shall be assumed to have the patentability."
    ],
    "a": 3
@@ -255,8 +255,8 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "type": "single",
    "q": "According to the R.O.C. Patent Act, which of the following statements is NOT correct?",
    "o": [
-    "The claim may be made against a person who is fully aware that the patent application for inventionhas been laid open but continues to commercially exploit the invention prior to its publication.",
-    "If the patent certificate number is not marked on the patented article, the patentee cannot claim damagesfor the infringement.",
+    "The claim may be made against a person who is fully aware that the patent application for invention has been laid open but continues to commercially exploit the invention prior to its publication.",
+    "If the patent certificate number is not marked on the patented article, the patentee cannot claim damages for the infringement.",
     "An invention patent will be assigned a publication number eighteen months after the filing date.",
     "If the patent certificate number cannot be fixed on the patented article, the patentee may make such marking on the labels or packaging."
    ],
@@ -266,11 +266,11 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "According to the R.O.C. Patent Act, which of the following statements regarding to the patent invalidationis NOT correct?",
+   "q": "According to the R.O.C. Patent Act, which of the following statements regarding to the patent invalidation is NOT correct?",
    "o": [
     "The patent invalidation is a kind of public examination.",
-    "Whoever possesses legal interests due to the revocation of a patent may file an invalidation action afterthe said patent has become extinguished ipso facto.",
-    "The patentee shall provide a response within one month after having been served with a copy of therequest form from the Specific Patent Agency.",
+    "Whoever possesses legal interests due to the revocation of a patent may file an invalidation action after the said patent has become extinguished ipso facto.",
+    "The patentee shall provide a response within one month after having been served with a copy of the request form from the Specific Patent Agency.",
     "The revocation of an invention patent right shall become final and binding if no administrative remedy proceedings are filed."
    ],
    "a": 1
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not limit the exclusive rights ofpatents?",
+   "q": "Under the R.O.C. Patent Act, which of the following circumstance does not limit the exclusive rights of patents?",
    "o": [
     "Acts done privately and for non-commercial purposes",
     "Necessary acts to exploit the invention for research or experimental purposes",
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following concept could best explain why business methods or computer software are oftenargued ineligible for patent protection?",
+   "q": "Which of the following concept could best explain why business methods or computer software are often argued ineligible for patent protection?",
    "o": [
     "Laws of nature",
     "Natural phenomena",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following does not belong to “secondary considerations” in determining the non-obviousnessrequirement?",
+   "q": "Which of the following does not belong to “secondary considerations” in determining the non-obviousness requirement?",
    "o": [
     "The failure of others to solve the problem addressed by the invention",
     "The existence of a long-felt need for the invention",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['pat-112-1-pat005'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "In accordance with Article 24 of the R.O.C. Patent Act, which of the following is NOT listed in thestatutory exclusion from invention patents?",
+   "q": "In accordance with Article 24 of the R.O.C. Patent Act, which of the following is NOT listed in the statutory exclusion from invention patents?",
    "o": [
     "Processes for producing microorganisms",
     "Diagnostic methods for treating animals",

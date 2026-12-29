@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The clockmaker John Harrison finally completed the project and got the prize in 1773. At 83 years of age hereceived the fame and money he _____.",
+   "q": "The clockmaker John Harrison finally completed the project and got the prize in 1773. At 83 years of age he received the fame and money he _____.",
    "o": [
     "debated",
     "detected",

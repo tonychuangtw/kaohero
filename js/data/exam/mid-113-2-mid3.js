@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為出血性胰臟炎常見的徵象？①墨菲氏徵象（Murphy’s sign） ②透納氏徵象（Turner’ssign） ③洛夫辛徵象（Rovising sign） ④寇倫氏徵象（Cullen’s sign）",
+   "q": "下列何者為出血性胰臟炎常見的徵象？①墨菲氏徵象（Murphy’s sign） ②透納氏徵象（Turner’s sign） ③洛夫辛徵象（Rovising sign） ④寇倫氏徵象（Cullen’s sign）",
    "o": [
     "①②",
     "①③",

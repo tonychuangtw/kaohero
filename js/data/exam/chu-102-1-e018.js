@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e018'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "已知堆疊（STACK）初始內容為<g, h>，堆疊頂端（top）指向 g，如果經一連串的動作，pop(), push(b), push(k),push(m), pop()，最後堆疊由頂端至底端內容為：",
+   "q": "已知堆疊（STACK）初始內容為<g, h>，堆疊頂端（top）指向 g，如果經一連串的動作，pop(), push(b), push(k), push(m), pop()，最後堆疊由頂端至底端內容為：",
    "o": [
     "<b, k, m>",
     "<k, b, h>",

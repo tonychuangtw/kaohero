@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Könnten Sie ihm bitte sagen, dass er mich heute noch zurückrufen soll? B: Gut, dann richte ichihm das gerne ＿＿＿ .",
+   "q": "A: Könnten Sie ihm bitte sagen, dass er mich heute noch zurückrufen soll? B: Gut, dann richte ich ihm das gerne ＿＿＿ .",
    "o": [
     "mit",
     "aus",

@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b020'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織 2017 年提出「2017～2025 年全球失智症行動計畫（Global action plan on the publichealth response to dementia）」，提出七大行動領域作為基礎框架和政策指引，下列敘述何者錯誤？",
+   "q": "世界衛生組織 2017 年提出「2017～2025 年全球失智症行動計畫（Global action plan on the public health response to dementia）」，提出七大行動領域作為基礎框架和政策指引，下列敘述何者錯誤？",
    "o": [
     "將失智症列為公衛政策之優先議題",
     "提升失智症認知與友善",

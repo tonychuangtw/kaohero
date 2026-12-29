@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "56 % des Français ＿＿＿ en vacances (dont 50 % en hébergement familial ougratuit). 79 % des vacanciers sont restés en France (dont 44 % à la mer).",
+   "q": "56 % des Français ＿＿＿ en vacances (dont 50 % en hébergement familial ou gratuit). 79 % des vacanciers sont restés en France (dont 44 % à la mer).",
    "o": [
     "partent",
     "pratiquent",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Pendant la pandémie, il faut respecter les règles sanitaires. Qu’est-ce qui ne fait paspartie de ces règles ?",
+   "q": "Pendant la pandémie, il faut respecter les règles sanitaires. Qu’est-ce qui ne fait pas partie de ces règles ?",
    "o": [
     "Adopter les gestes barrières.",
     "Attacher la ceinture.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Le rappel vaccinal est nécessaire, car une seule injection n’est pas suffisante pour seprotéger du virus. « Injection » signifie ＿＿＿ .",
+   "q": "Le rappel vaccinal est nécessaire, car une seule injection n’est pas suffisante pour se protéger du virus. « Injection » signifie ＿＿＿ .",
    "o": [
     "dose de vaccin",
     "maladie contagieuse",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A cause de la grève, un TGV sur deux circule entre Paris et Strasbourg. C’est-à-direque pendant la grève, ＿＿＿ .",
+   "q": "A cause de la grève, un TGV sur deux circule entre Paris et Strasbourg. C’est-à-dire que pendant la grève, ＿＿＿ .",
    "o": [
     "il n’y a qu’un TGV circule entre Paris et Strasbourg",
     "il n’y a que deux TGV circulent entre Paris et Strasbourg",

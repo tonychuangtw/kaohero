@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "摩根（G. Morgan）認 為高階管理者應培養「臨機應變的管理能力」（emerging managerialcompetencies），也就是因應未來動盪環境的管理能力，下列何者為此種管理能力的特質？",
+   "q": "摩根（G. Morgan）認 為高階管理者應培養「臨機應變的管理能力」（emerging managerial competencies），也就是因應未來動盪環境的管理能力，下列何者為此種管理能力的特質？",
    "o": [
     "尋求組織集中化與執行目標一致的顯微鏡式管理",
     "著重組織與管理的科學原則以追求更大的效率",

@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "加護病房病人兩天前發生心因性休克（cardiogenic shock），使用dopamine等藥品維持血壓，並使用amikacin 250 mg qd iv（血中波峰濃度24 mg/L、波谷濃度5 mg/L）、vancomycin 1000 mgq12h iv（血中波峰濃度50 mg/L、波谷濃度28 mg/L）。這兩天腎功能變差，尿量減少。則下列敘述何者正確？",
+   "q": "加護病房病人兩天前發生心因性休克（cardiogenic shock），使用dopamine等藥品維持血壓，並使用amikacin 250 mg qd iv（血中波峰濃度24 mg/L、波谷濃度5 mg/L）、vancomycin 1000 mg q12h iv（血中波峰濃度50 mg/L、波谷濃度28 mg/L）。這兩天腎功能變差，尿量減少。則下列敘述何者正確？",
    "o": [
     "amikacin與vancomycin血中濃度都太高",
     "amikacin血中濃度太高",

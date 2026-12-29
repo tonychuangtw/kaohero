@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Damages by the theory of ＿＿＿ may be measured as the difference between the patentee’specuniary condition after the infringement, and what its condition would have been if theinfringement had not occurred.",
+   "q": "Damages by the theory of ＿＿＿ may be measured as the difference between the patentee’s pecuniary condition after the infringement, and what its condition would have been if the infringement had not occurred.",
    "o": [
     "reasonable royalty",
     "infringer’s profit",
@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "As the inventor’s lexicography, ＿＿＿ sometimes may reveal a special definition given to a claimterm by the patentee that differs from the meaning it would otherwise possess.",
+   "q": "As the inventor’s lexicography, ＿＿＿ sometimes may reveal a special definition given to a claim term by the patentee that differs from the meaning it would otherwise possess.",
    "o": [
     "the dictionary",
     "the specification",
@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Under the identical invention, there are two patent applications filed by the different inventors atdifferent time. Lack of ＿＿＿ may be assumed about the later patent application, provided thatthe earlier patent application was published after the filing date of the later patent application.",
+   "q": "Under the identical invention, there are two patent applications filed by the different inventors at different time. Lack of ＿＿＿ may be assumed about the later patent application, provided that the earlier patent application was published after the filing date of the later patent application.",
    "o": [
     "novelty",
     "utility",
@@ -58,7 +58,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The person with ordinary skill in the art (PHOSITA) is a legal fiction in patent law, who ispresumed to be a skilled practitioner in the relevant field of technology and to have had access toeverything in the prior art. Which of the following is not within the functions of PHOSITAaffirmed by patent law?",
+   "q": "The person with ordinary skill in the art (PHOSITA) is a legal fiction in patent law, who is presumed to be a skilled practitioner in the relevant field of technology and to have had access to everything in the prior art. Which of the following is not within the functions of PHOSITA affirmed by patent law?",
    "o": [
     "claim construction",
     "damages calculation",
@@ -71,11 +71,11 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "X conceived an invention about the improvement of air duct of a hair dryer. Y didn’t contribute tothe aforesaid conception but served as an assistant for X’s administrative affairs. On May 5, 2018,without X’s consent, Y sold the aforesaid conception on the hair dryer to Z for manufacture andmarketing of the hair dryers embedded with the aforesaid conception. The aforesaid hair dryersmade by Z were put on the market on May 20, 2018. On July 5, 2018, X filed a patent applicationfor the aforesaid conception with Taiwan Intellectual Property Office (TIPO). Unexpectedly, itwas found that W actually has filed another patent application in accordance with the identicalconception that came from W’s independent invention, on June 5, 2018, and requested thepublication on June 20, 2018. If you were an examiner employed by TIPO, which of the followingstatements is in accord with Taiwan Patent Act?",
+   "q": "X conceived an invention about the improvement of air duct of a hair dryer. Y didn’t contribute to the aforesaid conception but served as an assistant for X’s administrative affairs. On May 5, 2018,without X’s consent, Y sold the aforesaid conception on the hair dryer to Z for manufacture and marketing of the hair dryers embedded with the aforesaid conception. The aforesaid hair dryers made by Z were put on the market on May 20, 2018. On July 5, 2018, X filed a patent application for the aforesaid conception with Taiwan Intellectual Property Office (TIPO). Unexpectedly, it was found that W actually has filed another patent application in accordance with the identical conception that came from W’s independent invention, on June 5, 2018, and requested the publication on June 20, 2018. If you were an examiner employed by TIPO, which of the following statements is in accord with Taiwan Patent Act?",
    "o": [
     "X and Y are the joint inventors on the aforesaid invention.",
-    "The novel requirement of X’s patent application may be satisfied since the filing is within thegrace period under Article 22 of Taiwan Patent Act.",
-    "The novel requirement of X’s patent application may be satisfied since X may enjoy the interestof priority to deem the filing date as May 5, 2018.",
+    "The novel requirement of X’s patent application may be satisfied since the filing is within the grace period under Article 22 of Taiwan Patent Act.",
+    "The novel requirement of X’s patent application may be satisfied since X may enjoy the interest of priority to deem the filing date as May 5, 2018.",
     "The novel requirement of X’s patent application may be failed since W has filed and published the patent application, based upon the same invention, respectively, on June 5 and 20, 2018."
    ],
    "a": 3
@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A Means-Plus-Function claim indicates a limitation in a claim for a combination may be expressedas a means for performing a specified function without the recital of structure, material, or acts insupport thereof, and such claim shall be construed to cover the corresponding structure, material,or acts described in the specification and equivalents thereof. If there is no corresponding structuredisclosed in the specification, the limitation should be deemed as failure of requirement of ＿＿＿ .",
+   "q": "A Means-Plus-Function claim indicates a limitation in a claim for a combination may be expressed as a means for performing a specified function without the recital of structure, material, or acts in support thereof, and such claim shall be construed to cover the corresponding structure, material, or acts described in the specification and equivalents thereof. If there is no corresponding structure disclosed in the specification, the limitation should be deemed as failure of requirement of ＿＿＿ .",
    "o": [
     "enablement",
     "inventive step",
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is qualified as subject matter of a patent in accordance to Taiwan PatentAct?",
+   "q": "Which of the following is qualified as subject matter of a patent in accordance to Taiwan Patent Act?",
    "o": [
     "The microbiological process.",
     "The method for treatment of the animal body by surgery practiced on the animal body.",
@@ -110,12 +110,12 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "In regard to the grant of the exclusive licensing about the patent, which of the following statementsis true?",
+   "q": "In regard to the grant of the exclusive licensing about the patent, which of the following statements is true?",
    "o": [
-    "Under the exclusive licensing, within the licensed field of use, the licensor is entitled to practicethe claims without a need to seek permission from the licensee.",
-    "The licensee under the exclusive licensing has no standing under patent law to take an actionagainst the infringer, provided that the infringement occurred relates to the licensed field of use.",
-    "The registration with Taiwan Intellectual Property Office is necessary under patent law tovalidate the exclusive licensing.",
-    "Unless otherwise stipulated by the agreement, the licensee under the exclusive licensing is entitled to sublicense its original licensed scope to the third party without the consent of thelicensor according to patent law."
+    "Under the exclusive licensing, within the licensed field of use, the licensor is entitled to practice the claims without a need to seek permission from the licensee.",
+    "The licensee under the exclusive licensing has no standing under patent law to take an action against the infringer, provided that the infringement occurred relates to the licensed field of use.",
+    "The registration with Taiwan Intellectual Property Office is necessary under patent law to validate the exclusive licensing.",
+    "Unless otherwise stipulated by the agreement, the licensee under the exclusive licensing is entitled to sublicense its original licensed scope to the third party without the consent of the licensor according to patent law."
    ],
    "a": 3
   },
@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "More extensive protection on patent rights than what the TRIPs Agreement has provided is oftenfound in many bilateral or multilateral intellectual property treaties under the WTO system. Thephenomena is called as “TRIPs Plus”. What principle admitted by the TRIPs Agreement is theauthority to support and justify “TRIPs Plus”?",
+   "q": "More extensive protection on patent rights than what the TRIPs Agreement has provided is often found in many bilateral or multilateral intellectual property treaties under the WTO system. The phenomena is called as “TRIPs Plus”. What principle admitted by the TRIPs Agreement is the authority to support and justify “TRIPs Plus”?",
    "o": [
     "The principle of national treatment",
     "The principle of minimum standards",
@@ -136,11 +136,11 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Like other jurisdictions, the post-grant amendment of invention patent is admitted by TaiwanPatent Act. Which of the following statements is true?",
+   "q": "Like other jurisdictions, the post-grant amendment of invention patent is admitted by Taiwan Patent Act. Which of the following statements is true?",
    "o": [
-    "The litigation of the patent concerned about infringement won’t influence the request to amendsuch patent by the patentee in front of Taiwan Intellectual Property Office.",
-    "The post-grant amendment may be done in such a way to enlarge the scope of the claims of theoriginal patent within two years from the grant of the original patent.",
-    "The post-grant amendment of a patent shall take effect upon the date of approval of theamendment request.",
+    "The litigation of the patent concerned about infringement won’t influence the request to amend such patent by the patentee in front of Taiwan Intellectual Property Office.",
+    "The post-grant amendment may be done in such a way to enlarge the scope of the claims of the original patent within two years from the grant of the original patent.",
+    "The post-grant amendment of a patent shall take effect upon the date of approval of the amendment request.",
     "The new matters may be introduced to the request of the post-grant amendment of a patent."
    ],
    "a": 0
@@ -149,10 +149,10 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "On determining the requirement of the inventive step, an examiner found that a reference, as priorart, would lead a person with ordinary skill in the art (PHOSITA) in a direction divergent from thepath that was taken in the claim concerned under the patent application. Based upon the aforesaidfact, which of the following is true?",
+   "q": "On determining the requirement of the inventive step, an examiner found that a reference, as prior art, would lead a person with ordinary skill in the art (PHOSITA) in a direction divergent from the path that was taken in the claim concerned under the patent application. Based upon the aforesaid fact, which of the following is true?",
    "o": [
-    "The aforesaid fact might be regarded evidence supporting the inventive step of the claimconcerned.",
-    "The aforesaid fact might be regarded evidence opposing the inventive step of the claimconcerned.",
+    "The aforesaid fact might be regarded evidence supporting the inventive step of the claim concerned.",
+    "The aforesaid fact might be regarded evidence opposing the inventive step of the claim concerned.",
     "The aforesaid fact might be regarded evidence supporting the novelty of the claim concerned.",
     "The aforesaid fact might be regarded evidence supporting the enablement of the claim concerned."
    ],
@@ -162,11 +162,11 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "If no marking about the patent certificate number is fixed on the patent product, which of thefollowing legal effects is provided by Taiwan Patent Act when the patent without marking isinfringed upon?",
+   "q": "If no marking about the patent certificate number is fixed on the patent product, which of the following legal effects is provided by Taiwan Patent Act when the patent without marking is infringed upon?",
    "o": [
     "The marking about the patent certificate number has nothing to do with the remedy.",
-    "The patentee is not entitled to any remedy on the ground that the patent without marking isinvalid.",
-    "The patentee is not entitled to any remedy on the ground that the patent without marking nevershows any public notice to the third parties.",
+    "The patentee is not entitled to any remedy on the ground that the patent without marking is invalid.",
+    "The patentee is not entitled to any remedy on the ground that the patent without marking never shows any public notice to the third parties.",
     "To seek damages, the patentee should prove that the infringer knows or has a reason to know the infringed product protected by the patent."
    ],
    "a": 3
@@ -175,12 +175,12 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "X is among the least developed countries recognized by the United Nations. Since the bird flu hasbeen spreading over the country over six months and the toll of death is astonishinglyincreasing. In order to import sufficient and affordable medicine to assuage the damage of thepandemic, X plans to negotiate with Taiwanese pharmacy company Y, and asks Y to apply for thecompulsory licensing on Patent M registered in Taiwan that embodies the medicine B for treatingthe aforesaid bird flu. According to the Taiwan Patent Act, which of the following statements isappropriate?",
+   "q": "X is among the least developed countries recognized by the United Nations. Since the bird flu has been spreading over the country over six months and the toll of death is astonishingly increasing. In order to import sufficient and affordable medicine to assuage the damage of the pandemic, X plans to negotiate with Taiwanese pharmacy company Y, and asks Y to apply for the compulsory licensing on Patent M registered in Taiwan that embodies the medicine B for treating the aforesaid bird flu. According to the Taiwan Patent Act, which of the following statements is appropriate?",
    "o": [
-    "Y is not entitled to request the compulsory licensing on Patent M since the bird flu is not thedisease defined in Article 90 of Taiwan Patent Act.",
-    "Y is not entitled to request the compulsory licensing on Patent M since the provisions of thecompulsory licensing are designed to mainly facilitate the demand in the domestic market.",
-    "Y is entitled to request the compulsory licensing on Patent M, provided that X could prove thatit has insufficient or no manufacturing capacities in the pharmaceutical.",
-    "Y is not entitled to request the compulsory licensing on Patent M unless Y has made efforts to obtain authorization from the patentee concerned on reasonable commercial terms andconditions and such efforts have not been successful within a reasonable period of time."
+    "Y is not entitled to request the compulsory licensing on Patent M since the bird flu is not the disease defined in Article 90 of Taiwan Patent Act.",
+    "Y is not entitled to request the compulsory licensing on Patent M since the provisions of the compulsory licensing are designed to mainly facilitate the demand in the domestic market.",
+    "Y is entitled to request the compulsory licensing on Patent M, provided that X could prove that it has insufficient or no manufacturing capacities in the pharmaceutical.",
+    "Y is not entitled to request the compulsory licensing on Patent M unless Y has made efforts to obtain authorization from the patentee concerned on reasonable commercial terms and conditions and such efforts have not been successful within a reasonable period of time."
    ],
    "a": 3
   },
@@ -188,11 +188,11 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Under which of the following occasions, the final notice of patent examination is in accord withTaiwan Patent Act?",
+   "q": "Under which of the following occasions, the final notice of patent examination is in accord with Taiwan Patent Act?",
    "o": [
     "The final note may be issued at any stage of patent examination.",
-    "The final note may be issued when the amendment made during the reexamination stage stillentails grounds for unpatentability.",
-    "The final note may not be issued as soon as the applicant requests the reexamination accordingto Article 49 of Taiwan Patent Act.",
+    "The final note may be issued when the amendment made during the reexamination stage still entails grounds for unpatentability.",
+    "The final note may not be issued as soon as the applicant requests the reexamination according to Article 49 of Taiwan Patent Act.",
     "The final note may not be issued as soon as the applicant requests the divisional application according to Article 34 of Taiwan Patent Act."
    ],
    "a": 1
@@ -201,11 +201,11 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "According to Taiwan Patent Act, on the aspects of patent prosecution or patent assertion, the utilitymodel patent may be distinguished from the invention patent. Which of the following statements istrue?",
+   "q": "According to Taiwan Patent Act, on the aspects of patent prosecution or patent assertion, the utility model patent may be distinguished from the invention patent. Which of the following statements is true?",
    "o": [
-    "An application of utility model patent should be published by Taiwan Intellectual PropertyOffice no latter than 18 months from the filing date.",
-    "After finding potential infringing activities, the patentee of the utility model patent is entitled tosend the cease and desist letter to the suspected specific party, even though the patentee has notrequested a technical evaluation report on the patent concerned.",
-    "The provisions on compulsory licensing are not applied mutatis mutandis to the utility modelpatents.",
+    "An application of utility model patent should be published by Taiwan Intellectual Property Office no latter than 18 months from the filing date.",
+    "After finding potential infringing activities, the patentee of the utility model patent is entitled to send the cease and desist letter to the suspected specific party, even though the patentee has not requested a technical evaluation report on the patent concerned.",
+    "The provisions on compulsory licensing are not applied mutatis mutandis to the utility model patents.",
     "Subject to the filing date of the original application, an application of utility model patent may be converted to an application of invention patent."
    ],
    "a": 3
@@ -216,9 +216,9 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "type": "single",
    "q": "Which of the following statements is incorrect?",
    "o": [
-    "Where a patentee establishes multiple pledges on the same patent for the purpose of securingmultiple creditors’ rights, the ranks of these pledges shall be determined according to the orderof their recordation.",
-    "Where a patent right is jointly owned, all joint owners must consent in order to abandon thepatent right.",
-    "Where a patent right is jointly owned, a joint owner may abandon his share only with theconsent of all other joint owners.",
+    "Where a patentee establishes multiple pledges on the same patent for the purpose of securing multiple creditors’ rights, the ranks of these pledges shall be determined according to the order of their recordation.",
+    "Where a patent right is jointly owned, all joint owners must consent in order to abandon the patent right.",
+    "Where a patent right is jointly owned, a joint owner may abandon his share only with the consent of all other joint owners.",
     "Where a patent right has been pledged, the patentee may abandon the patent right only with the consent of the pledgee."
    ],
    "a": 2
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Article 26, para. 1 of Taiwan Patent Law provides, “The description shall fully disclose theinvention in a manner clear and sufficient for it to be understood and carried out by a personordinary skilled in the art.” Which requirement is contained in this provision?",
+   "q": "Article 26, para. 1 of Taiwan Patent Law provides, “The description shall fully disclose the invention in a manner clear and sufficient for it to be understood and carried out by a person ordinary skilled in the art.” Which requirement is contained in this provision?",
    "o": [
     "Enablement",
     "Inventive step",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "According to Taiwan Patent Law, there are several circumstances under which Taiwan IntellectualProperty Office may grant compulsory licensing of a patent. These grounds include:①where a patented invention is to be exploited non-commercially for the enhancement of publicinterest;②where a later invention or utility model patent cannot be exploited without infringing upon aprior invention or utility model patent, and where the later invention or utility model patentinvolves an important technical advancement of considerable economic significance in relationto the prior invention or utility model patent; or③ where a patentee has committed acts restricting competition or has committed unfaircompetition acts, for which a judgment has been made by a court of law or a decision has beenrendered by the Fair Trade Commission of the Executive Yuan.On what grounds shall a request for compulsory licensing of a patent involving semiconductortechnology be based?",
+   "q": "According to Taiwan Patent Law, there are several circumstances under which Taiwan Intellectual Property Office may grant compulsory licensing of a patent. These grounds include:①where a patented invention is to be exploited non-commercially for the enhancement of public interest;②where a later invention or utility model patent cannot be exploited without infringing upon a prior invention or utility model patent, and where the later invention or utility model patent involves an important technical advancement of considerable economic significance in relation to the prior invention or utility model patent; or③ where a patentee has committed acts restricting competition or has committed unfair competition acts, for which a judgment has been made by a court of law or a decision has been rendered by the Fair Trade Commission of the Executive Yuan. On what grounds shall a request for compulsory licensing of a patent involving semiconductor technology be based?",
    "o": [
     "①or②only",
     "②or③only",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "According to Taiwan Patent Law, the term “the owner of the right to apply for a patent” shallmean an inventor, a utility model creator, a designer, or the assignee or successor thereof. Here theterm “successor” means ＿＿＿ .",
+   "q": "According to Taiwan Patent Law, the term “the owner of the right to apply for a patent” shall mean an inventor, a utility model creator, a designer, or the assignee or successor thereof. Here the term “successor” means ＿＿＿ .",
    "o": [
     "someone who is successful",
     "someone who is a predecessor",
@@ -282,8 +282,8 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "q": "According to the TRIPs, which of the following statements is incorrect?",
    "o": [
     "Members may exclude inventions from patentability in order to protect order public or morality.",
-    "Members may exclude inventions from patentability whenever the exploitation is prohibited bytheir law.",
-    "Members may exclude inventions from patentability in order to avoid serious prejudice to theenvironment.",
+    "Members may exclude inventions from patentability whenever the exploitation is prohibited by their law.",
+    "Members may exclude inventions from patentability in order to avoid serious prejudice to the environment.",
     "Members may exclude inventions from patentability in order to protect human, animal, plant life or health."
    ],
    "a": 1
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['pat-107-1-pat005'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following remedies is often said to be constructed on the basis of a hypotheticalnegotiation?",
+   "q": "Which of the following remedies is often said to be constructed on the basis of a hypothetical negotiation?",
    "o": [
     "permanent injunction",
     "temporary restraining order",

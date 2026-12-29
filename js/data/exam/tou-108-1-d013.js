@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "“Prenda questa compressa quattro volte al giorno: dopo i pasti principali e prima didormire”.",
+   "q": "“Prenda questa compressa quattro volte al giorno: dopo i pasti principali e prima di dormire”.",
    "o": [
     "Sei in aeroporto.",
     "Sei all’agenzia di viaggi.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "La settimana prossima voglio andare sulla Montagna di Giada [Yu Shan], adessodevo comprarmi un bastone da trekking e tutte le altre cose ＿＿＿ .",
+   "q": "La settimana prossima voglio andare sulla Montagna di Giada [Yu Shan], adesso devo comprarmi un bastone da trekking e tutte le altre cose ＿＿＿ .",
    "o": [
     "principali",
     "adatte",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "La mia auto è oramai troppo vecchia! Oggi sono riuscito a metterla in moto dopodieci minuti abbondanti di ＿＿＿ .",
+   "q": "La mia auto è oramai troppo vecchia! Oggi sono riuscito a metterla in moto dopo dieci minuti abbondanti di ＿＿＿ .",
    "o": [
     "esperimenti",
     "provini",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "È stata una bella esperienza, mi sono ricreduto, prima pensavo che questo tipodi viaggio non ＿＿＿ adatto a noi.",
+   "q": "È stata una bella esperienza, mi sono ricreduto, prima pensavo che questo tipo di viaggio non ＿＿＿ adatto a noi.",
    "o": [
     "è",
     "sia",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Ho scoperto questo posto due anni fa e da allora ＿＿＿ ritorno ogni volta che misento giù.",
+   "q": "Ho scoperto questo posto due anni fa e da allora ＿＿＿ ritorno ogni volta che mi sento giù.",
    "o": [
     "laggiù",
     "là",

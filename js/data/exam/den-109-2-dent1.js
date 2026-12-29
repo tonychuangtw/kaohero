@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關牙齒發育過程由先至後的順序，下列何者正確？①起始期（initial stage，dental lamina） ②牙蕾期（budstage） ③鐘形期（bell stage） ④帽蓋期（cap stage） ⑤牙根期（root stage） ⑥牙冠期（crownstage） ⑦萌發期（tooth eruption）",
+   "q": "有關牙齒發育過程由先至後的順序，下列何者正確？①起始期（initial stage，dental lamina） ②牙蕾期（bud stage） ③鐘形期（bell stage） ④帽蓋期（cap stage） ⑤牙根期（root stage） ⑥牙冠期（crown stage） ⑦萌發期（tooth eruption）",
    "o": [
     "①②④③⑥⑤⑦",
     "①②③④⑥⑤⑦",

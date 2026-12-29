@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Christine accueille et informe les visiteurs sur les centres d’intérêt de sa ville ou de sa région. Elleest hôtesse d’accueil pour ＿＿＿ .",
+   "q": "Christine accueille et informe les visiteurs sur les centres d’intérêt de sa ville ou de sa région. Elle est hôtesse d’accueil pour ＿＿＿ .",
    "o": [
     "un voyagiste",
     "un office de tourisme",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "« Suite à un mouvement social, le trafic est interrompu sur la ligne A du RER. ». Qu’est-ce qui sepasse ?",
+   "q": "« Suite à un mouvement social, le trafic est interrompu sur la ligne A du RER. ». Qu’est-ce qui se passe ?",
    "o": [
     "Un mouvement social a lieu sur la ligne A du RER.",
     "Le mouvement social est interrompu à cause du RER.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Elle dit que sa colocataire est partie en lui volant son téléphone portable. Quelle est la bonne phraseau discours direct ?",
+   "q": "Elle dit que sa colocataire est partie en lui volant son téléphone portable. Quelle est la bonne phrase au discours direct ?",
    "o": [
     "« Sa colocataire est partie en lui volant son téléphone portable. »",
     "« Ma colocataire est partie en me volant son téléphone portable. »",

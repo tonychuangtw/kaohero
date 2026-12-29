@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter sagt zur Reisegruppe: „Wir ＿＿＿ pünktlich um 8:00 vor dem Hotel und dannfahren wir zusammen mit dem Bus zum Bahnhof.“",
+   "q": "Der Reiseleiter sagt zur Reisegruppe: „Wir ＿＿＿ pünktlich um 8:00 vor dem Hotel und dann fahren wir zusammen mit dem Bus zum Bahnhof.“",
    "o": [
     "treffen mich",
     "treffen uns",

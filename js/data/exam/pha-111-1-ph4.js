@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "李先生因癌症相關疼痛入院，先前已使用長效口服morphine，但最近吞服藥錠有困難。現決定使用PCA，並在出院前轉換為fentanyl貼片。出院時IV morphine使用量約85 mg/day。下列何者正確？（口服morphine 60mg/day＝穿皮fentanyl 25 μg/hr一片）",
+   "q": "李先生因癌症相關疼痛入院，先前已使用長效口服morphine，但最近吞服藥錠有困難。現決定使用PCA，並在出院前轉換為fentanyl貼片。出院時IV morphine使用量約85 mg/day。下列何者正確？（口服morphine 60 mg/day＝穿皮fentanyl 25 μg/hr一片）",
    "o": [
     "此病人的PCA不需要basal rate",
     "可轉為fentanyl貼片25 μg/hr 1.5片",

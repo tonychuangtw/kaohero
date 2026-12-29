@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "將一室式非 flip-flop 口服藥品之血中濃度對數值（log Cp）對應時間（t）作圖，並利用 method ofresiduals 於 elimination phase 進行外插，所得之斜率可以直接推算出下列那個藥動參數？",
+   "q": "將一室式非 flip-flop 口服藥品之血中濃度對數值（log Cp）對應時間（t）作圖，並利用 method of residuals 於 elimination phase 進行外插，所得之斜率可以直接推算出下列那個藥動參數？",
    "o": [
     "生體可用率（F）",
     "吸收速率常數（ka）",

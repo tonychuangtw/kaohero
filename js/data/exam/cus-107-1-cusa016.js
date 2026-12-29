@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "當政府評估公共支出計畫案時，計畫期間各期的總利益與總成本估算基準由現值（present value）改為終值（futurevalue），將會使計畫案的益本比產生何種變化？",
+   "q": "當政府評估公共支出計畫案時，計畫期間各期的總利益與總成本估算基準由現值（present value）改為終值（future value），將會使計畫案的益本比產生何種變化？",
    "o": [
     "上升",
     "下降",

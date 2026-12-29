@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "If a police officer interviews a foreign suspect who cannot speak Chinese, they should be provided witha(n) ＿＿＿ .",
+   "q": "If a police officer interviews a foreign suspect who cannot speak Chinese, they should be provided with a(n) ＿＿＿ .",
    "o": [
     "interpreter",
     "detective",

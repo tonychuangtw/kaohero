@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列為 1 歲以下一般兒童操作物體之各項精細動作行為，依發展先後次序排列，其順序為何？①嘗試伸手欲抓取物體（try toreach） ②主動放開物體（voluntary release） ③看自己的手（hand regard） ④換手抓握（hand-to-hand transfer）",
+   "q": "下列為 1 歲以下一般兒童操作物體之各項精細動作行為，依發展先後次序排列，其順序為何？①嘗試伸手欲抓取物體（try to reach） ②主動放開物體（voluntary release） ③看自己的手（hand regard） ④換手抓握（hand-to-hand transfer）",
    "o": [
     "①②③④",
     "①③②④",

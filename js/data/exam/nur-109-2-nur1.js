@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "與正常人相比較，部分呼吸道狹窄的患者，其第一秒內用力呼氣體積（forced expiratory volume at thefirst second）與用力呼氣肺活量（forced vital capacity）之改變，下列何者正確？",
+   "q": "與正常人相比較，部分呼吸道狹窄的患者，其第一秒內用力呼氣體積（forced expiratory volume at the first second）與用力呼氣肺活量（forced vital capacity）之改變，下列何者正確？",
    "o": [
     "二者變化均不顯著",
     "前者減少，但後者變化不顯著",

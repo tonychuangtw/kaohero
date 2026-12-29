@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "患者懷疑有肘隧道症候群，下列那些理學檢查可能會呈現陽性結果？①瓦登貝格徵候（Wartenberg's sign） ②旋前圓肌測試（pronator teres test） ③肘屈曲測試（elbow flexion test） ④在腕部的提諾氏徵候（Tinel'ssign） ⑤佛羅蒙特徵候（Froment's sign）",
+   "q": "患者懷疑有肘隧道症候群，下列那些理學檢查可能會呈現陽性結果？①瓦登貝格徵候（Wartenberg's sign） ②旋前圓肌測試（pronator teres test） ③肘屈曲測試（elbow flexion test） ④在腕部的提諾氏徵候（Tinel's sign） ⑤佛羅蒙特徵候（Froment's sign）",
    "o": [
     "①②③",
     "④⑤",

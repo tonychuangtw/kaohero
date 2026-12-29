@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "“¡Uf!, esa tienda es de las peores. Encargué unas tonterías para navidad y me trajeron otra cosa. La verdadme sentí ＿＿＿ e hice una reclamación en la oficina del consumidor.”",
+   "q": "“¡Uf!, esa tienda es de las peores. Encargué unas tonterías para navidad y me trajeron otra cosa. La verdad me sentí ＿＿＿ e hice una reclamación en la oficina del consumidor.”",
    "o": [
     "engañado",
     "contento",

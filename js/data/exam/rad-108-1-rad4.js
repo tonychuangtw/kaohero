@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那些攝影部位不宜使用AEC（automatic exposure control）？①zygomatic arch SMV ②Rhesemethod ③nasal bone lateral position",
+   "q": "下列那些攝影部位不宜使用AEC（automatic exposure control）？①zygomatic arch SMV ②Rhese method ③nasal bone lateral position",
    "o": [
     "僅①②",
     "僅②③",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "進行電腦斷層攝影CT值均勻度的品質保證時，通常須在20公分的水假體上圈選幾個ROI（region ofinterest）？",
+   "q": "進行電腦斷層攝影CT值均勻度的品質保證時，通常須在20公分的水假體上圈選幾個ROI（region of interest）？",
    "o": [
     "1",
     "5",

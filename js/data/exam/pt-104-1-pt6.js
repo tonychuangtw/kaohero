@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那個作法符合以家庭為中心照護（family-centered care）的關鍵要素（keyelements）？",
+   "q": "下列那個作法符合以家庭為中心照護（family-centered care）的關鍵要素（key elements）？",
    "o": [
     "提供服務時，尊重多元文化且無差別待遇",
     "讓家長知道他們的角色不會影響兒童的生活功能",

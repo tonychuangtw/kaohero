@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Todavía no ha terminado de hacer la maleta, _______ aun ha metido el pasaporte en el bolso. ¡Quédesastre!",
+   "q": "Todavía no ha terminado de hacer la maleta, _______ aun ha metido el pasaporte en el bolso. ¡Qué desastre!",
    "o": [
     "no",
     "tampoco",

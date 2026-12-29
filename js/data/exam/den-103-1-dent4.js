@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一學齡前兒童至口腔外科門診，經臨床及X光檢查發現下列臨床表徵：分岐懸壅垂（bifiduvula）、硬腭骨切迹（hard palate bony notch）、軟腭正中縫分隔（separation along themedian raphe of the soft palate）。該病患之診斷為何？",
+   "q": "一學齡前兒童至口腔外科門診，經臨床及X光檢查發現下列臨床表徵：分岐懸壅垂（bifid uvula）、硬腭骨切迹（hard palate bony notch）、軟腭正中縫分隔（separation along the median raphe of the soft palate）。該病患之診斷為何？",
    "o": [
     "黏膜下腭裂（submucous cleft palate）",
     "不完全腭裂（incomplete cleft palate）",

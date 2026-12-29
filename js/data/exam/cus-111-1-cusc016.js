@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Michael’s employees find him a difficult boss because no matter what they do, he always finds somethingto ＿＿＿ .",
+   "q": "Michael’s employees find him a difficult boss because no matter what they do, he always finds something to ＿＿＿ .",
    "o": [
     "localize",
     "compliment",

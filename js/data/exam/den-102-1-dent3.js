@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "植體周圍炎的診斷至少具備下列何種症狀？①深囊袋（deep pocket） ②探測流血（bleedingon probing） ③附連組織喪失（attachment loss） ④骨吸收（bone resorption）",
+   "q": "植體周圍炎的診斷至少具備下列何種症狀？①深囊袋（deep pocket） ②探測流血（bleeding on probing） ③附連組織喪失（attachment loss） ④骨吸收（bone resorption）",
    "o": [
     "①②",
     "②③",

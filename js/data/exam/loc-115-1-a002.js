@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "The scientists conducted multiple experiments to ＿＿＿ their hypothesis and ensure the accuracy of theirconclusions.",
+   "q": "The scientists conducted multiple experiments to ＿＿＿ their hypothesis and ensure the accuracy of their conclusions.",
    "o": [
     "contradict",
     "disregard",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Because the long lecture was full of dry facts and no interaction, many students began to yawn, showing clearsigns of ＿＿＿ .",
+   "q": "Because the long lecture was full of dry facts and no interaction, many students began to yawn, showing clear signs of ＿＿＿ .",
    "o": [
     "prediction",
     "boredom",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "New regulations require car manufacturers to reduce the ＿＿＿ of carbon dioxide from exhaust pipes, because itcontributes directly to climate change.",
+   "q": "New regulations require car manufacturers to reduce the ＿＿＿ of carbon dioxide from exhaust pipes, because it contributes directly to climate change.",
    "o": [
     "emission",
     "obligation",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The weather in the mountains is highly ＿＿＿ ; we might thus see sunshine in the morning, heavy rain by noon,and even snow at night.",
+   "q": "The weather in the mountains is highly ＿＿＿ ; we might thus see sunshine in the morning, heavy rain by noon, and even snow at night.",
    "o": [
     "steady",
     "constant",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "This innovative plan was initially met with unimaginable ＿＿＿ from the board, who were highly skeptical of itsfeasibility.",
+   "q": "This innovative plan was initially met with unimaginable ＿＿＿ from the board, who were highly skeptical of its feasibility.",
    "o": [
     "applause",
     "likelihood",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The scientist’s most ＿＿＿ contribution to the field was her groundbreaking research on renewable energysources, which gained international recognition.",
+   "q": "The scientist’s most ＿＿＿ contribution to the field was her groundbreaking research on renewable energy sources, which gained international recognition.",
    "o": [
     "notable",
     "obscure",

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "設 Table A 的 Schema 為(id name age)，Table B 的 Schema 為(id grade)，Table A 的內容以 List 表示為：((01Tom 29) (02 Amy 18) (03 Kim 25) (04 Lee 19) (05 Joe 23) (06 Tim 10))，Table B 的內容以 List 表示為：((0130) (02 45) (03 80) (04 70) (05 60) (06 88))；試問下列 SQL 程式：select id from A where age > 20 union selectid from B where not (grade < 80)，所得的結果以 List 表示為何？",
+   "q": "設 Table A 的 Schema 為(id name age)，Table B 的 Schema 為(id grade)，Table A 的內容以 List 表示為：((01Tom 29) (02 Amy 18) (03 Kim 25) (04 Lee 19) (05 Joe 23) (06 Tim 10))，Table B 的內容以 List 表示為：((0130) (02 45) (03 80) (04 70) (05 60) (06 88))；試問下列 SQL 程式：select id from A where age > 20 union select id from B where not (grade < 80)，所得的結果以 List 表示為何？",
    "o": [
     "(01 03 05)",
     "(03 06)",

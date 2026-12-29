@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "若不考慮造影參數之影響，一般臨床磁振造影選擇那一種射頻線圈可以獲得較高的訊雜比（signal to noiseratio, SNR）？",
+   "q": "若不考慮造影參數之影響，一般臨床磁振造影選擇那一種射頻線圈可以獲得較高的訊雜比（signal to noise ratio, SNR）？",
    "o": [
     "表面線圈（surface coils）",
     "體積線圈（volume coils）",

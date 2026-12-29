@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "遠伸性可撤式局部義齒換底墊（reline）時，有閉口換底法（closed-mouth reline）和開口換底法（open-mouthreline）兩種方式。選用方式之取決主要考量為何？",
+   "q": "遠伸性可撤式局部義齒換底墊（reline）時，有閉口換底法（closed-mouth reline）和開口換底法（open-mouth reline）兩種方式。選用方式之取決主要考量為何？",
    "o": [
     "殘嵴軟組織的黏膜回彈性",
     "張口度的大小",

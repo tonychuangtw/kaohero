@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['cus-106-1-cusb017'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "You should have a big meal to start your day but simple food for dinner. Eat breakfast like a king, lunch like aprince and dinner like a ＿＿＿ .",
+   "q": "You should have a big meal to start your day but simple food for dinner. Eat breakfast like a king, lunch like a prince and dinner like a ＿＿＿ .",
    "o": [
     "parachute",
     "peasant",

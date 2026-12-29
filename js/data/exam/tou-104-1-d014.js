@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方\nỞ Đài Loan, 【phần lớn】 các chợ đêm ngoài trời 【rất được】 yêu thích, đặc biệt tại đây có nhiều món ăn đườngphố rất ngon 【mà còn】 người địa phương gọi là “xiao-chi”, 【nghĩa là】 “đồ ăn nhẹ”.",
+   "q": "在以下句子尋找錯誤的地方\nỞ Đài Loan, 【phần lớn】 các chợ đêm ngoài trời 【rất được】 yêu thích, đặc biệt tại đây có nhiều món ăn đường phố rất ngon 【mà còn】 người địa phương gọi là “xiao-chi”, 【nghĩa là】 “đồ ăn nhẹ”.",
    "o": [
     "phần lớn",
     "rất được",

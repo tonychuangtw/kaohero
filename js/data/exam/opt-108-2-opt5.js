@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "某兒童的視覺路徑前段（眼至外側膝狀體 lateral geniculate nucleus）未見損傷，然有明顯的視覺引導功能受損，你受命觀察該兒童視覺行為並記錄，下列各項觀察何者與兒童或有感知運動視物（perception ofmoving target）的障礙最可能有關？",
+   "q": "某兒童的視覺路徑前段（眼至外側膝狀體 lateral geniculate nucleus）未見損傷，然有明顯的視覺引導功能受損，你受命觀察該兒童視覺行為並記錄，下列各項觀察何者與兒童或有感知運動視物（perception of moving target）的障礙最可能有關？",
    "o": [
     "兒童常被地上的玩具絆倒",
     "與家中小狗玩你丟我撿時常被跑回眼前的小狗嚇一跳",

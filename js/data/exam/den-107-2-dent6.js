@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "type": "single",
    "q": "關於自鎖式矯正托架（self-ligating brackets）的研究，下列何者正確？",
    "o": [
-    "比較容易將矯正弓線（archwire）拿除（removal）與放入（ligation），可以減少每次治療時間（chairtime）",
+    "比較容易將矯正弓線（archwire）拿除（removal）與放入（ligation），可以減少每次治療時間（chair time）",
     "因為自鎖式矯正托架與矯正弓線的摩擦力（friction）大，所以減少整體治療時間（total treatment time）",
     "自鎖矯正托架僅適合成人矯正治療",
     "因為自鎖式矯正托架可以撐寬牙弓，所以可以免除拔牙矯正"
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5thed., WHO, 2013）中，較適合用來比較不同國家間之齲齒狀況的指標年齡為何？",
+   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed., WHO, 2013）中，較適合用來比較不同國家間之齲齒狀況的指標年齡為何？",
    "o": [
     "3歲",
     "12歲",

@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "犬隻股骨中段（femoral diaphysis）之long oblique fracture或comminuted fracture withone/two large butterfly fragments的骨折治療，下列敘述何者最不適當？",
+   "q": "犬隻股骨中段（femoral diaphysis）之long oblique fracture或comminuted fracture with one/two large butterfly fragments的骨折治療，下列敘述何者最不適當？",
    "o": [
     "此類骨折可以應用cerclage wire或lag screws來作骨斷片間的緊壓和復位",
     "若同時有多肢受傷及大型好動犬隻則對骨折癒合會有負面的影響",

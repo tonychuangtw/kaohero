@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "全加器（full adder）能將兩個位元以及進位輸入（carry in）相加。其輸出有和（sum）及進位輸出（carryout）。若這個全加器只能使用 Inverter、AND 與 OR 這三種邏輯閘，其中 AND 與 OR 邏輯閘的輸入可以不只兩個，則所使用的 AND 與 OR 邏輯閘的個數總和至少為多少個？",
+   "q": "全加器（full adder）能將兩個位元以及進位輸入（carry in）相加。其輸出有和（sum）及進位輸出（carry out）。若這個全加器只能使用 Inverter、AND 與 OR 這三種邏輯閘，其中 AND 與 OR 邏輯閘的輸入可以不只兩個，則所使用的 AND 與 OR 邏輯閘的個數總和至少為多少個？",
    "o": [
     "7個",
     "8個",

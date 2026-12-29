@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是multiple myeloma的特徵？①尿液出現Bence-Jones protein ②ESR下降 ③血漿出現M-protein ④plasma cellsin bone marrow＞20%",
+   "q": "下列那些是multiple myeloma的特徵？①尿液出現Bence-Jones protein ②ESR下降 ③血漿出現M-protein ④plasma cells in bone marrow＞20%",
    "o": [
     "②③④",
     "①②③",

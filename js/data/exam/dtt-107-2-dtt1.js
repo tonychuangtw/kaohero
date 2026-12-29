@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "在牙齒的解剖構造中，與牙冠幾乎平行的包圍狀線狀凹凸，為終止於牙冠表面的牙釉質成長線（Retziusline）的最表淺部稱為：",
+   "q": "在牙齒的解剖構造中，與牙冠幾乎平行的包圍狀線狀凹凸，為終止於牙冠表面的牙釉質成長線（Retzius line）的最表淺部稱為：",
    "o": [
     "牙根周緣線（periradical lines）",
     "釉質橫嵴（perikymata）",

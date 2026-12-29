@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt2'] = {
    "o": [
     "程序性記憶（procedural memory）受影響程度大於陳述性記憶（declarative memory）",
     "語意性記憶（semantic memory）受影響程度大於情節性記憶（episodic memory）",
-    "近期性記憶（recent memory）受影響程度大於即刻性記憶（immediate recall）與長期記憶（long-termmemory）",
+    "近期性記憶（recent memory）受影響程度大於即刻性記憶（immediate recall）與長期記憶（long-term memory）",
     "長期記憶完全沒有問題"
    ],
    "a": 2,

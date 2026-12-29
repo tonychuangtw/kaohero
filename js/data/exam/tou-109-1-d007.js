@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Thomas hat seinen Reisepass in Taichong verloren. Der Reiseleiter sagt ihm: “ Sie müssen sichbei der Polizei ＿＿＿ , um Ihren Reisepass wieder zu bekommen.”",
+   "q": "Thomas hat seinen Reisepass in Taichong verloren. Der Reiseleiter sagt ihm: “ Sie müssen sich bei der Polizei ＿＿＿ , um Ihren Reisepass wieder zu bekommen.”",
    "o": [
     "rufen",
     "abmelden",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Jürgen ruft Reisebüro an: “ ich möchte im Juli eine Reise nach Taiwan buchen.”\nDer Angestelle im Reisebüro antwortet: “Es ist leider kein Platz mehr frei. Der Termin ist leiderschon ＿＿＿ .”",
+   "q": "Jürgen ruft Reisebüro an: “ ich möchte im Juli eine Reise nach Taiwan buchen.”\nDer Angestelle im Reisebüro antwortet: “Es ist leider kein Platz mehr frei. Der Termin ist leider schon ＿＿＿ .”",
    "o": [
     "ausgebucht",
     "verbucht",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Tim macht eine Fahrradtour von Yilan nach Hualian, aber sein Fahrrad ist kaputt. Sein Fahrradmuss ＿＿＿ .",
+   "q": "Tim macht eine Fahrradtour von Yilan nach Hualian, aber sein Fahrrad ist kaputt. Sein Fahrrad muss ＿＿＿ .",
    "o": [
     "repariert sein",
     "repariert werden",

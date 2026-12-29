@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位上腹部手術後合併肺擴張不全（atelectasis）病人，接受IPPB治療已兩天，下列何項目可用來評估肺擴張治療的效應？①CXR ②breath sound ③CBC（complete bloodcount） ④MVV（maximum voluntary ventilation） ⑤vital capacity或tidal volume",
+   "q": "一位上腹部手術後合併肺擴張不全（atelectasis）病人，接受IPPB治療已兩天，下列何項目可用來評估肺擴張治療的效應？①CXR ②breath sound ③CBC（complete blood count） ④MVV（maximum voluntary ventilation） ⑤vital capacity或tidal volume",
    "o": [
     "僅①②③",
     "僅①②⑤",

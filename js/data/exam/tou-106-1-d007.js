@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Wir sind davon ausgegangen, dass du uns nicht besuchen wolltest. Mit deinem Besuch haben wir nichtmehr ＿＿＿ .",
+   "q": "Wir sind davon ausgegangen, dass du uns nicht besuchen wolltest. Mit deinem Besuch haben wir nicht mehr ＿＿＿ .",
    "o": [
     "eingeladen",
     "geachtet",

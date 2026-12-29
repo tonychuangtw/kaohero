@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "If you buy these oversized dining table and chairs, they may ＿＿＿ much of the limited floor space in yourapartment.",
+   "q": "If you buy these oversized dining table and chairs, they may ＿＿＿ much of the limited floor space in your apartment.",
    "o": [
     "occupy",
     "divide",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Applicants would immediately receive an auto-reply acknowledgement email once they ＿＿＿ their applicationsonline.",
+   "q": "Applicants would immediately receive an auto-reply acknowledgement email once they ＿＿＿ their applications online.",
    "o": [
     "secure",
     "submit",

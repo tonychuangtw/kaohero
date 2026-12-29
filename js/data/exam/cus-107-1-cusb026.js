@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "同位元編碼是一個偵測錯誤的簡單方法，下列位元組是以“奇同位（odd parity）”編碼（7 bit data + 1 bitcheck），何者有錯誤發生？",
+   "q": "同位元編碼是一個偵測錯誤的簡單方法，下列位元組是以“奇同位（odd parity）”編碼（7 bit data + 1 bit check），何者有錯誤發生？",
    "o": [
     "(97)₁₆",
     "(7F)₁₆",

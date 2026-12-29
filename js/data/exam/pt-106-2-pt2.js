@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列表格為母群體的真實情形和研究結論的關係，請問表格A、B、C和D中，何者屬於型二誤差（Type IIerror）？",
+   "q": "下列表格為母群體的真實情形和研究結論的關係，請問表格A、B、C和D中，何者屬於型二誤差（Type II error）？",
    "o": [
     "A",
     "B",

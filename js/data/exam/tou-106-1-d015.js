@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Sebagian besar turis asing di Taiwan suka sekali berkunjung ke pasar malam dan mencoba makanan kecilkhas seperti ＿＿＿ .",
+   "q": "Sebagian besar turis asing di Taiwan suka sekali berkunjung ke pasar malam dan mencoba makanan kecil khas seperti ＿＿＿ .",
    "o": [
     "rujak cingur",
     "es cendol",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Setiap kali saya bertemu untuk pertama kali dengan tamu, kami akan tukar-menukar kartu nama. Artitukar-menukar?",
+   "q": "Setiap kali saya bertemu untuk pertama kali dengan tamu, kami akan tukar-menukar kartu nama. Arti tukar-menukar?",
    "o": [
     "saling bertukar pakaian",
     "saling bersalaman",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Menyadari ada salah satu anggota rombongan turis asing yang anda pandu batuk-batuk dan demam, andaakan segera membawanya ke ＿＿＿ .",
+   "q": "Menyadari ada salah satu anggota rombongan turis asing yang anda pandu batuk-batuk dan demam, anda akan segera membawanya ke ＿＿＿ .",
    "o": [
     "airport untuk dipulangkan",
     "rumah-sakit untuk berobat",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Sangat nyaman apabila berjalan-jalan sambil menikmati keindahan malam di sepanjang sungai Ai He dikota ＿＿＿ .",
+   "q": "Sangat nyaman apabila berjalan-jalan sambil menikmati keindahan malam di sepanjang sungai Ai He di kota ＿＿＿ .",
    "o": [
     "Keelung",
     "Taipei",

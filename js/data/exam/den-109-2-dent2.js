@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "內生性病毒抗原在細胞之Golgi body中可與下列何分子結合，之後再被送到細胞表面呈現出來？①Class IMHC ②Class II MHC ③Class III MHC",
+   "q": "內生性病毒抗原在細胞之Golgi body中可與下列何分子結合，之後再被送到細胞表面呈現出來？①Class I MHC ②Class II MHC ③Class III MHC",
    "o": [
     "僅①",
     "僅②",

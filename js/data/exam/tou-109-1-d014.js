@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Trong chuyến du lịch chẳng may bị mất cắp điện thoại, bạn hãy nhanh chóng thay đổi mật khẩu tàikhoản Facebook, Email hoặc ngân hàng để ＿＿＿ .",
+   "q": "Trong chuyến du lịch chẳng may bị mất cắp điện thoại, bạn hãy nhanh chóng thay đổi mật khẩu tài khoản Facebook, Email hoặc ngân hàng để ＿＿＿ .",
    "o": [
     "biết chiếc máy điện thoại của mình đã rơi vào tay của người khác hay chưa",
     "bảo vệ quyền sở hữu của mình",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Không gian bao la ở nông trại Cingjing (Thanh Cảnh) ＿＿＿ hấp dẫn du khách ＿＿＿ hình ảnhtrùng điệp của những ngọn núi quanh năm mây mù bao phủ, không khí trong lành, tươi mát, đemlại cảm giác thư thái đến lạ kỳ.",
+   "q": "Không gian bao la ở nông trại Cingjing (Thanh Cảnh) ＿＿＿ hấp dẫn du khách ＿＿＿ hình ảnhtrùng điệp của những ngọn núi quanh năm mây mù bao phủ, không khí trong lành, tươi mát, đem lại cảm giác thư thái đến lạ kỳ.",
    "o": [
     "......còn.........bởi.......",
     "......vẫn.........nên......",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Công viên quốc gia Taroko với khung cảnh thiên nhiên hùng vĩ của những cánh rừng già ＿＿＿ ,dòng thác đổ hay cảnh núi non hùng vĩ sẽ khiến bạn không khỏi choáng ngợp trước vẻ đẹp kỳ thúđó.",
+   "q": "Công viên quốc gia Taroko với khung cảnh thiên nhiên hùng vĩ của những cánh rừng già ＿＿＿ ,dòng thác đổ hay cảnh núi non hùng vĩ sẽ khiến bạn không khỏi choáng ngợp trước vẻ đẹp kỳ thú đó.",
    "o": [
     "xanh mước",
     "xanh mướt",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Công viên 【địa】 (1) chất Yeliu (Dã Liễu), nơi sở hữu những tảng 【đảng】 (2) với rất nhiều hình thù kỳlạ, những hóa thạch 【đã】 (3) có từ rất lâu 【đợi】 (4).",
+   "q": "Công viên 【địa】 (1) chất Yeliu (Dã Liễu), nơi sở hữu những tảng 【đảng】 (2) với rất nhiều hình thù kỳ lạ, những hóa thạch 【đã】 (3) có từ rất lâu 【đợi】 (4).",
    "o": [
     "(2) và (4) sai",
     "(1) và (4) sai",
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hai bên bờ sông Aihe (Ái Hà) là những hàng cây xanh tươi, nhiều hàng quán được trang trí rấtđẹp, là nơi mà bạn có thể ＿＿＿ .",
+   "q": "Hai bên bờ sông Aihe (Ái Hà) là những hàng cây xanh tươi, nhiều hàng quán được trang trí rất đẹp, là nơi mà bạn có thể ＿＿＿ .",
    "o": [
-    "đến bơi lội, tắm sông, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thịchật hẹp",
-    "câu cá, hẹn hò, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thị chậthẹp",
-    "cắm trại, chèo thuyền, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thịchật hẹp",
-    "đi dạo, ngắm cảnh, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thịchật hẹp"
+    "đến bơi lội, tắm sông, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thị chật hẹp",
+    "câu cá, hẹn hò, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thị chật hẹp",
+    "cắm trại, chèo thuyền, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thị chật hẹp",
+    "đi dạo, ngắm cảnh, tận hưởng không khí mát mẻ, lánh xa những ồn ào náo nhiệt nơi thành thị chật hẹp"
    ],
    "a": 3,
    "exp": "✅ (D) 愛河兩岸是林蔭步道與造景店家，最典型的活動是散步、賞景、享受涼爽空氣，遠離市區喧囂，與句中描寫的河岸風情一致。\n❌ (A) 愛河是都市河川，禁止游泳戲水。\n❌ (B) 河岸屬景觀整治與商業區，並非釣魚或約會垂釣的場所。\n❌ (C) 市區河濱不開放露營，遊河也是搭乘愛之船而非自行划船。\n📚 出處：台灣觀光地理（高雄愛河河岸遊憩）"
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Hầu hết các 【khách】 (1) sạn ở Đài Loan đều có trang bị các thiết bị cần thiết, nhưng bạn cũng nênchuẩn bị sẵn kem 【đáng】 (2) răng, bàn chải đánh răng, dao cạo râu, 【lượt】 (3), và các vật dụng cá nhâncần thiết 【khác】 (4).",
+   "q": "Hầu hết các 【khách】 (1) sạn ở Đài Loan đều có trang bị các thiết bị cần thiết, nhưng bạn cũng nên chuẩn bị sẵn kem 【đáng】 (2) răng, bàn chải đánh răng, dao cạo râu, 【lượt】 (3), và các vật dụng cá nhân cần thiết 【khác】 (4).",
    "o": [
     "(1) và (2) sai",
     "(2) và (3) sai",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Bành Hồ sở hữu những vách đá dựng đứng, cột đá kỳ vĩ, đầy hoang sơ. Trong đó, nổi tiếng nhất làhai quả tim bằng đá ở đảo Thất Mỹ được ngư dân dùng để bẫy cá. Đây không chỉ là nơi sống ảocủa giới trẻ, mà đây còn là ＿＿＿ được yêu thích của người dân xứ Đài.",
+   "q": "Bành Hồ sở hữu những vách đá dựng đứng, cột đá kỳ vĩ, đầy hoang sơ. Trong đó, nổi tiếng nhất là hai quả tim bằng đá ở đảo Thất Mỹ được ngư dân dùng để bẫy cá. Đây không chỉ là nơi sống ảo của giới trẻ, mà đây còn là ＿＿＿ được yêu thích của người dân xứ Đài.",
    "o": [
     "điểm chụp ảnh cưới",
     "điểm phơi hải sản",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Đậu phụ thối sau khi được chiên lên giòn rụm rồi được thưởng thức với các loại nước sốt khácnhau, ăn món này sẽ khiến bạn bị nghiện đấy!",
+   "q": "Đậu phụ thối sau khi được chiên lên giòn rụm rồi được thưởng thức với các loại nước sốt khác nhau, ăn món này sẽ khiến bạn bị nghiện đấy!",
    "o": [
     "Vậy sao? Thảo nào có nhiều người sợ mùi vị của nó như vậy!",
     "Vậy sao? Thảo nào có nhiều người bán ở đây như vậy!",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Đài tưởng niệm Tưởng Giới Thạch ở Đài Bắc, là một địa điểm mà du khách nước ngoài nhất địnhsẽ đến tham quan, đặc biệt là ＿＿＿ .",
+   "q": "Đài tưởng niệm Tưởng Giới Thạch ở Đài Bắc, là một địa điểm mà du khách nước ngoài nhất định sẽ đến tham quan, đặc biệt là ＿＿＿ .",
    "o": [
     "để ngắm nhìn người qua lại",
     "để mua hàng lưu niệm",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Dinh Tổng Thống tọa lạc tại Đài Bắc và có mở cửa cho khách vào tham quan, nhưng khi đến thamquan bạn phải nhớ mang theo ＿＿＿ .",
+   "q": "Dinh Tổng Thống tọa lạc tại Đài Bắc và có mở cửa cho khách vào tham quan, nhưng khi đến tham quan bạn phải nhớ mang theo ＿＿＿ .",
    "o": [
     "tiền lẻ",
     "hộ chiếu",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Theo như người dân địa phương thì khi vào tham quan Đầm Liên Trì ở Cao Hùng bạn sẽphải ＿＿＿ ở hàm rồng và ＿＿＿ ở miệng hổ, để biến rủi thành may.",
+   "q": "Theo như người dân địa phương thì khi vào tham quan Đầm Liên Trì ở Cao Hùng bạn sẽ phải ＿＿＿ ở hàm rồng và ＿＿＿ ở miệng hổ, để biến rủi thành may.",
    "o": [
     "........đi về....... đi đến....",
     "........đi vào....... đi ra....",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tại Đài Loan có rất nhiều Viện Bảo tàng, trong đó Viện Bảo tàng Cố Cung phân viện miền Namnằm ở ＿＿＿ .",
+   "q": "Tại Đài Loan có rất nhiều Viện Bảo tàng, trong đó Viện Bảo tàng Cố Cung phân viện miền Nam nằm ở ＿＿＿ .",
    "o": [
     "Đài Trung",
     "Cao Hùng",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Năm 1989, bộ phim “Bi tình thành thị (悲情城市)” của Đài Loan được giải thưởng ở Liên hoanphim quốc tế Venice. Bộ phim này đã lấy bối cảnh ở nơi nào?",
+   "q": "Năm 1989, bộ phim “Bi tình thành thị (悲情城市)” của Đài Loan được giải thưởng ở Liên hoan phim quốc tế Venice. Bộ phim này đã lấy bối cảnh ở nơi nào?",
    "o": [
     "Nông trường Thanh Cảnh",
     "Đạm Thủy",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Tòa tháp Đài Bắc 101 được khánh thành vào tháng 12 năm 2004 và cho đến trước năm 2010 đãtừng đứng thứ mấy trên thế giới về chiều cao?",
+   "q": "Tòa tháp Đài Bắc 101 được khánh thành vào tháng 12 năm 2004 và cho đến trước năm 2010 đã từng đứng thứ mấy trên thế giới về chiều cao?",
    "o": [
     "nhì",
     "nhất",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Người Việt và người Đài đều ăn Tết âm lịch, vào dịp này đa số người Việt hai miền Bắc Namthường sẽ sắm hoa gì?",
+   "q": "Người Việt và người Đài đều ăn Tết âm lịch, vào dịp này đa số người Việt hai miền Bắc Nam thường sẽ sắm hoa gì?",
    "o": [
     "Bắc sắm hoa đào Nam sắm hoa mai",
     "Bắc sắm hoa mai Nam sắm hoa đào",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Khi khách trong đoàn muốn đi ra ngoài 1 mình, phương pháp tốt nhất để giúp vị khách ấy không bịlạc đường là gì?",
+   "q": "Khi khách trong đoàn muốn đi ra ngoài 1 mình, phương pháp tốt nhất để giúp vị khách ấy không bị lạc đường là gì?",
    "o": [
     "Đưa cho vị khách ấy danh thiếp của mình để gọi điện thoại",
     "Đưa cho vị khách ấy hộ chiếu để nhờ công an giúp đỡ",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan không chỉ thu hút bởi phong cảnh đẹp, những di tích lịch sử cổ kính mà còn nổi danhnhờ những khu chợ đêm sầm uất. Đến Đài Loan mà không đến chợ đêm thì quả là ＿＿＿ .",
+   "q": "Đài Loan không chỉ thu hút bởi phong cảnh đẹp, những di tích lịch sử cổ kính mà còn nổi danh nhờ những khu chợ đêm sầm uất. Đến Đài Loan mà không đến chợ đêm thì quả là ＿＿＿ .",
    "o": [
     "một điều đáng nói",
     "một điều quá đáng",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Tàu điện ngầm Đài Bắc hiện là phương thức giao thông công cộng tiện lợi nhất trong thành phốĐài Bắc, khi tham gia giao thông trên tàu, bạn nên lưu ý:",
+   "q": "Tàu điện ngầm Đài Bắc hiện là phương thức giao thông công cộng tiện lợi nhất trong thành phố Đài Bắc, khi tham gia giao thông trên tàu, bạn nên lưu ý:",
    "o": [
     "Không được ăn uống nhưng có thể nói chuyện ồn ào",
     "Không được ăn và nói chuyện ồn ào nhưng được uống",
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "o": [
     "Nhảy ngay vào bồn tắm nước nóng khi chưa vận động cho người nóng lên",
     "Vận động cho người nóng lên rồi nhảy xung quanh bồn tắm nước lạnh",
-    "Vận động cho người nóng lên, sau đó từ từ dội nước suối khoáng nóng lên người để thích ứngdần với nhiệt độ.",
+    "Vận động cho người nóng lên, sau đó từ từ dội nước suối khoáng nóng lên người để thích ứng dần với nhiệt độ.",
     "Vận động cho người nóng lên, sau đó không tắm nữa"
    ],
    "a": 2,
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Không chỉ sở hữu những công trình độc đáo mang tầm cỡ thế giới, Đài Loan còn được thiên nhiênưu ái với rất nhiều bãi biển xinh đẹp, nổi bật nhất phải kể đến bãi biển Fulong. Sở hữu những bãicát trải dài ra biển, làn nước xanh trong có thể nhìn tới đáy, nên đây sẽ là địa điểm thích hợp đểbạn có thêm nhiều trải nghiệm thú vị trên biển như ＿＿＿ .",
+   "q": "Không chỉ sở hữu những công trình độc đáo mang tầm cỡ thế giới, Đài Loan còn được thiên nhiên ưu ái với rất nhiều bãi biển xinh đẹp, nổi bật nhất phải kể đến bãi biển Fulong. Sở hữu những bãi cát trải dài ra biển, làn nước xanh trong có thể nhìn tới đáy, nên đây sẽ là địa điểm thích hợp để bạn có thêm nhiều trải nghiệm thú vị trên biển như ＿＿＿ .",
    "o": [
     "trượt patin, đi xe đạp, chạy bộ ...",
     "chèo thuyền, chơi thể thao, lướt sóng...",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan hiện nay vẫn sử dụng âm lịch và có truyền thống đón Tết cổ truyền giống như Việt Namvà một số nước Châu Á khác. Ngày Tết ở Đài Loan (Tết Âm Lịch) là lễ hội truyền thống đón nămmới, kéo dài từ ＿＿＿ .",
+   "q": "Đài Loan hiện nay vẫn sử dụng âm lịch và có truyền thống đón Tết cổ truyền giống như Việt Nam và một số nước Châu Á khác. Ngày Tết ở Đài Loan (Tết Âm Lịch) là lễ hội truyền thống đón năm mới, kéo dài từ ＿＿＿ .",
    "o": [
     "30 tháng Chạp đến 30 tháng Giêng Âm Lịch",
     "30 tháng Chạp đến mồng 4 tháng Giêng Âm Lịch",

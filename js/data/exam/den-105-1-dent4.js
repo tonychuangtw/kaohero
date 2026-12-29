@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "於根尖放射線影像（periapical radiograph）上，上顎顴骨突（zygomatic process of themaxilla）之影像，最常出現於下列何處？",
+   "q": "於根尖放射線影像（periapical radiograph）上，上顎顴骨突（zygomatic process of the maxilla）之影像，最常出現於下列何處？",
    "o": [
     "上顎粗隆（maxillary tuberosity）",
     "上顎第一及第二大臼齒處",
@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病，其頭顱（skull）X光影像較常呈現多發性孔狀病變（multiple punched-outlesions），且較好犯於年老男性患者？",
+   "q": "下列何種疾病，其頭顱（skull）X光影像較常呈現多發性孔狀病變（multiple punched-out lesions），且較好犯於年老男性患者？",
    "o": [
     "牙骨質-骨質發育不良（cemento-osseous dysplasia）",
     "多發性骨髓瘤（multiple myeloma）",

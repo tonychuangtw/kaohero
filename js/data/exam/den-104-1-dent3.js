@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "在不改變牙齒實際長度的前提下，為使前牙看起來較短，下列處置何者正確？①將牙齦外廓高隆線（gingival height of contour）往牙齦方向移動 ②將切緣外廓高隆線（incisal heightof contour）往牙齦方向移動 ③將牙齦外廓高隆線往切緣方向移動 ④將切緣外廓高隆線往切緣方向移動",
+   "q": "在不改變牙齒實際長度的前提下，為使前牙看起來較短，下列處置何者正確？①將牙齦外廓高隆線（gingival height of contour）往牙齦方向移動 ②將切緣外廓高隆線（incisal height of contour）往牙齦方向移動 ③將牙齦外廓高隆線往切緣方向移動 ④將切緣外廓高隆線往切緣方向移動",
    "o": [
     "①②",
     "②③",

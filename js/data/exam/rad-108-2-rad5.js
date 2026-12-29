@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "將一個近接治療射源置於乾空氣中，距離其1公尺處所測得的曝露率為0.5 R/h，則此射源的空氣克馬強度（airkerma strength）為多少μGy-m²/h？",
+   "q": "將一個近接治療射源置於乾空氣中，距離其1公尺處所測得的曝露率為0.5 R/h，則此射源的空氣克馬強度（air kerma strength）為多少μGy-m²/h？",
    "o": [
     "438",
     "500",

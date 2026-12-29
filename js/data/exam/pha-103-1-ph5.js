@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "因疑似藥物不良反應進行ADR通報，一般採用下列何種評量表做為評估因果關係（likelihood ofcausality）之依據？",
+   "q": "因疑似藥物不良反應進行ADR通報，一般採用下列何種評量表做為評估因果關係（likelihood of causality）之依據？",
    "o": [
     "Donabedian algorithm",
     "Koda-Kimble algorithm",

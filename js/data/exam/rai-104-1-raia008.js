@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "當自動提款機更為普遍設立時，假設名目國民所得水準維持不變，根據「貨幣數量說」（Quantity Theoryof Money），則：",
+   "q": "當自動提款機更為普遍設立時，假設名目國民所得水準維持不變，根據「貨幣數量說」（Quantity Theory of Money），則：",
    "o": [
     "貨幣所得流通速度增加",
     "貨幣所得流通速度不變",

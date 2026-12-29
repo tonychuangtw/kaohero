@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "在牙周維護性治療（supportive periodontal therapy），下列何種情況不可以視為失敗中的病例（failingcase）？",
+   "q": "在牙周維護性治療（supportive periodontal therapy），下列何種情況不可以視為失敗中的病例（failing case）？",
    "o": [
     "從 X 光檢查中發現骨喪失增加",
     "從臨床檢查中發現牙齒搖動度增加",

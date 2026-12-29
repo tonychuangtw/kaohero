@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Last year, I wanted to go trekking in the Gobi Desert, but my doctor did not allow me to because I was not in verygood ＿＿＿ .",
+   "q": "Last year, I wanted to go trekking in the Gobi Desert, but my doctor did not allow me to because I was not in very good ＿＿＿ .",
    "o": [
     "enjoyable figure",
     "physical shape",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "This tour group got a special promotion fare, which requires one stop-over in Japan for about two hourswith ＿＿＿ .",
+   "q": "This tour group got a special promotion fare, which requires one stop-over in Japan for about two hours with ＿＿＿ .",
    "o": [
     "a connecting flight",
     "a non-stop flight",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A census analysis published in 2011 showed that almost all of the city’s population increase since 2000can ＿＿＿ by an increase in residents between the ages of 20 and 35.",
+   "q": "A census analysis published in 2011 showed that almost all of the city’s population increase since 2000 can ＿＿＿ by an increase in residents between the ages of 20 and 35.",
    "o": [
     "be responsible for",
     "be accounted for",

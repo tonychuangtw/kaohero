@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "西元 1960 年代美國黑人民權運動領袖金恩（Martin Luther King）曾發表一篇「我有一個夢（I Havea Dream）」的演說，其演說地點位於那一個建築物之前？",
+   "q": "西元 1960 年代美國黑人民權運動領袖金恩（Martin Luther King）曾發表一篇「我有一個夢（I Have a Dream）」的演說，其演說地點位於那一個建築物之前？",
    "o": [
     "越戰紀念碑",
     "國會大廈",

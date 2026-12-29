@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb017'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Looking back, the great dancer Martha Graham said, \"Being inspired by a dance recital was one thing; making acareer choice, quite ＿＿＿ .",
+   "q": "Looking back, the great dancer Martha Graham said, \"Being inspired by a dance recital was one thing; making a career choice, quite ＿＿＿ .",
    "o": [
     "ones",
     "the other",

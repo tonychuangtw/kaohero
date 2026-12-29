@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Tidak hanya sebagai pemandu wisata, semua profesi harus pandai 【membawa diri】. Arti membawadiri adalah______.",
+   "q": "Tidak hanya sebagai pemandu wisata, semua profesi harus pandai 【membawa diri】. Arti membawa diri adalah______.",
    "o": [
     "membawakan koper tamu",
     "menempatkan diri sebagaimana mestinya",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Masa pandemi COVID-19 adalah 【masa ujian】 bagi kehidupan para pemandu wisata. Arti masa ujianadalah______.",
+   "q": "Masa pandemi COVID-19 adalah 【masa ujian】 bagi kehidupan para pemandu wisata. Arti masa ujian adalah______.",
    "o": [
     "masa jaya",
     "masa percobaan",
@@ -425,11 +425,11 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Taman Nasional banyak terdapat di Taiwan, di sana para pengunjung______. Isilah dengan kalimatyang tepat!",
+   "q": "Taman Nasional banyak terdapat di Taiwan, di sana para pengunjung______. Isilah dengan kalimat yang tepat!",
    "o": [
     "bisa memilih pohon dan bunga yang disukai untuk dibawa pulang",
     "boleh memasak, memanggang sate maupun memasang api unggun",
-    "dilarang memetik bunga dan tetumbuhan yang ada, kita hanya boleh menikmati keindahan alamtanpa merusaknya",
+    "dilarang memetik bunga dan tetumbuhan yang ada, kita hanya boleh menikmati keindahan alam tanpa merusaknya",
     "bisa dengan leluasa memetik bunga-bunga yang sedang bermekaran"
    ],
    "a": 2,
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Hari ini tanggal 10 Januari, lusa saya harus menjemput tamu dari Indonesia. Tanggal berapa tamutiba?",
+   "q": "Hari ini tanggal 10 Januari, lusa saya harus menjemput tamu dari Indonesia. Tanggal berapa tamu tiba?",
    "o": [
     "Tamu akan tiba pada tanggal 17 Januari.",
     "Tamu akan tiba pada tanggal 11 Januari.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Satu hal yang sangat tabu ketika mendaki gunung di Taiwan adalah______. Isi dengan kalimat yangtepat!",
+   "q": "Satu hal yang sangat tabu ketika mendaki gunung di Taiwan adalah______. Isi dengan kalimat yang tepat!",
    "o": [
     "berteriak keras-keras karena akan didenda berat",
     "membuang sampah sembarangan di gunung, tidak dibawa turun gunung",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Anak kembar ini benar-benar 【bagai pinang di belah dua】. Arti peribahasa “Bagai pinang di belah dua”adalah_____.",
+   "q": "Anak kembar ini benar-benar 【bagai pinang di belah dua】. Arti peribahasa “Bagai pinang di belah dua” adalah_____.",
    "o": [
     "anak kembar ini benar-benar serupa",
     "anak kembar ini tidak mirip sama sekali",

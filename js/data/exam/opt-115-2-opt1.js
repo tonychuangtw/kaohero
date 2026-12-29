@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於第五對腦神經（trigeminal nerve）之敘述，下列何者正確？①第五對腦神經是最大的腦神經（cranial nerve） ②第五對腦神經有三個分支，眼分支（ophthalmic division）、上顎分支（maxillary division）和下顎分支（mandibular division） ③上顎分支經由上眼窩裂（superior orbital fissure）進入眼窩 ④下顎分支除了感覺神經外，也含有咀嚼肌（musclesof mastication） 的運動神經纖維",
+   "q": "關於第五對腦神經（trigeminal nerve）之敘述，下列何者正確？①第五對腦神經是最大的腦神經（cranial nerve） ②第五對腦神經有三個分支，眼分支（ophthalmic division）、上顎分支（maxillary division）和下顎分支（mandibular division） ③上顎分支經由上眼窩裂（superior orbital fissure）進入眼窩 ④下顎分支除了感覺神經外，也含有咀嚼肌（muscles of mastication） 的運動神經纖維",
    "o": [
     "僅①②③",
     "①②③④",

@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "房室結內傳導延長，心電圖變化為PR期間大於0.20秒，P波後面都有QRS波，是屬於何種房室傳導阻滯（A-Vblock）？",
+   "q": "房室結內傳導延長，心電圖變化為PR期間大於0.20秒，P波後面都有QRS波，是屬於何種房室傳導阻滯（A-V block）？",
    "o": [
     "第一級房室阻滯（first degree A-V block）",
     "第三級房室阻滯（third degree A-V block）",

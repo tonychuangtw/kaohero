@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Purtroppo il viaggio di ritorno non ＿＿＿ così facile e divertente, perché le nostre valigie sono arrivate duegiorni dopo di noi!",
+   "q": "Purtroppo il viaggio di ritorno non ＿＿＿ così facile e divertente, perché le nostre valigie sono arrivate due giorni dopo di noi!",
    "o": [
     "è stata",
     "è stato",

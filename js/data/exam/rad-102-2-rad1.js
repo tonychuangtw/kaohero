@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者構造有瓣膜（valve）？①胸主動脈（thoracic aorta） ②下腔靜脈（inferior venacava） ③四肢靜脈 ④微血管 ⑤淋巴管",
+   "q": "下列何者構造有瓣膜（valve）？①胸主動脈（thoracic aorta） ②下腔靜脈（inferior vena cava） ③四肢靜脈 ④微血管 ⑤淋巴管",
    "o": [
     "①②",
     "①④",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "肌肉處在何種長度可產生最大的全部張力（greatest total tension）或維持最大承力（sustain theheaviest load）？",
+   "q": "肌肉處在何種長度可產生最大的全部張力（greatest total tension）或維持最大承力（sustain the heaviest load）？",
    "o": [
     "比休息長度長10%",
     "比休息長度長20%",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "o": [
     "目的是要來矯正手部水腫所可能導致之腕部及掌指關節（MCP joints）過度屈曲之變形",
     "意指手部之掌指關節在伸展姿勢，配合指間關節（IP joints）在屈曲的姿勢",
-    "是一種可避免掌指關節的側韌帶（collateral ligaments）長度及指間關節的腹板（volarplates）縮短的姿勢",
+    "是一種可避免掌指關節的側韌帶（collateral ligaments）長度及指間關節的腹板（volar plates）縮短的姿勢",
     "職能治療師常製作抗垂手副木（anti-drop hand splint）將患者的手固定在此一姿勢"
    ],
    "a": 2,

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "What do we call someone who refrains from consuming meat, eggs, dairy products, and any otheranimal-derived substances?",
+   "q": "What do we call someone who refrains from consuming meat, eggs, dairy products, and any other animal-derived substances?",
    "o": [
     "vegetarian",
     "vegan",

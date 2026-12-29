@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "It was only a four-hour drive to cross the desert and reach the costal city, but we ran out of gasbefore we could reach the ＿＿＿ .",
+   "q": "It was only a four-hour drive to cross the desert and reach the costal city, but we ran out of gas before we could reach the ＿＿＿ .",
    "o": [
     "destination",
     "discovery",

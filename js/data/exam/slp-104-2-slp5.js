@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "q": "下列有關流暢塑型法（fluency shaping therapy）的敘述，何者錯誤？",
    "o": [
     "主要目標在建立一個無口吃的說話（stutter-free speech）型態",
-    "治療技巧包含放慢語速（slow rate）、延長母音（stretched vowels）、適當的斷句及停頓（phrasingand pausing）等",
+    "治療技巧包含放慢語速（slow rate）、延長母音（stretched vowels）、適當的斷句及停頓（phrasing and pausing）等",
     "利用流暢塑型法的技巧所建立的口語是語速較慢、輕鬆不費力且整體自然度頗高的說話型態",
     "流暢塑型法不強調直接矯正口吃者對口吃或說話不當的情緒反應及態度"
    ],

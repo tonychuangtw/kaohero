@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關輪椅座墊的選擇的考量，下列那些敘述最恰當？①氣囊（air-filled）座墊的缺點是容易產生剪力（shearforce） ②液態凝膠（gel-filled）座墊的缺點是易漏 ③交替充氣型（alternating pressure systems）座墊的優點是可定時進行減壓 ④海綿（foam）座墊的優點是價位便宜，容易清理",
+   "q": "有關輪椅座墊的選擇的考量，下列那些敘述最恰當？①氣囊（air-filled）座墊的缺點是容易產生剪力（shear force） ②液態凝膠（gel-filled）座墊的缺點是易漏 ③交替充氣型（alternating pressure systems）座墊的優點是可定時進行減壓 ④海綿（foam）座墊的優點是價位便宜，容易清理",
    "o": [
     "①②",
     "②③",

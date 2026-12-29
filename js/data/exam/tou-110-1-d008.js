@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
     "¡Qué bien! Muchas gracias por su ayuda.",
     "Es verdad, en los lugares turísticos hay muchas tiendas para comprar recuerdos.",
     "En el Parque de Retiro hay un estanque.",
-    "No, cerca no hay ninguna. Tiene que seguir todo recto por esta calle hasta llegar al centro y allíhay varias."
+    "No, cerca no hay ninguna. Tiene que seguir todo recto por esta calle hasta llegar al centro y allí hay varias."
    ],
    "a": 3,
    "exp": "✅ (D) 問句詢問附近是否有紀念品店，(D) 明確說明附近沒有，並詳細指引沿著此街直走到市中心即有數家，完全切合指路情境。\n❌ (A) ¡Qué bien! Muchas gracias por su ayuda 為感謝對方協助之用語，不合被問路者身分。\n❌ (B) 僅空泛評論觀光景點常有紀念品店，未提供具體位置指引。\n❌ (C) 提及麗池公園有池塘，與紀念品店毫無關聯。\n📚 出處：西班牙語旅遊會話（問路與方向指引）"
@@ -761,9 +761,9 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: ¡Qué lío! Resulta que había olvidado que hoy era nuestro aniversario…¡María va a matarme!B: ＿＿＿",
+   "q": "A: ¡Qué lío! Resulta que había olvidado que hoy era nuestro aniversario…¡María va a matarme! B: ＿＿＿",
    "o": [
-    "Yo que tú le mandaría a María un ramo de flores a la oficina y, mientras tanto, reservaría unamesa en un restaurante.",
+    "Yo que tú le mandaría a María un ramo de flores a la oficina y, mientras tanto, reservaría una mesa en un restaurante.",
     "María está muerta.",
     "Muchas felicidades.",
     "¿Me permite que le ayude?"

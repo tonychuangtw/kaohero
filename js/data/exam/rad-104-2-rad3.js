@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "數位放射影像（digital radiography）系統中，若影像接收器（image receptor）大小為36 cm × 43 cm，影像矩陣（imagematrix）大小為2560 × 3072，動態範圍（dynamic range）為14 bits，此影像接收器最小可解析多小的物體？",
+   "q": "數位放射影像（digital radiography）系統中，若影像接收器（image receptor）大小為36 cm × 43 cm，影像矩陣（image matrix）大小為2560 × 3072，動態範圍（dynamic range）為14 bits，此影像接收器最小可解析多小的物體？",
    "o": [
     "0.14 mm",
     "3.57 mm",

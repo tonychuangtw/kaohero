@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Advance rulings can enhance ＿＿＿ and transparency of cross-border trade transactions and can reducecosts of importers.",
+   "q": "Advance rulings can enhance ＿＿＿ and transparency of cross-border trade transactions and can reduce costs of importers.",
    "o": [
     "remuneration",
     "appeal",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ is a non-counterfeit product imported without the permission of the intellectual propertyright-holder.",
+   "q": "A ＿＿＿ is a non-counterfeit product imported without the permission of the intellectual property right-holder.",
    "o": [
     "parallel import",
     "consolidated import",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Duty-payers who are dissatisfied with the Customs decision on imported goods may request the Customsfor review. Which of the following statements about the requesting for review is incorrect?",
+   "q": "Duty-payers who are dissatisfied with the Customs decision on imported goods may request the Customs for review. Which of the following statements about the requesting for review is incorrect?",
    "o": [
     "The request should be made with the required form.",
     "The request should be made to Customs within 30 days following the date of receiving the duty memo.",
@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "type": "single",
    "q": "What statement regarding the correction of import/export declarations is false?",
    "o": [
-    "The duty-payer or exporter may submitted along with required supporting documents to file an applicationwith Customs to correct the import/export declaration forms.",
-    "Application for the correction of declarations shall be made to the Customs within 6 months from theday a mistake in the declaration is found.",
+    "The duty-payer or exporter may submitted along with required supporting documents to file an application with Customs to correct the import/export declaration forms.",
+    "Application for the correction of declarations shall be made to the Customs within 6 months from the day a mistake in the declaration is found.",
     "The Customs can deny the correction if the reasons for the application for correction are not specified.",
-    "The items for which correction may be requested on import declarations include the country of origin,unit price, and tariff number."
+    "The items for which correction may be requested on import declarations include the country of origin, unit price, and tariff number."
    ],
    "a": 1,
    "exp": "✅ (B) 本題問「何者錯誤」。依進出口報單申報事項更正相關規定，貨物放行後申請更正報單之 6 個月期限，原則上應自「貨物放行之翌日起算」（出口報單若有核發沖退原料稅用聯則自首次核發翌日起算），而非自「發現申報錯誤之日起算」，故本項錯誤。\n❌ (A) 納稅義務人或貨物輸出人確得檢附相關證明文件向海關申請更正報單，敘述正確。\n❌ (C) 申請更正報單若未敘明更正理由，海關得不予受理或拒絕更正，敘述正確。\n❌ (D) 進口報單得申請更正之項目包含原產地、單價及稅則號別等申報事項，敘述正確。\n📚 出處：進出口報單申報事項更正作業辦法－申請期限與程序"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following labels is used on an international parcel-post package, providing information thatis essential to the handling of the package?",
+   "q": "Which of the following labels is used on an international parcel-post package, providing information that is essential to the handling of the package?",
    "o": [
     "A bill of materials",
     "A dispatch note",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "By adopting modern technologies, such as blockchain and artificial intelligence, Customs can leveragethe opportunities provided by these technologies while ＿＿＿ and minimising risk.",
+   "q": "By adopting modern technologies, such as blockchain and artificial intelligence, Customs can leverage the opportunities provided by these technologies while ＿＿＿ and minimising risk.",
    "o": [
     "mounting",
     "amplifying",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Through the Cargo Selectivity System, Customs selects the imported goods to conduct further physicalexamination or ＿＿＿ .",
+   "q": "Through the Cargo Selectivity System, Customs selects the imported goods to conduct further physical examination or ＿＿＿ .",
    "o": [
     "domestic legalization",
     "liquidation process",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Customs have seized numerous faulty masks and other personal protective equipment during the Covid-19 ＿＿＿ , highlighting the vulnerability of the medical device supply chain and the need for greaterintegrity and provenance of medical supplies.",
+   "q": "Customs have seized numerous faulty masks and other personal protective equipment during the Covid-19 ＿＿＿ , highlighting the vulnerability of the medical device supply chain and the need for greater integrity and provenance of medical supplies.",
    "o": [
     "pandemic",
     "forfeiture",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Establishing ＿＿＿ between the private sectors and the customs administration can improve customscontrol and trade facilitation, which can greatly benefit the economic growth of legitimate enterprises.",
+   "q": "Establishing ＿＿＿ between the private sectors and the customs administration can improve customs control and trade facilitation, which can greatly benefit the economic growth of legitimate enterprises.",
    "o": [
     "proprietorship",
     "competition",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "occurs when the exporter sells the goods at a price lower than the normal value in the internationalmarket, causing major damage or major threat to certain industries of the importing country.",
+   "q": "occurs when the exporter sells the goods at a price lower than the normal value in the international market, causing major damage or major threat to certain industries of the importing country.",
    "o": [
     "Infringement",
     "Exemption",
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "o": [
     "The production of goods without the addition of any non-originating materials.",
     "The production of goods involves more than one country.",
-    "Products taken from the seabed or beneath the seabed outside the territorial sea of that country, providedthat country has the right of exploitation.",
+    "Products taken from the seabed or beneath the seabed outside the territorial sea of that country, provided that country has the right of exploitation.",
     "Products of sea-fishing taken from the sea by vessels registered in that country."
    ],
    "a": 1,
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The cargo ＿＿＿ is the prime document for control of imported goods, providing basic information toidentify the cargo.",
+   "q": "The cargo ＿＿＿ is the prime document for control of imported goods, providing basic information to identify the cargo.",
    "o": [
     "manure",
     "manicure",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Many ＿＿＿ products expose the public to serious health and safety risks that can range from mildinjuries to lethal consequences.",
+   "q": "Many ＿＿＿ products expose the public to serious health and safety risks that can range from mild injuries to lethal consequences.",
    "o": [
     "counterfeit",
     "countermeasure",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "In times of lockdowns, ＿＿＿ outdated paper-based business processes is urgently needed to keepbusinesses running.",
+   "q": "In times of lockdowns, ＿＿＿ outdated paper-based business processes is urgently needed to keep businesses running.",
    "o": [
     "decentralizing",
     "digitizing",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A proprietor of a registered trademark may provide the Customs with ＿＿＿ or equivalent assurancefor detention of articles that are suspected of infringing the rights in the trademark.",
+   "q": "A proprietor of a registered trademark may provide the Customs with ＿＿＿ or equivalent assurance for detention of articles that are suspected of infringing the rights in the trademark.",
    "o": [
     "a security deposit",
     "an airway bill",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Customs valuation refers to the appraisal of the value of imported goods in order to assess the amount ofcustoms duties at ＿＿＿ .",
+   "q": "Customs valuation refers to the appraisal of the value of imported goods in order to assess the amount of customs duties at ＿＿＿ .",
    "o": [
     "the exchange rates",
     "the fixed interest rates",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The Harmonized Commodity Description and Coding System (HS) codes are made up of the following,except ＿＿＿ .",
+   "q": "The Harmonized Commodity Description and Coding System (HS) codes are made up of the following, except ＿＿＿ .",
    "o": [
     "chapters",
     "rates",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "The criteria for offsetting and/or refund of customs duties and commodity taxes paid on raw materialsshall be established by the Ministry of Economic Affairs, and the criteria established on a generallyapplicable basis shall be applicable for a period of not more than ＿＿＿ years.",
+   "q": "The criteria for offsetting and/or refund of customs duties and commodity taxes paid on raw materials shall be established by the Ministry of Economic Affairs, and the criteria established on a generally applicable basis shall be applicable for a period of not more than ＿＿＿ years.",
    "o": [
     "three",
     "four",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Upon declaration of importation, an import declaration form shall be filled out and submitted along witha bill of invoice, ＿＿＿ and relevant documents required for importation.",
+   "q": "Upon declaration of importation, an import declaration form shall be filled out and submitted along with a bill of invoice, ＿＿＿ and relevant documents required for importation.",
    "o": [
     "shopping list",
     "parking list",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "In the maritime express consignments, the classification of duty-free low-value import consignment witha customs value of not more than NT$ ＿＿＿ .",
+   "q": "In the maritime express consignments, the classification of duty-free low-value import consignment with a customs value of not more than NT$ ＿＿＿ .",
    "o": [
     "2,000",
     "3,000",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A party involved in the international movement of goods in whatever function that has been approved bya national customs administration as complying with World Customs Organization supply chain securitystandards is called ＿＿＿ .",
+   "q": "A party involved in the international movement of goods in whatever function that has been approved by a national customs administration as complying with World Customs Organization supply chain security standards is called ＿＿＿ .",
    "o": [
     "Authorized Economic Operator",
     "Approved Energy Operator",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "For any vessel upon its arrival in the United States, U.S. Customs must receive the cargo manifest of thevessel from the carrier ＿＿＿ hours before the related cargo is laden aboard the vessel at the foreign port.",
+   "q": "For any vessel upon its arrival in the United States, U.S. Customs must receive the cargo manifest of the vessel from the carrier ＿＿＿ hours before the related cargo is laden aboard the vessel at the foreign port.",
    "o": [
     "12",
     "24",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The maximum limit for the dutiable goods contained in the personal accompanied and unaccompaniedluggage or cargo brought by inward passengers into Taiwan is ＿＿＿ US Dollars per person.",
+   "q": "The maximum limit for the dutiable goods contained in the personal accompanied and unaccompanied luggage or cargo brought by inward passengers into Taiwan is ＿＿＿ US Dollars per person.",
    "o": [
     "5,000",
     "10,000",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The customs value of imported goods subject to ad valorem duties shall be calculated on the basis of thetransaction value. The term “transaction value” means:",
+   "q": "The customs value of imported goods subject to ad valorem duties shall be calculated on the basis of the transaction value. The term “transaction value” means:",
    "o": [
     "the freight paid for the imported goods sold from the exporting country to Taiwan.",
     "the price paid for the imported goods sold from the exporting country to Taiwan.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The enforcement of suppressing smuggling shall be conducted by Customs Administration, at thecommercial ports of the Republic of China, in the waters within ＿＿＿ nautical miles from shore.",
+   "q": "The enforcement of suppressing smuggling shall be conducted by Customs Administration, at the commercial ports of the Republic of China, in the waters within ＿＿＿ nautical miles from shore.",
    "o": [
     "6",
     "12",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "The shipments with gross weight of more than ＿＿＿ kg packed in a single package or bag should notbe allowed to cleared through maritime express consignments.",
+   "q": "The shipments with gross weight of more than ＿＿＿ kg packed in a single package or bag should not be allowed to cleared through maritime express consignments.",
    "o": [
     "60",
     "70",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Export processing factories may be registered, with the approval of Customs and under its supervision, asbonded factories. Raw materials imported and stored by bonded factories for processing into exportedproducts shall be ＿＿＿ from customs duties.",
+   "q": "Export processing factories may be registered, with the approval of Customs and under its supervision, as bonded factories. Raw materials imported and stored by bonded factories for processing into exported products shall be ＿＿＿ from customs duties.",
    "o": [
     "examined",
     "exempt",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "In the Regulations Governing the Determination of Country of Origin of Imported Goods, thesubstantive transformation refers to the processing or production of the goods and its added value rateis more than ＿＿＿ %.",
+   "q": "In the Regulations Governing the Determination of Country of Origin of Imported Goods, the substantive transformation refers to the processing or production of the goods and its added value rate is more than ＿＿＿ %.",
    "o": [
     "20",
     "25",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Rules of Origin are essential to determining the amounts of customs duties and taxes to apply on goods,in parallel with customs ＿＿＿ and assessment.",
+   "q": "Rules of Origin are essential to determining the amounts of customs duties and taxes to apply on goods, in parallel with customs ＿＿＿ and assessment.",
    "o": [
     "exercise",
     "jobs",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The Customs Authorities at the place of importation shall finalize the determination of the origin of theimported goods within ＿＿＿ after the import declaration date.",
+   "q": "The Customs Authorities at the place of importation shall finalize the determination of the origin of the imported goods within ＿＿＿ after the import declaration date.",
    "o": [
     "one month",
     "two months",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The term “customs broker” herein refers to a profit-making establishment engaging in the import andexport cargo customs ＿＿＿ and tariff payment processing agency operations.",
+   "q": "The term “customs broker” herein refers to a profit-making establishment engaging in the import and export cargo customs ＿＿＿ and tariff payment processing agency operations.",
    "o": [
     "clean",
     "claim",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['cbr-111-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The maximum storage period of bonded goods in duty-free shops is ＿＿＿ , starting from the initial timeof goods stored into self-provided bonded warehouse.",
+   "q": "The maximum storage period of bonded goods in duty-free shops is ＿＿＿ , starting from the initial time of goods stored into self-provided bonded warehouse.",
    "o": [
     "one year",
     "two years",

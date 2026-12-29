@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['nur-114-3-nur1'] = {
    "o": [
     "纖維性心包膜（fibrous pericardium）與漿膜性心包膜的壁層（parietal layer of serous pericardium）",
     "纖維性心包膜（fibrous pericardium）與胸膜的壁層（parietal layer of pleura）",
-    "漿膜性心包膜的壁層（parietal layer of serous pericardium）與漿膜性心包膜的臟層（visceral layer ofserous pericardium）",
+    "漿膜性心包膜的壁層（parietal layer of serous pericardium）與漿膜性心包膜的臟層（visceral layer of serous pericardium）",
     "纖維性心包膜（fibrous pericardium）與胸壁之間"
    ],
    "a": 2,

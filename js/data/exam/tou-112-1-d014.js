@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Khi từ biển nhìn vào hòn đảo Đài Loan xanh mướt đã thốt lên rằng Đài Loan là Ilha Formosa, vậycác thủy thủ đó là người nước nào ?",
+   "q": "Khi từ biển nhìn vào hòn đảo Đài Loan xanh mướt đã thốt lên rằng Đài Loan là Ilha Formosa, vậy các thủy thủ đó là người nước nào ?",
    "o": [
     "Tây Ban Nha",
     "Italia",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Để ngăn chặn dịch tả lợn châu Phi, Chính phủ Đài Loan nghiêm cấm tất cả hành khách nhập cảnhmang theo các sản phẩm có chứa thịt lợn, nếu vi phạm tiền phạt có thể lên đến:",
+   "q": "Để ngăn chặn dịch tả lợn châu Phi, Chính phủ Đài Loan nghiêm cấm tất cả hành khách nhập cảnh mang theo các sản phẩm có chứa thịt lợn, nếu vi phạm tiền phạt có thể lên đến:",
    "o": [
     "200 nghìn Đài tệ",
     "100 nghìn Đài tệ",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Trồng và chế biến trà là một ngành quan trọng của Đài Loan vào thời cuối nhà Thanh. Trong đó, tràLong Tỉnh được trồng sản xuất ở đâu nổi là tiếng nhất?",
+   "q": "Trồng và chế biến trà là một ngành quan trọng của Đài Loan vào thời cuối nhà Thanh. Trong đó, trà Long Tỉnh được trồng sản xuất ở đâu nổi là tiếng nhất?",
    "o": [
     "Miêu Lật",
     "Long Tỉnh",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Nhà tưởng niệm Trung Sơn ở Đài Bắc là một địa điểm du lịch. Trên bức tường ở nhà tưởng niệm cómột bức phù điêu con trâu và người nông dân rất nổi tiếng. Đó là tác phẩm của nhà điêu khắc nào?",
+   "q": "Nhà tưởng niệm Trung Sơn ở Đài Bắc là một địa điểm du lịch. Trên bức tường ở nhà tưởng niệm có một bức phù điêu con trâu và người nông dân rất nổi tiếng. Đó là tác phẩm của nhà điêu khắc nào?",
    "o": [
     "Nhan Thủy Long",
     "Dương Anh Phong",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Trong các khu hành chính trực thuộc thành phố Cao Hùng, tên của khu nào có nguồn gốc liên quanhoạt động nghề cá?",
+   "q": "Trong các khu hành chính trực thuộc thành phố Cao Hùng, tên của khu nào có nguồn gốc liên quan hoạt động nghề cá?",
    "o": [
     "Tiền Trấn",
     "Linh Nhã",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Lịch sử suối nước nóng của Đài Loan có từ thời vua Quang Tự nhà Thanh, từ đó đến nay suối nướcnóng trở thành nguồn tài nguyên du lịch dưỡng sinh. Khu suối nóng nào dưới đây không thuộc nhóm4 khu suối nước nóng lớn thời kì đầu của Đài Loan?",
+   "q": "Lịch sử suối nước nóng của Đài Loan có từ thời vua Quang Tự nhà Thanh, từ đó đến nay suối nước nóng trở thành nguồn tài nguyên du lịch dưỡng sinh. Khu suối nóng nào dưới đây không thuộc nhóm4 khu suối nước nóng lớn thời kì đầu của Đài Loan?",
    "o": [
     "Khu suối nước nóng núi Dương Minh",
     "Khu suối nước nóng Quan Tử Lĩnh",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Loại cá nào dưới đây là nguyên liệu chính làm món ăn - một trong những đặc trưng văn hóa ẩm thựccủa Đài Nam?",
+   "q": "Loại cá nào dưới đây là nguyên liệu chính làm món ăn - một trong những đặc trưng văn hóa ẩm thực của Đài Nam?",
    "o": [
     "Cá Rô phi",
     "Cá Măng",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Bành Hồ là một địa điểm du lịch nổi tiếng của Đài Loan, nhưng vào mùa đông thì hoạt động du lịchđến Bành Hồ bằng tàu thuyển giảm hẳn. Lý do vì:",
+   "q": "Bành Hồ là một địa điểm du lịch nổi tiếng của Đài Loan, nhưng vào mùa đông thì hoạt động du lịch đến Bành Hồ bằng tàu thuyển giảm hẳn. Lý do vì:",
    "o": [
     "Cát tích tụ quanh đảo khiến tàu bè dễ bị mắc cạn.",
     "Nước rút, có nhiều vỉa đá ngầm khiến tàu dễ bị va đập, hư hại.",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Sau năm 1950, có một số trường đại học được tái xây dựng thành lập lại tại Đài Loan. Trường nàotrong số các trường dưới đây nằm trong số các trường đó?",
+   "q": "Sau năm 1950, có một số trường đại học được tái xây dựng thành lập lại tại Đài Loan. Trường nào trong số các trường dưới đây nằm trong số các trường đó?",
    "o": [
     "Đại học quốc lập Thành Công",
     "Đại học tư lập Đông Ngô",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Nông trường Vũ Lăng là một điểm du lịch khá nổi tiếng, đặc biệt thu hút khách du lịch đến đây vàomùa xuân ngắm hoa anh đào. Nông trường Vũ Lăng có độ cao:",
+   "q": "Nông trường Vũ Lăng là một điểm du lịch khá nổi tiếng, đặc biệt thu hút khách du lịch đến đây vào mùa xuân ngắm hoa anh đào. Nông trường Vũ Lăng có độ cao:",
    "o": [
     "1000 ~ 1200 mét so với mực nước biển.",
     "1250 ~ 1400 mét so với mực nước biển.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Kịch rối vải là một môn nghệ thuật khá phổ biến và rất đặc sắc của Đài Loan. Ai trong số dưới đâylà nghệ sĩ bậc thầy trong môn nghệ thuật này?",
+   "q": "Kịch rối vải là một môn nghệ thuật khá phổ biến và rất đặc sắc của Đài Loan. Ai trong số dưới đây là nghệ sĩ bậc thầy trong môn nghệ thuật này?",
    "o": [
     "Diệp Thanh",
     "Dương Tam Lang",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Động Bát Tiên là một di chỉ nền văn hóa thời kì đồ đá cũ, đến thời điểm hiện nay được coi là di chỉvăn hóa tiền sử xa xưa nhất của Đài Loan. Di chỉ này nằm ở trong khu phong cảnh quốc gia nào?",
+   "q": "Động Bát Tiên là một di chỉ nền văn hóa thời kì đồ đá cũ, đến thời điểm hiện nay được coi là di chỉ văn hóa tiền sử xa xưa nhất của Đài Loan. Di chỉ này nằm ở trong khu phong cảnh quốc gia nào?",
    "o": [
     "Siraya",
     "Vịnh Đại Bằng",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Thời kỳ Nhật trị, vì Đài Loan có 2 ngọn núi cao hơn núi Phú Sĩ, nên Nhật đặt lại tên cho 2 ngọn núiấy là “Núi Cao mới” và “Núi Cao thứ hai”. Đó là hai ngọn núi nào?",
+   "q": "Thời kỳ Nhật trị, vì Đài Loan có 2 ngọn núi cao hơn núi Phú Sĩ, nên Nhật đặt lại tên cho 2 ngọn núi ấy là “Núi Cao mới” và “Núi Cao thứ hai”. Đó là hai ngọn núi nào?",
    "o": [
     "Núi Ngọc, núi Tuyết",
     "Núi Ngọc, núi nhọn Tú Cô",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Hồ trên núi cao luôn luôn là một điểm du lịch hấp dẫn trong hành trình du lịch sinh thái. Hồ nàodưới đây ở Đài Loan không phải là hồ trên núi cao?",
+   "q": "Hồ trên núi cao luôn luôn là một điểm du lịch hấp dẫn trong hành trình du lịch sinh thái. Hồ nào dưới đây ở Đài Loan không phải là hồ trên núi cao?",
    "o": [
     "Hồ Nam Nhân",
     "Hồ Bảy Màu",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Ủy ban người Khách gia chọn ra danh sách 12 lễ hội lớn của người Khách gia. Lễ hội nào dưới đâykhông nằm trong số đó?",
+   "q": "Ủy ban người Khách gia chọn ra danh sách 12 lễ hội lớn của người Khách gia. Lễ hội nào dưới đây không nằm trong số đó?",
    "o": [
     "Lễ tế nghĩa sĩ",
     "Lễ hội hoa trống",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Trước năm 1945, Đài Loan có ba nhóm người: người Mân Nam, người Khách gia và người dân tộcnguyên trú. Theo thống kê dân số thời kì Nhật trị, ba nhóm người này lần lượt chiếm tỷ lệ dân số là:",
+   "q": "Trước năm 1945, Đài Loan có ba nhóm người: người Mân Nam, người Khách gia và người dân tộc nguyên trú. Theo thống kê dân số thời kì Nhật trị, ba nhóm người này lần lượt chiếm tỷ lệ dân số là:",
    "o": [
     "70%, 25%, 5%",
     "65%, 25%, 10%",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Người Khách gia Đài Loan chủ yếu di cư từ Quảng Đông. Họ tín ngưỡng thờ vị thần nào trong cácvị thần dưới đây?",
+   "q": "Người Khách gia Đài Loan chủ yếu di cư từ Quảng Đông. Họ tín ngưỡng thờ vị thần nào trong các vị thần dưới đây?",
    "o": [
     "Bảo Sinh Đại Đế",
     "Khai Chương Thánh Vương",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Trong số các dân tộc nguyên trú Đài Loan, dân tộc nào đã bị Hán hóa sâu sắc, gần như mất đi hoàntoàn bản sắc văn hóa truyền thống?",
+   "q": "Trong số các dân tộc nguyên trú Đài Loan, dân tộc nào đã bị Hán hóa sâu sắc, gần như mất đi hoàn toàn bản sắc văn hóa truyền thống?",
    "o": [
     "Bunun",
     "Amis",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Trung tâm chỉ huy phòng chống dịch bệnh (CDC) thông báo: Từ ngày 1/1/2023, người nước ngoàiở Đài Loan không có bảo hiểm y tế nếu mắc Covid-19 sẽ phải",
+   "q": "Trung tâm chỉ huy phòng chống dịch bệnh (CDC) thông báo: Từ ngày 1/1/2023, người nước ngoài ở Đài Loan không có bảo hiểm y tế nếu mắc Covid-19 sẽ phải",
    "o": [
     "được chi trả chi phí chữa bệnh",
     "tự chi trả chi phí chữa bệnh",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan thiết lập Công viên quốc gia với mục đích là để giữ gìn và bảo tồn môi trường sinh tháiđẹp đẽ và quý báu. Công viên quốc gia nào được thành lập đầu tiên, và vào năm nào?",
+   "q": "Đài Loan thiết lập Công viên quốc gia với mục đích là để giữ gìn và bảo tồn môi trường sinh thái đẹp đẽ và quý báu. Công viên quốc gia nào được thành lập đầu tiên, và vào năm nào?",
    "o": [
     "Công viên quốc gia núi Ngọc, năm 1984.",
     "Công viên quốc gia núi Dương Minh, 1984",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Cục du lịch Đài Loan tại Việt Nam ra thông báo …………. visa Quan Hồng cho khách Việt sau thờigian gián đoạn vì dịch Covid-19, thời gian nhập cảnh là sau ngày 22/11/2022.",
+   "q": "Cục du lịch Đài Loan tại Việt Nam ra thông báo …………. visa Quan Hồng cho khách Việt sau thời gian gián đoạn vì dịch Covid-19, thời gian nhập cảnh là sau ngày 22/11/2022.",
    "o": [
     "cấp mới",
     "cấp cho",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Làm thủ tục lên máy bay đi nước ngoài cần những loại giấy tờ gì, anh nhỉ? Tôi nghe nói bây giờ thủtục rất phức tạp, anh có thể chỉ giúp tôi không?",
+   "q": "Làm thủ tục lên máy bay đi nước ngoài cần những loại giấy tờ gì, anh nhỉ? Tôi nghe nói bây giờ thủ tục rất phức tạp, anh có thể chỉ giúp tôi không?",
    "o": [
     "Hộ chiếu, căn cước công dân/ Chứng minh nhân dân.",
     "Dạ được ạ, cần xuất trình hộ chiếu, giấy phép lái xe.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Tàu điện ngầm ở Đài Loan là phương tiện giao thông công cộng tiện lợi nhất, khi tham gia giaothông trên tàu, bạn nên lưu ý điều gì?",
+   "q": "Tàu điện ngầm ở Đài Loan là phương tiện giao thông công cộng tiện lợi nhất, khi tham gia giao thông trên tàu, bạn nên lưu ý điều gì?",
    "o": [
     "Không được ăn uống nhưng được nói chuyện ồn ào.",
     "Không được ăn và nói chuyện ồn ào nhưng được uống.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Mắt tôi yếu, nên không nhìn rõ số ghế ghi trên vé, cô có thể xem và chỉ giúp tôi số ghế của tôi ngồiở đâu không?",
+   "q": "Mắt tôi yếu, nên không nhìn rõ số ghế ghi trên vé, cô có thể xem và chỉ giúp tôi số ghế của tôi ngồi ở đâu không?",
    "o": [
     "Hàng thứ 14 ghế giữa trong trên ạ.",
     "Hàng thứ 13 dãy ngoài cùng đi lên xuống.",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Ghế của bác là…………, ngồi ở dãy số 2 cạnh lối đi ạ. Tý nữa sẽ có nhân viên phục vụ đến, bác cầngì thì cứ bảo họ chuẩn bị cho bác ạ.",
+   "q": "Ghế của bác là…………, ngồi ở dãy số 2 cạnh lối đi ạ. Tý nữa sẽ có nhân viên phục vụ đến, bác cần gì thì cứ bảo họ chuẩn bị cho bác ạ.",
    "o": [
     "ghế ngối dãy 2",
     "ghế thường xuyên",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Tôi thấy đau đầu, chóng mặt, buồn nôn, tức ngực lại ……………, anh có thể gọi y tá đến giúp tôingay được không?",
+   "q": "Tôi thấy đau đầu, chóng mặt, buồn nôn, tức ngực lại ……………, anh có thể gọi y tá đến giúp tôi ngay được không?",
    "o": [
     "đau lòng",
     "khó tiêu tan",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Xin lỗi, anh để gọn …………….lên giá để đồ ở phía trên để mọi người đi lại ……....hơn. Mong anhthông cảm và………… trở về chỗ ngồi, vì máy bay sắp cất cánh ạ.",
+   "q": "Xin lỗi, anh để gọn …………….lên giá để đồ ở phía trên để mọi người đi lại ……....hơn. Mong anh thông cảm và………… trở về chỗ ngồi, vì máy bay sắp cất cánh ạ.",
    "o": [
     "hành khách…….vất vả ………nhanh",
     "hành trang ……. khó khăn………chóng",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Cửu Phần là một ngôi làng nhỏ, cổ kính nằm trên …………, đang trở thành một trong những địađiểm du lịch nổi tiếng, …………. du khách khi tới với Đài Loan. Con phố này chỉ có ………….một lối đi chính khá nhỏ hẹp nhưng đi dọc con đường này bạn sẽ không khỏi …………. trước vẻđẹp ấn tượng của nó.",
+   "q": "Cửu Phần là một ngôi làng nhỏ, cổ kính nằm trên …………, đang trở thành một trong những địa điểm du lịch nổi tiếng, …………. du khách khi tới với Đài Loan. Con phố này chỉ có ………….một lối đi chính khá nhỏ hẹp nhưng đi dọc con đường này bạn sẽ không khỏi …………. trước vẻ đẹp ấn tượng của nó.",
    "o": [
     "thời lượng ……duy nhất ……hấp dẫn ……ngỡ ngàng",
     "thời hạn……hấp dẫn ……ngỡ ngàng……. duy nhất",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Nhận hành lí của chuyến bay Hà Nội- Cao Hùng………16 giờ 30 ……… guồng số 03 tầng 1. Emnhớ nhìn cho kĩ ….. lấy nhầm hành lí nhé.",
+   "q": "Nhận hành lí của chuyến bay Hà Nội- Cao Hùng………16 giờ 30 ……… guồng số 03 tầng 1. Em nhớ nhìn cho kĩ ….. lấy nhầm hành lí nhé.",
    "o": [
     "ở… tại…. kẻo",
     "lúc …tại…. kẻo",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Ba vật trang trí bên ngoài tòa tháp 101 …………. ý nghĩa quan trọng, đó là…………… của sựmay mắn, thành công và giàu có.",
+   "q": "Ba vật trang trí bên ngoài tòa tháp 101 …………. ý nghĩa quan trọng, đó là…………… của sự may mắn, thành công và giàu có.",
    "o": [
     "đều mang…biểu dương",
     "đều cần …..cho sự",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
     "Đài Loan luôn là lựa chọn lý tưởng đối với những ai yêu thích vẻ đẹp tự nhiên.",
     "Những điểm du lịch nổi tiếng và các món ăn đặc sản ở Đài Loan.",
     "Chợ đêm Lục Hợp nằm trên con phố cùng tên, dài 300 mét.",
-    "Các món đặc sản như trứng cút chiên, cánh gà chiên, mì xào, bánh tiêu, hào chiên, trà sữa trânchâu, sinh tố đu đủ…"
+    "Các món đặc sản như trứng cút chiên, cánh gà chiên, mì xào, bánh tiêu, hào chiên, trà sữa trân châu, sinh tố đu đủ…"
    ],
    "a": 1,
    "psg": "Đài Loan không chỉ là một “con hổ dũng mãnh” trong ngành kinh tế châu Á, mà còn là một hòn đảo ngọc ghi dấu ấn trong lòng du khách bởi vẻ đẹp thiên nhiên thơ mộng, hùng vĩ được bao bọc giữa biển khơi. Chính vì vậy, du lịch Đài Loan luôn là lựa chọn lý tưởng đối với những ai yêu thích vẻ đẹp tự nhiên, đam mê khám phá những vùng đất mới lạ. Đến Đài Loan du lịch, du khách sẽ có thể thưởng ngoạn vẻ đẹp thiên nhiên hùng vĩ, nên thơ mà thiên nhiên đã ưu ái ban tặng, cũng như thỏa sức khám phá một trong những thành phố sầm uất và hiện đại bậc nhất châu Á. Chiêm ngưỡng tòa tháp “chọc trời” 101 tầng, thăm Nhà tưởng niệm Tưởng Giới Thạch, bảo tàng lịch sử Cố Cung, rồi đến làng cổ Thập Phần thả đèn trời, ngắm nhìn vẻ đẹp hùng vĩ của núi A Lí Sơn và cảnh mặt trời mọc, đi du thuyền trên hồ Nhật Nguyệt, đạp xe đạp quanh hồ Nhật Nguyệt… Tất cả tạo nên một Đài Loan vừa hiện đại, vừa mang đậm nét cổ xưa trong văn hóa dân tộc Trung Hoa. Không chỉ thế, ẩm thực Đài Loan cũng là một lý do “níu chân” du khách. Quý khách sẽ có cơ hội thưởng thức các món ngon đặc sản hấp dẫn như: đậu phụ thối, Phật nhảy tường, màn thầu chiên, hay các món được chế biến từ hải sản tươi ngon… Quá hấp dẫn cho một chuyến đi đúng không nào! Ví dụ chợ đêm Lục Hợp nằm trên con phố cùng tên, dài 300 mét. Dù đã xuất hiện từ cuối thập niên 40 nhưng đến cuối thập kỉ 80, khu chợ này mới được nhiều người để ý đến. Ngày nay đã trở thành địa điểm du lịch nổi tiếng của thành phố biển Cao Hùng. Ban ngày, con phố hiện đại tấp nập xe qua lại nhưng đêm đến, nó nhường chỗ cho những gian hàng náo nhiệt và đầy sắc màu. Nổi tiếng nhất tại chợ đêm Lục Hợp Cao Hùng là gian hàng hải sản trải đầy khắp nẻo đường. Ngoài ra còn rất nhiều món đặc sản như trứng cút chiên, cánh gà chiên, mì xào, bánh tiêu, hào chiên, trà sữa trân châu, sinh tố đu đủ… Rất dễ nhận thấy rằng người Đài Loan rất thích ăn những món chiên xào. Ngoài ra, không thể không nhắc đến các đảo của Đài Loan, trong đó có đảo Bành Hồ. Từ thế kỉ 16, Bành Hồ được người Châu Âu gọi là \"đảo Ngư Ông\". Hòn đảo này được đặt tên là Bành Hồ vì ngoài cảng tiếng sóng vỗ bờ tạo nên âm thanh \"peng peng\", trong cảng mặt nước lại tĩnh lặng như nước hồ thu. Hiện nay Bành Hồ được gọi là hòn ngọc sáng nhất trong vùng biển Đài Loan. Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn đảo tuyệt vời nhất của thế giới. Vẻ tuyệt vời của nó không chỉ nằm ở khí hậu trong lành khoáng đạt, mà còn bởi phong cảnh đầy kỳ thú rải rác khắp quần đảo.",
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
     "Một Đài Loan vừa hiện đại, vừa mang đậm nét cổ xưa trong văn hóa dân tộc Trung Hoa.",
     "Tượng trưng cho sự no đủ, hạnh phúc, đầm ấm. Một Đài Loan vừa hiện đại và cổ hủ.",
     "Tượng trưng cho sự sum họp, hạnh phúc, vui vẻ. Sự phồn vinh của một khu du lịch.",
-    "Tượng trưng cho sự sum họp, thành công, đầm ấm không hề mang đậm nét cổ xưa trong văn hóadân tộc Trung Hoa."
+    "Tượng trưng cho sự sum họp, thành công, đầm ấm không hề mang đậm nét cổ xưa trong văn hóa dân tộc Trung Hoa."
    ],
    "a": 0,
    "psg": "Đài Loan không chỉ là một “con hổ dũng mãnh” trong ngành kinh tế châu Á, mà còn là một hòn đảo ngọc ghi dấu ấn trong lòng du khách bởi vẻ đẹp thiên nhiên thơ mộng, hùng vĩ được bao bọc giữa biển khơi. Chính vì vậy, du lịch Đài Loan luôn là lựa chọn lý tưởng đối với những ai yêu thích vẻ đẹp tự nhiên, đam mê khám phá những vùng đất mới lạ. Đến Đài Loan du lịch, du khách sẽ có thể thưởng ngoạn vẻ đẹp thiên nhiên hùng vĩ, nên thơ mà thiên nhiên đã ưu ái ban tặng, cũng như thỏa sức khám phá một trong những thành phố sầm uất và hiện đại bậc nhất châu Á. Chiêm ngưỡng tòa tháp “chọc trời” 101 tầng, thăm Nhà tưởng niệm Tưởng Giới Thạch, bảo tàng lịch sử Cố Cung, rồi đến làng cổ Thập Phần thả đèn trời, ngắm nhìn vẻ đẹp hùng vĩ của núi A Lí Sơn và cảnh mặt trời mọc, đi du thuyền trên hồ Nhật Nguyệt, đạp xe đạp quanh hồ Nhật Nguyệt… Tất cả tạo nên một Đài Loan vừa hiện đại, vừa mang đậm nét cổ xưa trong văn hóa dân tộc Trung Hoa. Không chỉ thế, ẩm thực Đài Loan cũng là một lý do “níu chân” du khách. Quý khách sẽ có cơ hội thưởng thức các món ngon đặc sản hấp dẫn như: đậu phụ thối, Phật nhảy tường, màn thầu chiên, hay các món được chế biến từ hải sản tươi ngon… Quá hấp dẫn cho một chuyến đi đúng không nào! Ví dụ chợ đêm Lục Hợp nằm trên con phố cùng tên, dài 300 mét. Dù đã xuất hiện từ cuối thập niên 40 nhưng đến cuối thập kỉ 80, khu chợ này mới được nhiều người để ý đến. Ngày nay đã trở thành địa điểm du lịch nổi tiếng của thành phố biển Cao Hùng. Ban ngày, con phố hiện đại tấp nập xe qua lại nhưng đêm đến, nó nhường chỗ cho những gian hàng náo nhiệt và đầy sắc màu. Nổi tiếng nhất tại chợ đêm Lục Hợp Cao Hùng là gian hàng hải sản trải đầy khắp nẻo đường. Ngoài ra còn rất nhiều món đặc sản như trứng cút chiên, cánh gà chiên, mì xào, bánh tiêu, hào chiên, trà sữa trân châu, sinh tố đu đủ… Rất dễ nhận thấy rằng người Đài Loan rất thích ăn những món chiên xào. Ngoài ra, không thể không nhắc đến các đảo của Đài Loan, trong đó có đảo Bành Hồ. Từ thế kỉ 16, Bành Hồ được người Châu Âu gọi là \"đảo Ngư Ông\". Hòn đảo này được đặt tên là Bành Hồ vì ngoài cảng tiếng sóng vỗ bờ tạo nên âm thanh \"peng peng\", trong cảng mặt nước lại tĩnh lặng như nước hồ thu. Hiện nay Bành Hồ được gọi là hòn ngọc sáng nhất trong vùng biển Đài Loan. Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn đảo tuyệt vời nhất của thế giới. Vẻ tuyệt vời của nó không chỉ nằm ở khí hậu trong lành khoáng đạt, mà còn bởi phong cảnh đầy kỳ thú rải rác khắp quần đảo.",
@@ -1062,11 +1062,11 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Mặt nước của cảng Bành Hồ như thế nào? Hòn đảo này từng được Lonely Planet xếp vào tốp nhữnghòn như thế nào của thế giới?",
+   "q": "Mặt nước của cảng Bành Hồ như thế nào? Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn như thế nào của thế giới?",
    "o": [
-    "Trong cảng mặt nước gợn sóng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếp vàotốp những hòn đảo tuyệt vời nhất của thế giới.",
-    "Trong cảng mặt nước lại tĩnh lặng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếpvào tốp những hòn đảo xa hoa nhất của thế giới.",
-    "Ngoài cảng mặt nước lại tĩnh lặng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếpvào tốp những hòn đảo tuyệt vời nhất của thế giới.",
+    "Trong cảng mặt nước gợn sóng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn đảo tuyệt vời nhất của thế giới.",
+    "Trong cảng mặt nước lại tĩnh lặng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn đảo xa hoa nhất của thế giới.",
+    "Ngoài cảng mặt nước lại tĩnh lặng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếp vào tốp những hòn đảo tuyệt vời nhất của thế giới.",
     "Trong cảng mặt nước lại tĩnh lặng như nước hồ thu. Hòn đảo này từng được Lonely Planet xếp"
    ],
    "a": 3,

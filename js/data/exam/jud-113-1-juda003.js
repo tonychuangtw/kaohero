@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Over time, cleaning products and tools can turn into clutter; instead of helping you clean, they becomea ＿＿＿ .",
+   "q": "Over time, cleaning products and tools can turn into clutter; instead of helping you clean, they become a ＿＿＿ .",
    "o": [
     "hindrance",
     "disability",

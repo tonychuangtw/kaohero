@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "針對痙攣（spasticity）的物理治療方法包含下列那些？①中度阻力訓練 ②擺位 ③電刺激 ④冰敷 ⑤空氣副木（airsplints）",
+   "q": "針對痙攣（spasticity）的物理治療方法包含下列那些？①中度阻力訓練 ②擺位 ③電刺激 ④冰敷 ⑤空氣副木（air splints）",
    "o": [
     "僅①②③⑤",
     "僅②③④⑤",

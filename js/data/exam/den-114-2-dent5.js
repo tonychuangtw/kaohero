@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "上顎可撤式局部義齒間接固位體（indirect retainer）的設計，下列敘述何者正確？①覆蓋皺摺區（rugaearea）在任一條件下均可作為間接固位 ②使用皺摺（rugae）支撐來取得間接固位，通常是腭馬蹄形設計（palatal horseshoe design）的一部分 ③在僅剩前牙的上顎弓中，通常需要全腭覆蓋 ④覆蓋皺摺區的基底材料以樹脂較佳 ⑤在沒有完全覆蓋的情況下，間接固位體應與 Kennedy class II 義齒的主要連接體（major connectors）的其他設計一起使用",
+   "q": "上顎可撤式局部義齒間接固位體（indirect retainer）的設計，下列敘述何者正確？①覆蓋皺摺區（rugae area）在任一條件下均可作為間接固位 ②使用皺摺（rugae）支撐來取得間接固位，通常是腭馬蹄形設計（palatal horseshoe design）的一部分 ③在僅剩前牙的上顎弓中，通常需要全腭覆蓋 ④覆蓋皺摺區的基底材料以樹脂較佳 ⑤在沒有完全覆蓋的情況下，間接固位體應與 Kennedy class II 義齒的主要連接體（major connectors）的其他設計一起使用",
    "o": [
     "①②③④⑤",
     "僅②③④⑤",

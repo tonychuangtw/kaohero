@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Kami cuma menyajikan makanan Melayu asli. Kami mempunyai pelbagai menu tradisional Melayudan kami juga boleh menyediakan menu khas jika _____.",
+   "q": "Kami cuma menyajikan makanan Melayu asli. Kami mempunyai pelbagai menu tradisional Melayu dan kami juga boleh menyediakan menu khas jika _____.",
    "o": [
     "disoal",
     "diminta",

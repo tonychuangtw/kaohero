@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列近接治療的射源中，何者在水中距離射源5公分內的百分劑量與反平方定律（inverse squarelaw），所推得之結果差異最大？",
+   "q": "下列近接治療的射源中，何者在水中距離射源5公分內的百分劑量與反平方定律（inverse square law），所推得之結果差異最大？",
    "o": [
     "¹⁹²Ir",
     "¹⁹⁸Au",

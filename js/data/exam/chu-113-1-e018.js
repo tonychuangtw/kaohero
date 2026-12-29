@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列關於有線區域網路（wired LAN）及無線區域網路（wireless LAN）於 TCP／IP 協定組（TCP／IPprotocol suite）中運作方式的敘述，何者正確？",
+   "q": "下列關於有線區域網路（wired LAN）及無線區域網路（wireless LAN）於 TCP／IP 協定組（TCP／IP protocol suite）中運作方式的敘述，何者正確？",
    "o": [
     "兩者皆運作於最低兩層",
     "有線區域網路運作於最低兩層，無線區域網路運作於最低三層",

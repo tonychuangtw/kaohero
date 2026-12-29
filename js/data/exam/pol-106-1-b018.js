@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "According to the Safety of Life at Sea (SOLAS) convention, it is _______ that all commercial ships largerthan 300 gross tons were to be fitted with GMDSS equipment by 1 February 1999.",
+   "q": "According to the Safety of Life at Sea (SOLAS) convention, it is _______ that all commercial ships larger than 300 gross tons were to be fitted with GMDSS equipment by 1 February 1999.",
    "o": [
     "mandatory",
     "desired",

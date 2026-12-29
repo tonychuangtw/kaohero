@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在運動場上進行緊急評估時，有那些狀況會立即威脅生命，須馬上加以處置？①氣道障礙（airway obstruction） ②頸椎受傷（cervical spine injury） ③嚴重熱傷害（severe heatinjury） ④腦傷（head injury）",
+   "q": "在運動場上進行緊急評估時，有那些狀況會立即威脅生命，須馬上加以處置？①氣道障礙（airway obstruction） ②頸椎受傷（cervical spine injury） ③嚴重熱傷害（severe heat injury） ④腦傷（head injury）",
    "o": [
     "①②③④",
     "僅①④",

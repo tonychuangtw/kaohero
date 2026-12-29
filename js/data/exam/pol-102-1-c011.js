@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c011'] = {
    "type": "single",
    "q": "有關國、內外警察勤務的沿革，下列何者錯誤？",
    "o": [
-    "現代警察的起源可追溯到 1829 年英國皮爾爵士（Robert Peel）的改善首都及其近郊警察法案（Anact for improving the police in and near the Metropolis）",
+    "現代警察的起源可追溯到 1829 年英國皮爾爵士（Robert Peel）的改善首都及其近郊警察法案（An act for improving the police in and near the Metropolis）",
     "我國現代型態警察組織，大約在清朝同治年間傳入，有規模的設置從清朝光緒年間開始",
     "我國「警察勤務條例」於民國 61 年 8 月公布實施，「警察職權行使法」則於 92 年 12 月三讀通過，翌年 6 月開始實施",
     "社區警政制度是近年來國內、外警政思潮的主流，它是一種警政哲學，實務界並無一致性的策略或看法"

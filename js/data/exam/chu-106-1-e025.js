@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e025'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可用以記錄權威資料的機讀格式？①中國機讀編目格式 ②中國機讀權威紀錄格式 ③MARC 21Authority Format ④都柏林核心集（Dublin Core）",
+   "q": "下列何者可用以記錄權威資料的機讀格式？①中國機讀編目格式 ②中國機讀權威紀錄格式 ③MARC 21 Authority Format ④都柏林核心集（Dublin Core）",
    "o": [
     "①②",
     "②③",

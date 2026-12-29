@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "設計可撤式局部義齒支柱牙的牙鈎（clasp）時，使用析量器（surveyor）標示固位牙鈎臂（retentive clasparm）末端倒凹的敘述，下列何者錯誤？①倒凹測量器（undercut gauge）最大可量測到 0.03 inch 倒凹 ②鑄造牙鈎（cast clasp）的固位端至少需要 0.02 inch 倒凹 ③錐形鍛製金屬線（tapered wrought-wire）牙鈎長度達 8 mm 以上，可進入 0.02 inch 倒凹 ④當支柱牙只限於單側牙弓時，使用 0.03 inch 倒凹加大牙鈎的固位力",
+   "q": "設計可撤式局部義齒支柱牙的牙鈎（clasp）時，使用析量器（surveyor）標示固位牙鈎臂（retentive clasp arm）末端倒凹的敘述，下列何者錯誤？①倒凹測量器（undercut gauge）最大可量測到 0.03 inch 倒凹 ②鑄造牙鈎（cast clasp）的固位端至少需要 0.02 inch 倒凹 ③錐形鍛製金屬線（tapered wrought-wire）牙鈎長度達 8 mm 以上，可進入 0.02 inch 倒凹 ④當支柱牙只限於單側牙弓時，使用 0.03 inch 倒凹加大牙鈎的固位力",
    "o": [
     "①②",
     "②④",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在設計可撤式局部義齒時，若倒凹區相同，則那一種狀況的牙齒可選擇直徑較大的鍛製金屬線牙鈎（wroughtwire clasp），以獲得較大的固位性？",
+   "q": "在設計可撤式局部義齒時，若倒凹區相同，則那一種狀況的牙齒可選擇直徑較大的鍛製金屬線牙鈎（wrought wire clasp），以獲得較大的固位性？",
    "o": [
     "牙周狀況佳的支柱牙",
     "遠心游離端缺牙的支柱牙",

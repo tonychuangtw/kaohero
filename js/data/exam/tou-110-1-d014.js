@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "type": "single",
    "q": "Câu nào dưới đây là miêu tả đúng về làng cổ Cửu Phần – Thập Phần?",
    "o": [
-    "Làng cổ Cửu Phần – Thập Phần là một trong những điểm đến đầu khi đến Đài Loan. Từ thờigian, thiên nhiên cho đến những câu chuyện lịch sự, vùng đất này chắc chắn sẽ chưa hút hồn bạnngay từ đầu.",
-    "Làng cổ Cửu Phần – Thập Phần là điểm đến Đài Loan. Không những thiên nhiên đến những câuchuyện lịch sử, vùng đất này chắc chắn sẽ hút hồn bạn ngay từ ban đầu.",
-    "Làng cổ Cửu Phần – Thập Phần là điểm đến hàng đầu khi đến Đài Loan. Không gian cho nhữngcâu chuyện lịch sử, vùng đất này chắc chắn sẽ hút hồn bạn ngay từ khi đầu tiên.",
-    "Làng cổ Cửu Phần – Thập Phần là một trong những điểm đến hàng đầu khi đến Đài Loan. Từkhông gian, thiên nhiên cho đến những câu chuyện lịch sử, vùng đất này chắc chắn sẽ hút hồnbạn ngay từ cái nhìn đầu tiên."
+    "Làng cổ Cửu Phần – Thập Phần là một trong những điểm đến đầu khi đến Đài Loan. Từ thời gian, thiên nhiên cho đến những câu chuyện lịch sự, vùng đất này chắc chắn sẽ chưa hút hồn bạn ngay từ đầu.",
+    "Làng cổ Cửu Phần – Thập Phần là điểm đến Đài Loan. Không những thiên nhiên đến những câu chuyện lịch sử, vùng đất này chắc chắn sẽ hút hồn bạn ngay từ ban đầu.",
+    "Làng cổ Cửu Phần – Thập Phần là điểm đến hàng đầu khi đến Đài Loan. Không gian cho những câu chuyện lịch sử, vùng đất này chắc chắn sẽ hút hồn bạn ngay từ khi đầu tiên.",
+    "Làng cổ Cửu Phần – Thập Phần là một trong những điểm đến hàng đầu khi đến Đài Loan. Từ không gian, thiên nhiên cho đến những câu chuyện lịch sử, vùng đất này chắc chắn sẽ hút hồn bạn ngay từ cái nhìn đầu tiên."
    ],
    "a": 3,
    "exp": "✅ (D) 此選項句構完整流暢，「một trong những điểm đến hàng đầu」（首屈一指的目的地之一）與「ngay từ cái nhìn đầu tiên」（第一眼起）用法完全正確。\n❌ (A) 誤用「chưa hút hồn bạn」（尚未吸引你），且將歷史（lịch sử）誤寫為禮貌（lịch sự）。\n❌ (B) 句子缺少連接成分，「Không những thiên nhiên đến...」語法殘缺不全。\n❌ (C) 「ngay từ khi đầu tiên」為錯誤片語搭配，缺乏合適中心詞。\n📚 出處：實用越南語句型修辭與觀光景點介紹"
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Đảo Núi Rùa là quần thể đảo có một không hai ở Đài Loan, khi nhìn từ xa trông giống như hình mộtcon rùa nổi bồng bềnh trên mặt biển. Xin hỏi, vị trí của đảo Núi Rùa nằm ở đâu?",
+   "q": "Đảo Núi Rùa là quần thể đảo có một không hai ở Đài Loan, khi nhìn từ xa trông giống như hình một con rùa nổi bồng bềnh trên mặt biển. Xin hỏi, vị trí của đảo Núi Rùa nằm ở đâu?",
    "o": [
     "Đảo Núi Rùa ở Hoa Liên",
     "Đảo Núi Rùa ở Nghi Lan",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Vườn thú Đài Bắc là ngôi nhà chung an toàn nhất cho những loài ＿＿＿ có nguy cơ tuyệt chủngđược liệt vào sách đỏ.",
+   "q": "Vườn thú Đài Bắc là ngôi nhà chung an toàn nhất cho những loài ＿＿＿ có nguy cơ tuyệt chủng được liệt vào sách đỏ.",
    "o": [
     "đồ vật",
     "động vật",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến chợ đêm Miếu Khẩu, bạn đừng quên thưởng thức các món ăn hải sản, có nhiều loại hải sảntươi sống để bạn lựa chọn và chủ quán sẽ ＿＿＿ ngay tại chỗ.",
+   "q": "Khi đến chợ đêm Miếu Khẩu, bạn đừng quên thưởng thức các món ăn hải sản, có nhiều loại hải sản tươi sống để bạn lựa chọn và chủ quán sẽ ＿＿＿ ngay tại chỗ.",
    "o": [
     "chế giễu",
     "chế độ",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan hiện có rất nhiều điểm 【cung cấp】 Wifi miễn phí khắp đất nước cho cả người dân địa phươngvà khách du lịch quốc tế. Từ gần nghĩa với từ “cung cấp” ở trong câu là ＿＿＿ .",
+   "q": "Đài Loan hiện có rất nhiều điểm 【cung cấp】 Wifi miễn phí khắp đất nước cho cả người dân địa phương và khách du lịch quốc tế. Từ gần nghĩa với từ “cung cấp” ở trong câu là ＿＿＿ .",
    "o": [
     "phát",
     "cúng",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Nếu đi Đài Bắc bằng xe khách, chúng ta sẽ 【mất】 khoảng hai tiếng rưỡi. Từ gần nghĩa với từ “ mất” ởtrong câu là ＿＿＿ .",
+   "q": "Nếu đi Đài Bắc bằng xe khách, chúng ta sẽ 【mất】 khoảng hai tiếng rưỡi. Từ gần nghĩa với từ “ mất” ở trong câu là ＿＿＿ .",
    "o": [
     "chết",
     "tốn",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến khách sạn nhận phòng, bạn cần phải lưu ý kiểm tra, nếu thấy các thiết bị trong phòng bịhỏng hoặc thiếu phải báo ngay cho hướng dẫn viên hay nhân viên khách sạn biết, nếu không khi trảphòng bạn phải bồi thường cho những đồ bị hỏng hoặc thiếu mà bạn không gây ra. Từ gần nghĩa vớitừ “bồi thường” trong câu là ＿＿＿ .",
+   "q": "Khi đến khách sạn nhận phòng, bạn cần phải lưu ý kiểm tra, nếu thấy các thiết bị trong phòng bị hỏng hoặc thiếu phải báo ngay cho hướng dẫn viên hay nhân viên khách sạn biết, nếu không khi trả phòng bạn phải bồi thường cho những đồ bị hỏng hoặc thiếu mà bạn không gây ra. Từ gần nghĩa với từ “bồi thường” trong câu là ＿＿＿ .",
    "o": [
     "góp",
     "đền",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Công viên quốc gia Taroko nằm ở ＿＿＿ , nơi đây sỡ hữu cảnh sắc hùng vĩ, hư hư thật thật vớinhững hẻm núi uốn lượn trông giống như một dải lụa ＿＿＿ .",
+   "q": "Công viên quốc gia Taroko nằm ở ＿＿＿ , nơi đây sỡ hữu cảnh sắc hùng vĩ, hư hư thật thật với những hẻm núi uốn lượn trông giống như một dải lụa ＿＿＿ .",
    "o": [
     "Hoa Liên...mềm mại",
     "Cao Hùng...yêu kiều",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Theo dự báo thời tiết, hôm nay sẽ có mưa phùn, quý khách cần chuẩn bị dù trong chuyến du lịch.“Dù” ở trong câu đồng nghĩa với từ ＿＿＿ .",
+   "q": "Theo dự báo thời tiết, hôm nay sẽ có mưa phùn, quý khách cần chuẩn bị dù trong chuyến du lịch. “Dù” ở trong câu đồng nghĩa với từ ＿＿＿ .",
    "o": [
     "nón",
     "áo mưa",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến khách sạn nhận phòng, bạn thấy phòng không như bạn mong muốn nên muốn hướng dẫnviên giúp đổi phòng cho bạn. Điều này có nghĩa là ＿＿＿ .",
+   "q": "Khi đến khách sạn nhận phòng, bạn thấy phòng không như bạn mong muốn nên muốn hướng dẫn viên giúp đổi phòng cho bạn. Điều này có nghĩa là ＿＿＿ .",
    "o": [
     "Bạn muốn trả phòng và đổi khách sạn",
     "Bạn muốn chuyển sang phòng khác",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Khi gọi điện thoại đến khách sạn để đặt phòng, bạn hỏi nhân viên khách sạn phòng có đầy đủ tiệnnghi không? Điều này có nghĩa là ＿＿＿",
+   "q": "Khi gọi điện thoại đến khách sạn để đặt phòng, bạn hỏi nhân viên khách sạn phòng có đầy đủ tiện nghi không? Điều này có nghĩa là ＿＿＿",
    "o": [
     "Bạn muốn biết có thể dẫn bạn bè lên phòng chơi không?",
     "Bạn muốn biết trong phòng có thể nấu ăn không?",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Khi làm thủ tục xin visa, bạn cần phải chuẩn bị các giấy tờ liên quan như giấy chứng nhận đang đilàm, một bản mẫu đơn xin visa, hồ sơ chứng nhận năng lực tài chính và ＿＿＿ .",
+   "q": "Khi làm thủ tục xin visa, bạn cần phải chuẩn bị các giấy tờ liên quan như giấy chứng nhận đang đi làm, một bản mẫu đơn xin visa, hồ sơ chứng nhận năng lực tài chính và ＿＿＿ .",
    "o": [
     "Hộ chiếu bản copy phải còn hiệu lực khoảng 6 tháng",
     "Hộ chiếu bản phụ phải còn hiệu lực trên 6 tháng",
@@ -569,10 +569,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "type": "single",
    "q": "Vì sao Lục Đảo ngày trước được gọi là đảo lửa cháy?",
    "o": [
-    "Vì mỗi khi chiều tà, đứng từ Đài Bắc nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắng mặttrời.",
-    "Vì mỗi khi hoàng hôn, đứng từ Đài Đông nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắngmặt trời.",
-    "Vì mỗi khi hoàng hôn, đứng từ Đài Nam nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắngmặt trời.",
-    "Vì mỗi khi bình minh, đứng từ Đài Đông nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắngmặt trời."
+    "Vì mỗi khi chiều tà, đứng từ Đài Bắc nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắng mặt trời.",
+    "Vì mỗi khi hoàng hôn, đứng từ Đài Đông nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắng mặt trời.",
+    "Vì mỗi khi hoàng hôn, đứng từ Đài Nam nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắng mặt trời.",
+    "Vì mỗi khi bình minh, đứng từ Đài Đông nhìn ra, hòn đảo như đang bị thiêu đốt dưới ánh nắng mặt trời."
    ],
    "a": 1,
    "exp": "✅ (B) 綠島舊稱「火燒島」，其一說法為每逢傍晚黃昏（hoàng hôn）時分，從台東（Đài Đông）往東外海遠眺，島嶼在夕陽映照下宛如火燒般通紅。\n❌ (A) 台北地處北部，距離綠島數百公里，不可能肉眼望見綠島夕照。\n❌ (C) 台南地處西南，隔著中央山脈屏障，無法遙望東部海面的綠島。\n❌ (D) 火燒島傳說是黃昏夕陽映紅而非清晨日出（bình minh）。\n📚 出處：台灣史地與離島觀光（綠島火燒島地名由來）"
@@ -597,10 +597,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "type": "single",
    "q": "Câu nào dưới đây là đúng?",
    "o": [
-    "Đậu phụ thối thường được coi là món ăn chính truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốclên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
-    "Đậu phụ thối thường được coi là món ăn vặt truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốclên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
-    "Đậu phụ thối thường không được coi là món ăn truyền thống ở Đài Loan, nó rất nặng mùi. Nóbốc lên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
-    "Đậu phụ thối thường được ăn món ăn chính truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốclên mùi thối như kiểu sữa thiu lẫn với bắp cải thối."
+    "Đậu phụ thối thường được coi là món ăn chính truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốc lên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
+    "Đậu phụ thối thường được coi là món ăn vặt truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốc lên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
+    "Đậu phụ thối thường không được coi là món ăn truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốc lên mùi thối như kiểu sữa thiu lẫn với bắp cải thối.",
+    "Đậu phụ thối thường được ăn món ăn chính truyền thống ở Đài Loan, nó rất nặng mùi. Nó bốc lên mùi thối như kiểu sữa thiu lẫn với bắp cải thối."
    ],
    "a": 1,
    "exp": "✅ (B) 臭豆腐在台灣飲食文化中被定位為極具代表性的傳統特色小吃、點心（món ăn vặt truyền thống）。\n❌ (A) 將臭豆腐列為「món ăn chính」（主食／正餐），不符合台灣常民飲食分類。\n❌ (C) 宣稱臭豆腐「thường không được coi là món ăn truyền thống」（不被視為傳統食物），違背客觀事實。\n❌ (D) 「được ăn món ăn chính」文法不通且定義為主食亦不正確。\n📚 出處：台灣飲食文化特色介紹（臭豆腐之小吃特色）"
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Trong khu phức hợp có Bảo tàng Phật Quang Sơn, hiện đang lưu trữ (1) 48 cung điện ngầm. Cáccung điền (2) này dùng để ghi lại lịch sử (3)loài người và bảo vệ (4) nền văn minh của loài người.",
+   "q": "Trong khu phức hợp có Bảo tàng Phật Quang Sơn, hiện đang lưu trữ (1) 48 cung điện ngầm. Các cung điền (2) này dùng để ghi lại lịch sử (3)loài người và bảo vệ (4) nền văn minh của loài người.",
    "o": [
     "(1), (2) và (3) là sai.",
     "(1), (2) và (3) là đúng.",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Tàu điện ngầm (MRT) ở Đài Loan là một trong những phương tiện giao thông công cộng tiện lợinhất, khi tham gia loại giao thông này, bạn nên lưu ý:",
+   "q": "Tàu điện ngầm (MRT) ở Đài Loan là một trong những phương tiện giao thông công cộng tiện lợi nhất, khi tham gia loại giao thông này, bạn nên lưu ý:",
    "o": [
     "Không được ăn uống nhưng được nói chuyện ồn ào khi vào ga MRT và trên tàu.",
     "Không được ăn uống và ồn ào nhưng được hút thuốc khi vào ga MRT và trên tàu.",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Mọi người ＿＿＿ ngày mai xe ra sân bay lúc 6 giờ sáng, ＿＿＿ mong tất cả chúng ta thu dọnhành sớm ＿＿＿ có mặt dưới sảnh khách sạn ＿＿＿ 5 giờ rưỡi nhé!",
+   "q": "Mọi người ＿＿＿ ngày mai xe ra sân bay lúc 6 giờ sáng, ＿＿＿ mong tất cả chúng ta thu dọn hành sớm ＿＿＿ có mặt dưới sảnh khách sạn ＿＿＿ 5 giờ rưỡi nhé!",
    "o": [
     "đi sớm...thì...vào...vào",
     "an toàn...cho...vào...lúc",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Nếu du khách có mang theo những món hàng 【đặc biệt】 (1) cần khai báo, nên thành thật khai báo trongtờ khai để nhân viên 【hai quan】 (2) kiểm tra. Nếu du khách quên khai báo khi bị 【phát hiện】 (3) bạn sẽđối mặt với những mức phạt khá nặng, 【thâm chí】 (4) là bị từ chối nhập cảnh.",
+   "q": "Nếu du khách có mang theo những món hàng 【đặc biệt】 (1) cần khai báo, nên thành thật khai báo trong tờ khai để nhân viên 【hai quan】 (2) kiểm tra. Nếu du khách quên khai báo khi bị 【phát hiện】 (3) bạn sẽđối mặt với những mức phạt khá nặng, 【thâm chí】 (4) là bị từ chối nhập cảnh.",
    "o": [
     "(1) và (3) sai",
     "(2) và (4) sai",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan là thị trưởng (1) phát triển tàu biển du lịch đứng (2) thứ 2 châu Á, cảng Cao Hùng là cảngthương gia (3) lớn nhất Đài Loan, đồng thời (4) là cảng biển lớn thứ 15 trên thế giới, có tiềm lực(5) phát triển ngành du lịch tàu biển.",
+   "q": "Đài Loan là thị trưởng (1) phát triển tàu biển du lịch đứng (2) thứ 2 châu Á, cảng Cao Hùng là cảng thương gia (3) lớn nhất Đài Loan, đồng thời (4) là cảng biển lớn thứ 15 trên thế giới, có tiềm lực(5) phát triển ngành du lịch tàu biển.",
    "o": [
     "(1) và (5) đúng, (2), (3) và (4) sai.",
     "(2) và (4) đúng, (1), (3) và (5) sai.",

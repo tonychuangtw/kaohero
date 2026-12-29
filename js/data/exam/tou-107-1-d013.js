@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "È una guida davvero preparata, mi ＿＿＿ parlargli un paio di minuti per capire che sa tutto dellacittà.",
+   "q": "È una guida davvero preparata, mi ＿＿＿ parlargli un paio di minuti per capire che sa tutto della città.",
    "o": [
     "è bastato",
     "sono bastati",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "“Siete i primi che incontro da ore su questo percorso. È questa la strada per i Picchi Gemelli, vero?Non c’è più nessuna freccia!”",
+   "q": "“Siete i primi che incontro da ore su questo percorso. È questa la strada per i Picchi Gemelli, vero? Non c’è più nessuna freccia!”",
    "o": [
     "Sei sull’autostrada e cerchi l’uscita.",
     "Stai cercando una spiaggia rocciosa.",

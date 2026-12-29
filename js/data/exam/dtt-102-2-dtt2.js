@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於高貴金屬（high-noblemetal）？",
+   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於高貴金屬（high-noble metal）？",
    "o": [
     "Protocol",
     "Liberty",

@@ -956,8 +956,8 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "o": [
     "肘通道症候群（cubital tunnel syndrome）：個案尺神經被壓迫在手腕處，可用 Tinel's sign及 Phalen's test 檢測",
     "旋轉肌群撕裂傷（rotator cuff tear）：個案用手臂抬舉動作來代償肩胛骨之動作，可用Watson test 來施測",
-    "尺神經麻痺（ulnar nerve paralysis）：個案的內收拇肌會麻痺，可觀察個案的 Froment'ssign",
-    "腕道症候群（carpal tunnel syndrome）：個案的掌側前三指會麻及刺痛，可用 Finkelstein'stest 來 檢測"
+    "尺神經麻痺（ulnar nerve paralysis）：個案的內收拇肌會麻痺，可觀察個案的 Froment's sign",
+    "腕道症候群（carpal tunnel syndrome）：個案的掌側前三指會麻及刺痛，可用 Finkelstein's test 來 檢測"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：尺神經麻痺使內收拇肌無力，呈現 Froment's sign（夾紙時拇指 IP 屈曲代償），配對正確。\n❌ (A) 肘通道症候群為肘部尺神經壓迫，非手腕處；Phalen's test 用於腕道症候群。\n❌ (B) 旋轉肌群撕裂之代償表現與 Watson test（檢測舟狀骨不穩定）無關。\n❌ (D) Finkelstein's test 用於狄奎凡氏症，非腕道症候群檢測。\n📚 出處：上肢周邊神經與軟組織傷害評估——手部職能治療評估技巧"

@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "經皮輸送製劑可分為backing layer、control membrane、drug reservoir、adhesive layer和protective peelstrip等層，依接觸皮膚距離由近到遠依序為：",
+   "q": "經皮輸送製劑可分為backing layer、control membrane、drug reservoir、adhesive layer和protective peel strip等層，依接觸皮膚距離由近到遠依序為：",
    "o": [
     "adhesive layer→control membrane→drug reservoir→backing layer",
     "drug reservoir→control membrane→adhesive layer→protective peel strip",

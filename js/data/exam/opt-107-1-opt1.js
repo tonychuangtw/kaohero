@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關眼瞼神經支配的敘述，下列何者正確？①提上眼瞼肌由動眼神經支配 ②眼輪匝肌（orbicularis oculimuscle）由三叉神經支配 ③淚腺與眼部知覺神經由三叉神經支配 ④穆勒氏肌（Müller muscle）由副交感神經支配",
+   "q": "有關眼瞼神經支配的敘述，下列何者正確？①提上眼瞼肌由動眼神經支配 ②眼輪匝肌（orbicularis oculi muscle）由三叉神經支配 ③淚腺與眼部知覺神經由三叉神經支配 ④穆勒氏肌（Müller muscle）由副交感神經支配",
    "o": [
     "①②",
     "①③",

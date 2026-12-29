@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒主連接體（major connector）下顎連續槓（mandibular continuous bar）的敘述，下列何者正確？①適用於下顎前牙往舌側較嚴重傾斜（lingual tilt）的病人 ②需設計成薄且窄（thin andnarrow）的金屬帶（metal strap），其上下緣寬度約為 3 mm ③可用於下顎前牙牙間隙（diastema）大的病人 ④金屬帶（metal strap）由中間往上下緣漸漸變薄（taper）",
+   "q": "關於可撤式局部義齒主連接體（major connector）下顎連續槓（mandibular continuous bar）的敘述，下列何者正確？①適用於下顎前牙往舌側較嚴重傾斜（lingual tilt）的病人 ②需設計成薄且窄（thin and narrow）的金屬帶（metal strap），其上下緣寬度約為 3 mm ③可用於下顎前牙牙間隙（diastema）大的病人 ④金屬帶（metal strap）由中間往上下緣漸漸變薄（taper）",
    "o": [
     "僅①②",
     "僅②④",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "當上顎僅剩少數前牙，在不改變咬合垂直高度的情況，下列何者不適用舌面隆凸鈎座（cingulum restseat）？①舌面隆凸處有明顯的咬合磨耗面（wear facet） ②下顎為 Kennedy class IV 缺牙 ③下顎前牙咬到門齒乳頭（incisive papilla） ④下顎為 Kennedy class III 缺牙",
+   "q": "當上顎僅剩少數前牙，在不改變咬合垂直高度的情況，下列何者不適用舌面隆凸鈎座（cingulum rest seat）？①舌面隆凸處有明顯的咬合磨耗面（wear facet） ②下顎為 Kennedy class IV 缺牙 ③下顎前牙咬到門齒乳頭（incisive papilla） ④下顎為 Kennedy class III 缺牙",
    "o": [
     "①②③④",
     "僅①②③",

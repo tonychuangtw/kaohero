@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Separation of the role of assessment and collection of customs ＿＿＿ helped to minimize opportunities forcorruption.",
+   "q": "Separation of the role of assessment and collection of customs ＿＿＿ helped to minimize opportunities for corruption.",
    "o": [
     "avenues",
     "revenues",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "He ＿＿＿ great profit from being a comprador, an agent having a good command of English, for a foreigncompany.",
+   "q": "He ＿＿＿ great profit from being a comprador, an agent having a good command of English, for a foreign company.",
    "o": [
     "ripped",
     "reeled",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Never be afraid to ＿＿＿ your voice for honesty and truth and compassion against injustice and lying and greed.Honesty is the best policy.",
+   "q": "Never be afraid to ＿＿＿ your voice for honesty and truth and compassion against injustice and lying and greed. Honesty is the best policy.",
    "o": [
     "arise",
     "raise",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "The master will be responsible ＿＿＿ the correctness of the Manifest, which shall contain a full and trueaccount of the particulars of the cargo on board.",
+   "q": "The master will be responsible ＿＿＿ the correctness of the Manifest, which shall contain a full and true account of the particulars of the cargo on board.",
    "o": [
     "in",
     "of",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "The Customs Authorities at each port shall ＿＿＿ all the means they may judge most proper to prevent theDuties suffering from fraud or smuggling.",
+   "q": "The Customs Authorities at each port shall ＿＿＿ all the means they may judge most proper to prevent the Duties suffering from fraud or smuggling.",
    "o": [
     "adapt",
     "adept",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "In developing the Arusha Declaration, the CCC (Customs Cooperation Council) took into consideration similarpapers drafted by the International ＿＿＿ of Commerce and OECD (Organization for Economic Cooperationand Development).",
+   "q": "In developing the Arusha Declaration, the CCC (Customs Cooperation Council) took into consideration similar papers drafted by the International ＿＿＿ of Commerce and OECD (Organization for Economic Cooperation and Development).",
    "o": [
     "Champ",
     "Chamber",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Application for ＿＿＿ of duties and taxes on raw materials for export products shall be filed only for productswhich have been exported.",
+   "q": "Application for ＿＿＿ of duties and taxes on raw materials for export products shall be filed only for products which have been exported.",
    "o": [
     "offering or refund",
     "offering or refined",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Customs duty shall be collected by Customs ＿＿＿ on ad valorem basis or on a specific basis in accordancewith the Customs Import Tariff.",
+   "q": "Customs duty shall be collected by Customs ＿＿＿ on ad valorem basis or on a specific basis in accordance with the Customs Import Tariff.",
    "o": [
     "neither",
     "whether",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "The goods which may be ＿＿＿ pursuant to Customs Anti-Smuggling Act are not limited to those belonging tothe person disposed.",
+   "q": "The goods which may be ＿＿＿ pursuant to Customs Anti-Smuggling Act are not limited to those belonging to the person disposed.",
    "o": [
     "confessed",
     "confiscated",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A person who has loaded or unloaded, delivered, received, stored, bought or sold smuggled goods in ignoranceshall be ＿＿＿ penalties provided such case is confirmed by Customs.",
+   "q": "A person who has loaded or unloaded, delivered, received, stored, bought or sold smuggled goods in ignorance shall be ＿＿＿ penalties provided such case is confirmed by Customs.",
    "o": [
     "exempted from",
     "examined for",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "The service provided by the Customs-Port-Trade Single Window is ＿＿＿ twenty four hours a day allyear-round.",
+   "q": "The service provided by the Customs-Port-Trade Single Window is ＿＿＿ twenty four hours a day all year-round.",
    "o": [
     "audible",
     "authorizable",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Imported samples may proceed with a pre-entry declaration and submit an import declaration form to theCustoms for review in ＿＿＿ .",
+   "q": "Imported samples may proceed with a pre-entry declaration and submit an import declaration form to the Customs for review in ＿＿＿ .",
    "o": [
     "adverse",
     "advice",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "To ensure the security of goods, Customs may affix _____ to means of bonded transportation, means oftransportation approved by Customs and sea shipping containers discharged at the docks.",
+   "q": "To ensure the security of goods, Customs may affix _____ to means of bonded transportation, means of transportation approved by Customs and sea shipping containers discharged at the docks.",
    "o": [
     "seals",
     "sails",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "For the necessity of ＿＿＿ smuggling, Customs may interrogate the suspect, witness and other personsconcerned.",
+   "q": "For the necessity of ＿＿＿ smuggling, Customs may interrogate the suspect, witness and other persons concerned.",
    "o": [
     "suppressing",
     "supposed",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A special cargo inspection fee shall be levied on import or export cargo approved by the Customs for inspectionconducted ＿＿＿ office hours.",
+   "q": "A special cargo inspection fee shall be levied on import or export cargo approved by the Customs for inspection conducted ＿＿＿ office hours.",
    "o": [
     "inside",
     "outside",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "The customs value of imported goods subject to ad valorem duties shall be determined and calculated on thebasis of the ＿＿＿ value.",
+   "q": "The customs value of imported goods subject to ad valorem duties shall be determined and calculated on the basis of the ＿＿＿ value.",
    "o": [
     "transfer",
     "transaction",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "If the duty-payer who is dissatisfied with the decision of Customs on the tariff classification of theimported goods, may, within thirty days following the date of receiving the duty memo, file with Customsto request a ＿＿＿ of the case.",
+   "q": "If the duty-payer who is dissatisfied with the decision of Customs on the tariff classification of the imported goods, may, within thirty days following the date of receiving the duty memo, file with Customs to request a ＿＿＿ of the case.",
    "o": [
     "review",
     "revival",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "In the case where import relief or special safeguard measures are adopted, the Ministry of Finance may increasethe duty rate, a tariff ＿＿＿ may be adopted or additional duties imposed on specified imported goods.",
+   "q": "In the case where import relief or special safeguard measures are adopted, the Ministry of Finance may increase the duty rate, a tariff ＿＿＿ may be adopted or additional duties imposed on specified imported goods.",
    "o": [
     "quota",
     "quotation",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "As Armstrong became the first man to set foot on the moon, he spoke the celebrated sentence, “That’s one smallstep for a man, one ＿＿＿ leap for mankind.”",
+   "q": "As Armstrong became the first man to set foot on the moon, he spoke the celebrated sentence, “That’s one small step for a man, one ＿＿＿ leap for mankind.”",
    "o": [
     "glance",
     "glass",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A Customs declaration should include a full and accurate ＿＿＿ of the merchandise, which will determine theclassification number and duty rate that Customs assigns that item.",
+   "q": "A Customs declaration should include a full and accurate ＿＿＿ of the merchandise, which will determine the classification number and duty rate that Customs assigns that item.",
    "o": [
     "valuation",
     "question",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "As ＿＿＿ delivery items generally require immediate release, the customs clearance processes can affect speedand reliability of delivery.",
+   "q": "As ＿＿＿ delivery items generally require immediate release, the customs clearance processes can affect speed and reliability of delivery.",
    "o": [
     "external",
     "express",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Normally the ＿＿＿ forwarders involved in cross-border movement of goods are not the suppliers or theultimate recipient of the goods.",
+   "q": "Normally the ＿＿＿ forwarders involved in cross-border movement of goods are not the suppliers or the ultimate recipient of the goods.",
    "o": [
     "flight",
     "freight",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ involved in an international transaction for the sale of goods to Taiwan will not be the personresponsible for the payment of import duties and taxes.",
+   "q": "The ＿＿＿ involved in an international transaction for the sale of goods to Taiwan will not be the person responsible for the payment of import duties and taxes.",
    "o": [
     "consignee",
     "buyer",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A declarant who makes errors regularly in the information supplied to Customs by means of goods declarationsmay be confronted with more ＿＿＿ examinations of the goods.",
+   "q": "A declarant who makes errors regularly in the information supplied to Customs by means of goods declarations may be confronted with more ＿＿＿ examinations of the goods.",
    "o": [
     "favorable",
     "frequent",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "inspection technology (NII technology) refers to technical equipment and machines such as X-rayimaging equipment that allow the inspection of containerized cargo without the need to open the container andunload the cargo.",
+   "q": "inspection technology (NII technology) refers to technical equipment and machines such as X-ray imaging equipment that allow the inspection of containerized cargo without the need to open the container and unload the cargo.",
    "o": [
     "Non-intrusive",
     "Non-intensive",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Many Customs administrations prescribe that declarations of imported or exported goods shall be lodged inpaper form or electronically using electronic data ＿＿＿ (EDI).",
+   "q": "Many Customs administrations prescribe that declarations of imported or exported goods shall be lodged in paper form or electronically using electronic data ＿＿＿ (EDI).",
    "o": [
     "interaction",
     "interview",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Every importer will need to obtain a permit, license or letter of authority from the proper Government agency tobe able to import ＿＿＿ or restricted goods.",
+   "q": "Every importer will need to obtain a permit, license or letter of authority from the proper Government agency to be able to import ＿＿＿ or restricted goods.",
    "o": [
     "prohibited",
     "promoted",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The basic role of rules of origin is the determination of the economic ＿＿＿ as opposed to the geographicalof the given goods.",
+   "q": "The basic role of rules of origin is the determination of the economic ＿＿＿ as opposed to the geographical of the given goods.",
    "o": [
     "contribution",
     "importance",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['cbr-107-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Traders may be ＿＿＿ if they do not comply with the Customs requirements imposed under the Customs Actand other related legislation.",
+   "q": "Traders may be ＿＿＿ if they do not comply with the Customs requirements imposed under the Customs Act and other related legislation.",
    "o": [
     "penalized",
     "encouraged",

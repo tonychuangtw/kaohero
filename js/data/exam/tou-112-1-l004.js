@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "To maintain your rights, please arrive at the airport three hours prior to your departure time for taxrefund ＿＿＿ .",
+   "q": "To maintain your rights, please arrive at the airport three hours prior to your departure time for tax refund ＿＿＿ .",
    "o": [
     "application",
     "disregard",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Bubble tea most commonly consists of tea accompanied by chewy ＿＿＿ balls (“boba” or“pearls”).",
+   "q": "Bubble tea most commonly consists of tea accompanied by chewy ＿＿＿ balls (“boba” or “pearls”).",
    "o": [
     "foot",
     "soccer",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Would you like a glass of wine to go with your meal? B: Sure. How about a soft bouquet with asweet ＿＿＿ ?",
+   "q": "A: Would you like a glass of wine to go with your meal? B: Sure. How about a soft bouquet with a sweet ＿＿＿ ?",
    "o": [
     "appearance",
     "aftertaste",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Besides the discount, we can also keep the ＿＿＿ to get a VAT (value-added tax) refund at theairport. B: So great!",
+   "q": "A: Besides the discount, we can also keep the ＿＿＿ to get a VAT (value-added tax) refund at the airport. B: So great!",
    "o": [
     "recipes",
     "receipts",

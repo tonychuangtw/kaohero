@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "當使用TR=2000 ms, TE=10 ms造影時，影像中白質（white matter）的訊號強度約為腦脊髓液（CSF）的幾倍？【腦脊髓液：T1=2000 ms/ T2=200 ms；白質：T1=500 ms/ T2=100 ms；假設兩組織的自旋密度（spindensity）相同】",
+   "q": "當使用TR=2000 ms, TE=10 ms造影時，影像中白質（white matter）的訊號強度約為腦脊髓液（CSF）的幾倍？【腦脊髓液：T1=2000 ms/ T2=200 ms；白質：T1=500 ms/ T2=100 ms；假設兩組織的自旋密度（spin density）相同】",
    "o": [
     "1",
     "0.5",

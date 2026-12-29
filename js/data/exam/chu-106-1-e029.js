@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e029'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路包含三個串接的二極體及兩個串接電阻，若 VIN 為 10 V 且二極體的開啟電壓（turn-onvoltage）為 0.8 V，求 VOUT？",
+   "q": "如圖所示之電路包含三個串接的二極體及兩個串接電阻，若 VIN 為 10 V 且二極體的開啟電壓（turn-on voltage）為 0.8 V，求 VOUT？",
    "o": [
     "2.4 V",
     "6.2 V",

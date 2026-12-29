@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "鏡框尺寸 A = 51 mm、B = 47 mm、DBL = 19 mm、C = 49.5 mm、子片高度（seg height）為 19.5 mm，子片的降距（seg drop）是多少？（A：horizontal boxing length；B：vertical boxing length；C：width of the lensalong the horizontal midline）",
+   "q": "鏡框尺寸 A = 51 mm、B = 47 mm、DBL = 19 mm、C = 49.5 mm、子片高度（seg height）為 19.5 mm，子片的降距（seg drop）是多少？（A：horizontal boxing length；B：vertical boxing length；C：width of the lens along the horizontal midline）",
    "o": [
     "4 mm",
     "4.5 mm",

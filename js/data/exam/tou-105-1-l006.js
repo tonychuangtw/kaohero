@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Qui incarne la République française et représente les valeurs de la république et des citoyens français: « Liberté,Égalité, Fraternité »?",
+   "q": "Qui incarne la République française et représente les valeurs de la république et des citoyens français: « Liberté, Égalité, Fraternité »?",
    "o": [
     "Amandine",
     "Françoise",

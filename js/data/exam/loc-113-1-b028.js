@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b028'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某甲將銀行定存解約轉入活期儲蓄存款帳戶，便於隨時進場投資股票型交易所交易基金（exchange tradedfund, ETF）。此對貨幣總計數的影響：",
+   "q": "某甲將銀行定存解約轉入活期儲蓄存款帳戶，便於隨時進場投資股票型交易所交易基金（exchange traded fund, ETF）。此對貨幣總計數的影響：",
    "o": [
     "M1B 不變，M2 不變",
     "M1B 增加，M2 不變",

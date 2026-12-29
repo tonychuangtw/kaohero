@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "吸入性藥物治療有多種方法包括dry powder inhaler（DPI）、small volume nebulizer（SVN）及 meter doseinhaler（MDI），3歲的氣喘小朋友要使用吸入性類固醇藥物治療，那一種方式最不適合？",
+   "q": "吸入性藥物治療有多種方法包括dry powder inhaler（DPI）、small volume nebulizer（SVN）及 meter dose inhaler（MDI），3歲的氣喘小朋友要使用吸入性類固醇藥物治療，那一種方式最不適合？",
    "o": [
     "DPI",
     "SVN + mask",

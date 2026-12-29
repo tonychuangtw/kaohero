@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Di mata wisatawan, pemandu wisata seharusnya sebagai ahli dan pemandu yang ideal, untuk itu, anda haruspunya sikap kerja yang bertanggung jawab dan profesional serta ＿＿＿ .",
+   "q": "Di mata wisatawan, pemandu wisata seharusnya sebagai ahli dan pemandu yang ideal, untuk itu, anda harus punya sikap kerja yang bertanggung jawab dan profesional serta ＿＿＿ .",
    "o": [
     "semangat belajar yang tinggi",
     "pandai berbohong jika tidak mengerti",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Dalam interaksi pemandu wisata dengan turis, tutur kata yang penuh humor sangat penting, sebabbisa ＿＿＿ .",
+   "q": "Dalam interaksi pemandu wisata dengan turis, tutur kata yang penuh humor sangat penting, sebab bisa ＿＿＿ .",
    "o": [
     "membuat marah",
     "mengurangi pekerjaan",
@@ -607,11 +607,11 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Wisata kuliner yang sangat disukai turis asing adalah berkunjung ke setiap pasar malam di Taiwan, di sanabanyak ＿＿＿ .",
+   "q": "Wisata kuliner yang sangat disukai turis asing adalah berkunjung ke setiap pasar malam di Taiwan, di sana banyak ＿＿＿ .",
    "o": [
     "mobil-mobil impor yang mewah",
     "gedung bioskop",
-    "aneka makanan dan minuman khas seperti tahu bau goreng, dadar telur isi tiram, ayam goreng tepung, esteh susu mutiara dll",
+    "aneka makanan dan minuman khas seperti tahu bau goreng, dadar telur isi tiram, ayam goreng tepung, es teh susu mutiara dll",
     "pedagang ternak"
    ],
    "a": 2,
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Ketika di depan kamar hotel tamu anda, terlihat tanda “Do Not Disturb”, maka apa yang tidak boleh andalakukan ?",
+   "q": "Ketika di depan kamar hotel tamu anda, terlihat tanda “Do Not Disturb”, maka apa yang tidak boleh anda lakukan ?",
    "o": [
     "Tidak jadi mengetuk pintunya.",
     "Mengetuk pintu kamar tsb.",

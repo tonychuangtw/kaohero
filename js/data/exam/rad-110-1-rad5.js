@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "執行子宮頸癌腔內治療時，下列那些裝療器組合，可達到優化劑量分布的效果？①tandem and ring ②tandemand ovoid ③tandem and cylinder",
+   "q": "執行子宮頸癌腔內治療時，下列那些裝療器組合，可達到優化劑量分布的效果？①tandem and ring ②tandem and ovoid ③tandem and cylinder",
    "o": [
     "僅①②",
     "僅②③",

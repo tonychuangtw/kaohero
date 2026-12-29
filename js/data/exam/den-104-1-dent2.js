@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association）1984年的合金分類，貴合金（noblealloy）中所含貴金屬元素總量不可低於多少重量百分比（wt%）？",
+   "q": "根據美國牙醫學會（American Dental Association）1984年的合金分類，貴合金（noble alloy）中所含貴金屬元素總量不可低於多少重量百分比（wt%）？",
    "o": [
     "25",
     "35",

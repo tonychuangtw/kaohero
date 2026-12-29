@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "在多媒體的壓縮技術中，為了減少數據所佔空間多採用 entropy coding 來達成目的。假設有 6 個字母 M, N,O, P, Q, R 出現的頻率為：前兩個字母 0.25，後四個字母 0.125。請利用 Huffman 編碼計算其 entropy：",
+   "q": "在多媒體的壓縮技術中，為了減少數據所佔空間多採用 entropy coding 來達成目的。假設有 6 個字母 M, N, O, P, Q, R 出現的頻率為：前兩個字母 0.25，後四個字母 0.125。請利用 Huffman 編碼計算其 entropy：",
    "o": [
     "1.5",
     "2",

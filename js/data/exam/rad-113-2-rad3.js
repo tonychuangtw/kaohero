@@ -137,7 +137,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "承上題，甲（實線）及乙（虛線）兩條曲線變化，最有可能是利用下列何者影像後處理方法？（WL：windowlevel，WW：window width）",
+   "q": "承上題，甲（實線）及乙（虛線）兩條曲線變化，最有可能是利用下列何者影像後處理方法？（WL：window level，WW：window width）",
    "o": [
     "固定WL下，甲設定較小WW，乙設定較大WW",
     "固定WW下，甲設定較小WL，乙設定較大WL",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在MRI掃描過程中進行切面選擇時，可以使用下列那些梯度線圈？①Maxwell coil pair ②double-saddlecoil ③Golay coil",
+   "q": "在MRI掃描過程中進行切面選擇時，可以使用下列那些梯度線圈？①Maxwell coil pair ②double-saddle coil ③Golay coil",
    "o": [
     "僅①",
     "僅②③",

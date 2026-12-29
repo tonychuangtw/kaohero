@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "若聚焦柵板（focused grid）之焦點由X光束中心線向左偏移，此現象所造成的柵切斷（gridcutoff）稱為：",
+   "q": "若聚焦柵板（focused grid）之焦點由X光束中心線向左偏移，此現象所造成的柵切斷（grid cutoff）稱為：",
    "o": [
     "upside down",
     "off center",

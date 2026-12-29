@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Buonasera! Sto _____ il desk della Eva Air per fare il check-in, potrebbe indicarmi ilnumero del mio desk, per cortesia?",
+   "q": "Buonasera! Sto _____ il desk della Eva Air per fare il check-in, potrebbe indicarmi il numero del mio desk, per cortesia?",
    "o": [
     "guardando",
     "trovando",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Il parco marino mostra un aspetto dolce e selvaggio al tempo stesso, accogliendo ivisitatori con spiagge sabbiose e ______",
+   "q": "Il parco marino mostra un aspetto dolce e selvaggio al tempo stesso, accogliendo i visitatori con spiagge sabbiose e ______",
    "o": [
     "sassaie.",
     "scogliere.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Buonasera, sono il Signor Sorrentino, vorrei ordinare due margherite. L’indirizzo loconoscete già. Ce la fate per le otto?",
+   "q": "Buonasera, sono il Signor Sorrentino, vorrei ordinare due margherite. L’indirizzo lo conoscete già. Ce la fate per le otto?",
    "o": [
     "Sei in pizzeria con un amico e ordini le pizze.",
     "Ordini delle pizze per una consegna a domicilio.",

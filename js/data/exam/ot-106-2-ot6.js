@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Mosey所提出的發展團體理論中，強調在團體領導者的協助下，可從事短暫分享的任務（short-term sharingof task），此屬那一種團體？",
+   "q": "Mosey所提出的發展團體理論中，強調在團體領導者的協助下，可從事短暫分享的任務（short-term sharing of task），此屬那一種團體？",
    "o": [
     "project",
     "parallel",

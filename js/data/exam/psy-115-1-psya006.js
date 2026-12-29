@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列對強迫症類別診斷（包含強迫症、身體臆形症與儲物症）進行暴露與反應預防（exposure andresponse prevention, ERP）治療的敘述，何者錯誤？",
+   "q": "下列對強迫症類別診斷（包含強迫症、身體臆形症與儲物症）進行暴露與反應預防（exposure and response prevention, ERP）治療的敘述，何者錯誤？",
    "o": [
     "ERP應用於強迫症的效益大於其他兩類診斷",
     "身體臆形症使用ERP搭配決策與組織能力訓練時，成效會更佳",

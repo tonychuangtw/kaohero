@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['plt-115-1-plt005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有效成分穩定懸浮於水中之液狀製劑，以水稀釋調配後使用（A stable suspension of active ingredient(s)with water as the fluid, intended for dilution with water before use）是指下列何種劑型？",
+   "q": "有效成分穩定懸浮於水中之液狀製劑，以水稀釋調配後使用（A stable suspension of active ingredient(s) with water as the fluid, intended for dilution with water before use）是指下列何種劑型？",
    "o": [
     "水懸劑（Suspension concentrate, SC）",
     "水基乳劑（Emulsion, oil in water, EW）",

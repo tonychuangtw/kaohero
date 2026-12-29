@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在DSM-5中，關於「可能是臨床關注焦點的其他情況（other conditions that may be a focus ofclinical attention）」之敘述，何者錯誤？",
+   "q": "在DSM-5中，關於「可能是臨床關注焦點的其他情況（other conditions that may be a focus of clinical attention）」之敘述，何者錯誤？",
    "o": [
     "個案的這些情況不屬於精神障礙症",
     "個案的這些情況最好記錄在病歷中",

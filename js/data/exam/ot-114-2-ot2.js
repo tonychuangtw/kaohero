@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Gary Kielhofner倡導回歸職能，有關他的敘述，下列何者正確？①所發展的人類職能模式（Modelof Human Occupation）是職能治療中具實證基礎的實務模式之一 ②曾為Mary Reilly的研究所學生 ③藉由投入社區參與研究，以降低臨床和學術間差距",
+   "q": "Gary Kielhofner倡導回歸職能，有關他的敘述，下列何者正確？①所發展的人類職能模式（Model of Human Occupation）是職能治療中具實證基礎的實務模式之一 ②曾為Mary Reilly的研究所學生 ③藉由投入社區參與研究，以降低臨床和學術間差距",
    "o": [
     "僅②③",
     "僅①②",

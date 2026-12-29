@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "對一10 MV的射束，照野為40×40 cm²。觀察其水中的profile，發現在近表面照野邊緣有高劑量區域（highdose or horns）。下列對此現象的敘述，何者錯誤？",
+   "q": "對一10 MV的射束，照野為40×40 cm²。觀察其水中的profile，發現在近表面照野邊緣有高劑量區域（high dose or horns）。下列對此現象的敘述，何者錯誤？",
    "o": [
     "射束發散造成的結果",
     "射束中心軸有較高平均光子能量",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "CTV的範圍大小與下列何者有關？①腫瘤體積大小（size of the tumor volume） ②器官移動（organmotion） ③病人位移（patient motion） ④設定的誤差（setup uncertainty）",
+   "q": "CTV的範圍大小與下列何者有關？①腫瘤體積大小（size of the tumor volume） ②器官移動（organ motion） ③病人位移（patient motion） ④設定的誤差（setup uncertainty）",
    "o": [
     "①②③④",
     "僅②③④",

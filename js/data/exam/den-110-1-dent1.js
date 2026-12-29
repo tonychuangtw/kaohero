@@ -278,7 +278,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "o": [
     "主要含一般體運動神經纖維（general somatomotor fibers）",
     "自延髓（medulla oblongata）離開後經由舌下神經管離開顱內",
-    "若是病患罹患中樞性舌下神經癱瘓（central hypoglossal paralysis），則舌頭會偏離患側（away from lesionside）",
+    "若是病患罹患中樞性舌下神經癱瘓（central hypoglossal paralysis），則舌頭會偏離患側（away from lesion side）",
     "若舌下神經於頸部手術受傷，舌頭將偏離患側"
    ],
    "a": 3,

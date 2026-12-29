@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
     "本奈氏運動是指下顎功能側髁頭繞中心軸旋轉的運動",
     "本奈氏角（Bennett angle）是指下顎功能側髁頭向外側移與其前突直線運動的夾角",
     "本奈氏運動會受到肌肉與關節的影響",
-    "當後牙有較平的咬合面型態時，常被發現髁頭有較為往下也較遲發生的側移（inferior and late lateral sideshift）"
+    "當後牙有較平的咬合面型態時，常被發現髁頭有較為往下也較遲發生的側移（inferior and late lateral side shift）"
    ],
    "a": 2,
    "exp": "✅ (C) 本奈氏運動是非工作側髁頭往前內下滑動時，工作側髁頭同時發生的側方位移——這個動作的幅度與時機受外翼肌的收縮以及關節內側壁與韌帶的形態共同影響。\n❌ (A) 本奈氏運動描述的是「工作側」髁頭的側方位移，而不是繞中心軸的旋轉。\n❌ (B) 本奈氏角量的是「非工作側」髁頭前內移動的路徑與矢狀面的夾角。\n❌ (D) 方向相反——較平的咬合面對應的是較為往上、較早發生的側移；往下且較遲發生的側移容許較高的咬頭。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Bennett movement）。"

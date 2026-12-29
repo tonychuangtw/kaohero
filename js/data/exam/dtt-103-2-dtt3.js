@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "活動局部義齒做析量（surveying）時，有多種考量方式可決定置入取出途徑（path of insertion andremoval），下列何者正確？①修正模型法（altered cast technique） ②選擇法（selective method） ③分角線法（bisecting angle method） ④複製法（duplicating method）",
+   "q": "活動局部義齒做析量（surveying）時，有多種考量方式可決定置入取出途徑（path of insertion and removal），下列何者正確？①修正模型法（altered cast technique） ②選擇法（selective method） ③分角線法（bisecting angle method） ④複製法（duplicating method）",
    "o": [
     "只有①④",
     "只有①②③",
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "製作活動局部義齒金屬支架（metal framework）過程中，最正確的製作程序為何？①析量與設計（survey and design） ②蠟型雕刻（waxing） ③複製及表面處理（duplication and beewax） ④封凹及緩壓（blockout and relief） ⑤鑄道與包埋（spruing and investing）。接著→燒除及鑄造（burnout andcasting）→磨光與完成（polishing and finishing）",
+   "q": "製作活動局部義齒金屬支架（metal framework）過程中，最正確的製作程序為何？①析量與設計（survey and design） ②蠟型雕刻（waxing） ③複製及表面處理（duplication and beewax） ④封凹及緩壓（blockout and relief） ⑤鑄道與包埋（spruing and investing）。接著→燒除及鑄造（burnout and casting）→磨光與完成（polishing and finishing）",
    "o": [
     "①→④→③→②→⑤",
     "③→④→①→⑤→②",

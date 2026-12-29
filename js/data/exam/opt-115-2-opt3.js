@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "承上題，當此受測者配戴了依據二分之一調節幅度法則的近用加入度後，其明視範圍（range ofclear vision）為下列何者？",
+   "q": "承上題，當此受測者配戴了依據二分之一調節幅度法則的近用加入度後，其明視範圍（range of clear vision）為下列何者？",
    "o": [
     "18～67 cm",
     "18～100 cm",

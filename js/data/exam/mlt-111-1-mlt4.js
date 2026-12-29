@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病毒的感染無法誘發保護性抗體，即使血清中有抗體存在仍會再感染相同型別的病毒？①Denguevirus ②Hepatitis C virus ③Hepatitis B virus ④HIV-1",
+   "q": "下列那些病毒的感染無法誘發保護性抗體，即使血清中有抗體存在仍會再感染相同型別的病毒？①Dengue virus ②Hepatitis C virus ③Hepatitis B virus ④HIV-1",
    "o": [
     "僅①②④",
     "僅②④",

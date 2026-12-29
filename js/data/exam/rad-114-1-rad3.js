@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "對數位X光照相系統之數位顯示器進行品質控制（QC）時，下列何者無須使用測試圖樣（testpattern）？",
+   "q": "對數位X光照相系統之數位顯示器進行品質控制（QC）時，下列何者無須使用測試圖樣（test pattern）？",
    "o": [
     "亮度反應",
     "鏡面反射",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "與傳統的擴散張量造影（diffusion tensor imaging, DTI）比較，高角度解析度擴散造影（highangular resolution diffusion imaging, HARDI）技術的特色，下列何者正確？",
+   "q": "與傳統的擴散張量造影（diffusion tensor imaging, DTI）比較，高角度解析度擴散造影（high angular resolution diffusion imaging, HARDI）技術的特色，下列何者正確？",
    "o": [
     "最大擴散梯度磁場（diffusion gradient）強度較小",
     "擴散編碼（diffusion-encoding）方向與數目較多",

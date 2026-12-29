@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是高位腳踝扭傷（high ankle injury）之主要測試項目？①小腿擠壓測試（squeeze test of theleg） ②交腿測試（crossed-leg test） ③小腿外轉壓力測試（external rotation stress test）",
+   "q": "下列何者是高位腳踝扭傷（high ankle injury）之主要測試項目？①小腿擠壓測試（squeeze test of the leg） ②交腿測試（crossed-leg test） ③小腿外轉壓力測試（external rotation stress test）",
    "o": [
     "僅①②",
     "僅③",

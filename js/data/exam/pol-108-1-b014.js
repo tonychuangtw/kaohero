@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The air movement caused by the elevator cars ascending or descending within the shafts can forceair through the elevator shaft doors into the floor space. This is known as the “ ＿＿＿ ”.",
+   "q": "The air movement caused by the elevator cars ascending or descending within the shafts can force air through the elevator shaft doors into the floor space. This is known as the “ ＿＿＿ ”.",
    "o": [
     "Piston Effect",
     "Side Effect",

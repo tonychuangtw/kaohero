@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt5'] = {
    "type": "single",
    "q": "低視力患者配戴近距離閱讀眼鏡時，下列敘述何者錯誤？",
    "o": [
-    "近距離閱讀眼鏡的度數高於+12.00 D 時，可稱為閱讀顯微鏡（reading microscpoes）或高正度數眼鏡（highplus spectacles）",
+    "近距離閱讀眼鏡的度數高於+12.00 D 時，可稱為閱讀顯微鏡（reading microscpoes）或高正度數眼鏡（high plus spectacles）",
     "閱讀顯微鏡通常製作成全鏡面（full-frames）而不是半鏡面（half-eyes）",
     "閱讀顯微鏡在低視力患者行走時應該摘下",
     "閱讀顯微鏡不可配置於單眼使用，以免頭暈"

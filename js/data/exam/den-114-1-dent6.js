@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "顱顏生長發育部位成熟度（gradient）由早至晚的順序，下列何者正確？①前顱底（anterior cranialbase） ②上顎骨長度（maxillary length） ③上顏面高度（upper facial height）",
+   "q": "顱顏生長發育部位成熟度（gradient）由早至晚的順序，下列何者正確？①前顱底（anterior cranial base） ②上顎骨長度（maxillary length） ③上顏面高度（upper facial height）",
    "o": [
     "①②③",
     "①③②",
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
     "第一大臼齒萌發時的早期近心移動（early mesial shift），有可能是因靈長空間（primate space）造成",
     "第一大臼齒萌發時的早期近心移動（early mesial shift），有可能是利用餘裕空間（leeway space）造成",
     "第二乳臼齒末端平面若屬直線末端平面（straight terminal plane）且有靈長空間（primate space），無法藉由下顎第一大臼齒早期近心移動，建立安格氏 I 級咬合",
-    "第二乳臼齒末端平面若屬直線末端平面且無靈長空隙，無法藉由下顎第一大臼齒後期近心移動（latemesial shift），建立安格氏 I 級咬合"
+    "第二乳臼齒末端平面若屬直線末端平面且無靈長空隙，無法藉由下顎第一大臼齒後期近心移動（late mesial shift），建立安格氏 I 級咬合"
    ],
    "a": 0,
    "exp": "✅ (A) 靈長空間（乳犬齒近／遠心的天然間隙）提供了第一恆大臼齒萌發時可以立即往前挪的空間，這種在混合齒列早期就發生的近心移動就稱為早期近心移動。\n❌ (B) 利用餘裕空間發生的是「後期」近心移動，時間在乳臼齒脫落之後。\n❌ (C) 有靈長空間時，正好可以靠早期近心移動把平齊末端平面轉成安格氏第一級關係。\n❌ (D) 即使沒有靈長空間，之後仍可藉餘裕空間造成的後期近心移動建立第一級關係。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Early and late mesial shift）。"

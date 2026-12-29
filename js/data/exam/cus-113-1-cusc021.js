@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc021'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "在 TCP/IP 協定堆疊（Protocol Stack）中，那一層會使用到網路卡位址（MACAddress）進行網路資料傳輸？",
+   "q": "在 TCP/IP 協定堆疊（Protocol Stack）中，那一層會使用到網路卡位址（MAC Address）進行網路資料傳輸？",
    "o": [
     "應用層（Application Layer）",
     "傳輸層（Transport Layer）",

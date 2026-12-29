@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['geo-106-1-geo003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一跨度 8 m 之簡支梁，承受靜載重 1.50 tf/m（含梁重）、活載重 2.00 tf/m，則其最大因數彎矩（factoredmoment）為：",
+   "q": "一跨度 8 m 之簡支梁，承受靜載重 1.50 tf/m（含梁重）、活載重 2.00 tf/m，則其最大因數彎矩（factored moment）為：",
    "o": [
     "28.0 tf‧m",
     "32.0 tf‧m",

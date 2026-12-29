@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "在一模型眼（schematic eye）狀態下，眼睛眼軸長是20.00毫米（mm），則眼睛遠點（farpoint）為何？〔假設為軸性非正視眼（axial ametropia），正常眼屈光是+60.00 D，空氣和房水的折射率（refractive index）分別是1.000和1.333〕",
+   "q": "在一模型眼（schematic eye）狀態下，眼睛眼軸長是20.00毫米（mm），則眼睛遠點（far point）為何？〔假設為軸性非正視眼（axial ametropia），正常眼屈光是+60.00 D，空氣和房水的折射率（refractive index）分別是1.000和1.333〕",
    "o": [
     "15.038毫米（mm）",
     "150.38毫米（mm）",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "If the patent examiner does produce a ＿＿＿ case, the burden of coming forward with evidence orarguments shifts to the applicant who may submit additional evidence of non-obviousness. Choose the one phasethat best completes the above sentences.",
+   "q": "If the patent examiner does produce a ＿＿＿ case, the burden of coming forward with evidence or arguments shifts to the applicant who may submit additional evidence of non-obviousness. Choose the one phase that best completes the above sentences.",
    "o": [
     "all elements",
     "inherency",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The EPO allowed a patent on a transgenic animal that had been bred as a research tool for cancer studies despiteobjections that it was ＿＿＿ to patented life. Choose the one word that best completes the abovesentences.",
+   "q": "The EPO allowed a patent on a transgenic animal that had been bred as a research tool for cancer studies despite objections that it was ＿＿＿ to patented life. Choose the one word that best completes the above sentences.",
    "o": [
     "immoral",
     "immortal",
@@ -87,7 +87,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "European patents shall not be granted in respect of inventions the commercial ＿＿＿ of which would becontrary to ‘ordre public’ or morality. Choose the one word that best completes the above sentences.",
+   "q": "European patents shall not be granted in respect of inventions the commercial ＿＿＿ of which would be contrary to ‘ordre public’ or morality. Choose the one word that best completes the above sentences.",
    "o": [
     "exploitation",
     "anticipation",
@@ -118,8 +118,8 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "q": "According to the Patent Act in Taiwan, which of the following statements is not correct?",
    "o": [
     "According to Article 52, patent rights shall start from the filing date of the application.",
-    "The term of an invention patent shall not exceed a period of twenty years from the filing date of theapplication.",
-    "An invention that involves national defense secrets or any other secrets pertaining to national security mightbe granted.",
+    "The term of an invention patent shall not exceed a period of twenty years from the filing date of the application.",
+    "An invention that involves national defense secrets or any other secrets pertaining to national security might be granted.",
     "The term of a design patent shall not exceed a period of twelve years from the filing date of the application."
    ],
    "a": 0
@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The requirement of industrial applicability in the EPC means that it must be shown that the invention can bemade or used in any kind of industry. Which of the following statements is true?",
+   "q": "The requirement of industrial applicability in the EPC means that it must be shown that the invention can be made or used in any kind of industry. Which of the following statements is true?",
    "o": [
     "In the Unites States, the equivalent criterion requires utility.",
     "In the Unites States, the equivalent criterion requires novelty.",
@@ -143,9 +143,9 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "type": "single",
    "q": "Which of the following patentability statements is not correct?",
    "o": [
-    "Enablement requires the patent applicant to submit already functionally sample embodiment type of theinvention to the patent examiners.",
-    "The invention that one skilled in the art must be enabled to make and use is that defined by the claim(s) of theparticular application or patent.",
-    "Enablement requires a person of “outstanding skill in the art” of the invention can make and use the inventionwithout “undue experimentation”.",
+    "Enablement requires the patent applicant to submit already functionally sample embodiment type of the invention to the patent examiners.",
+    "The invention that one skilled in the art must be enabled to make and use is that defined by the claim(s) of the particular application or patent.",
+    "Enablement requires a person of “outstanding skill in the art” of the invention can make and use the invention without “undue experimentation”.",
     "The information contained in the disclosure of an application must be sufficient to inform those skilled in the relevant art how to both make and use the claimed invention."
    ],
    "a": 2
@@ -167,11 +167,11 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "According to the Patent Act in Taiwan, “invention” means the creation of technical ideas, utilizing the laws ofnature. Regarding the following statements or phrases, what could be possibly deemed as an “invention”?",
+   "q": "According to the Patent Act in Taiwan, “invention” means the creation of technical ideas, utilizing the laws of nature. Regarding the following statements or phrases, what could be possibly deemed as an “invention”?",
    "o": [
     "the discovery of a natural resource",
     "chemical compounds which are artificially isolated from natural sources",
-    "chemical compounds which are artificially isolated from natural sources however the usefulness cannot befigured out",
+    "chemical compounds which are artificially isolated from natural sources however the usefulness cannot be figured out",
     "a law of universal gravitation itself"
    ],
    "a": 1
@@ -180,7 +180,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A disclosure of the invention before a corresponding patent application in field will affect which of the followingpatentability criteria?",
+   "q": "A disclosure of the invention before a corresponding patent application in field will affect which of the following patentability criteria?",
    "o": [
     "novelty",
     "utility",
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A patent gives its owner the ＿＿＿ to prevent or stop others from making, using, offering for sale, sellingor importing a product or a process, based on the patented invention, without the owner’s prior permission.",
+   "q": "A patent gives its owner the ＿＿＿ to prevent or stop others from making, using, offering for sale, selling or importing a product or a process, based on the patented invention, without the owner’s prior permission.",
    "o": [
     "dominant position",
     "dominant right",
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "In general, ＿＿＿ refers to all the relevant technical knowledge available to the public anywhere in theworld prior to the first filing date of the relevant patent application.",
+   "q": "In general, ＿＿＿ refers to all the relevant technical knowledge available to the public anywhere in the world prior to the first filing date of the relevant patent application.",
    "o": [
     "fine art",
     "prior right",
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "For patents involving microorganisms, many countries require the microorganism to be placed for safekeeping ata recognized ＿＿＿ .",
+   "q": "For patents involving microorganisms, many countries require the microorganism to be placed for safekeeping at a recognized ＿＿＿ .",
    "o": [
     "depositary institution",
     "preservative organization",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "As regards processing a patent application, the aim of ＿＿＿ is to ensure that the application satisfies thepatentability requirements.",
+   "q": "As regards processing a patent application, the aim of ＿＿＿ is to ensure that the application satisfies the patentability requirements.",
    "o": [
     "concrete test",
     "substantial examination",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 1 of the Paris Convention for the Protection of Industrial Property, industrial propertyshould apply to “industry and commerce proper” and to “agricultural and extractive industries and to allmanufactured or natural products”. In this regard, the phrase “industrial property” should be understood in thesense.",
+   "q": "According to Article 1 of the Paris Convention for the Protection of Industrial Property, industrial property should apply to “industry and commerce proper” and to “agricultural and extractive industries and to all manufactured or natural products”. In this regard, the phrase “industrial property” should be understood in the sense.",
    "o": [
     "narrow",
     "narrowest",
@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Agreement on Trade-Related Aspects of Intellectual Property Rights is a minimum standards agreement.According to Article 1 of this Agreement, Members may implement in their law ＿＿＿ protection than isrequired by this Agreement.",
+   "q": "Agreement on Trade-Related Aspects of Intellectual Property Rights is a minimum standards agreement. According to Article 1 of this Agreement, Members may implement in their law ＿＿＿ protection than is required by this Agreement.",
    "o": [
     "extinct",
     "narrower",
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Under Agreement on Trade-Related Aspects of Intellectual Property Rights, the ＿＿＿ clause forbidsdiscrimination between the nationals of other Members of World Trade Organization. According to this clause,nationals of all trading partners in the WTO must be treated equally.",
+   "q": "Under Agreement on Trade-Related Aspects of Intellectual Property Rights, the ＿＿＿ clause forbids discrimination between the nationals of other Members of World Trade Organization. According to this clause, nationals of all trading partners in the WTO must be treated equally.",
    "o": [
     "most-flavored-country treating",
     "most-advantaged-nation treatment",
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Under the Paris Convention for the Protection of Industrial Property, ＿＿＿ means that, on the basis of aregular application for a patent filed by a given applicant in one of the member countries, the same applicantmay, within 12 months, apply for protection in all the other member countries.",
+   "q": "Under the Paris Convention for the Protection of Industrial Property, ＿＿＿ means that, on the basis of a regular application for a patent filed by a given applicant in one of the member countries, the same applicant may, within 12 months, apply for protection in all the other member countries.",
    "o": [
     "the right of priority",
     "the advanced right",

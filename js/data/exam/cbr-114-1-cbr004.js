@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-114-1-cbr004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列貨品何者非屬第 15 類「卑金屬及卑金屬製品」類註二所稱之「一般用零件」（Parts ofgeneral use）？",
+   "q": "下列貨品何者非屬第 15 類「卑金屬及卑金屬製品」類註二所稱之「一般用零件」（Parts of general use）？",
    "o": [
     "鋼鐵製栓塞",
     "鋁合金製街道標示牌",

@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo004'] = {
    "o": [
     "要徑作業係指浮時為 0 的作業",
     "要徑係指進度網圖中最長的路徑",
-    "要徑法的網圖表示方法分為 CPM（Critical Path Method）與 PERT（Program Evaluation andReview Technique）",
+    "要徑法的網圖表示方法分為 CPM（Critical Path Method）與 PERT（Program Evaluation and Review Technique）",
     "最晚時程係指作業不影響完工期限下最晚應開始與結束的時程"
    ],
    "a": 2,
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo004'] = {
    "q": "有關下列名詞介紹，何者錯誤？",
    "o": [
     "建築資訊模型（Building Information Modeling，簡稱 BIM）係指將 2D 平面圖，加上 Z 軸資訊，而變成 3D 模型",
-    "專案整合交付之採購模式（Integrated Project Delivery, IPD），依據美國建築師學會（AmericanInstitute of Architects, AIA）將其定義為整合人員、系統、企業結構和運行，能夠使所有成員的才能和見解都能充分協力合作、並從設計、製造與施工各階段減少浪費和提高效率",
+    "專案整合交付之採購模式（Integrated Project Delivery, IPD），依據美國建築師學會（American Institute of Architects, AIA）將其定義為整合人員、系統、企業結構和運行，能夠使所有成員的才能和見解都能充分協力合作、並從設計、製造與施工各階段減少浪費和提高效率",
     "MR（Mixed Reality）係把現實世界與虛擬世界合併在一起，從而建立出一個新的環境以及符合一般視覺上所認知的虛擬影像，在這之中現實世界中的物件能夠與數位世界中的物件共同存在並且即時的產生互動",
     "工作細目結構（Work Breakdown Structure, WBS）依據專案交付項目的相依性，將其以可視化的方式整理成不同層級"
    ],
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一工程之作業網圖中，A 作業之最早開始時間（Early Start, ES）＝21，最早完工時間（EarlyFinish, EF）＝29，自由浮時（Free Float, FF）＝3，干擾浮時（Interfering Float, IF）＝2。若該工程的開工日期為 3 月 1 日，工期採日曆天計算，請依上述資訊回答下列何者錯誤：",
+   "q": "一工程之作業網圖中，A 作業之最早開始時間（Early Start, ES）＝21，最早完工時間（Early Finish, EF）＝29，自由浮時（Free Float, FF）＝3，干擾浮時（Interfering Float, IF）＝2。若該工程的開工日期為 3 月 1 日，工期採日曆天計算，請依上述資訊回答下列何者錯誤：",
    "o": [
     "A 作業的工期為 8 天",
     "A 作業的總浮時為 5 天",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下圖為某工程之部分網圖，各作業關係皆為前作業完成後立即開始後續作業（Finish to Start,FS）。請根據圖中各作業關係及既有訊息，推算各問號處之數值。下列對各作業之最早開始（ES），最早完工（EF），最晚開始（LS），最晚完工（LF）時間之推算何者正確？（工期單位：日曆天）圖例：",
+   "q": "下圖為某工程之部分網圖，各作業關係皆為前作業完成後立即開始後續作業（Finish to Start, FS）。請根據圖中各作業關係及既有訊息，推算各問號處之數值。下列對各作業之最早開始（ES），最早完工（EF），最晚開始（LS），最晚完工（LF）時間之推算何者正確？（工期單位：日曆天）圖例：",
    "o": [
     "C 作業的 EF=32",
     "C 作業的 LF=32",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "若目前工程專案的進度資料顯示：BCWS（Budget Cost of Work Scheduled）＝新臺幣 2500 萬元；ACWP（Actual Cost of Work Performed）＝新臺幣 2200 萬元；及 BCWP（Budget Cost ofWork Performed）＝新臺幣 2400 萬元，請問目前專案之執行狀況如何？",
+   "q": "若目前工程專案的進度資料顯示：BCWS（Budget Cost of Work Scheduled）＝新臺幣 2500 萬元；ACWP（Actual Cost of Work Performed）＝新臺幣 2200 萬元；及 BCWP（Budget Cost of Work Performed）＝新臺幣 2400 萬元，請問目前專案之執行狀況如何？",
    "o": [
     "SV（Schedule Variance）是負數，代表目前工程進度落後",
     "CV（Cost Variance）是正數，顯示目前工程的實際花費高於預算",

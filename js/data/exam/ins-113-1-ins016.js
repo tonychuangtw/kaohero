@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['ins-113-1-ins016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關最大可能損失（Maximum Possible Loss; MPL）與可能最大損失（Probable Maximum Loss;PML）的敘述，何者正確？",
+   "q": "下列有關最大可能損失（Maximum Possible Loss; MPL）與可能最大損失（Probable Maximum Loss; PML）的敘述，何者正確？",
    "o": [
     "PML 用於衡量極端值",
     "MPL 的發生較為常見",

@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童坐姿發展順序，由先到後，何者正確？①長坐地面（long sitting） ②自己坐上小椅子（short sittingon child-size chair） ③側坐地面（side sitting） ④環坐地面（ring sitting）",
+   "q": "有關兒童坐姿發展順序，由先到後，何者正確？①長坐地面（long sitting） ②自己坐上小椅子（short sitting on child-size chair） ③側坐地面（side sitting） ④環坐地面（ring sitting）",
    "o": [
     "④→③→①→②",
     "④→①→②→③",

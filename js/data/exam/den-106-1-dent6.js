@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位成人男性，其咬合關係為一級異常咬合合併上顎前牙有縫隙，上顎兩側側門牙為釘狀齒（peg lateral），其anterior Boltonratio最有可能為下列何者？",
+   "q": "一位成人男性，其咬合關係為一級異常咬合合併上顎前牙有縫隙，上顎兩側側門牙為釘狀齒（peg lateral），其anterior Bolton ratio最有可能為下列何者？",
    "o": [
     "80%",
     "77%",

@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一對夫妻生有一兒一女，其血型測試結果如下：\n父：Anti-A: 4+；Anti-B: 4+；A cells: 0；B cells: 0。母：Anti-A: 0；Anti-B: 4+；A cells: 4+；Bcells: 0。\n其女兒的血型較不可能是下列何者？",
+   "q": "一對夫妻生有一兒一女，其血型測試結果如下：\n父：Anti-A: 4+；Anti-B: 4+；A cells: 0；B cells: 0。母：Anti-A: 0；Anti-B: 4+；A cells: 4+；B cells: 0。\n其女兒的血型較不可能是下列何者？",
    "o": [
     "A",
     "B",

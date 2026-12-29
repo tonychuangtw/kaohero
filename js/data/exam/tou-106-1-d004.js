@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "After watching Steven Spielberg’s new movie, one would agree that new 3D movie theatre technology hasput older 3D movie technology in the ______.",
+   "q": "After watching Steven Spielberg’s new movie, one would agree that new 3D movie theatre technology has put older 3D movie technology in the ______.",
    "o": [
     "contract",
     "shortage",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "______ the terrorist attack on the Christmas market in Germany several days before, thousands of peoplestill gathered at the Brandenburg Gate to celebrate the arrival of 2017.",
+   "q": "______ the terrorist attack on the Christmas market in Germany several days before, thousands of people still gathered at the Brandenburg Gate to celebrate the arrival of 2017.",
    "o": [
     "Except",
     "Unless",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "The employees all provided different ideas for the company trip, but they eventually reached consensus andaccepted Daniel’s ______.",
+   "q": "The employees all provided different ideas for the company trip, but they eventually reached consensus and accepted Daniel’s ______.",
    "o": [
     "concern",
     "proposal",

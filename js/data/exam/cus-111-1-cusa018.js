@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusa018'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "假設一封閉的經濟體系，若政府對投資給予投資租稅扣抵（investment taxcredit），下列敘述何者正確？",
+   "q": "假設一封閉的經濟體系，若政府對投資給予投資租稅扣抵（investment tax credit），下列敘述何者正確？",
    "o": [
     "均衡時，投資增加且市場報酬率上升",
     "均衡時，投資增加但市場報酬率下降",

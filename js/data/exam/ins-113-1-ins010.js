@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['ins-113-1-ins010'] = {
    "q": "下列有關巨災債券（CAT Bond）的敘述，何者正確？",
    "o": [
     "採用風險證券化（Risk Securitization）的形式發行，無法將巨災風險與發行人隔離",
-    "如果是採用損害填補基礎（Indemnity-Base）決定損失額度，則容易產生基差風險（BasisRisk）",
+    "如果是採用損害填補基礎（Indemnity-Base）決定損失額度，則容易產生基差風險（Basis Risk）",
     "是一種將風險移轉給資本市場的另類風險移轉方式（Alternative Risk Transfer;ART）",
     "只有保險業以及再保險業者能夠發行"
    ],

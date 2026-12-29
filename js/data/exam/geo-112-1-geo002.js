@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "正常壓密黏土試體進行三軸壓密不排水（Consolidated Undrained）壓縮試驗，初始總圍壓（Totalconfining pressure）100 kPa，破壞時孔隙水壓 28 kPa，尖峰軸差應力（Deviator stress）128 kPa。若試體中產生破壞面，破壞面與水平面的夾角可能為何？",
+   "q": "正常壓密黏土試體進行三軸壓密不排水（Consolidated Undrained）壓縮試驗，初始總圍壓（Total confining pressure）100 kPa，破壞時孔隙水壓 28 kPa，尖峰軸差應力（Deviator stress）128 kPa。若試體中產生破壞面，破壞面與水平面的夾角可能為何？",
    "o": [
     "59.0°",
     "45.0°",

@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為正常心臟的電氣傳導順序？①希氏束（bundle of His） ②竇房結（SA node） ③房室結（AVnode） ④蒲金氏纖維（Purkinje fibers）",
+   "q": "下列何者為正常心臟的電氣傳導順序？①希氏束（bundle of His） ②竇房結（SA node） ③房室結（AV node） ④蒲金氏纖維（Purkinje fibers）",
    "o": [
     "③②①④",
     "②①③④",

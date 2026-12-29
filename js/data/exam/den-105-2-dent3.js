@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "以臨床流行病學理念應用於解釋診斷測試與黃金標準（gold standard）之機率表（contingency table）如下，其中C區（Carea）代表：",
+   "q": "以臨床流行病學理念應用於解釋診斷測試與黃金標準（gold standard）之機率表（contingency table）如下，其中C區（C area）代表：",
    "o": [
     "真實正反應（true positive）",
     "虛正反應（false positive）",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列三種牙釘：①自旋式螺釘（self-threading pin） ②磨擦式閉鎖牙釘（friction-locked pin） ③黏合式牙釘（cementedpin），其固持力（retentive force）由大至小的次序為：",
+   "q": "下列三種牙釘：①自旋式螺釘（self-threading pin） ②磨擦式閉鎖牙釘（friction-locked pin） ③黏合式牙釘（cemented pin），其固持力（retentive force）由大至小的次序為：",
    "o": [
     "②＞①＞③",
     "③＞①＞②",

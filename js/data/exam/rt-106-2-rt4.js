@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列有關居家使用呼吸器的設計中，同步間歇強制通氣（SIMV）模式與外加的呼吸功（imposed work ofbreathing）的關係，何者錯誤？",
+   "q": "下列有關居家使用呼吸器的設計中，同步間歇強制通氣（SIMV）模式與外加的呼吸功（imposed work of breathing）的關係，何者錯誤？",
    "o": [
     "使用同步間歇強制通氣（SIMV）會增加外加的呼吸功",
     "氣泡通過式潮濕器（bubble-through humidifier）會增加呼吸功",

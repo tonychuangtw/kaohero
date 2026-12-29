@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5thed., WHO, 2013），牙齒狀況診斷標準，下列何者不能歸類為齲齒？",
+   "q": "根據世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed., WHO, 2013），牙齒狀況診斷標準，下列何者不能歸類為齲齒？",
    "o": [
     "探針探到溝縫底部鬆軟",
     "裂溝附近出現脫鈣現象且有明顯窩洞",

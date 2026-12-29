@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Duporc ou du bœuf ?\nB: ＿＿＿",
+   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Du porc ou du bœuf ?\nB: ＿＿＿",
    "o": [
     "Je veux une valise en porc.",
     "Il est fort comme un bœuf.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Je voudrais convertir 250 dollars américains contre euros. Est-ce que vous pouviezme montrer d’abord ＿＿＿ d’aujourd’hui ?",
+   "q": "Je voudrais convertir 250 dollars américains contre euros. Est-ce que vous pouviez me montrer d’abord ＿＿＿ d’aujourd’hui ?",
    "o": [
     "les taux d’intérêt",
     "les taux de change",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Nous saurons vous régaler de plateau de fruits de mer suivant les arrivages sur placeou ＿＿＿ uniquement si vous les commandez la veille.",
+   "q": "Nous saurons vous régaler de plateau de fruits de mer suivant les arrivages sur place ou ＿＿＿ uniquement si vous les commandez la veille.",
    "o": [
     "à apporter",
     "à emporter",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Je voudrais acheter ce costume et ces deux chemises, est-ce que vous pouviez mefaire ＿＿＿ ?",
+   "q": "Je voudrais acheter ce costume et ces deux chemises, est-ce que vous pouviez me faire ＿＿＿ ?",
    "o": [
     "un débit",
     "une descente",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Voilà votre chambre. Vous pouvez mettre vos habits et ranger votre valise danscette ＿＿＿ .",
+   "q": "Voilà votre chambre. Vous pouvez mettre vos habits et ranger votre valise dans cette ＿＿＿ .",
    "o": [
     "armoire",
     "miroir",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "« Le billet acheté en ligne est horodaté et nominatif, un document d’identité peutêtre demandé. » Cela veut dire que sur le billet ne peut-on pas trouver quel genred’information ?",
+   "q": "« Le billet acheté en ligne est horodaté et nominatif, un document d’identité peut être demandé. » Cela veut dire que sur le billet ne peut-on pas trouver quel genre d’information ?",
    "o": [
     "L’heure de la visite.",
     "La date de la visite.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "« Le Festival lance un concours ouvert à tous les créateurs de bande dessinée, âgésde 18 ans au moins. » Il s’agit de quel festival ?",
+   "q": "« Le Festival lance un concours ouvert à tous les créateurs de bande dessinée, âgés de 18 ans au moins. » Il s’agit de quel festival ?",
    "o": [
     "Le Festival d’Avignon.",
     "Le Festival d’Angoulême.",

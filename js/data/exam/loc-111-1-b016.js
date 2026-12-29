@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b016'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "假設只有 A 與 B 兩國。如果 A 國採取比 B 國還要緊縮的貨幣政策，則根據購買力平價（purchasing powerparity）理論，在其他條件不變下：",
+   "q": "假設只有 A 與 B 兩國。如果 A 國採取比 B 國還要緊縮的貨幣政策，則根據購買力平價（purchasing power parity）理論，在其他條件不變下：",
    "o": [
     "A 國利率相對於 B 國利率會上升且 A 國貨幣相對於 B 國貨幣會升值",
     "A 國利率相對於 B 國利率會上升且 A 國貨幣相對於 B 國貨幣會貶值",

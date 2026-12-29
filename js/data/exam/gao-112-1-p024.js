@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "此圖示為Penicillin V的結構，請根據掌性（Chirality）規則來判斷標示位置的碳為何者組態（Ror S）？",
+   "q": "此圖示為Penicillin V的結構，請根據掌性（Chirality）規則來判斷標示位置的碳為何者組態（R or S）？",
    "o": [
     "（2S , 5R ,6R）",
     "（2S , 5S , 6R）",

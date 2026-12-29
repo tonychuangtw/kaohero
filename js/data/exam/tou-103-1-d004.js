@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Although the city is relatively untroubled by crime in comparison with other cities, there is now more streetcrime than ＿＿＿ .",
+   "q": "Although the city is relatively untroubled by crime in comparison with other cities, there is now more street crime than ＿＿＿ .",
    "o": [
     "it used to",
     "there used to be",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Travelling by long-distance bus is generally the cheapest way to reach the destination, but spending 12hours on the road is very time- ＿＿＿ .",
+   "q": "Travelling by long-distance bus is generally the cheapest way to reach the destination, but spending 12 hours on the road is very time- ＿＿＿ .",
    "o": [
     "consuming",
     "misleading",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Petronas Twin Towers in Kuala Kumpur are the world’s tallest twin towers. Visitors can see the views ofthe city from the Skybridge as well as from the ＿＿＿ at Level 86.",
+   "q": "Petronas Twin Towers in Kuala Kumpur are the world’s tallest twin towers. Visitors can see the views of the city from the Skybridge as well as from the ＿＿＿ at Level 86.",
    "o": [
     "environment",
     "observatory",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "To take advantage of some good bargains, many consumers choose to become members of warehouse clubsand start to buy things ＿＿＿ .",
+   "q": "To take advantage of some good bargains, many consumers choose to become members of warehouse clubs and start to buy things ＿＿＿ .",
    "o": [
     "at large",
     "in terms",

@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "測量肺氣腫病人之全肺量（TLC），使用氦稀釋法（helium dilution）與使用體箱計（bodybox）相比較，下列敘述何者正確？",
+   "q": "測量肺氣腫病人之全肺量（TLC），使用氦稀釋法（helium dilution）與使用體箱計（body box）相比較，下列敘述何者正確？",
    "o": [
     "氦稀釋法較準",
     "氦稀釋法值大於body box值",

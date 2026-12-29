@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "type": "single",
    "q": "有關虛擬記憶體的敘述，下列何者錯誤？",
    "o": [
-    "使用 Page Table 可以將虛擬記憶體位址的頁碼（page number）轉換成實體位址的頁框碼（framenumber）",
+    "使用 Page Table 可以將虛擬記憶體位址的頁碼（page number）轉換成實體位址的頁框碼（frame number）",
     "Page Table 的內容（或部分內容）可以放在主記憶體",
     "即便某一程式的機械碼大小（code size）超過實體記憶體的總容量，藉由虛擬記憶體的機制，該程式仍可被 CPU 執行",
     "藉由虛擬記憶體的機制，可讓電腦裝更多的 DRAM"

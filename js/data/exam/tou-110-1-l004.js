@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Good afternoon, Miss. Your flight on next Monday has been ＿＿＿ . You need to be at theairport by 10:00.",
+   "q": "Clerk: Good afternoon, Miss. Your flight on next Monday has been ＿＿＿ . You need to be at the airport by 10:00.",
    "o": [
     "repeated",
     "confirmed",

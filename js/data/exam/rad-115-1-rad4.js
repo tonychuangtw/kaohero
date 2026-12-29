@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "當頭部外傷的病人懷疑顱骨骨折時，其頭部電腦斷層影像的窗寬（window width, WW）與窗位（windowlevel, WL）的調整，下列何者較適當？",
+   "q": "當頭部外傷的病人懷疑顱骨骨折時，其頭部電腦斷層影像的窗寬（window width, WW）與窗位（window level, WL）的調整，下列何者較適當？",
    "o": [
     "WW:80、WL:40",
     "WW:2000、WL:600",

@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['tcm-110-2-cmc3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "對於L5神經受損時，測試下列那些肌肉的肌力會受到影響？①脛骨前肌（tibialis anterior muscle） ②伸拇趾長肌（extensor hallucis longus muscle） ③伸趾長肌和短肌（extensor digitorum longus andbrevis muscles） ④臀中肌（gluteus medius muscle）",
+   "q": "對於L5神經受損時，測試下列那些肌肉的肌力會受到影響？①脛骨前肌（tibialis anterior muscle） ②伸拇趾長肌（extensor hallucis longus muscle） ③伸趾長肌和短肌（extensor digitorum longus and brevis muscles） ④臀中肌（gluteus medius muscle）",
    "o": [
     "①②③",
     "②③④",

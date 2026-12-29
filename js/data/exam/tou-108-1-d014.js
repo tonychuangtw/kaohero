@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Sáng nay chúng ta sẽ đến tham quan chùa Phật Quang Sơn, ở đó có tiệm ăn chay. Xin hỏi, trưa naytrong đoàn chúng ta có ai ＿＿＿ ăn chay không ạ, nếu có xin giơ tay để tôi lên danh sách?",
+   "q": "Sáng nay chúng ta sẽ đến tham quan chùa Phật Quang Sơn, ở đó có tiệm ăn chay. Xin hỏi, trưa nay trong đoàn chúng ta có ai ＿＿＿ ăn chay không ạ, nếu có xin giơ tay để tôi lên danh sách?",
    "o": [
     "Đòi hỏi",
     "Đăng ký",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Xin hỏi, nhà hàng này có bán rượu không? Tôi nghe nói rượu Cao Lương của Đài Loan rất nổitiếng, tôi muốn uống ＿＿＿ .",
+   "q": "Xin hỏi, nhà hàng này có bán rượu không? Tôi nghe nói rượu Cao Lương của Đài Loan rất nổi tiếng, tôi muốn uống ＿＿＿ .",
    "o": [
     "Thử",
     "Hết",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "＿＿＿ hôm qua tôi đã thông báo với các bạn sáng nay 8 giờ tàu chạy rồi ＿＿＿ ? Tại sao giờ nàycác bạn vẫn chưa đi?",
+   "q": "＿＿＿ hôm qua tôi đã thông báo với các bạn sáng nay 8 giờ tàu chạy rồi ＿＿＿ ? Tại sao giờ này các bạn vẫn chưa đi?",
    "o": [
     "Chẳng phải…thì",
     "Không…gì cả",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Theo quy định của Chính phủ Đài Loan, nếu du khách nhập cảnh Đài Loan mang theo các sảnphẩm có thịt lợn sẽ bị phạt tiền ＿＿＿ 20,000NT ＿＿＿ 200,000NT.",
+   "q": "Theo quy định của Chính phủ Đài Loan, nếu du khách nhập cảnh Đài Loan mang theo các sản phẩm có thịt lợn sẽ bị phạt tiền ＿＿＿ 20,000NT ＿＿＿ 200,000NT.",
    "o": [
     "Từ…đến",
     "Từ đó…đến nay",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Nếu muốn mua hàng miễn thuế, quý khách có thể ra sân bay mua ở các cửa hàng miễn thuế, hoặclên máy bay mua ＿＿＿",
+   "q": "Nếu muốn mua hàng miễn thuế, quý khách có thể ra sân bay mua ở các cửa hàng miễn thuế, hoặc lên máy bay mua ＿＿＿",
    "o": [
     "Đều đúng",
     "Cũng đúng",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Chú ý, khi ở trên máy bay, nếu muốn yêu cầu tiếp viên hàng không giúp đỡ bất kỳ điều gì, thì hãynhấn nút, không được lớn tiếng gọi. Từ “bất kỳ” trong câu có nghĩa là:",
+   "q": "Chú ý, khi ở trên máy bay, nếu muốn yêu cầu tiếp viên hàng không giúp đỡ bất kỳ điều gì, thì hãy nhấn nút, không được lớn tiếng gọi. Từ “bất kỳ” trong câu có nghĩa là:",
    "o": [
     "Mọi",
     "Bất cần",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Trước đây, theo quy định của chính phủ Đài Loan, du khách Việt Nam muốn đến Đài Loan dulịch, khi làm thủ tục xin visa cần phải chứng minh tài chính mới được cấp visa. Cụm từ “chứngminh tài chính” trong câu nghĩa là:",
+   "q": "Trước đây, theo quy định của chính phủ Đài Loan, du khách Việt Nam muốn đến Đài Loan du lịch, khi làm thủ tục xin visa cần phải chứng minh tài chính mới được cấp visa. Cụm từ “chứng minh tài chính” trong câu nghĩa là:",
    "o": [
     "Đem tiền đến Lãnh sự quán để chứng minh.",
     "Đến Lãnh sự quán xin xác nhận chứng minh tài chính.",
@@ -315,10 +315,10 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "type": "single",
    "q": "Nếu/ ngày mai/ đều/ Hồ Nhật Nguyệt/ không thích/ mọi người/ chúng ta/ tham quan/ đi/ thì/ đi/ tham quan/ núi Ali/ mọi người/ có/ đồng ý/ không?",
    "o": [
-    "Nếu mọi người đều không thích đi ngày mai tham quan Hồ Nhật Nguyệt, thì chúng ta đi thamquan núi Ali. Mọi người có đồng ý không?",
-    "Nếu ngày mai mọi người đều không thích đi tham quan Hồ Nhật Nguyệt, chúng ta thì đi thamquan núi Ali. Mọi người có đồng ý không?",
-    "Nếu ngày mai mọi người đều không thích đi tham quan Hồ Nhật Nguyệt, thì chúng ta đi thamquan núi Ali. Mọi người có đồng ý không?",
-    "Nếu ngày mai mọi người không thích đều đi tham quan Hồ Nhật Nguyệt, thì chúng ta đi thamquan núi Ali. Mọi người có đồng ý không?"
+    "Nếu mọi người đều không thích đi ngày mai tham quan Hồ Nhật Nguyệt, thì chúng ta đi tham quan núi Ali. Mọi người có đồng ý không?",
+    "Nếu ngày mai mọi người đều không thích đi tham quan Hồ Nhật Nguyệt, chúng ta thì đi tham quan núi Ali. Mọi người có đồng ý không?",
+    "Nếu ngày mai mọi người đều không thích đi tham quan Hồ Nhật Nguyệt, thì chúng ta đi tham quan núi Ali. Mọi người có đồng ý không?",
+    "Nếu ngày mai mọi người không thích đều đi tham quan Hồ Nhật Nguyệt, thì chúng ta đi tham quan núi Ali. Mọi người có đồng ý không?"
    ],
    "a": 2,
    "exp": "✅ (C) 正確語序為「Nếu ngày mai mọi người đều không thích đi tham quan Hồ Nhật Nguyệt, thì chúng ta đi tham quan núi Ali.」——時間詞在主語前、「đều」緊貼所修飾的否定謂語、「thì」置於後項句首。\n❌ (A) 「đi ngày mai tham quan」把時間詞插進動詞與受詞之間，切斷了「đi tham quan」這個動詞組。\n❌ (B) 「chúng ta thì đi」的「thì」被放到主語之後，關聯詞應領起整個後項分句。\n❌ (D) 「không thích đều đi」中「đều」位置錯誤，副詞須在否定詞前修飾全體主語。\n📚 出處：越南語假設複句語序與副詞「đều」的位置"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Mỗi khi đi du lịch ở nước ngoài, người Việt thường có tâm lý nhân dịp này mua đồ về dùng vàtặng bạn bè. Cho nên họ thường mua đồ _______ không nghĩ ngợi gì.",
+   "q": "Mỗi khi đi du lịch ở nước ngoài, người Việt thường có tâm lý nhân dịp này mua đồ về dùng và tặng bạn bè. Cho nên họ thường mua đồ _______ không nghĩ ngợi gì.",
    "o": [
     "Xả tiền",
     "Xả hơi",
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Theo/ dự báo/ thời tiết/ sẽ/ sạt lở/ tình trạng/ mưa to/ cả ngày/ ngày mai/ sẽ/ hoãn/ lên/ núi/ chơi/chuyến đi/ ngày mai/ mưa to/ vì/ khi/ sẽ/ nguy hiểm/ xảy ra/ rất/ chúng ta/ do vậy/ ngày mai/ chúngta/ sẽ/ nghỉ ngơi/ ở/ thông cảm/ khách sạn/ rất mong/ quý khách/",
+   "q": "Theo/ dự báo/ thời tiết/ sẽ/ sạt lở/ tình trạng/ mưa to/ cả ngày/ ngày mai/ sẽ/ hoãn/ lên/ núi/ chơi/chuyến đi/ ngày mai/ mưa to/ vì/ khi/ sẽ/ nguy hiểm/ xảy ra/ rất/ chúng ta/ do vậy/ ngày mai/ chúng ta/ sẽ/ nghỉ ngơi/ ở/ thông cảm/ khách sạn/ rất mong/ quý khách/",
    "o": [
-    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơingày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽnghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
-    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta hoãn chuyến lên núi sẽ chơi đingày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽnghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
-    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơingày mai. Vì khi mưa to sẽ xảy ra nguy hiểm tình trạng sạt lở rất. Do vậy, ngày mai chúng ta sẽnghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
-    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơingày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽở nghỉ ngơi khách sạn. Rất mong quý khách thông cảm ."
+    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơi ngày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽ nghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
+    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta hoãn chuyến lên núi sẽ chơi đi ngày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽ nghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
+    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơi ngày mai. Vì khi mưa to sẽ xảy ra nguy hiểm tình trạng sạt lở rất. Do vậy, ngày mai chúng ta sẽ nghỉ ngơi ở khách sạn. Rất mong quý khách thông cảm .",
+    "Theo dự báo thời tiết, ngày mai sẽ mưa to cả ngày. Chúng ta sẽ hoãn chuyến đi lên núi chơi ngày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽ ở nghỉ ngơi khách sạn. Rất mong quý khách thông cảm ."
    ],
    "a": 0,
    "exp": "✅ (A) 正確語序為「…Chúng ta sẽ hoãn chuyến đi lên núi chơi ngày mai. Vì khi mưa to sẽ xảy ra tình trạng sạt lở rất nguy hiểm. Do vậy, ngày mai chúng ta sẽ nghỉ ngơi ở khách sạn.」全段主謂、狀語位置皆合。\n❌ (B) 「hoãn chuyến lên núi sẽ chơi đi」把「sẽ」與「đi」拆散錯置，動詞組破碎。\n❌ (C) 「xảy ra nguy hiểm tình trạng sạt lở rất」把受詞與程度副詞錯置，「rất」懸在句末無所修飾。\n❌ (D) 「sẽ ở nghỉ ngơi khách sạn」介詞「ở」被提到動詞前，應作「nghỉ ngơi ở khách sạn」。\n📚 出處：越南語動詞組與介詞短語語序"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Quý khách chú ý, khi sang Đài Loan du lịch hay công tác, tuyệt đối không được mang theo đồ ănvà trái cây, hay hàng quốc cấm. Nếu phát hiện sẽ bị phạt tiền, hoặc ngồi tù, vì vi phạm luật phápcủa Đài Loan. Từ “tuyệt đối” trong câu có nghĩa là:",
+   "q": "Quý khách chú ý, khi sang Đài Loan du lịch hay công tác, tuyệt đối không được mang theo đồ ăn và trái cây, hay hàng quốc cấm. Nếu phát hiện sẽ bị phạt tiền, hoặc ngồi tù, vì vi phạm luật pháp của Đài Loan. Từ “tuyệt đối” trong câu có nghĩa là:",
    "o": [
     "Tuyệt vời",
     "Nhất nhất",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay, ở tại mỗi ga tàu, bến xe ở Đài Loan đều có tuyến xe buýt chở khách du lịch đến cácđiểm du lịch nổi tiếng, ＿＿＿ việc đi đến các điểm du lịch rất thuận tiện.",
+   "q": "Hiện nay, ở tại mỗi ga tàu, bến xe ở Đài Loan đều có tuyến xe buýt chở khách du lịch đến các điểm du lịch nổi tiếng, ＿＿＿ việc đi đến các điểm du lịch rất thuận tiện.",
    "o": [
     "Đều",
     "Nhưng",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Trong những năm gần đây, số người ăn trầu ở Đài Loan ngày một nhiều, trong số đó chủ yếu lànam giới. Đáng chú ý, hiện nay những người ăn trầu đang có tình trạng trẻ hóa. Cụm từ “nhữngngười ăn trầu đang có tình trạng trẻ hóa” trong câu có nghĩa là:",
+   "q": "Trong những năm gần đây, số người ăn trầu ở Đài Loan ngày một nhiều, trong số đó chủ yếu là nam giới. Đáng chú ý, hiện nay những người ăn trầu đang có tình trạng trẻ hóa. Cụm từ “những người ăn trầu đang có tình trạng trẻ hóa” trong câu có nghĩa là:",
    "o": [
     "Độ tuổi người ăn trầu ngày một trẻ.",
     "Ăn trầu khiến cho người ta đẹp ra.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi Đài Loan thực hiện chính sách mở cửa đón khách du lịch, mỗi ngày có đến hàng nghìn dukhách đến du lịch ở Đài Loan. Cụm từ “Hàng nghìn” trong câu có nghĩa là:",
+   "q": "Sau khi Đài Loan thực hiện chính sách mở cửa đón khách du lịch, mỗi ngày có đến hàng nghìn du khách đến du lịch ở Đài Loan. Cụm từ “Hàng nghìn” trong câu có nghĩa là:",
    "o": [
     "Trăm nghìn",
     "Trăm triệu",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Lễ hội đèn lồng Đài Loan được tổ chức vào dịp ＿＿＿ hàng năm, nơi trưng bày đèn chính thayđổi từng năm theo từng huyện thị.",
+   "q": "Lễ hội đèn lồng Đài Loan được tổ chức vào dịp ＿＿＿ hàng năm, nơi trưng bày đèn chính thay đổi từng năm theo từng huyện thị.",
    "o": [
     "Tết Đoan ngọ",
     "Tết Trung thu",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Nghề hướng dẫn viên du lịch ＿＿＿ được đi du lịch miễn phí nhiều nơi ＿＿＿ cũng có nhiều vấtvả.",
+   "q": "Nghề hướng dẫn viên du lịch ＿＿＿ được đi du lịch miễn phí nhiều nơi ＿＿＿ cũng có nhiều vất vả.",
    "o": [
     "Vừa ... vừa",
     "Đâu ... đấy",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Nhằm ngăn ngừa sự xâm nhập của dịch tả heo Châu Phi, từ ngày 18/12/2018, nghiêm cấm ngườinhập cảnh Đài Loan mang theo các sản phẩm làm từ ＿＿＿ , người vi phạm lần đầu sẽ bị phạt 20vạn Đài tệ.",
+   "q": "Nhằm ngăn ngừa sự xâm nhập của dịch tả heo Châu Phi, từ ngày 18/12/2018, nghiêm cấm người nhập cảnh Đài Loan mang theo các sản phẩm làm từ ＿＿＿ , người vi phạm lần đầu sẽ bị phạt 20 vạn Đài tệ.",
    "o": [
     "Thịt lợn",
     "Thịt cừu",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Đến với nông trường Vũ Lăng, bạn không những có thể cắm trại, mà còn có cơ hội ngắm hoa anhđào vào mùa xuân, ngắm tuyết vào mùa đông mà không cần ＿＿＿ .",
+   "q": "Đến với nông trường Vũ Lăng, bạn không những có thể cắm trại, mà còn có cơ hội ngắm hoa anh đào vào mùa xuân, ngắm tuyết vào mùa đông mà không cần ＿＿＿ .",
    "o": [
     "Đi lên núi",
     "Đi xuống biển",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Khi xuất cảnh khỏi Đài Loan, quý khách không được mang theo quá ＿＿＿ . Nếu vượt quá cầnphải khai báo hải quan trước, nếu không sẽ bị tịch thu.",
+   "q": "Khi xuất cảnh khỏi Đài Loan, quý khách không được mang theo quá ＿＿＿ . Nếu vượt quá cần phải khai báo hải quan trước, nếu không sẽ bị tịch thu.",
    "o": [
     "10 vạn Đài tệ",
     "10 nghìn Đài tệ",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Một gia đình gồm hai người lớn, một trẻ em 12 tuổi và một trẻ em 1,5 tuổi cần có ít nhất bao nhiêutiền để tham gia tour du lịch này?",
+   "q": "Một gia đình gồm hai người lớn, một trẻ em 12 tuổi và một trẻ em 1,5 tuổi cần có ít nhất bao nhiêu tiền để tham gia tour du lịch này?",
    "o": [
     "15 triệu VND",
     "45 triệu VND",

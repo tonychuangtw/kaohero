@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "When staying up studying hard for the exam, she could not help but doze off after her energy hadbeen ＿＿＿ .",
+   "q": "When staying up studying hard for the exam, she could not help but doze off after her energy had been ＿＿＿ .",
    "o": [
     "relieved",
     "exposed",

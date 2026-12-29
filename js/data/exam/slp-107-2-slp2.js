@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者涵蓋於運動言語系統中的下運動神經元之範圍內？①大腦皮質 ②腦神經 ③alpha-motorneuron ④丘腦底核（subthalamic nucleus） ⑤小腦 ⑥gamma-motor neuron",
+   "q": "下列何者涵蓋於運動言語系統中的下運動神經元之範圍內？①大腦皮質 ②腦神經 ③alpha-motor neuron ④丘腦底核（subthalamic nucleus） ⑤小腦 ⑥gamma-motor neuron",
    "o": [
     "①②③",
     "①②⑥",
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "失智症可能是由於某些疾病所造成，當疾病被治癒後，失智症也隨之消失，這樣的情形稱為可逆型失智症（reversible dementia），下列何者屬於可逆型失智症？①甲狀腺機能低下 ②腦部腫瘤 ③路易氏體失智症（dementia with Lewy bodies） ④維他命 B₁₂ 缺乏 ⑤血管型失智症 ⑥皮克氏症（Pick’sdisease） ⑦重金屬中毒 ⑧庫賈氏症（Creutzfeldt-Jakob disease）",
+   "q": "失智症可能是由於某些疾病所造成，當疾病被治癒後，失智症也隨之消失，這樣的情形稱為可逆型失智症（reversible dementia），下列何者屬於可逆型失智症？①甲狀腺機能低下 ②腦部腫瘤 ③路易氏體失智症（dementia with Lewy bodies） ④維他命 B₁₂ 缺乏 ⑤血管型失智症 ⑥皮克氏症（Pick’s disease） ⑦重金屬中毒 ⑧庫賈氏症（Creutzfeldt-Jakob disease）",
    "o": [
     "③④⑥⑧",
     "①④⑦⑧",

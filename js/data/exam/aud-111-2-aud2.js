@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud2'] = {
    "type": "single",
    "q": "臨床上用於評估非器質性聽損（non-organic hearing loss）的指標，下列敘述何者錯誤？",
    "o": [
-    "非對稱型聽損兩耳聽力程度差異大於 50～65 分貝時，注意聽力圖上是否有呈現影子曲線（shadowcurve）",
+    "非對稱型聽損兩耳聽力程度差異大於 50～65 分貝時，注意聽力圖上是否有呈現影子曲線（shadow curve）",
     "聽反射閾值數值是否出現",
     "雙耳聽力程度差異大於 40 分貝可使用 Stenger test",
     "施作 PTA 時，上升法與下降法之間的聽閾差值（ascending-descending gap）相近於感覺神經性聽損者"

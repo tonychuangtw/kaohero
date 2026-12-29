@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-115-1-a021'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Some businessmen prefer buying an existing business to starting from ＿＿＿ , for the latter is like takinga journey into uncharted waters.",
+   "q": "Some businessmen prefer buying an existing business to starting from ＿＿＿ , for the latter is like taking a journey into uncharted waters.",
    "o": [
     "scratch",
     "stance",

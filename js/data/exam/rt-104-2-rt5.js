@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "成人阻塞性肺疾（COPD）患者，其肌肉易發生之變化，下列何者錯誤？①FEV₁功能越差者，其肌肉 type 1 fibers 表現愈多 ②body mass index（BMI）低下的患者，其肌肉細胞凋零的比例增加 ③氧基壓力（oxidative stress）可能是造成肌肉無力重要的原因 ④bodymass index（BMI）比較高或正常的患者，其血清 C-reactive protein（CRP）量比較高",
+   "q": "成人阻塞性肺疾（COPD）患者，其肌肉易發生之變化，下列何者錯誤？①FEV₁功能越差者，其肌肉 type 1 fibers 表現愈多 ②body mass index（BMI）低下的患者，其肌肉細胞凋零的比例增加 ③氧基壓力（oxidative stress）可能是造成肌肉無力重要的原因 ④body mass index（BMI）比較高或正常的患者，其血清 C-reactive protein（CRP）量比較高",
    "o": [
     "僅①②③",
     "僅②③",

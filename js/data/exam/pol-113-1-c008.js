@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Under Taiwanese Criminal Justice System, the police must inform a suspect of his/her rights, including the rightto get a lawyer to advise on when and how to request the prosecutor to investigate the evidence in thesuspect’s ＿＿＿ .",
+   "q": "Under Taiwanese Criminal Justice System, the police must inform a suspect of his/her rights, including the right to get a lawyer to advise on when and how to request the prosecutor to investigate the evidence in the suspect’s ＿＿＿ .",
    "o": [
     "ways",
     "terms",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Customs uses advance information submitted by carriers, freight forwarders or other relevant trade chainpartners to _______ high-risk shipments for examination.",
+   "q": "Customs uses advance information submitted by carriers, freight forwarders or other relevant trade chain partners to _______ high-risk shipments for examination.",
    "o": [
     "widget",
     "target",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Most trading countries, including Taiwan, the United States and India, use the Harmonized System (HS)as the basis of their classifications systems. The first _______ digits of HS codes are a common identifieracross all countries using the HS for that particular good.",
+   "q": "Most trading countries, including Taiwan, the United States and India, use the Harmonized System (HS) as the basis of their classifications systems. The first _______ digits of HS codes are a common identifier across all countries using the HS for that particular good.",
    "o": [
     "4",
     "6",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "A customs _______ is an official document that lists and gives details of goods that are being imported orexported.",
+   "q": "A customs _______ is an official document that lists and gives details of goods that are being imported or exported.",
    "o": [
     "admission",
     "deposition",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "If a qualified importer wants to import cosmetics containing medical or poisonous drugs, whichgovernment agency he needs to apply for a license?",
+   "q": "If a qualified importer wants to import cosmetics containing medical or poisonous drugs, which government agency he needs to apply for a license?",
    "o": [
     "Customs Administration",
     "Bureau of Foreign Trade",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The customs value of imported goods subject to ad valorem duties shall normally be determined andcalculated on the basis of the _______ value.",
+   "q": "The customs value of imported goods subject to ad valorem duties shall normally be determined and calculated on the basis of the _______ value.",
    "o": [
     "reimbursement",
     "selling commission",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Free trade zone means a part of the territory of a Contracting Party where any goods introduced aregenerally regarded, insofar as import duties and taxes are concerned, as being _______ the Customsterritory.",
+   "q": "Free trade zone means a part of the territory of a Contracting Party where any goods introduced are generally regarded, insofar as import duties and taxes are concerned, as being _______ the Customs territory.",
    "o": [
     "central",
     "internal",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Customs can give a notice for post-clearance audit within _______ months commencing from the datefollowing the release of the imports / exports.",
+   "q": "Customs can give a notice for post-clearance audit within _______ months commencing from the date following the release of the imports / exports.",
    "o": [
     "6",
     "4",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "All electronic Customs declaration and supporting documents pertaining to the importation / exportationshall be recorded for at least _______ years following the date on which the goods concerned are released.",
+   "q": "All electronic Customs declaration and supporting documents pertaining to the importation / exportation shall be recorded for at least _______ years following the date on which the goods concerned are released.",
    "o": [
     "5",
     "3",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Imported goods that are found to have been imported at a price less than the normal value of its likeproduct, thereby causing injury to any industry in Taiwan, may be subject to the imposition of _______duty in addition to the customs duty.",
+   "q": "Imported goods that are found to have been imported at a price less than the normal value of its like product, thereby causing injury to any industry in Taiwan, may be subject to the imposition of _______duty in addition to the customs duty.",
    "o": [
     "anti-fraud",
     "anti-dumping",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Customs _______ all mailing goods coming into Taiwan and examines more closely those that may posea threat to the safety of people.",
+   "q": "Customs _______ all mailing goods coming into Taiwan and examines more closely those that may pose a threat to the safety of people.",
    "o": [
     "screens",
     "screams",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "If a trader disagrees with the classification number that is applied to his or her goods, the trader has theright to _______ it under the Customs Act.",
+   "q": "If a trader disagrees with the classification number that is applied to his or her goods, the trader has the right to _______ it under the Customs Act.",
    "o": [
     "record",
     "accord",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s trade _______ system continues to provide robust protection to the domestic industries andworkers against the impacts of unfairly traded imports.",
+   "q": "Taiwan’s trade _______ system continues to provide robust protection to the domestic industries and workers against the impacts of unfairly traded imports.",
    "o": [
     "report",
     "remedy",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Customs may _______ articles suspected of bearing a counterfeit version of a trademark that is registeredwith the national competent authority.",
+   "q": "Customs may _______ articles suspected of bearing a counterfeit version of a trademark that is registered with the national competent authority.",
    "o": [
     "forward",
     "release",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "_______ of paper documents reduces costs and time required for printing and transporting documentsbetween parties.",
+   "q": "_______ of paper documents reduces costs and time required for printing and transporting documents between parties.",
    "o": [
     "Modernization",
     "Digitalization",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "In determining the Customs value of imported goods, which of the following rules is NOT specified inthe Customs Act?",
+   "q": "In determining the Customs value of imported goods, which of the following rules is NOT specified in the Customs Act?",
    "o": [
     "Computed value",
     "Residual value",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "According to the Act for the Establishment and Management of Free Trade Zones, which of the followingactivities is NOT allowed within a free trade zone?",
+   "q": "According to the Act for the Establishment and Management of Free Trade Zones, which of the following activities is NOT allowed within a free trade zone?",
    "o": [
     "Applying for authorization to use the monthly consolidated declaration",
     "Applying for transporting duty-free goods out of the free trade zone for exhibition",
@@ -331,8 +331,8 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "o": [
     "The bonded warehouse can cease operations without prior approval from the Customs.",
     "Customs may inspect the goods stored in the bonded warehouse when necessary.",
-    "The private bonded warehouses can be used for the storage of goods other than those owned by thewarehouse proprietors.",
-    "Bonded warehouse proprietors are not required to maintain inventory records of the merchandisereceived in the warehouse."
+    "The private bonded warehouses can be used for the storage of goods other than those owned by the warehouse proprietors.",
+    "Bonded warehouse proprietors are not required to maintain inventory records of the merchandise received in the warehouse."
    ],
    "a": 1,
    "exp": "✅ (B) 依保稅倉庫設立及管理辦法規定，海關於必要時得隨時派員查驗保稅倉庫所存儲之貨物（inspect the goods stored in the bonded warehouse），故本項敘述正確。\n❌ (A) 保稅倉庫欲停止營業須事前向海關申請核准並妥善處理庫存保稅貨物，不得未經核准擅自停業。\n❌ (C) 自用保稅倉庫（private bonded warehouses）專供存儲其自有之貨物，不得存儲非屬倉庫業者所有之貨物。\n❌ (D) 保稅倉庫業者依法必須設立帳冊並詳實登錄進倉與出倉貨物之存貨紀錄，供海關稽核。\n📚 出處：保稅倉庫設立及管理辦法－保稅倉庫營運與海關監管"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "According to the Customs Import Tariff of the Republic of China, the _______ of duty rates shall applyto goods imported from WTO members.",
+   "q": "According to the Customs Import Tariff of the Republic of China, the _______ of duty rates shall apply to goods imported from WTO members.",
    "o": [
     "first column (Column I)",
     "second column (Column II)",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Prior to importation, the duty-payer or the duty-payer’s agent may apply to Customs for _______ tariffclassification rulings of the goods and Customs shall reply in writing.",
+   "q": "Prior to importation, the duty-payer or the duty-payer’s agent may apply to Customs for _______ tariff classification rulings of the goods and Customs shall reply in writing.",
    "o": [
     "advance",
     "advertise",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The implementation of tariff _______ allows a pre-determined quantity of a product to be imported atlower import duty rates than the duty rate normally available for that product.",
+   "q": "The implementation of tariff _______ allows a pre-determined quantity of a product to be imported at lower import duty rates than the duty rate normally available for that product.",
    "o": [
     "quality",
     "quantity",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In the case where the import duty is not paid within the prescribed time limit, a _______ fee shall be leviedat the rate of 0.05 percent of the amount of duty per day beginning from the date following that on whichthe time limit for duty payment expires.",
+   "q": "In the case where the import duty is not paid within the prescribed time limit, a _______ fee shall be levied at the rate of 0.05 percent of the amount of duty per day beginning from the date following that on which the time limit for duty payment expires.",
    "o": [
     "delinquent",
     "transaction",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Customs clearance has been prioritized to facilitate the cross-border movement of _______ goods tominimize the overall impact of COVID-19 pandemic.",
+   "q": "Customs clearance has been prioritized to facilitate the cross-border movement of _______ goods to minimize the overall impact of COVID-19 pandemic.",
    "o": [
     "counterfeit",
     "dangerous",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "An economic operator with Authorized Economic Operator (AEO) status granted by Customs is entitledto more _______ than other economic operators in respect of customs controls, including fewer physicalor document-based controls.",
+   "q": "An economic operator with Authorized Economic Operator (AEO) status granted by Customs is entitled to more _______ than other economic operators in respect of customs controls, including fewer physical or document-based controls.",
    "o": [
     "financial analysis",
     "favorable treatment",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The taxpayer of imported taxable tobacco and alcohol products shall declare and pay tobacco or alcoholtax as well as the health and welfare _______ to the Customs at the time of importation.",
+   "q": "The taxpayer of imported taxable tobacco and alcohol products shall declare and pay tobacco or alcohol tax as well as the health and welfare _______ to the Customs at the time of importation.",
    "o": [
     "salvage",
     "savings",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Customs promotes the Real-Name _______ System to accelerate clearance of express consignments andsecure personal information.",
+   "q": "Customs promotes the Real-Name _______ System to accelerate clearance of express consignments and secure personal information.",
    "o": [
     "Authentication",
     "Automobile",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "African _______ fever is a severe viral disease affecting domestic and wild pigs. Travelers are remindednot to bring pork and pork products from those affected regions into Taiwan.",
+   "q": "African _______ fever is a severe viral disease affecting domestic and wild pigs. Travelers are reminded not to bring pork and pork products from those affected regions into Taiwan.",
    "o": [
     "poultry",
     "primate",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The duties or taxes paid on raw materials for manufacturing a commodity can be _______ upon the exportof that commodity.",
+   "q": "The duties or taxes paid on raw materials for manufacturing a commodity can be _______ upon the export of that commodity.",
    "o": [
     "rechargeable",
     "recyclable",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "If an offense subject to the imposition of a fine pursuant to the Customs Anti-smuggling Act is minor bynature, the fine may be reduced or _______.",
+   "q": "If an offense subject to the imposition of a fine pursuant to the Customs Anti-smuggling Act is minor by nature, the fine may be reduced or _______.",
    "o": [
     "raised",
     "reinforced",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['cbr-110-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "When goods liable to ad valorem duty are imported into the Republic of China, the foreign currency pricesfor those goods shall be conversed into _______ using the exchange rates published regularly by theCustoms Administration.",
+   "q": "When goods liable to ad valorem duty are imported into the Republic of China, the foreign currency prices for those goods shall be conversed into _______ using the exchange rates published regularly by the Customs Administration.",
    "o": [
     "U.S. Dollar",
     "Chinese Yuan Renminbi",

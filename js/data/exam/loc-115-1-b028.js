@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b028'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一場暴風雨摧毀數家工廠，造成資本存量減少。假設資本與勞動具生產要素互補（complements inproduction），此一事件會造成：",
+   "q": "一場暴風雨摧毀數家工廠，造成資本存量減少。假設資本與勞動具生產要素互補（complements in production），此一事件會造成：",
    "o": [
     "工資與資本租用價格雙雙下跌",
     "工資與資本租用價格雙雙上升",

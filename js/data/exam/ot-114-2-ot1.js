@@ -992,9 +992,9 @@ window.APP_EXAM_PAPERS['ot-114-2-ot1'] = {
    "q": "下列關於大腦皮質語言相關區域的敘述，何者最適當？",
    "o": [
     "布洛卡區（Broca's area）通過內囊（Internal capsule）投射到韋尼克區（Wernicke's area）",
-    "布洛卡區（Broca's area）通過顳束（Temporal fasciculus）投射到韋尼克區（Wernicke'sarea）",
+    "布洛卡區（Broca's area）通過顳束（Temporal fasciculus）投射到韋尼克區（Wernicke's area）",
     "韋尼克區（Wernicke's area）通過胼胝體（Corpus callosum）投射到布洛卡區（Broca's area）",
-    "韋尼克區（Wernicke's area）通過弓狀束（Arcuate fasciculus）投射到布洛卡區（Broca'sarea）"
+    "韋尼克區（Wernicke's area）通過弓狀束（Arcuate fasciculus）投射到布洛卡區（Broca's area）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：韋尼克區位於顳葉後上方，負責語言理解；布洛卡區位於額葉，負責語言表達。兩者以弓狀束（arcuate fasciculus）相連，將理解後的訊息傳至布洛卡區以產生語言。\n❌ (A) 內囊為皮質與腦幹、脊髓間上下行纖維束，不連接大腦皮質語言區。\n❌ (B) 顳束（temporal fasciculus）非標準解剖名稱，語言區間連結為弓狀束。\n❌ (C) 胼胝體連接左右大腦半球對稱區域，韋尼克區與布洛卡區同側，不需經胼胝體。\n📚 出處：Bear《Neuroscience: Exploring the Brain》語言區與弓狀束章節。"

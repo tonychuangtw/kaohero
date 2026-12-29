@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Sie erklimmen mit Ihrer Reisegruppe den Yushan (玉山, 3952m). Helmut stellt erstaunt fest: „Derist ja fast 1000 Meter _____ als die Zugspitze (2962m)!“",
+   "q": "Sie erklimmen mit Ihrer Reisegruppe den Yushan (玉山, 3952m). Helmut stellt erstaunt fest: „Der ist ja fast 1000 Meter _____ als die Zugspitze (2962m)!“",
    "o": [
     "kleiner",
     "länger",

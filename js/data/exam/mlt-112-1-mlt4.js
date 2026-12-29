@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "o": [
     "HLA-DP, DQ, DR：alpha beta T細胞（αβ T cells）",
     "HLA-A, B, C：alpha delta T細胞（αδ T cells）",
-    "第一型組織相容相關鏈蛋白A（MHC class I chain-related protein A, MICA）：gamma delta T細胞（γδ Tcells）",
+    "第一型組織相容相關鏈蛋白A（MHC class I chain-related protein A, MICA）：gamma delta T細胞（γδ T cells）",
     "第一型組織相容相關鏈蛋白A（MHC class I chain-related protein A, MICA）：樹突細胞（dendritic cells, DC）"
    ],
    "a": 2,

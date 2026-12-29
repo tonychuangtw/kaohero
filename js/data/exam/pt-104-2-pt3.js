@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "肘上義肢（above-elbow prosthesis）的控制系統（control system）中，其交叉點（crosspoint）的最佳位置為何？",
+   "q": "肘上義肢（above-elbow prosthesis）的控制系統（control system）中，其交叉點（cross point）的最佳位置為何？",
    "o": [
     "第七頸椎下方且稍靠健側",
     "第一胸椎下方且稍靠健側",

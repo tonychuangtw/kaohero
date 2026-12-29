@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "就口腔疾病之預防層級來說，下列何者是三段預防 （tertiary prevention）？①二級窩洞（class IIcavity）之填補 ②定期保健之牙結石刮除 ③治療牙周囊袋（4~6 mm深度）之牙結石刮除 ④根管治療",
+   "q": "就口腔疾病之預防層級來說，下列何者是三段預防 （tertiary prevention）？①二級窩洞（class II cavity）之填補 ②定期保健之牙結石刮除 ③治療牙周囊袋（4~6 mm深度）之牙結石刮除 ④根管治療",
    "o": [
     "①②③",
     "①②④",

@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "There is a fire in a multi-room building. You have been instructed to help stop the spread of the fire. What shouldyou do?",
+   "q": "There is a fire in a multi-room building. You have been instructed to help stop the spread of the fire. What should you do?",
    "o": [
     "Break all of the windows.",
     "Open all of the windows.",

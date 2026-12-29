@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些表現有助於診斷甲狀腺眼病（thyroid eye disease）？①眼瞼水腫（lid swelling） ②眼瞼下垂（lidptosis） ③凸眼（axial proptosis）",
+   "q": "下列那些表現有助於診斷甲狀腺眼病（thyroid eye disease）？①眼瞼水腫（lid swelling） ②眼瞼下垂（lid ptosis） ③凸眼（axial proptosis）",
    "o": [
     "僅①②",
     "僅②③",

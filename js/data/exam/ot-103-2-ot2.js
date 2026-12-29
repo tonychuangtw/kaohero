@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Margo Holm學者於2000年呼籲臨床從業人員應秉持把正確的事做對（doing the right thingsright）的精神，以作為治療推理的依據，這是符合現代職能治療何種方針？",
+   "q": "Margo Holm學者於2000年呼籲臨床從業人員應秉持把正確的事做對（doing the right things right）的精神，以作為治療推理的依據，這是符合現代職能治療何種方針？",
    "o": [
     "以個案為中心（client-centered）",
     "以文化相關（culturally relevant）",

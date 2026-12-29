@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於跗骨隧道症候群（tarsal tunnel syndrome），下列敘述那些正確？①脛神經（tibialnerve）受到壓迫 ②腳背會有感覺異常的現象 ③在跗骨隧道會有Tinel sign ④承重活動通常會使症狀惡化",
+   "q": "關於跗骨隧道症候群（tarsal tunnel syndrome），下列敘述那些正確？①脛神經（tibial nerve）受到壓迫 ②腳背會有感覺異常的現象 ③在跗骨隧道會有Tinel sign ④承重活動通常會使症狀惡化",
    "o": [
     "僅①②",
     "僅②③④",

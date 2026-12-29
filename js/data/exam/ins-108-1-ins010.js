@@ -92,9 +92,9 @@ window.APP_EXAM_PAPERS['ins-108-1-ins010'] = {
    "q": "火災保險核保時所經常使用的 COPE 模型，是代表下列何者？",
    "o": [
     "保單條件（Conditions）、疏漏（Omissions）、危險事故（Perils）、除外事項（Exclusions）",
-    "建物等級（Constructions）、使用性質（Occupancy）、防護（Protection）、外部環境（ExternalExposure）",
+    "建物等級（Constructions）、使用性質（Occupancy）、防護（Protection）、外部環境（External Exposure）",
     "故意隱匿（Concealment）、疏漏（Omissions）、防護（Protection）、除外事項（Exclusions）",
-    "建物等級（Construction）、使用性質（Occupancy）、危險事故（Perils）、外部環境（ExternalExposure）"
+    "建物等級（Construction）、使用性質（Occupancy）、危險事故（Perils）、外部環境（External Exposure）"
    ],
    "a": 1,
    "exp": "✅ (B) 火災保險核保常用之COPE模型分別代表建物等級／構造（Construction）、使用性質（Occupancy）、防護條件（Protection）與外部環境（External Exposure）。\n❌ (A) 保單條件、疏漏、危險事故與除外事項係契約條款內容，非火險核保COPE要素。\n❌ (C) 故意隱匿、疏漏與除外事項非COPE模型要素，僅防護一項符合。\n❌ (D) P代表防護（Protection）而非危險事故（Perils）。\n📚 出處：財產保險經營－火災保險核保（COPE模型）"

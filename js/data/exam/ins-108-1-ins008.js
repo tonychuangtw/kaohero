@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ins-108-1-ins008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "國際貨物買賣契約當事人，於買賣契約約定貿易條件為「船上交貨條件（Free on Board,FOB）」，下列敘述何者正確？",
+   "q": "國際貨物買賣契約當事人，於買賣契約約定貿易條件為「船上交貨條件（Free on Board, FOB）」，下列敘述何者正確？",
    "o": [
     "由出賣人洽訂貨物保險契約",
     "由買受人履行保險法契約據實說明義務",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['ins-108-1-ins008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "保險契約得以分類為損失補償保險（Indemnity insurance）及定額給付保險（Fixed amountinsurance），其區分的標準為何？",
+   "q": "保險契約得以分類為損失補償保險（Indemnity insurance）及定額給付保險（Fixed amount insurance），其區分的標準為何？",
    "o": [
     "保險價值（Insurable value）可否客觀衡量",
     "保險費可否客觀衡量",

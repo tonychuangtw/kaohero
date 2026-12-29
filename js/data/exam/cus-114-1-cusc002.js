@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusc002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "政府提供的各種財貨或服務中，下列何者屬於純「公共財」（publicgoods）？",
+   "q": "政府提供的各種財貨或服務中，下列何者屬於純「公共財」（public goods）？",
    "o": [
     "大眾捷運",
     "治安維護",

@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['geo-113-1-geo004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "假設有如下圖之預定進度之對應預算 BCWS（Budgeted Cost of Work Scheduled）、實際進度之對應預算 BCWP（Budgeted Cost of Work Performed）及實際進度之發生成本 ACWP（ActualCost of Work Performed）工程績效評估管制現況，下列敘述何者正確？BCWSACWPBCWP",
+   "q": "假設有如下圖之預定進度之對應預算 BCWS（Budgeted Cost of Work Scheduled）、實際進度之對應預算 BCWP（Budgeted Cost of Work Performed）及實際進度之發生成本 ACWP（Actual Cost of Work Performed）工程績效評估管制現況，下列敘述何者正確？BCWSACWPBCWP",
    "o": [
     "目前進度績效指標 SPI 小於 1 且成本績效指標 CPI 大於 1",
     "目前進度落後且成本超支",

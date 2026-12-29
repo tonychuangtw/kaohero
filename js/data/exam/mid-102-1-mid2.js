@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mid-102-1-mid2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "臨終病患多出現下列那幾種呼吸型態？①陳施氏呼吸（Cheyne-Stoke respiration） ②庫斯莫爾式呼吸（Kussmal’s respiration） ③喟嘆式呼吸（sighing respiration） ④臨終嘎聲（deathrattle）",
+   "q": "臨終病患多出現下列那幾種呼吸型態？①陳施氏呼吸（Cheyne-Stoke respiration） ②庫斯莫爾式呼吸（Kussmal’s respiration） ③喟嘆式呼吸（sighing respiration） ④臨終嘎聲（death rattle）",
    "o": [
     "①②③",
     "①②④",

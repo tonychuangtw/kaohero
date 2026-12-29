@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "根據我國輻射醫療曝露品質保證標準之規定，水假體影像CT值準確度及假影評估（water CTnumber accuracy and artifact evaluation）應該多久實行一次？",
+   "q": "根據我國輻射醫療曝露品質保證標準之規定，水假體影像CT值準確度及假影評估（water CT number accuracy and artifact evaluation）應該多久實行一次？",
    "o": [
     "每半年",
     "每季",

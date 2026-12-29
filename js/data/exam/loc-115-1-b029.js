@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-115-1-b029'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "We saw several ＿＿＿ works by Claude Monet at the exhibition, including Impression, Sunrise andBridge over a Pond of Water Lilies.",
+   "q": "We saw several ＿＿＿ works by Claude Monet at the exhibition, including Impression, Sunrise and Bridge over a Pond of Water Lilies.",
    "o": [
     "deficient",
     "evident",

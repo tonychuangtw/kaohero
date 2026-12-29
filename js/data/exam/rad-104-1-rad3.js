@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "CR（computed radiography）中之消光裝置是利用何種作用機制，移除影像板（imageplate）上之潛像？",
+   "q": "CR（computed radiography）中之消光裝置是利用何種作用機制，移除影像板（image plate）上之潛像？",
    "o": [
     "利用He-Ne雷射照射",
     "利用強光照射",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "After the declaration has been verified with the ＿＿＿ , it will be classified into one of the three clearance modes,C1, C2, or C3.",
+   "q": "After the declaration has been verified with the ＿＿＿ , it will be classified into one of the three clearance modes, C1, C2, or C3.",
    "o": [
     "packing list",
     "certificate of origin",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The major procedures for import clearance include data transmission, cargo examination, classificationand ＿＿＿ , duty payment, and release.",
+   "q": "The major procedures for import clearance include data transmission, cargo examination, classification and ＿＿＿ , duty payment, and release.",
    "o": [
     "investigation",
     "valuation",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Advance ＿＿＿ system allows importer and other related parties to make an inquiry to Customs for tariffclassification.",
+   "q": "Advance ＿＿＿ system allows importer and other related parties to make an inquiry to Customs for tariff classification.",
    "o": [
     "valuation",
     "release",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The Customs’ Single Window is used to ＿＿＿ clearance, as well as to provide prompt querying and analyticalfunctions.",
+   "q": "The Customs’ Single Window is used to ＿＿＿ clearance, as well as to provide prompt querying and analytical functions.",
    "o": [
     "expedite",
     "cancel",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Customs risk management is a key element to implementing effective Customs controls whilefacilitating ＿＿＿ trade.",
+   "q": "Customs risk management is a key element to implementing effective Customs controls while facilitating ＿＿＿ trade.",
    "o": [
     "unfair",
     "illicit",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A distribution center engaged in international trade often ＿＿＿ goods ordered from multiple suppliers andsends them to an overseas buyer.",
+   "q": "A distribution center engaged in international trade often ＿＿＿ goods ordered from multiple suppliers and sends them to an overseas buyer.",
    "o": [
     "blocks",
     "prohibits",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "In a trading environment where participants largely self-regulate, Customs authorities ensures compliancethrough pre and post clearance monitoring and ＿＿＿ activities that are proportionate to the level of risk.",
+   "q": "In a trading environment where participants largely self-regulate, Customs authorities ensures compliance through pre and post clearance monitoring and ＿＿＿ activities that are proportionate to the level of risk.",
    "o": [
     "intervention",
     "political",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 30 of ROC Customs Act, the transaction value shall not be used as the basis fordetermining and calculating the Customs value of imported goods where the buyer and seller are ＿＿＿ andsuch relationship influences the value.",
+   "q": "According to Article 30 of ROC Customs Act, the transaction value shall not be used as the basis for determining and calculating the Customs value of imported goods where the buyer and seller are ＿＿＿ andsuch relationship influences the value.",
    "o": [
     "related",
     "antagonized",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Where Customs broker continues to commit the same offense after three ＿＿＿ penalties being imposed,Customs may either suspend its license for a maximum period of six months or abolish the license.",
+   "q": "Where Customs broker continues to commit the same offense after three ＿＿＿ penalties being imposed, Customs may either suspend its license for a maximum period of six months or abolish the license.",
    "o": [
     "circumventing",
     "consecutive",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Customs authorities often carry out post clearance audits to identify possible ＿＿＿ , such as under-valuations,misclassifications, false declarations of origin, etc.",
+   "q": "Customs authorities often carry out post clearance audits to identify possible ＿＿＿ , such as under-valuations, misclassifications, false declarations of origin, etc.",
    "o": [
     "authenticity",
     "irregularities",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Nowadays, the Customs’ responsibilities are not only to collect revenue but also to protect our people,particularly teenagers, from the ravages of drug ＿＿＿ through its interdiction efforts.",
+   "q": "Nowadays, the Customs’ responsibilities are not only to collect revenue but also to protect our people, particularly teenagers, from the ravages of drug ＿＿＿ through its interdiction efforts.",
    "o": [
     "abuse",
     "allergy",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The royalties and license fees, related to the goods paid by the ＿＿＿ as a condition of the sale of the goods,shall be added into the Customs value, provided that such an amount is not included in the transaction value ofthe imported goods.",
+   "q": "The royalties and license fees, related to the goods paid by the ＿＿＿ as a condition of the sale of the goods, shall be added into the Customs value, provided that such an amount is not included in the transaction value of the imported goods.",
    "o": [
     "buyer",
     "seller",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Seizures and other ＿＿＿ measures are everyday occurrences for all Customs administrations committed todetecting and preventing illicit trade.",
+   "q": "Seizures and other ＿＿＿ measures are everyday occurrences for all Customs administrations committed to detecting and preventing illicit trade.",
    "o": [
     "encouragement",
     "enforcement",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "To accelerate industrial development and accommodate domestic supply and demand, Customs has implementedmeasures of reduction or exemption of tariffs on industrial raw materials and ＿＿＿ reduced tariffs on staplegoods and daily necessities.",
+   "q": "To accelerate industrial development and accommodate domestic supply and demand, Customs has implemented measures of reduction or exemption of tariffs on industrial raw materials and ＿＿＿ reduced tariffs on staple goods and daily necessities.",
    "o": [
     "conditionally",
     "randomly",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Besides taking samples of goods, Customs may also ask the declarant to present additional documents in orderto ＿＿＿ the accuracy of the description of the goods as shown in the declaration.",
+   "q": "Besides taking samples of goods, Customs may also ask the declarant to present additional documents in order to ＿＿＿ the accuracy of the description of the goods as shown in the declaration.",
    "o": [
     "verify",
     "fabricate",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "As ＿＿＿ delivery items generally require immediate release, the Customs clearance processes can affect speedand reliability of delivery.",
+   "q": "As ＿＿＿ delivery items generally require immediate release, the Customs clearance processes can affect speed and reliability of delivery.",
    "o": [
     "ordinary",
     "illicit",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "When goods have been exported, the person concerned may, through the ＿＿＿ procedure, ask for a total orpartial refund in respect of Customs duties and taxes charged on imported materials used in the production ofthose goods.",
+   "q": "When goods have been exported, the person concerned may, through the ＿＿＿ procedure, ask for a total or partial refund in respect of Customs duties and taxes charged on imported materials used in the production of those goods.",
    "o": [
     "transit",
     "lobby",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "It is recognized by most countries that clear and ＿＿＿ rules of origin and their application facilitate the flow ofinternational trade.",
+   "q": "It is recognized by most countries that clear and ＿＿＿ rules of origin and their application facilitate the flow of international trade.",
    "o": [
     "inconsistent",
     "arbitrary",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The international wildlife trade is regulated by the Convention on International Trade in ＿＿＿ Species of WildFauna and Flora (CITES).",
+   "q": "The international wildlife trade is regulated by the Convention on International Trade in ＿＿＿ Species of Wild Fauna and Flora (CITES).",
    "o": [
     "Entitled",
     "Entrusted",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "For ＿＿＿ Customs clearance processes, the format of the electronically lodged goods declaration shall bebased on international standards for electronic information exchange.",
+   "q": "For ＿＿＿ Customs clearance processes, the format of the electronically lodged goods declaration shall be based on international standards for electronic information exchange.",
    "o": [
     "extending",
     "automated",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Prior to ＿＿＿ , the duty-payer or the duty-payer’s agent may apply to Customs for an advance origin ruling ofspecific imported goods and Customs shall reply in writing.",
+   "q": "Prior to ＿＿＿ , the duty-payer or the duty-payer’s agent may apply to Customs for an advance origin ruling of specific imported goods and Customs shall reply in writing.",
    "o": [
     "exportation",
     "importation",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The Customs is promoting the ＿＿＿ operation of the submission of required documents for import/exportdeclaration to simplify Customs procedures and save trade cost for stakeholders.",
+   "q": "The Customs is promoting the ＿＿＿ operation of the submission of required documents for import/export declaration to simplify Customs procedures and save trade cost for stakeholders.",
    "o": [
     "excessive",
     "paperless",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "If the duty-payer is not satisfied with the decision of the Customs on tariff classification or Customs value, he orshe may file with the Customs in the prescribed form to request a review of the case, prior to filing an ＿＿＿ oradministrative remedy.",
+   "q": "If the duty-payer is not satisfied with the decision of the Customs on tariff classification or Customs value, he or she may file with the Customs in the prescribed form to request a review of the case, prior to filing an ＿＿＿ oradministrative remedy.",
    "o": [
     "appeal",
     "approval",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['cbr-106-1-cbr001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "To encourage private support and donation to government agencies for holding international athletic contest,importation of necessary sports equipment or supplies are to be ＿＿＿ from import duties whereas the Ministryof Education has so certified.",
+   "q": "To encourage private support and donation to government agencies for holding international athletic contest, importation of necessary sports equipment or supplies are to be ＿＿＿ from import duties whereas the Ministry of Education has so certified.",
    "o": [
     "collected",
     "included",

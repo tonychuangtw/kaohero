@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['psy-104-2-psya005'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5，下列何種雙相情緒及其相關障礙症的發作（episode）較不適用特別註明緊張性特徵（specifywith catatonia）？",
+   "q": "根據 DSM-5，下列何種雙相情緒及其相關障礙症的發作（episode）較不適用特別註明緊張性特徵（specify with catatonia）？",
    "o": [
     "第一型雙相情緒障礙症，最近一次屬躁狂發作",
     "第一型雙相情緒障礙症，最近一次屬憂鬱發作",
