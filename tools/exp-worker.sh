@@ -310,6 +310,10 @@ claim() {   # $1=pid；認領成功回 0
   fi
   echo $$ > "$c/owner"; MYCLAIMS+=("$c")
 }
+# 同一卷 6 小時內失敗 3 次先擱置，換別卷寫（12/29 codex 額度滿時 arc-113 一卷被連打 178 次）
+note_fail() { printf '%s\n' "$1" >> "$FAILED"; echo "$(date +%s) $1" >> "$FAILED.ts"
+  shelved "$1" && log "$1 6 小時內失敗 3 次，先擱置 6 小時"; return 0; }
+shelved() { [ -f "$FAILED.ts" ] && awk -v t=$(( $(date +%s) - 21600 )) -v p="$1" '$1>t && $2==p {n++} END {exit !(n>=3)}' "$FAILED.ts"; }
 can_mix() { [ "$1" -lt 6 ] && [[ "$ENGINE" = claude || "$ENGINE" = codex || "$ENGINE" = agy ]] && ! grep -qxF "$2" "$NOMIX" 2>/dev/null; }
 
 while :; do
@@ -321,16 +325,18 @@ while :; do
     [ "${n1:-0}" -gt 0 ] 2>/dev/null || { log "$ONE_PID 沒有待寫題"; break; }
     line="$ONE_PID $n1 $(node -e "global.window={};require('./js/data/exam/$ONE_PID.js');console.log(window.APP_EXAM_PAPERS['$ONE_PID'].title)")"
   else
-    [ "${#MYCLAIMS[@]}" -gt 0 ] && rm -rf "${MYCLAIMS[@]}"; MYCLAIMS=(); line=""; PIDS=(); mixn=0
+    [ "${#MYCLAIMS[@]}" -gt 0 ] && rm -rf "${MYCLAIMS[@]}"; MYCLAIMS=(); line=""; PIDS=(); mixn=0; shelf=""
     mkdir -p "$CLAIMS"; node tools/exp-next.js --match "$MATCH" > "$T/next.txt" 2>/dev/null
     while read -r cp cn ct; do
       [ -n "$cp" ] || continue
       if [ -n "$line" ]; then can_mix "$cn" "$cp" && [ $((mixn+cn)) -le "$MIX_Q" ] || continue; fi
+      shelved "$cp" && { shelf="$shelf $cp"; continue; }
       claim "$cp" || continue
       PIDS+=("$cp"); mixn=$((mixn+cn)); [ -n "$line" ] || line="$cp $cn $ct"
       can_mix "$cn" "$cp" && [ "$mixn" -lt "$MIX_Q" ] || break
     done < "$T/next.txt"
   fi
+  [ -z "$line" ] && [ -n "$shelf" ] && { log "只剩擱置中的卷：$shelf"; report_warn "shelf" "⚠️ $(now) 詳解 worker 收工：剩下的卷 6 小時內都失敗 3 次，先擱置：$shelf"; break; }
   [ -n "$line" ] || { log "範圍 $MATCH 已無待寫卷"; report_progress "詳解批次完成（範圍 ${MATCH} 已無待寫卷）"; break; }
   pid=${line%% *}; rest=${line#* }; n_todo=${rest%% *}; title=${rest#* }
   [ -n "$ONE_PID" ] && PIDS=("$pid")
@@ -351,11 +357,10 @@ while :; do
   # 法條題：把題目引到的現行條文附進 prompt（2026-12-11 夜檢，E7）——模型憑記憶寫的條號常是錯的。
   # 0 token（本機 pickle），上限 24000 字免得法規題整卷灌爆 context；沒引到法條就是空的
   : > "$T/law.txt"
-  if grep -qE '第\s*[0-9０-９一二三四五六七八九十]+\s*(條|-)' "$T/q.txt"; then
-    { printf '=== 現行條文（全國法規資料庫原文，出處與條號照這裡寫）===\n'
-      timeout 120 python3 tools/law.py --cited --max 24000 < "$T/q.txt" 2>/dev/null; } > "$T/law.txt"
-    [ "$(wc -c < "$T/law.txt")" -lt 120 ] && : > "$T/law.txt"
-  fi
+  # 題目多半不寫條號（保險 9,000 題只有 388 題有），改成每題另附最像的條文；固定附的法規在 law-fixed.json、
+  # 一次影響很多題的修法寫在 law-notes.json（12/30 夜檢）
+  law_n=$(timeout 120 python3 tools/law.py --for "${PIDS[@]:-$pid}" --max 24000 < "$T/q.txt" 2>>"$T/err.txt")
+  [ "${#law_n}" -gt 40 ] && printf '=== 現行條文（全國法規資料庫原文，出處與條號照這裡寫；有些是程式依題目挑的相近條文，不相關就不要引）===\n%s\n' "$law_n" > "$T/law.txt"
   sed -e "s|__ROOT__|$P_ROOT|g" -e "s|__PID__|$pid|g" -e "s|__T__|$P_T|g" tools/exp-prompt.md | sed -e "/__LAWS__/{r $T/law.txt" -e 'd}' -e "/__QUESTIONS__/{r $T/q.txt" -e 'd}' > "$T/prompt.md"
   # 回合上限：沒圖 1（一則回覆寫兩個檔）、有圖 2（先一次 Read 全部圖）；同一卷連續第二次不設限
   MAXT=1; grep -q '圖檔：' "$T/q.txt" && MAXT=2; [ "$first" = "$prev_pid" ] && MAXT=""; prev_pid="$first"
@@ -407,7 +412,7 @@ PY
     why=$(err_reason "$T/err.txt" "模型沒寫 patch/skip（rc=$rc）")
     log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）${why}"
     fails=$((fails+1)); consec_fail=$((consec_fail+1))
-    if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
+    if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else note_fail "$pid"; fi
     [ "$consec_fail" -ge 3 ] && { report_warn "nopatch" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷失敗（最後 $pid），先停。原因：${why}"; break; }
     [ "$ONCE" = 1 ] && break; continue
   fi
@@ -425,7 +430,7 @@ PY
     if ! node tools/set-exp.js "$T/patch.json" > "$T/chk.txt" 2>&1; then
       why=$(head -2 "$T/chk.txt" 2>/dev/null | tr '\n' ' ' | cut -c1-160)
       log "$pid 失敗：格式兩次不過 ${why}"
-      fails=$((fails+1)); consec_fail=$((consec_fail+1)); printf '%s\n' "$pid" >> "$FAILED"
+      fails=$((fails+1)); consec_fail=$((consec_fail+1)); note_fail "$pid"
       [ "$consec_fail" -ge 3 ] && { report_warn "fmt" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷格式驗證不過（最後 $pid），先停。原因：${why:-格式驗證失敗}"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi
@@ -450,7 +455,7 @@ PY
       for p in "${PIDS[@]}"; do git checkout -- "js/data/exam/$p.js"; done 2>/dev/null; git checkout -- js/data/exams.js js/data/noexp.js index.html llms.txt 2>/dev/null; for p in "${PIDS[@]}"; do git checkout -- "exam/$p" 2>/dev/null; done
       flock -u 9
       fails=$((fails+1)); consec_fail=$((consec_fail+1))
-      if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
+      if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else note_fail "$pid"; fi
       [ "$consec_fail" -ge 3 ] && { report_warn "test" "⚠️ $(now) 詳解 worker（${ENGINE}）連續 3 卷測試不過（最後 $pid），先停。原因：${why:-test.js 失敗}"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi

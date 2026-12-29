@@ -114,5 +114,9 @@ eq('條文改掉後提醒消失、沒列的條不提醒', [law.text(VD('48', '�
 VJ = __import__('json').load(open(T + '/law-void.json', encoding='utf-8'))
 eq('失效表欄位齊、不重複', [all(set(v) == {'law', 'art', 'has', 'ruling', 'day', 'what'} for v in VJ), len({(v['law'], v['art']) for v in VJ})], [True, len(VJ)])
 import subprocess
+# --for：題目沒寫條號也附最像的現行條文；有修法對照的先印（2026-12-30 夜檢：保險卷 8,722 題只有 388 題寫條號，還把舊的資本適足率當現行）
+r = subprocess.run([sys.executable, T + '/law.py', '--for', 'ins-113-1-ins002', '--max', '24000'], capture_output=True, text=True, input='#6 保險業自有資本與風險資本之比率低於多少，屬資本嚴重不足？\n  A) 50%\n  B) 100%\n  C) 150%\n  D) 200%\n  ANS=A').stdout
+eq('沒寫條號也附條文與修法對照', [r.startswith('【修法對照：保險業資本適足率'), '第 143-4 條' in r, '保險業資本適足性管理辦法 第 5 條' in r, len(r) < 26000], [True] * 4)
+r = subprocess.run([sys.executable, T + '/law.py', '--for', 'ph1-113-1-ph101'], capture_output=True, text=True, input='#1 下列何者為乙醯膽鹼酯酶抑制劑？\n  A) 甲\n  ANS=A').stdout; eq('不相干的題不附', r.strip(), '')
 r = subprocess.run([sys.executable, T + '/law-watch.py', '--nope'], capture_output=True, text=True); eq('不認得的參數不開跑', [r.returncode, '--since' in r.stdout], [2, True])
 print('✗ 有問題' if bad else '全部通過'); sys.exit(bool(bad))

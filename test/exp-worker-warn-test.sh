@@ -145,4 +145,16 @@ skip_cnt=$(grep -c '略過重複告警（1 小時內已報：nopatch）' "$S/wor
 ok '[ "$cnt" -eq 1 ] && [ "$skip_cnt" -eq 5 ] && grep -q "synthetic backend boom: network reset by peer" "$S/sent" && ! grep -q "查 ~/.claude/exp-worker.log" "$S/sent"' \
   "5. 6 條並發非額度錯誤（nopatch）：⚠️ 只出 1 則（其餘 5 條略過）且帶出真實原因"
 
+# 6. 同一卷 6 小時內失敗 3 次 → 擱置：不再叫模型、不寫「已無待寫卷」；過了 6 小時恢復
+S="$T/s6"; mkdir -p "$S"; touch "$S/sent"
+for i in 1 2 3 4 5 6; do for k in 1 2 3; do echo "$(date +%s) fake-115-1-f00$i"; done; done > "$S/failed.ts"
+one() { FAKE_CODEX_MSG="boom" FAKE_SENT="$S/sent" EXP_CODEX_CLI="$T/fake-codex.sh" \
+  EXP_ROOT="$R" EXP_STATE="$S" EXP_TGSEND="$T/fake-tgsend.sh" EXP_ENGINE=codex EXP_CODEX_LOCAL=1 EXP_PAR=1 \
+  EXP_CODEX_HOLD_OK="$T/fake-hold.sh" EXP_STAGGER=0 EXP_QUOTA_SLEEP=0 EXP_NOW="$NOW0" bash "$WORKER" --match .; }
+one
+ok '! grep -q "模型沒寫" "$S/worker.log" && grep -q "只剩擱置中的卷" "$S/worker.log" && ! grep -q "已無待寫卷" "$S/worker.log" "$S/sent"' \
+  "6. 6 小時內失敗 3 次的卷先擱置，不再叫模型"
+sed -i "s/^[0-9]*/$(( $(date +%s) - 21700 ))/" "$S/failed.ts"; one
+ok 'grep -q "模型沒寫" "$S/worker.log"' "7. 擱置滿 6 小時恢復"
+
 echo "exp-worker-warn 測試全過（${PASS} 項）"

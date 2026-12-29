@@ -2,11 +2,13 @@
 """全國法規資料庫整包（法律＋命令，每天更新），查條文原文用；0 token。
   python3 tools/law.py 行政訴訟法 8 196        印條文
   python3 tools/law.py --cited [--max 字數] < 文字檔   印文字裡引到的條文（「XX法第N條」）
+  python3 tools/law.py --for <卷號…> [--max 字數] < 題目   寫詳解用：引到的條文＋沒寫條號時最像的條文（law-fixed.json 給科目固定的法規）＋修法對照（law-notes.json）
     --max  輸出超過這個字數就停（在條文邊界停，最後印一行「（還有 N 條沒印…）」）；寫詳解的 prompt 用
   python3 tools/law.py --refresh               重抓（平常超過 7 天自動重抓）
 整包是最新公布版：還沒施行的修正會先印 ⚠，再附現行有效的舊條文（text()／pending()，2026-12-23）
 資料放 ~/.cache/kaohero/law/。來源 https://law.moj.gov.tw/api/Ch/{Law,Order}/JSON"""
-import difflib, html, json, os, re, sys, time, urllib.request, zipfile, pickle
+import difflib, html, json, math, os, re, sys, time, urllib.request, zipfile, pickle
+HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.expanduser('~/.cache/kaohero/law'); P = D + '/laws.pkl'
 CN = {c: i for i, c in enumerate('〇一二三四五六七八九')}
 
@@ -231,6 +233,39 @@ def _text(laws, n, a, today=None):
     if not old: return f'{head}前一版沒有這個條號（新增的條文或新法），現在還沒有這條規定。\n【最新公布，尚未施行】{t}'
     return f'{head}現行規定是【現行有效】那一段，判對錯與寫詳解都照它。\n【現行有效】{old}\n【最新公布，尚未施行】{t}'
 
+_NG = {}
+def _bi(t): return {t[i:i + 2] for i in range(len(t) - 1) if re.fullmatch('[\u4e00-\u9fff]{2}', t[i:i + 2])}
+def near(q, names, laws, k=2, have=()):
+    """這幾部法合在一起，跟題目最像的 k 條（二字詞 idf）→ [(法規名, 條號)]。題目沒寫條號時用。"""
+    key = tuple(names)
+    if key not in _NG:
+        G = {(n, a): _bi(t) for n in names if n in laws for a, t in laws[n]['arts'].items()}
+        df = {}
+        for v in G.values():
+            for b in v: df[b] = df.get(b, 0) + 1
+        _NG[key] = (G, df)
+    G, df = _NG[key]; Q = _bi(q); N = len(G) or 1
+    sc = sorted(((sum(math.log(1 + N / df[b]) for b in Q & v) / (20 + len(v)) ** .5, a) for a, v in G.items() if v and a not in have), reverse=True)
+    return [a for x, a in sc[:k] if x > 2]
+
+def forpaper(txt, pids, laws):
+    """寫詳解要附的條文：題目引到的 → 每題最像的（題目提到的法規，加上 law-fixed.json 給這個科目的法規）。回 [(法規名, 條號)]"""
+    fx = json.load(open(os.path.join(HERE, 'law-fixed.json')))
+    fix = list(dict.fromkeys(n for r in fx if any(re.search(r['re'], p) for p in pids) for n in r['laws']))
+    ks = cited(txt, laws); nr = [[], [], []]
+    for b in re.split(r'\n(?=#\d+ )', txt.split('--- exp ---')[-1]):
+        ns = list(dict.fromkeys(named(b, laws)))
+        for n in ns[:3]:
+            for i, x in enumerate(near(b, [n], laws, 1)): nr[i].append(x)
+        if fix:
+            for i, x in enumerate(near(b, fix, laws, 3)): nr[i].append(x)
+    for r in nr: ks += [x for x in dict.fromkeys(r) if x not in ks]
+    return ks
+
+def notes(txt, pids):
+    """修法對照（law-notes.json）：同一條修法讓很多題一起過時的，寫一次給每題用"""
+    return [r for r in json.load(open(os.path.join(HERE, 'law-notes.json'))) if any(re.search(r['pid'], p) for p in pids) and re.search(r['re'], txt)]
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['--refresh']: print(len(refresh()), '部'); sys.exit()
@@ -246,7 +281,12 @@ if __name__ == '__main__':
                     done.add((n, p['date']))
                     if before(laws, n, k, p['date']) is None: bad.append(n)
         print(f'還沒施行的修正 {len(done)} 筆，前一版沒抓到 {len(bad)} 筆', ' '.join(bad)); sys.exit()
-    ks = cited(sys.stdin.read(), laws) if a[:1] == ['--cited'] else [(a[0], n) for n in a[1:]]
+    if a[:1] == ['--for']:      # --for <卷號…> < 題目：寫詳解用
+        txt = sys.stdin.read(); ks = forpaper(txt, a[1:], laws)
+        N = notes(txt, a[1:]); pin = [tuple(x) for r in N for x in r.get('arts', [])]
+        for r in N: print(f'【修法對照：{r["title"]}】{r["text"]}\n')
+        ks = list(dict.fromkeys(pin + ks))
+    else: ks = cited(sys.stdin.read(), laws) if a[:1] == ['--cited'] else [(a[0], n) for n in a[1:]]
     used = 0
     for i, (n, k) in enumerate(ks):
         L = laws.get(n)
