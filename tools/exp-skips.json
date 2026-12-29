@@ -6975,20 +6975,23 @@
   {
    "n": 8,
    "kind": "law",
-   "reason": "現行[保險經紀人管理規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390068)依總經理、分公司經理人等職務分別規定資格，設有五年、三年或二年等不同經歷途徑，已無題述一般工作",
-   "at": "2026-12-30"
+   "reason": "現行[保險經紀人管理規則](https://law.fsc.gov.tw/LawContent.aspx?id=FL027603)已依總經理、分公司經理人等職位分別規定資格及經歷，舊制一般保險工作經驗三年的條件已不適用。",
+   "at": "2026-12-30",
+   "lock": true
   },
   {
    "n": 30,
    "kind": "law",
-   "reason": "現行[保險經紀人管理規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390068)規定，新申請經營再保險經紀業務者最低實收資本額為新臺幣2,000萬元。1,000萬元屬舊制，四",
-   "at": "2026-12-30"
+   "reason": "現行[保險經紀人管理規則](https://law.fsc.gov.tw/LawContent.aspx?id=FL027603)規定，110年3月3日修正施行後申請經營再保險經紀業務，最低實收資本額為新臺幣2,000萬元，四個選項均不符合",
+   "at": "2026-12-30",
+   "lock": true
   },
   {
    "n": 39,
    "kind": "law",
-   "reason": "現行[保險業務員管理規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390016)對錯價、放佣等不當招攬行為，規定按情節處以一年以下停止招攬，已無三個月的法定下限，選項均不符合",
-   "at": "2026-12-30"
+   "reason": "現行[保險業務員管理規則](https://law.fsc.gov.tw/LawContent.aspx?id=FL006761)對錯價、放佣等違規招攬規定一年以下停止招攬處分，已取消三個月的法定下限，四個選項均不符合。",
+   "at": "2026-12-30",
+   "lock": true
   }
  ],
  "ins-104-1-ins006": [
