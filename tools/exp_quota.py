@@ -83,7 +83,12 @@ def agy_usage():
 def week_why(eng, agy_out=None):
     if eng == 'codex':
         r = _run('bash', qok_cmd(), 'codex', env=_qok_env())
-        return (r.stdout.strip() or 'codex 週額度滿') if r.returncode == 1 else ''
+        why = r.stdout.strip()
+        # ai-quota-ok.sh 12/29 起也看 codex 5 小時窗；那不是週額度，交給 h5_why
+        # （12/30 04:58 把「5 小時額度已用 100%」當成週額度滿，兩家只是等重置就被切去 claude）
+        if r.returncode != 1 or '5 小時額度' in why:
+            return ''
+        return why or 'codex 週額度滿'
     if eng == 'gemini':
         out = agy_usage() if agy_out is None else agy_out
         for line in out.splitlines():

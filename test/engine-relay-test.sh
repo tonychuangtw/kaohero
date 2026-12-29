@@ -22,6 +22,7 @@ cat > "$T/qok.sh" <<'EOF'
 case "${1:-}" in
   codex)
     if [ "${FAKE_CODEX_WEEK:-0}" -ge 98 ]; then echo "codex 沒額度：週額度已用 ${FAKE_CODEX_WEEK}%"; exit 1; fi
+    if [ "${FAKE_CODEX_H5:-0}" -ge 98 ]; then echo "codex 沒額度：5 小時額度已用 ${FAKE_CODEX_H5}%（01/01 19:00 重置）"; exit 1; fi
     exit 0 ;;
   agy)
     if [ "${FAKE_GEM_WEEK:-0}" -ge 98 ] || [ "${FAKE_GEM_H5:-0}" -ge 98 ]; then echo "agy 沒額度：Gemini 已用滿"; exit 1; fi
@@ -80,6 +81,14 @@ ok 'grep -qx "SWITCH:codex" "$LAST_D/switches" && grep -q "gemini 額度已滿" 
 # 3. 兩家 5h 都滿 → 不切換、log 記兩家都滿原地等
 run_case 3 codex 30 85 20 96 "" ""
 ok '[ ! -s "$LAST_D/switches" ] && [ ! -s "$LAST_D/sent" ] && grep -q "兩家額度都滿" "$LAST_D/relay.log"' "3. 兩家 5h 都滿 → 不切換、原地等"
+
+# 3b. codex 5h 100%（ai-quota-ok 也會回沒額度）+ gemini 5h 99% → 是 5 小時窗不是週額度，原地等、不切 claude（12/30 04:58 誤切）
+run_case 3b codex 55 100 40 99 "" ""
+ok '[ ! -s "$LAST_D/switches" ] && [ ! -s "$LAST_D/sent" ] && grep -q "兩家額度都滿" "$LAST_D/relay.log"' "3b. codex 5h 100%、gemini 5h 99% → 原地等，不誤切 claude"
+
+# 3c. codex 5h 100% + gemini 有額度 → 走 5 小時互換切 gemini
+run_case 3c codex 55 100 40 30 "" ""
+ok 'grep -qx "SWITCH:gemini" "$LAST_D/switches"' "3c. codex 5h 100%、gemini 有額度 → 切 gemini"
 
 # 4. codex 5h 滿 + gemini 週限滿 → 不切換、原地等
 run_case 4 codex 30 85 98 10 "" ""
