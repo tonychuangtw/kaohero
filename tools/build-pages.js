@@ -252,6 +252,8 @@ list.forEach(e => {
 });
 
 /* 總覽頁與各考試頁共用的頁首頁尾 */
+// 模考頁的科目列整列可點（連結的點擊範圍撐滿整列）；寫在頁內不放 paper.css，免得五千頁跟著重產（2026-12-30）
+const ROWCSS = '<style>.kmk li{position:relative}.kmk a::after{content:"";position:absolute;inset:0;border-radius:inherit}</style>';
 function shellHead(title, desc, url, ld, cur, noindex) {
   const out = [];
   out.push('<!DOCTYPE html>\n<html lang="zh-Hant">\n<head>');
@@ -266,6 +268,7 @@ function shellHead(title, desc, url, ld, cur, noindex) {
   out.push('<meta property="og:image" content="' + SITE + '/img/og.png"><meta name="twitter:card" content="summary_large_image">');
   if (ld) out.push('<script type="application/ld+json">' + JSON.stringify(ld) + '</scr' + 'ipt>');
   out.push(SHELL.head());
+  if (cur === '/mock/') out.push(ROWCSS);
   out.push('</head>\n<body>');
   out.push(SHELL.header(cur || '/exam/'));
   out.push('<main class="kwrap">');

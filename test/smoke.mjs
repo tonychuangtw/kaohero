@@ -479,7 +479,8 @@ const anki = await ev(`new Promise(function(r){ KHExport.ankiText(function(t){ r
   await ev(`(function(){var o=JSON.parse(localStorage.getItem('kaohero.v1'));o.wrong=[{pid:${JSON.stringify(X[0])},n:${X[1]},s:0}];localStorage.setItem('kaohero.v1',JSON.stringify(o));})()`);
   await reload(); await hash('#/export'); await sleep(300);
   const t = await ev(`new Promise(function(r){ KHExport.ankiText(function(t){ r(t); }); })`);
-  ok(t.includes(X[2]) && t.indexOf(X[2]) < t.indexOf('✅'), `匯出檔的詳解前面有警語（${X[0]}#${X[1]}）`);
+  // 2026-12-27 起判定有誤（dbt）的詳解不印，只留正解與警語
+  ok(t.includes(X[2]) && !t.includes('✅') && !t.includes('📚'), `判定有誤的題匯出只印警語、不印詳解（${X[0]}#${X[1]}）`);
   await ev(`localStorage.setItem('kaohero.v1', ${JSON.stringify(keep)})`); await reload(); await hash('#/export'); await sleep(300);
 }
 ok(anki.split('\n')[0] === '#separator:tab', 'Anki 檔第一行是 #separator:tab');
@@ -747,9 +748,12 @@ ok(await ev(`!document.querySelector('#main .mk-clock')`), '交卷後倒數停�
     window.XMLHttpRequest=function(){this.setRequestHeader=()=>{};this.open=(m,u)=>{this.k=m+' '+u.replace(/^.*\\/api\\/kgh/,'').split('?')[0]};
       this.send=()=>{window.__q.push(this.k);setTimeout(()=>{this.status=200;this.responseText=this.k.includes('/board')?'{"rows":[{"nick":"真人甲","score":100}]}':'{}';this.onload&&this.onload()},10)}};
     window.KHSync={signedIn:()=>({email:'x@y.z'}),token:()=>'t'};
-    for(let i=0;i<2;i++)window.dispatchEvent(new CustomEvent('kh-auth',{detail:{email:'x@y.z'}}))})()`);
+    for(let i=0;i<2;i++)window.dispatchEvent(new CustomEvent('kh-auth',{detail:{email:'x@y.z'}}));
+    window.__early=window.__q.includes('POST /score');
+    for(let i=0;i<2;i++)window.dispatchEvent(new CustomEvent('kh-synced'))})()`);
   await sleep(500);
   ok(!(await need()), '登入後成績頁重畫，不再叫人登入');
+  ok(await ev(`window.__early === false`), '同步合併完之前不送成績');
   ok(await ev(`window.__q.filter(x=>x==='POST /score').length === 1`), '交卷後才登入，成績補送剛好一次：' + await ev(`window.__q.join(',')`));
   ok(await ev(`document.querySelector('#main .bd-list').textContent.includes('真人甲')`), '登入後英雄榜換成後端的榜');
   await ev(`(()=>{window.XMLHttpRequest=window.__o.X;window.KHSync=window.__o.K;window.dispatchEvent(new CustomEvent('kh-auth',{detail:null}))})()`);

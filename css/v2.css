@@ -240,6 +240,17 @@ img{max-width:100%}
 .it .t b{display:block;font-size:calc(15.5px * var(--fs,1));font-weight:700}
 .it .t span{display:block;color:var(--dim);font-size:calc(13.5px * var(--fs,1))}
 .it .go{color:var(--dim);font-size:calc(18px * var(--fs,1));flex:none}
+.panel .it.flat{cursor:default}
+.panel .it.flat:hover{background:none}
+/* 成績頁的錯題列：點了原地展開 */
+.itx{border-bottom:1px solid var(--line2)}
+.itx:last-child{border-bottom:0}
+.itx .it{border-bottom:0}
+.it .go{transition:transform .15s}
+.it[aria-expanded="true"] .go{transform:rotate(90deg)}
+.itx-b{padding:4px 16px 16px}
+.itx-b .opt,.itx-b .opt:hover{cursor:default}
+.itx-b .opt:not(.correct):not(.wrong):hover{border-color:var(--line);background:var(--card)}
 
 /* ---- 統計數字 ---- */
 .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}

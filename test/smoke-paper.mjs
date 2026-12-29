@@ -17,14 +17,14 @@ if (!chromium || !exe) { console.log('找不到 playwright-core 或 chromium'); 
 
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.json': 'application/json' };
 let bad = 0;
-const ok = (c, m) => { console.log((c ? '  ✓ ' : '  ✗ ') + m); if (!c) bad++; };
 const PID = 'pha-115-2-ph1', PNAME = '115 年第二次　藥學（一）';
 
 const browser = await chromium.launch({ executablePath: exe });
 try {
-  // iPhone Duo 外屏橫的（最矮的視口）與一般桌機
-  for (const [w, h] of [[594, 368], [1200, 800]]) {
-    console.log(`寬 ${w} 高 ${h}`);
+  // iPhone Duo 外屏直、外屏橫（最矮的視口）、展開橫與一般桌機；四種同時跑，各自收集結果再一起印
+  await Promise.all([[382, 700], [594, 368], [951, 620], [1200, 800]].map(async ([w, h]) => {
+    const log = [`寬 ${w} 高 ${h}`], ok = (c, m) => { log.push((c ? '  ✓ ' : '  ✗ ') + m); if (!c) bad++; };
+    try {
     const ctx = await browser.newContext({ locale: 'zh-TW', viewport: { width: w, height: h } });
     const page = await ctx.newPage(), errs = [];
     page.setDefaultTimeout(15000);
@@ -63,6 +63,44 @@ try {
     await page.evaluate(() => { location.hash = '#/'; });
     await btn('再做一次').click();
     ok(await at(1), '「再做一次」從第 1 題重新開始');
+    // 成績頁的錯題列：點了原地展開題目、選項、正解、詳解（2026-12-30 Clarity 錄影看到箭頭點了沒反應）
+    const flat = async m => ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), m + '沒有橫向溢出');
+    const shot = async (loc, s) => { if (process.env.SHOT) { await loc.evaluate(e => scrollTo(0, e.getBoundingClientRect().top + scrollY - 90)); await page.waitForTimeout(500); await page.screenshot({ path: `${process.env.SHOT}-${w}-${s}.png` }); } };
+    const Q = await page.evaluate(p => { const q = window.APP_EXAM_PAPERS[p].qs[0]; return { q: q.q, a: q.a, exp: !!q.exp, ok: [q.a].concat(q.alt || []) }; }, PID);
+    const pick = [0, 1, 2, 3].find(k => !Q.ok.includes(k));
+    await page.locator('#main .opt').nth(pick).click();
+    await btn('結束並看成績').click(); await btn('再做一次').waitFor();
+    const row = page.locator('#main .itx').first(), head = row.locator('.it'), body = row.locator('.itx-b');
+    ok(await head.getAttribute('aria-expanded') === 'false' && await body.count() === 0, '練習成績頁：錯題列一開始是收合的');
+    await head.click();
+    ok(await body.isVisible() && (await body.locator('.stem').textContent()) === Q.q && await body.locator('.opt').count() === 4, '點了看得到題目與四個選項');
+    ok(await body.locator('.opt.correct').count() === Q.ok.length && await body.locator('.opt.wrong').count() === 1, '正解與自己選錯的選項有標出來');
+    ok(await body.locator('.fb.no').isVisible() && (!Q.exp || await body.locator('.fb-exp').waitFor().then(() => true, () => false)), '看得到詳解');
+    await flat('展開後'); await shot(row, 'row');
+    await page.evaluate(() => window.dispatchEvent(new Event('kh-pay')));
+    ok(await body.isVisible(), '頁面重畫後展開的題不會自己收起來');
+    await head.click(); ok(!await body.isVisible() && await head.getAttribute('aria-expanded') === 'false', '再點一次收起來');
+
+    // 模考成績頁：一題答錯、其餘沒作答
+    await page.evaluate(() => { location.hash = '#/mock/pharm/ph1'; });
+    await btn('開始模擬考').click(); await page.locator('#main .opt').first().waitFor();
+    await page.locator('#main .opt').first().click();
+    await btn('交卷').click(); await page.locator('button', { hasText: /^(確定|好|是)/ }).last().click();
+    await btn('再考一次').waitFor();
+    const last = page.locator('#main .itx').last();
+    await last.locator('.it').click();
+    ok(await last.locator('.itx-b .stem').isVisible() && await last.locator('.opt.correct').count() >= 1 && await last.locator('.opt.wrong').count() === 0, '模考成績頁：沒作答的題點了看得到題目與正解');
+    ok((await last.locator('.fb').textContent()).startsWith('未作答') || (await last.locator('.fb').textContent()).startsWith('⭕'), '沒作答的題寫「未作答」，不寫答錯');
+    await flat('模考成績頁展開後'); await shot(last, 'mock');
+
+    // 有箭頭的列一定要點得動；統計頁的科目列、卷別列整列可點
+    const fake = () => page.evaluate(() => [...document.querySelectorAll('.it')].filter(e => !!e.querySelector('.go') !== (e.tagName !== 'DIV')).length);
+    ok(await fake() === 0, '模考成績頁沒有假箭頭');
+    await page.evaluate(() => { location.hash = '#/stats'; });
+    await page.locator('a.it[href^="#/subject/"]').first().waitFor();
+    ok(await page.locator('a.it[href="#/paper/' + PID + '"]').count() === 1 && await fake() === 0, '統計頁的科目與卷別整列可點');
+    await page.evaluate(() => { location.hash = '#/mock'; }); await btn('開始模擬考').waitFor();
+    ok(await page.locator('div.it.flat').count() >= 1 && await fake() === 0, '模考紀錄列沒有假箭頭');
 
     await page.evaluate(() => { location.hash = '#/plans'; });
     await page.locator('.mk-sel option').first().waitFor({ state: 'attached' });
@@ -84,9 +122,15 @@ try {
       if (process.env.SHOT) await page.locator('.fb-dbt').scrollIntoViewIfNeeded().then(() => page.screenshot({ path: process.env.SHOT + '-' + w + '.png' }));
       await page.locator('.fb-fold summary').click(); ok(await xp.isVisible(), '點開看得到原詳解');
     }
+    // 模考介紹頁：點科目名稱（不是右邊的按鈕）也要能進去
+    await page.goto('https://kaohero.com/mock/pharm/');
+    await page.locator('.kmk li').first().click({ position: { x: 24, y: 24 } });
+    ok(await page.waitForURL(/#\/mock\/pharm\/ph1/).then(() => true, () => false), '模考介紹頁的科目列整列可點');
     ok(!errs.length, '沒有程式錯誤' + (errs[0] ? '：' + errs[0] : ''));
     await ctx.close();
-  }
+    } catch (e) { ok(false, '中途停住：' + e.message.split('\n')[0]); }
+    console.log(log.join('\n'));
+  }));
 } finally { await browser.close(); }
 console.log(bad ? `\n✗ ${bad} 項失敗` : '\n全部通過');
 process.exit(bad ? 1 : 0);

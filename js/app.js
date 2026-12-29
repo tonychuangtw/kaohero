@@ -127,14 +127,15 @@
     n.appendChild(el('p', null, desc));
     return n;
   }
+  // 沒給動作也沒給網址＝純資訊列：不畫 ›、不能按（2026-12-30 錄影看到有人點假箭頭）
   function item(icon, title, sub, onClick, hash) {
-    var n = el(hash ? 'a' : 'button', 'it');
+    var live = !!(hash || onClick), n = el(hash ? 'a' : live ? 'button' : 'div', 'it' + (live ? '' : ' flat'));
     if (hash) { n.href = hash; n.setAttribute('data-nav', ''); }
     if (onClick) n.onclick = onClick;
     if (icon) n.appendChild(el('span', 'ico', icon));
     var t = el('span', 't'); t.appendChild(el('b', null, title));
     if (sub) t.appendChild(el('span', null, sub));
-    n.appendChild(t); n.appendChild(el('span', 'go', '›'));
+    n.appendChild(t); if (live) n.appendChild(el('span', 'go', '›'));
     return n;
   }
   function kpis(list) {
@@ -1028,10 +1029,133 @@
     d.appendChild(el('summary', null, T('前面的題目')));
     l.forEach(function (x) {
       d.appendChild(el('p', null, x.n + '. ' + x.q));
-      if (x.fig) { var im = el('img', 'qfig'); im.src = window.khImg(x.fig); im.loading = 'lazy'; im.alt = qLabel(x.n) + T(' 題的原始題目圖（含選項）'); d.appendChild(im); }
+      if (x.fig) { var im = el('img', 'qfig'); im.src = window.khImg(x.fig); im.loading = 'lazy'; im.alt = qLabel(x.n) + T('的原始題目圖（含選項）'); d.appendChild(im); }
       if (!x.needfig) d.appendChild(el('p', 'prevo', x.o.map(function (o, k) { return LAB[k] + '. ' + o; }).join('\n')));
     });
     return d;
+  }
+
+  // 短文、前面的題目、題幹：作答頁與成績頁的展開列共用
+  function stemPart(c, q, pid, openPrev) {
+    // 題組短文（閱讀測驗、克漏字）：每一題都自帶一份，單看一題也讀得懂
+    if (q.psg) {
+      var pb = el('div', 'psg');
+      pb.appendChild(el('b', null, T('短文')));
+      pb.appendChild(el('p', null, q.psg));
+      c.appendChild(pb);
+    }
+    var pv = prevBox(q, pid, openPrev);
+    if (pv) c.appendChild(pv);
+    c.appendChild(el('div', 'stem', q.q));
+  }
+  // 對錯、詳解、警語那一塊：作答頁與成績頁的展開列共用；picked 是 null＝沒作答
+  function feedback(q, pid, picked) {
+    var none = picked == null, good = !none && isRight(q, picked);
+    var fb = el('div', 'fb' + (none ? '' : good ? ' ok' : ' no'));
+    fb.appendChild(el('b', null, q.void ? T('⭕ 本題送分') : none ? T('未作答') : (good ? T('✅ 答對了') : T('❌ 答錯了'))));
+    if (q.void) fb.appendChild(document.createTextNode(
+      T('　考選部公布本題送分，四個選項均給分，因此不論你選哪一個都算答對。')));
+    else if (q.alt && q.alt.length) fb.appendChild(document.createTextNode(
+      T('　考選部公布本題有多個答案均給分：') + [q.a].concat(q.alt).map(function (i) { return LAB[i]; }).join('、')));
+    if (q.exp) {
+      // 詳解逐行拆開：✅ 正解那行放大加粗（那是答案本身），❌ 三行維持原級當佐證，
+      // 📚 出處另起一段。整段黏成一坨最難讀，這是 Tony 2026-09-08 提的。
+      // 詳解有誤（dbt）、官方答案有疑義（adbt）、部分內容可能不準確（dlt）的警語，放在詳解上方先看到（2026-12-26 夜檢）；載到 noexp.js 才填
+      var dw = el('div', 'fb-law fb-dbt'); fb.appendChild(dw);
+      var xw = el('div', 'fb-exp');
+      q.exp.split('\n').forEach(function (line) {
+        if (!line) return;
+        var cls = 'x-l';
+        if (line.indexOf('✅') === 0) cls += ' x-ok';
+        else if (line.indexOf('📚') === 0) cls += ' x-src';
+        xw.appendChild(el('p', cls, line));
+      });
+      // 多答案給分的題，詳解會把另一個給分的選項標 ❌，不講明考生會以為站上自相矛盾
+      if (q.alt && q.alt.length && !q.void) xw.appendChild(el('p', 'x-l x-src', T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
+        .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、'))));
+      fb.appendChild(xw);
+      if (!window.APP_NOEXP) xw.hidden = true;   // 標示還沒載到前先不露出，免得有誤的詳解閃一下
+      // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
+      var lw = el('div', 'fb-law'); fb.appendChild(lw);
+      loadNoexp(function () {
+        var dm = window.APP_NOEXP && doubtMsg(pid, q.n);
+        if (dm) dw.appendChild(el('p', 'x-l', dm));
+        xw.hidden = false;
+        // 判定有誤（dbt）的詳解預設收合，只留正解與警語；改寫後標示消失就自動恢復（2026-12-27 夜檢）
+        if (dm && doubtKey(pid, q.n) === 'dbt') {
+          if (!q.void) dw.insertBefore(el('p', 'x-l fb-key', T('　標準答案：').trim() + ' ' + [q.a].concat(q.alt || []).map(function (i) { return LAB[i] + '. ' + (q.o[i] || ''); }).join('、')), dw.firstChild);
+          var dt = el('details', 'fb-fold'); dt.appendChild(el('summary', null, T('仍要看這份待改寫的詳解')));
+          fb.insertBefore(dt, xw); dt.appendChild(xw);
+        }
+        var L = ((window.APP_NOEXP || {}).lawrev || {})[pid] || {};
+        if (L[q.n]) {
+          // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
+          var pc = (window.APP_NOEXP || {}).lawpc || {}, msg = T('⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。').split('{l}');
+          var pe = el('p', 'x-l'); pe.appendChild(document.createTextNode(msg[0]));
+          L[q.n].split('、').forEach(function (s, i) {
+            if (i) pe.appendChild(document.createTextNode('、'));
+            var mm = s.match(/^(.*) ([\d-]+)$/);
+            if (mm && pc[mm[1]]) { var a = el('a', '', s); a.href = 'https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=' + pc[mm[1]] + '&flno=' + mm[2]; a.target = '_blank'; a.rel = 'noopener'; pe.appendChild(a); }
+            else pe.appendChild(document.createTextNode(s));
+          });
+          pe.appendChild(document.createTextNode(msg[1] || ''));
+          lw.appendChild(pe);
+        }
+      });
+    }
+    else if (!q.void) {
+      fb.appendChild(document.createTextNode(T('　標準答案：') + LAB[q.a] + '. ' + q.o[q.a]));
+      // q.note＝勘誤提醒：官方答案與現行法規／教科書衝突的題不寫一般詳解（會寫出誤導內容），
+      // 改講清楚「官方答案是什麼、現在的規定是什麼」，比留一片空白有用（2026-09-23）
+      // q.nosrc＝這則勘誤還沒有出處，先不顯示（tools/note-hide.js，2026-12-24）
+      if (q.note && !q.nosrc) {
+        var nw = el('div', 'fb-note');
+        q.note.split('\n').forEach(function (line) { if (line) nw.appendChild(el('p', 'x-l', line)); });
+        fb.appendChild(nw);
+      } else {
+        var nt = el('div', 'lead', ''); nt.style.margin = '6px 0 0';
+        fb.appendChild(nt);
+        // 跳過不寫的題要講原因，只有真的還沒寫的才說會補（2026-12-08）
+        loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
+          var N = window.APP_NOEXP || {}, id = pid;
+          var has = function (k) { return ((N[k] || {})[id] || []).indexOf(q.n) >= 0; };
+          nt.textContent = q.nosrc || has('dispute') ? T('本題有爭議或依據不足，暫不提供詳解。') : has('damaged') ? T('本題的圖或文字不清楚或不完整，暫不提供詳解。')
+            : (q.alt && q.alt.length) ? T('考選部公告本題不只一個答案給分，暫不提供詳解。') : T('（本題詳解尚未撰寫，會分批補上。）');
+        });
+      }
+    }
+    return fb;
+  }
+  /* 成績頁「答錯的題目」的一列：點了原地展開題目、選項、正解、詳解，再點收起。
+     內容點開才畫；開過哪幾題記在 quiz.open，成績送出或登入狀態回來重畫整頁時不會自己收起來 */
+  function wrongRow(i, title, q, pid) {
+    var a = quiz.ans[i], box = el('div', 'itx'), body = null, open = quiz.open || (quiz.open = {});
+    var row = item(null, title, (a == null ? T('未作答') : T('你選 ') + LAB[a])
+      + T('　正解 ') + [q.a].concat(q.alt || []).map(function (k) { return LAB[k]; }).join('、'), function () { open[i] = !open[i]; draw(); });
+    row.type = 'button';
+    function draw() {
+      row.setAttribute('aria-expanded', open[i] ? 'true' : 'false');
+      if (open[i] && !body) {
+        body = el('div', 'itx-b');
+        stemPart(body, q, pid, false);
+        if (q.fig) {
+          var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';
+          im.alt = qLabel(q.n) + T('的原始題目圖（含選項）'); body.appendChild(im);
+        }
+        q.o.forEach(function (txt, k) {
+          var o = el('div', 'opt' + (isRight(q, k) ? ' correct' : k === a ? ' wrong' : ''));
+          o.appendChild(el('span', 'lab', LAB[k] + '.'));
+          o.appendChild(document.createTextNode(txt && txt.trim() ? txt : T('（見上圖）')));
+          body.appendChild(o);
+        });
+        body.appendChild(feedback(q, pid, a));
+        if (window.KHReport) { var rw = el('div', 'rp-wrap'); rw.appendChild(window.KHReport.link(pid || '', q.n)); body.appendChild(rw); }
+        box.appendChild(body);
+      }
+      if (body) body.hidden = !open[i];
+    }
+    box.appendChild(row); draw();
+    return box;
   }
 
   function viewQuiz(main) {
@@ -1055,20 +1179,10 @@
       var rv = el('p', 'muted krev', T('⚠ 這一卷的詳解尚未複查，法條與數字請對照出處。'));
       rv.appendChild(howLink()); c.appendChild(rv);
     }
-    // 題組短文（閱讀測驗、克漏字）：每一題都自帶一份，單看一題也讀得懂
-    if (q.psg) {
-      var pb = el('div', 'psg');
-      pb.appendChild(el('b', null, T('短文')));
-      pb.appendChild(el('p', null, q.psg));
-      c.appendChild(pb);
-    }
-    var pv = prevBox(q, m.pid, quiz.mode !== 'paper');
-    if (pv) c.appendChild(pv);
-    c.appendChild(el('div', 'stem', q.q));
-
+    stemPart(c, q, m.pid, quiz.mode !== 'paper');
     if (q.fig) {
       var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';
-      im.alt = qLabel(q.n) + T(' 題的原始題目圖（含選項）');
+      im.alt = qLabel(q.n) + T('的原始題目圖（含選項）');
       c.appendChild(im);
       if (q.needfig) c.appendChild(el('p', 'lead', T('這一題的選項含有圖形，上方為原始試卷的圖，請依圖作答。')));
     } else if (q.needfig) {
@@ -1092,80 +1206,7 @@
     });
 
     if (picked != null) {
-      var good = isRight(q, picked);
-      fb = el('div', 'fb ' + (good ? 'ok' : 'no'));
-      fb.appendChild(el('b', null, q.void ? T('⭕ 本題送分') : (good ? T('✅ 答對了') : T('❌ 答錯了'))));
-      if (q.void) fb.appendChild(document.createTextNode(
-        T('　考選部公布本題送分，四個選項均給分，因此不論你選哪一個都算答對。')));
-      else if (q.alt && q.alt.length) fb.appendChild(document.createTextNode(
-        T('　考選部公布本題有多個答案均給分：') + [q.a].concat(q.alt).map(function (i) { return LAB[i]; }).join('、')));
-      if (q.exp) {
-        // 詳解逐行拆開：✅ 正解那行放大加粗（那是答案本身），❌ 三行維持原級當佐證，
-        // 📚 出處另起一段。整段黏成一坨最難讀，這是 Tony 2026-09-08 提的。
-        // 詳解有誤（dbt）、官方答案有疑義（adbt）、部分內容可能不準確（dlt）的警語，放在詳解上方先看到（2026-12-26 夜檢）；載到 noexp.js 才填
-        var dw = el('div', 'fb-law fb-dbt'); fb.appendChild(dw);
-        var xw = el('div', 'fb-exp');
-        q.exp.split('\n').forEach(function (line) {
-          if (!line) return;
-          var cls = 'x-l';
-          if (line.indexOf('✅') === 0) cls += ' x-ok';
-          else if (line.indexOf('📚') === 0) cls += ' x-src';
-          xw.appendChild(el('p', cls, line));
-        });
-        // 多答案給分的題，詳解會把另一個給分的選項標 ❌，不講明考生會以為站上自相矛盾
-        if (q.alt && q.alt.length && !q.void) xw.appendChild(el('p', 'x-l x-src', T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
-          .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、'))));
-        fb.appendChild(xw);
-        if (!window.APP_NOEXP) xw.hidden = true;   // 標示還沒載到前先不露出，免得有誤的詳解閃一下
-        // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
-        var lw = el('div', 'fb-law'); fb.appendChild(lw);
-        loadNoexp(function () {
-          var dm = window.APP_NOEXP && doubtMsg(m.pid || quiz.pid, q.n);
-          if (dm) dw.appendChild(el('p', 'x-l', dm));
-          xw.hidden = false;
-          // 判定有誤（dbt）的詳解預設收合，只留正解與警語；改寫後標示消失就自動恢復（2026-12-27 夜檢）
-          if (dm && doubtKey(m.pid || quiz.pid, q.n) === 'dbt') {
-            if (!q.void) dw.insertBefore(el('p', 'x-l fb-key', T('　標準答案：').trim() + ' ' + [q.a].concat(q.alt || []).map(function (i) { return LAB[i] + '. ' + (q.o[i] || ''); }).join('、')), dw.firstChild);
-            var dt = el('details', 'fb-fold'); dt.appendChild(el('summary', null, T('仍要看這份待改寫的詳解')));
-            fb.insertBefore(dt, xw); dt.appendChild(xw);
-          }
-          var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
-          if (L[q.n]) {
-            // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
-            var pc = (window.APP_NOEXP || {}).lawpc || {}, msg = T('⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。').split('{l}');
-            var pe = el('p', 'x-l'); pe.appendChild(document.createTextNode(msg[0]));
-            L[q.n].split('、').forEach(function (s, i) {
-              if (i) pe.appendChild(document.createTextNode('、'));
-              var mm = s.match(/^(.*) ([\d-]+)$/);
-              if (mm && pc[mm[1]]) { var a = el('a', '', s); a.href = 'https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=' + pc[mm[1]] + '&flno=' + mm[2]; a.target = '_blank'; a.rel = 'noopener'; pe.appendChild(a); }
-              else pe.appendChild(document.createTextNode(s));
-            });
-            pe.appendChild(document.createTextNode(msg[1] || ''));
-            lw.appendChild(pe);
-          }
-        });
-      }
-      else if (!q.void) {
-        fb.appendChild(document.createTextNode(T('　標準答案：') + LAB[q.a] + '. ' + q.o[q.a]));
-        // q.note＝勘誤提醒：官方答案與現行法規／教科書衝突的題不寫一般詳解（會寫出誤導內容），
-        // 改講清楚「官方答案是什麼、現在的規定是什麼」，比留一片空白有用（2026-09-23）
-        // q.nosrc＝這則勘誤還沒有出處，先不顯示（tools/note-hide.js，2026-12-24）
-        if (q.note && !q.nosrc) {
-          var nw = el('div', 'fb-note');
-          q.note.split('\n').forEach(function (line) { if (line) nw.appendChild(el('p', 'x-l', line)); });
-          fb.appendChild(nw);
-        } else {
-          var nt = el('div', 'lead', ''); nt.style.margin = '6px 0 0';
-          fb.appendChild(nt);
-          // 跳過不寫的題要講原因，只有真的還沒寫的才說會補（2026-12-08）
-          loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
-            var N = window.APP_NOEXP || {}, id = m.pid || quiz.pid;
-            var has = function (k) { return ((N[k] || {})[id] || []).indexOf(q.n) >= 0; };
-            nt.textContent = q.nosrc || has('dispute') ? T('本題有爭議或依據不足，暫不提供詳解。') : has('damaged') ? T('本題的圖或文字不清楚或不完整，暫不提供詳解。')
-              : (q.alt && q.alt.length) ? T('考選部公告本題不只一個答案給分，暫不提供詳解。') : T('（本題詳解尚未撰寫，會分批補上。）');
-          });
-        }
-      }
+      fb = feedback(q, m.pid || quiz.pid, picked);
       c.appendChild(fb);
       // 題目回報入口（2026-09-08）：使用者指出錯誤 → 後台收件匣 → 修正後標修訂日期。
       // 「這裡有問題會修，而且查得到」才是護城河，不是詳解的字數。
@@ -1285,9 +1326,7 @@
       wc.appendChild(sectionHead(T('答錯的題目（') + wrongList.length + T('）')));
       var p = el('div', 'panel');
       wrongList.forEach(function (w) {
-        p.appendChild(item(null, (quiz.mode === 'paper' ? origQ(w.q.n) : qLabel(w.i + 1)),
-          T('你選 ') + LAB[w.a] + T('　正解 ')
-            + [w.q.a].concat(w.q.alt || []).map(function (i) { return LAB[i]; }).join('、'), null));
+        p.appendChild(wrongRow(w.i, quiz.mode === 'paper' ? origQ(w.q.n) : qLabel(w.i + 1), w.q, curPidOf(w)));
       });
       wc.appendChild(p);
       wc.appendChild(el('p', 'lead',
@@ -1909,7 +1948,7 @@
     c.appendChild(el('div', 'stem', q.q));
     if (q.fig) {
       var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';
-      im.alt = qLabel(q.n) + T(' 題的原始題目圖（含選項）');
+      im.alt = qLabel(q.n) + T('的原始題目圖（含選項）');
       c.appendChild(im);
     }
     q.o.forEach(function (txt, k) {
@@ -2059,10 +2098,7 @@
       s.appendChild(sectionHead(T('答錯與未作答（') + wrong.length + T('）')));
       var p = el('div', 'panel');
       wrong.forEach(function (k) {
-        var q = quiz.qs[k];
-        p.appendChild(item(null, T('第 ') + (k + 1) + unitQ() + '　' + quiz.meta[k].title,
-          (quiz.ans[k] == null ? T('未作答') : T('你選 ') + LAB[quiz.ans[k]])
-          + T('　正解 ') + [q.a].concat(q.alt || []).map(function (x) { return LAB[x]; }).join('、'), null));
+        p.appendChild(wrongRow(k, T('第 ') + (k + 1) + unitQ() + '　' + quiz.meta[k].title, quiz.qs[k], quiz.meta[k].pid));
       });
       s.appendChild(p);
       var wb = el('div', 'btnrow'); wb.style.marginTop = '12px';
@@ -2280,7 +2316,7 @@
     var bySubj = {};
     Object.keys(state.stats).forEach(function (k) {
       var e = examOf(k); if (!e) return;
-      var b = bySubj[e.subj] || (bySubj[e.subj] = { n: 0, ok: 0 });
+      var b = bySubj[e.subj] || (bySubj[e.subj] = { n: 0, ok: 0, x: e.exam });
       b.n += state.stats[k].n; b.ok += state.stats[k].ok;
     });
     var s1 = el('section', 'sec'); s1.style.marginTop = '18px';
@@ -2289,18 +2325,18 @@
     Object.keys(bySubj).sort().forEach(function (sid) {
       var b = bySubj[sid];
       p1.appendChild(item('📘', SUBJ[sid] ? SUBJ[sid].name : sid,
-        T('作答 ') + b.n + T(' 次　正確率 ') + pct(b.ok, b.n) + '%', null));
+        T('作答 ') + b.n + T(' 次　正確率 ') + pct(b.ok, b.n) + '%', null, '#/subject/' + b.x + '/' + sid));
     });
     s1.appendChild(p1); main.appendChild(s1);
 
     var rows = Object.keys(state.stats).map(function (k) {
       var e = examOf(k), st = state.stats[k];
-      return { label: e ? (SUBJ[e.subj].name + T('　') + e.label) : k, n: st.n, ok: st.ok, r: pct(st.ok, st.n) };
+      return { id: e && k, label: e ? (SUBJ[e.subj].name + T('　') + e.label) : k, n: st.n, ok: st.ok, r: pct(st.ok, st.n) };
     }).sort(function (a, b) { return a.r - b.r; });
     var s2 = el('section', 'sec');
     s2.appendChild(sectionHead(T('依卷別（正確率低的排前面）')));
     var p2 = el('div', 'panel');
-    rows.forEach(function (r) { p2.appendChild(item('📄', r.label, T('作答 ') + r.n + T(' 次　正確率 ') + r.r + '%', null)); });
+    rows.forEach(function (r) { p2.appendChild(item('📄', r.label, T('作答 ') + r.n + T(' 次　正確率 ') + r.r + '%', null, r.id && '#/paper/' + r.id)); });
     s2.appendChild(p2); main.appendChild(s2);
 
     var row = el('div', 'btnrow'); row.style.marginTop = '14px';

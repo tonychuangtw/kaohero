@@ -643,12 +643,11 @@
     '你選 ': 'You chose ',
     '　正解 ': '　correct ',
     '（本卷共 ': '(this paper has ',
-    ' 題的原始題目圖（含選項）': ' — original figure from the paper (with options)',
+    '的原始題目圖（含選項）': ' — original figure from the paper (with options)',
     '第 ': 'Q ',
     '原卷第 ': 'Paper Q ',
     ' 卷 · ': ' papers · ',
     '　': ' ',
-    ' 題的原始題目圖（含選項）': ' — original figure from the paper (with options)',
     /* 申論限時作答（js/essay-write.js）*/
     '⏱ 整份限時作答（': '⏱ Timed: whole paper (',
     '⏱ 只寫這題（': '⏱ Timed: this question (',
