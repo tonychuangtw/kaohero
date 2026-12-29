@@ -24,6 +24,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 每一種考試：等別怎麼判、科目 key 的前綴、卷 id 的前綴（必須是三個小寫字母，test.js 有守門）
 SPECS = {
+    'geo': {'cat': 'pro', 'exam': 'geo', 'prefix': 'geo',
+            'require': ('大地工程技師',),
+            'levels': [(1, '大地工程技師（第一階段）', ('高考', '高等考試'))],
+            'lvlkey': {1: 'geo'}, 'trackreq': '第一階段',
+            'tfix': [(r'考試分階段考試[（(]第一階段考試[）)]', '第一階段考試')],
+            'sfix': [
+                (r'^大地工程基礎學科[（(]一[）)][（(]材料力學[）)]$', '材料力學'),
+                (r'^大地工程基礎學科[（(]二[）)][（(]工程材料、土壤力學[）)]$', '工程材料與土壤力學'),
+                (r'^大地工程基礎學科[（(]三[）)][（(]鋼筋混凝土[）)]$', '鋼筋混凝土'),
+                (r'^大地工程基礎學科[（(]四[）)][（(]平面測量、營建管理[）)]$', '平面測量與營建管理'),
+            ],
+            'note': {1: '專技高考分階段考試第一階段，全測驗題'}},
     'cpa': {'cat': 'pro', 'exam': 'cpa', 'prefix': 'cpa',
             'levels': [(1, '會計師', ('高考', '高等考試'))],
             'lvlkey': {1: 'cpa'}, 'trackreq': '會計師',
@@ -256,6 +268,8 @@ def canon(sn):
        SPEC['keepparen'] 列的科目家族（導遊領隊的「外國語（英語）」）括號裡是語別、不是說明，
        整串保留，只把半形括號統一成全形（平臺同一個科目兩種寫法都有）。"""
     s = sn.replace(' ', '').replace('　', '')
+    for pat, rep in SPEC.get('sfix', ()):
+        s = re.sub(pat, rep, s)
     if any(s.startswith(k) for k in SPEC.get('keepparen', ())):
         return s.replace('(', '（').replace(')', '）').strip() or sn.strip()
     s = re.sub(r'[（(](?![一二三四五六七八九十]\s*[）)])[^（()）]*[）)]', '', s)
