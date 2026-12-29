@@ -16,4 +16,12 @@ for s in pha blank jan law rest held; do
   [ $rc != 0 ] && exit $rc
 done
 rm -f "$GO"
-$W "【exp-review】六段全部跑完：看 python3 tools/exp-review.py stat 與 check，補案子頁、回回收單 1222-2156-xp 與 1222-2157-89。"
+SH="$HOME/TelegramClaude/claude-shared"
+now_eng=$(timeout 90 bash "$SH/machines/claudebot500/tg-sessions/line-engine.sh" kaohero --check 2>/dev/null | sed -n 's/.*現在由：*\(claude\|codex\|gemini\).*/\1/p' | head -1)
+left_exp=$(node tools/exp-next.js 2>/dev/null | head -1)
+if [ -n "$left_exp" ] && [ ! -e "$HOME/.claude/exp-worker.stop" ] && { [ "$now_eng" = codex ] || [ "$now_eng" = gemini ]; }; then
+  bash tools/exp-engine.sh restart --par 6
+  $W "【exp-review】六段全部跑完，已自動接續啟動 6 條 exp-worker（$now_eng 當班）寫新擴題詳解；看 python3 tools/exp-review.py stat 與 check，補案子頁、回回收單 1222-2156-xp 與 1222-2157-89。"
+else
+  $W "【exp-review】六段全部跑完：看 python3 tools/exp-review.py stat 與 check，補案子頁、回回收單 1222-2156-xp 與 1222-2157-89。"
+fi

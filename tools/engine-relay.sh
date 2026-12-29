@@ -29,7 +29,17 @@ if [ -n "$why" ]; then
   exit 0
 fi
 # 複查批次該跑而沒在跑（切換時被停、撞錯收工）→ 再開；做完或人工喊停就不開
-[ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ] && ! systemctl --user is-active -q exp-review || exit 0
-say "複查批次沒在跑，重開（$now 當班）"; [ $DRY = 1 ] && exit 0
-systemctl --user reset-failed exp-review 2>/dev/null
-systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1
+if [ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ] && ! systemctl --user is-active -q exp-review; then
+  say "複查批次沒在跑，重開（$now 當班）"; [ $DRY = 1 ] && exit 0
+  systemctl --user reset-failed exp-review 2>/dev/null
+  systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1
+elif ! systemctl --user is-active -q exp-review && [ ! -e "$H/.claude/exp-review.go" ] && [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ] && ! systemctl --user is-active -q exp-worker; then
+  left=$(node tools/exp-next.js 2>/dev/null | head -1)
+  if [ -n "$left" ]; then
+    say "詳解複查已完成，自動接續 6 條 exp-worker 寫新擴題詳解（$now 當班）"; [ $DRY = 1 ] && exit 0
+    rm -f "$H/.claude/exp-expand.go"
+    bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1
+  else
+    say "exp-expand.go：已無待寫卷，收掉記號"; [ $DRY = 1 ] || rm -f "$H/.claude/exp-expand.go"
+  fi
+fi

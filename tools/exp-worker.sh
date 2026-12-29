@@ -226,7 +226,7 @@ last_report=$(date +%s); last_year=""; year_papers=0; year_q=0; year_skip=0
 report_progress() {   # $1 = 標題
   [ -n "$INST" ] && { [ "$INST" = 1 ] && [[ "$1" == 進度* ]] || { last_report=$(date +%s); return 0; }; }
   local left; left=$(node tools/exp-next.js --match "$MATCH" 2>&1 >/dev/null | tail -1)
-  report "📝 $(now) $1
+  report "📝 $(now) $1（引擎：${ENGINE}、${PAR} 條同時寫）
 本輪累計：${done_papers} 卷、${done_q} 題已寫、${done_skip} 題跳過、${fails} 卷失敗
 ${left}（範圍 ${MATCH}）"
   last_report=$(date +%s)

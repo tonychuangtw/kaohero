@@ -30,7 +30,7 @@ import argparse, collections, concurrent.futures as cf, datetime, difflib, fcntl
 H = os.path.expanduser('~'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 SH = H + '/TelegramClaude/claude-shared'; ST = os.environ.get('REVIEW_STATE', H + '/.cache/kaohero/review')
 CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL = os.environ.get('EXP_MODEL', 'claude-opus-5-6'); ALT = os.environ.get('EXP_ALT_MODEL', 'claude-opus-5-5')
-LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.environ.get('REVIEW_STOP', H + '/.claude/exp-review.stop'); MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
+LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.environ.get('REVIEW_STOP', H + '/.claude/exp-review.stop'); MEM_MIN = int(os.environ.get('MEM_MIN', '3600')); REPORT_SEC = int(os.environ.get('REVIEW_REPORT_SEC', '3600'))
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
 WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40; MINPICK = 20   # 抽驗一份抽 40 題、不滿 40 全看；改動不到 20 題就併進下一份
@@ -56,7 +56,7 @@ def jsave(f, o):
     os.makedirs(os.path.dirname(f) or '.', exist_ok=True); t = f'{f}.{os.getpid()}.{threading.get_ident()}'
     json.dump(o, open(t, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); os.replace(t, f)
 
-ENG = {'at': 0, 'v': 'claude' if FAST else ''}; HOLDQ = {}; AGY = {'at': 0, 'v': 0}; EL = threading.Lock(); H5 = 80     # H5＝codex／gemini 5 小時窗用到這裡就先等，留給線本身回訊息
+ENG = {'at': 0, 'v': 'claude' if FAST else ''}; HOLDQ = {}; AGY = {'at': 0, 'v': 0}; EL = threading.Lock(); H5 = 80; GWAIT = ['']     # H5＝codex／gemini 5 小時窗用到這裡就先等，留給線本身回訊息
 def engine():
     """這一刻用哪家＝線的當班引擎（shared.md §13），兩分鐘查一次；查不到（切換中）沿用上次的。"""
     if FAST or 'REVIEW_ENGINE' in os.environ and '--apply' not in sys.argv: return os.environ.get('REVIEW_ENGINE', 'claude')   # 指定引擎只准試跑用
@@ -81,12 +81,13 @@ def gate():
     """可以開下一卷就回 True；要停回 False。額度暫停、記憶體不足時在這裡等。"""
     said = ''
     while True:
-        if os.path.exists(STOP): return False
-        if FAST: return True
+        if os.path.exists(STOP): GWAIT[0] = ''; return False
+        if FAST: GWAIT[0] = ''; return True
         why = ''; eng = engine()
         if eng != 'claude':
             why = far(eng) if eng else '查不到當班引擎'
-            if not why: return True
+            if not why: GWAIT[0] = ''; return True
+            GWAIT[0] = why
             if why[:9] != said[:9]: log('等：' + why); said = why
             time.sleep(120); continue
         mem = int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) // 1024
@@ -103,8 +104,9 @@ def gate():
             r = run(SH + '/tools/ai-quota-ok.sh', 'claude')
             if r.returncode == 1: why = r.stdout.strip()
             elif mem < MEM_MIN: why = f'可用記憶體 {mem} MB < {MEM_MIN}'
-        if not why: return True
-        if '記憶體' not in why and (e := spent()): open(STOP, 'w').close(); log(f'{why}，又碰上{e}：不等了，收工'); return False
+        if not why: GWAIT[0] = ''; return True
+        if '記憶體' not in why and (e := spent()): open(STOP, 'w').close(); log(f'{why}，又碰上{e}：不等了，收工'); GWAIT[0] = ''; return False
+        GWAIT[0] = why
         if why[:6] != said[:6]: log('等：' + why); said = why
         time.sleep(60 if '記憶體' in why else 300)
 def tpe(): return datetime.datetime.strptime(os.environ['REVIEW_NOW'], '%Y-%m-%d %H:%M') if 'REVIEW_NOW' in os.environ else datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).replace(tzinfo=None)
@@ -860,9 +862,9 @@ def main():
     t0 = time.time(); tot = collections.Counter(); usd = [0.0]; w0 = week()[0]
     word = {'pha': '藥師詳解複查', 'jan': '1 月考科詳解複查', 'law': '法規科目詳解複查', 'rest': '其餘科目詳解複查', 'held': '待上架卷詳解複查'}.get(a.stage, '詳解複查') if a.mode == 'review' else '存疑題上網查證' if a.mode == 'verify' else '空白題補寫'
     log(f'開跑 {word} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
-    pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event(); said = ['']
-    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'、安全防護擋住 {tot["擋"]}' if tot['擋'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
-    if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每兩小時報一次。')
+    pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event(); said = ['']; active = [0]
+    prog = lambda: f'{tot["份"]}／{len(jobs)} 份（剩 {max(0, len(jobs) - tot["份"])} 份）、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'、安全防護擋住 {tot["擋"]}' if tot['擋'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
+    if a.apply: tg(f'📝 {now()} {word}開跑（{engine() or "不明"}、{a.par} 條）：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每小時報一次。')
     def flush(last=False):
         """寫進題庫。回 False＝工作區有沒 commit 的改動，這批留在 pend，一分鐘後再試（收工時最多等 10 分）。"""
         if pend and not ready(20 if last else 1) and not last: return False
@@ -886,7 +888,7 @@ def main():
         while not over.wait(20):
             try:
                 if a.apply and time.time() - lf > a.push * 60: lf = time.time() if flush() is not False else time.time() - a.push * 60 + 60
-                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}' + (f'\n⏸ 現在不開新的一卷：{said[0]}。條件到了自動接著做。' if said[0] else '') + drift())
+                if a.apply and time.time() - lr > REPORT_SEC: lr = time.time(); tg(f'📝 {now()} {word}進度（{engine() or "不明"}、{active[0]}/{max(a.par, a.max)} 條在跑）：{prog()}' + (f'\n⏸ 等候中：{said[0] or GWAIT[0]}。條件到了自動接著做。' if (said[0] or GWAIT[0]) else '') + drift())
                 note20()
             except Exception as e: log(f'🔴 定時工作例外：{e!r}')
     def halt(why): open(STOP, 'w').close(); log(why); tg(f'⏸ {word}停下：{why}')
@@ -941,7 +943,10 @@ def main():
             said[0] = ''
             try: job = q.popleft()
             except IndexError: return
-            one(job)
+            with al: active[0] += 1
+            try: one(job)
+            finally:
+                with al: active[0] -= 1
     ts = [threading.Thread(target=worker, args=(i,)) for i in range(max(a.par, a.max))]; tk = threading.Thread(target=ticker); tk.start()
     for t in ts: t.start()
     for t in ts: t.join()
