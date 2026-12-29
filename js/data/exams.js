@@ -10852,6 +10852,26 @@ window.APP_SUBJECTS = {
   "name": "建築環境控制",
   "note": "",
   "stage": 1
+ },
+ "cbr001": {
+  "name": "關務英文",
+  "note": "",
+  "stage": 1
+ },
+ "cbr002": {
+  "name": "關務法規概要",
+  "note": "",
+  "stage": 1
+ },
+ "cbr003": {
+  "name": "通關實務概要",
+  "note": "",
+  "stage": 1
+ },
+ "cbr004": {
+  "name": "稅則概要",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [
