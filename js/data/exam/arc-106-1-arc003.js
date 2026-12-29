@@ -898,7 +898,12 @@ window.APP_EXAM_PAPERS['arc-106-1-arc003'] = {
     "僅①②",
     "①②③"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C) 僅①②，但敘述①稱 PC 耐力板「與玻璃相較，硬度高，不易刮傷」與建築材料學事實直接衝突：聚碳酸酯（PC）板雖具極高耐衝擊強度，然其表面硬度遠低於玻璃、極易刮傷，實務上常須另加耐磨塗層；③透光性與透明性亦不如優質平板玻璃，故實際僅②正確，四選項皆無正解。考生應牢記 PC 板「耐衝擊但表面軟、易刮傷」的特性，勿誤將耐衝擊與高硬度混為一談。",
+   "ref": [],
+   "checked": "2026-12-29",
+   "basis": "教科書",
+   "src": "Edward Allen & Joseph Iano《Fundamentals of Building Construction: Materials and Methods》Glass and Glazing"
   },
   {
    "n": 63,
