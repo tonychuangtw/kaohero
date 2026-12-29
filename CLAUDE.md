@@ -524,6 +524,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **寫詳解順序**（`exp-next.js`，12/09 #2A）：已上架卷的空白題最先 → 七天內上架 → 零星卷 → 其餘（心理師在 preparing 最前）
 - **每週例行**：`kaohero-weekly-review.timer` 每週日台北 09:30 叫醒本線，照 PROGRESS.md 的【例行】做；平常 STATUS 可以是 blocked，派工照樣叫得醒。空白題複查（#YKUA）12/22 起併進下面的詳解總複查，不再每週補
 - **詳解複查／空白題補寫 `tools/exp-review.py`**（2026-12-22 Tony 選 B）：先盲解再對現有詳解 → 換位置盲評兩次 → 兩次都說舊的錯、新的對，而且錯處有條文原文、題目可算或各科一致的基本事實撐著才改；要翻書或指引才能確定的先進 `tools/exp-review-doubts.json`，那一段跑完由 `verify` 上網查：仿單、主管機關、指引、教科書或 PubMed 有一句直接寫到、而且程式在那頁真的找得到那句，才改（網址與原句留在 `tools/exp-review-log.jsonl`）；來源支持舊的就移出，查不到才留。12/22 試 30 題：改 25、改錯 0、每題約 US$0.21。
+  **用哪家 AI 跟線的當班走**（12/29）：codex、gemini 經 ssh 到 runner 跑（`tools/exp-ask-remote.py`），批次本身在 brain；codex 週額度 98% 換 gemini、批次停了重開都由 `tools/engine-relay.sh` 做（`kaohero-relay.timer` 每 5 分）。
   用法、停法、抽驗都在檔頭與 `exp-review-all.sh`；改完跑 `python3 test/exp-review-test.py`（它自己拿提交鎖，持鎖中跑會互等卡死）
   - 改了一題卻留下同題別行的舊錯（12/23 第 85 份 2 題：✅ 行刪了「急迫」、❌ 行還寫「須有急迫危害」；條號改了、「停業」沒拿掉）：原因是提示詞寫「只改錯的那幾句」，模型不回頭看其他行。兩份提示詞已要求整段重讀、盲評連相同的句子也要判；抽驗遇到這種照樣算錯
   - 定義漏一種主體（12/23 第 90 份：校園性騷擾漏「或學生」）：舊詳解引錯條號，附給模型的條文裡就沒有真正的定義條，盲評看不出來。`laws()` 已改成講到「所稱／定義／是指」就自動附該法的定義條；條文沒有的延伸（「…亦同」、函釋）提示詞要求刪掉
@@ -576,7 +577,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **寫案子頁的數字先對 log 或題庫**：12/27 憑印象寫了「沒有漏放」「勘誤都在待上架卷」，兩句都不對。待確認條目的前 60 字一改，`#代號` 就會變
 
 - **整卷作答／付費方案頁**：改 `viewPaper`、`render()`、`pay.js` 後跑 `node test/smoke-paper.mjs`（約 10 秒，可跟 smoke.mjs 同時跑）。裝置牆的目錄要寫絕對路徑，寫「.」會整面白、卻顯示 0 項溢出
-- **客服信箱**：service@kaohero.com，設在 `js/config.js` 的 `APP_SUPPORT`，收信轉寄由 seoaeo 線管
+- **客服信箱**：service@kaohero.com，設在 `js/config.js` 的 `APP_SUPPORT`，收信轉寄由 seoaeo 線管；用它寄信走 Mailjet 免費方案，範例 `~/.cache/kaohero/work/school-mail/send.py`（憑證由腳本自己讀），對外寄信先給 Tony 看稿
+- **改 `answer-pages.js`** 後跑 `python3 test/answer-save-test.py`、`node test/smoke-answer.mjs`；放行收錄的答案頁列在 `tools/index-keep.js`
 - **Clarity**：自家測試帶 `?nohit`，計數和 Clarity 都不記（同分頁換頁也有效）；不能帶的（`hit-selftest.sh`）要擋掉 clarity.ms。站內換頁不重新載入，停錄與遮蔽要在換頁當下做；改 `js/clarity.js` 或 `render()` 、或新增會畫出暱稱／信箱／好友碼的元件後跑 `node test/clarity-leak.mjs`（約 30 秒，離開碼 1＝有漏）。遮蔽屬性要在插進畫面前加，提示框 toast 不寫個資（共用節點遮不了）。哪個元素漏遮由 `test/clarity-mask.mjs` 查（約 10 秒、不連外），`js/` 有改時 `test/test.js` 自動跑；新的畫面會顯示暱稱就加進它的 `SPOTS` 與路線
 - `exp-skip-drop.js` 會一起改 `tools/exp-skip-log.json`，提交時兩個檔都要 add
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
