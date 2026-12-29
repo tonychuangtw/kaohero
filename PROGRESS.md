@@ -21,6 +21,7 @@ UPDATED: 2026-12-29 10:15 (台北，三題「全照建議」做完；總複查�
 
 ## 【擴題】（Tony 12/29 TG 2301；作廢 12/08「不擴新的考試類別」）
 
+盤點結果（各場考試、類科、有沒有答案檔）在 brain ~/.cache/kaohero/work/expand/inv.json，不用重掃。
 做法照 CLAUDE.md「備一種新考試」：codes.json → inv-full.py → moex-sweep.py → gen_civil spec → 裁圖、補圖 → test/lint.js 沒輸出 → 抄進站 → moex-kw.json、corr-watch.json → preparing → exp-reuse.js → exp-worker。原始檔與工具在 brain（~/exam-pdfs、~/.venvs/pdf），一種考試一個工作目錄。做完一種勾一種、回報一則。
 部署檔數停止線 19,500，現有待上架全放完估 17,576：收到估計超過 19,000 前先處理搬 R2（#DE4Q），不要硬塞。
 
