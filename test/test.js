@@ -256,7 +256,7 @@ EXAMS.forEach(e => {
 
 // 科目名的疊字與缺字（2026-12-25：線上有「輪機組組」「特殊教評量與輔導」）。只查科目名與卷名，內文的「基因組組成」是對的
 {
-  const OKDUP = /中醫醫學|成分分析|中藥藥物|電機機械/g;
+  const OKDUP = /農藥藥理|中醫醫學|成分分析|中藥藥物|電機機械/g;
   const bad = new Set(), look = s => { const t = String(s || '').replace(OKDUP, '');
     const m = t.match(/([\u4e00-\u9fff]{1,4})\1/) || t.match(/特殊教(?!育|師)/); if (m) bad.add(`${s}（${m[0]}）`); };
   ['輪機組組', '特殊教評量'].forEach(look); ok(bad.size === 2, '科目名疊字檢查本身抓得到'); bad.clear();
