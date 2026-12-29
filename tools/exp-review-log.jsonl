@@ -4354,3 +4354,5 @@
 {"mode": "review", "pid": "rad-110-1-rad6", "at": "2026-12-29 16:08", "n": 78, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 4.3}
 {"mode": "review", "pid": "rad-110-1-rad3", "at": "2026-12-29 16:09", "n": 79, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 5.3}
 {"mode": "review", "pid": "rad-110-1-rad5", "at": "2026-12-29 16:09", "n": 80, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 5.1}
+{"mode": "review", "pid": "rad-110-1-rad2", "at": "2026-12-29 16:12", "n": 80, "changed": ["rad-110-1-rad2#69", "rad-110-1-rad2#75"], "doubt": 0, "cats": {"出處": 1, "法條": 1}, "by": "gemini", "usd": 0, "min": 8.8}
+{"mode": "review", "pid": "rad-110-1-rad4", "at": "2026-12-29 16:15", "n": 78, "changed": [], "doubt": 1, "cats": {}, "by": "gemini", "usd": 0, "min": 15.9}
