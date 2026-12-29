@@ -24,6 +24,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 每一種考試：等別怎麼判、科目 key 的前綴、卷 id 的前綴（必須是三個小寫字母，test.js 有守門）
 SPECS = {
+    'arc': {'cat': 'pro', 'exam': 'arc', 'prefix': 'arc',
+            'levels': [(1, '建築師', ('高考', '高等考試'))],
+            'lvlkey': {1: 'arc'}, 'trackreq': '建築師',
+            'note': {1: '專技高考，僅收有標準答案的測驗題'}},
     'gao': {'cat': 'civil', 'exam': 'gao', 'prefix': 'gao',
             'levels': [(1, '高考三級', ('高考三級',)), (2, '普通考試', ('普通考試',))],
             'lvlkey': {1: 'g', 2: 'p'},
