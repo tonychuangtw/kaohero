@@ -33037,7 +33037,8 @@ window.APP_EXAMS = [
   "label": "113 年第一次　基礎醫學",
   "n": 80,
   "exp": 77,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-113-1-rad2",
@@ -33051,7 +33052,8 @@ window.APP_EXAMS = [
   "label": "113 年第一次　醫學物理學與輻射安全",
   "n": 80,
   "exp": 77,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-113-1-rad3",
@@ -33080,7 +33082,8 @@ window.APP_EXAMS = [
   "label": "113 年第一次　放射線診斷原理與技術學",
   "n": 80,
   "exp": 74,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-113-1-rad5",
@@ -33094,7 +33097,8 @@ window.APP_EXAMS = [
   "label": "113 年第一次　放射線治療原理與技術學",
   "n": 80,
   "exp": 78,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-113-1-rad6",
@@ -33108,7 +33112,8 @@ window.APP_EXAMS = [
   "label": "113 年第一次　核子醫學診療原理與技術學",
   "n": 80,
   "exp": 78,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-113-2-rad1",
@@ -33296,7 +33301,8 @@ window.APP_EXAMS = [
   "label": "112 年第二次　基礎醫學",
   "n": 80,
   "exp": 79,
-  "mins": 60
+  "mins": 60,
+  "rv": "2026-12-29"
  },
  {
   "id": "rad-112-2-rad2",
@@ -86292,4 +86298,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "aba3fad135";
+window.APP_NOEXP_V = "dc33d52762";

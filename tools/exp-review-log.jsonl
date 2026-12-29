@@ -4315,3 +4315,9 @@
 {"mode": "review", "pid": "rad-113-2-rad2", "at": "2026-12-29 13:35", "n": 78, "changed": ["rad-113-2-rad2#8", "rad-113-2-rad2#61"], "doubt": 2, "cats": {"錯選項理由": 1, "數字計算": 1}, "by": "codex", "usd": 0, "min": 2.9}
 {"mode": "review", "pid": "rad-113-2-rad6", "at": "2026-12-29 13:35", "n": 78, "changed": ["rad-113-2-rad6#77"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "codex", "usd": 0, "min": 2.1}
 {"mode": "review", "pid": "rad-113-1-rad3", "at": "2026-12-29 13:36", "n": 77, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 1.5}
+{"mode": "review", "pid": "rad-113-1-rad2", "at": "2026-12-29 15:35", "n": 77, "changed": ["rad-113-1-rad2#49"], "doubt": 0, "cats": {"數字計算": 1}, "by": "codex、gemini", "usd": 0, "min": 2.8}
+{"mode": "review", "pid": "rad-113-1-rad5", "at": "2026-12-29 15:36", "n": 78, "changed": ["rad-113-1-rad5#75"], "doubt": 0, "cats": {"法條": 1}, "by": "codex、gemini", "usd": 0, "min": 3.3}
+{"mode": "review", "pid": "rad-113-1-rad6", "at": "2026-12-29 15:36", "n": 78, "changed": [], "doubt": 1, "cats": {}, "by": "codex、gemini", "usd": 0, "min": 3.5}
+{"mode": "review", "pid": "rad-113-1-rad4", "at": "2026-12-29 15:36", "n": 74, "changed": ["rad-113-1-rad4#11"], "doubt": 0, "cats": {"錯選項理由": 1}, "by": "codex、gemini", "usd": 0, "min": 4.6}
+{"mode": "review", "pid": "rad-113-1-rad1", "at": "2026-12-29 15:36", "n": 77, "changed": ["rad-113-1-rad1#50"], "doubt": 2, "cats": {"正解理由": 1}, "by": "codex、gemini", "usd": 0, "min": 5.5}
+{"mode": "review", "pid": "rad-112-2-rad1", "at": "2026-12-29 15:39", "n": 79, "changed": [], "doubt": 0, "cats": {}, "by": "gemini", "usd": 0, "min": 4.2}
