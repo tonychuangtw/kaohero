@@ -4286,3 +4286,16 @@
 {"mode": "hand", "pid": "hand", "at": "2026-12-29 05:38", "n": 16, "changed": ["rad-113-1-rad5#56", "rad-103-1-rad6#6", "rad-113-1-rad4#50", "chu-103-1-e005#10", "doc-114-1-med2#44"], "note": ["rad-113-1-rad6#52", "rad-112-2-rad3#31", "rad-106-1-rad5#74", "rad-108-2-rad3#50", "rad-107-2-rad5#76", "rad-107-1-rad5#53", "rad-111-1-rad4#73", "rad-104-2-rad6#29", "rad-106-1-rad2#74", "rad-104-1-rad2#30", "doc-103-2-med4#65"], "kept": [], "drop": [], "open": [], "what": "夜檢 12/28 勘誤待看與查無出處 3 題"}
 {"mode": "hand", "pid": "hand", "at": "2026-12-29 05:45", "n": 1, "changed": ["cus-112-1-cusc011#45"], "note": [], "kept": [], "drop": [], "open": [], "what": "關務 112 年五等稅務題補修法提示（夜檢 12/28）"}
 {"mode": "hand", "pid": "hand", "at": "2026-12-29 07:11", "n": 5, "changed": ["cus-112-1-cusb006#43", "cus-112-1-cusc019#48", "cus-112-1-cusc017#16"], "note": ["cus-112-1-cusc024#28", "cus-112-1-cusc018#8"], "kept": [], "drop": [], "open": [], "what": "關務 112 年 5 題跳過題補詳解 3、勘誤 2（建築師懲戒被告、農舍、GPS 誤差、鍋爐檢查、火警信號）"}
+{"mode": "review", "pid": "dtt-114-2-dtt1", "at": "2026-12-29 10:09", "n": 46, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 0.9}
+{"mode": "review", "pid": "dtt-114-2-dtt3", "at": "2026-12-29 10:09", "n": 49, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 1.0}
+{"mode": "review", "pid": "dtt-114-2-dtt2", "at": "2026-12-29 10:09", "n": 46, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 1.0}
+{"mode": "review", "pid": "phs-114-1-phs002", "at": "2026-12-29 10:10", "n": 37, "changed": [], "doubt": 1, "cats": {}, "by": "codex", "usd": 0, "min": 2.2}
+{"mode": "review", "pid": "phs-114-1-phs003", "at": "2026-12-29 10:10", "n": 38, "changed": [], "doubt": 1, "cats": {}, "by": "codex", "usd": 0, "min": 1.2}
+{"mode": "review", "pid": "dtt-114-2-dtt4", "at": "2026-12-29 10:10", "n": 49, "changed": ["dtt-114-2-dtt4#31", "dtt-114-2-dtt4#44"], "doubt": 0, "cats": {"法條": 2}, "by": "codex", "usd": 0, "min": 2.3}
+{"mode": "review", "pid": "phs-114-1-phs001", "at": "2026-12-29 10:10", "n": 39, "changed": ["phs-114-1-phs001#30", "phs-114-1-phs001#31", "phs-114-1-phs001#33"], "doubt": 0, "cats": {"法條": 2, "出處": 1}, "by": "codex", "usd": 0, "min": 2.1}
+{"mode": "review", "pid": "phs-114-1-phs005", "at": "2026-12-29 10:11", "n": 39, "changed": [], "doubt": 1, "cats": {}, "by": "codex", "usd": 0, "min": 1.6}
+{"mode": "review", "pid": "psy-114-1-psya002", "at": "2026-12-29 10:11", "n": 39, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 0.8}
+{"mode": "review", "pid": "phs-114-1-phs004", "at": "2026-12-29 10:11", "n": 37, "changed": ["phs-114-1-phs004#16", "phs-114-1-phs004#40"], "doubt": 0, "cats": {"法條": 2}, "by": "codex", "usd": 0, "min": 1.9}
+{"mode": "review", "pid": "psy-114-1-psya003", "at": "2026-12-29 10:11", "n": 37, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 0.8}
+{"mode": "review", "pid": "psy-114-1-psya005", "at": "2026-12-29 10:12", "n": 38, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 0.8}
+{"mode": "review", "pid": "psy-114-1-psya006", "at": "2026-12-29 10:12", "n": 40, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 0.9}
