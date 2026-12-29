@@ -25,7 +25,7 @@ git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid   # 只准用在這個測試 repo；正式 repo 出現這個值 test.js 會擋（2026-12-22）
-cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,release-order.js,exam-dates.json,build-index.js,build-pages.js,how-page.js,disputed-page.js,static-shell.js,asset-hash.js,home-stats.js,index-keep.js,answer-pages.js,build-essay-pages.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
+cp "$SRC"/tools/{release-gate.json,daily-release.sh,essay-ref-resume-check.sh,release-next.js,release-order.js,exam-dates.json,build-index.js,build-pages.js,how-page.js,disputed-page.js,static-shell.js,asset-hash.js,home-stats.js,index-keep.js,answer-pages.js,build-essay-pages.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
 # 其他改了還沒提交的工具也要帶，清單漏一支就整批誤報（2026-12-28 漏 exp-doubt-live.js）；下面會換成假檔的照樣被蓋掉
 git -C "$SRC" diff --name-only --diff-filter=AM HEAD -- tools | while IFS= read -r f; do cp "$SRC/$f" "$f"; done
 cp "$SRC"/test/{test.js,index-check.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
@@ -38,6 +38,8 @@ export PING_LOG="$W/ping.txt" RELEASE_PLANSYNC="echo PLANSYNC"      # 案子頁�
 # 假部署：把 repo 同步到假網站；DEPLOY_FAIL 存在就失敗
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
 mkdir "$W/site"
+# 壞題與新考試抽驗兩個關卡先歸零，只在第 4 份自己造（正式佇列前面剛好有壞題時，其他情境會跟著變）
+node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));for(const k in S)S[k].forEach(s=>{if(s.kind==="damaged")s.kind="defer"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")'; echo '{}' > tools/release-gate.json
 # 版型、樣式改了還沒提交時，副本裡的舊靜態頁要先全量重產，否則 test.js 每種情境都擋（2026-12-27）
 node tools/build-index.js --write >/dev/null; node tools/build-pages.js --write >/dev/null; node tools/build-essay-pages.js --write >/dev/null
 git add -A; git commit -q -m base; git push -q
@@ -116,6 +118,20 @@ only; H=$(git rev-parse HEAD); run; check "只剩這組、單子沒簽：⏸ 不
 printf '{"list":[{"id":1,"status":"ok","papers":["blank/k1"]}],"pool":[]}' > "$REVIEW_STATE/check.json"; check "簽了：可以放" '[ "$(ready)" = true/0 ]'
 rm "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
 run; check "抽驗紀錄不見：🔴 停放、叫本線" 'said "🔴.*讀不到詳解抽驗紀錄" && grep -q "check.json" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+# 壞題沒修、新考試沒抽驗也不放（2026-12-29 夜檢）
+why() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.damaged,x.sample].join("/")' "$(node tools/release-next.js)"; }
+chk() { printf '{"list":[%s],"pool":[]}' "$1" > "$REVIEW_STATE/check.json"; }
+chk ''; EX=${P0%%-*}; echo "{\"$EX\":2}" > tools/release-gate.json
+check "新考試沒抽驗：差 2 題不能放" '[ "$(why)" = false/0/2 ]'
+chk "{\"id\":1,\"status\":\"ok\",\"papers\":[\"hand\"],\"items\":[\"$P0#1\",\"$P0#2\"]},{\"id\":2,\"status\":\"open\",\"papers\":[\"pre\"],\"items\":[\"$P0#3\"]},{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#4\"]}"
+check "手改單、沒簽的單不算，同題只算一次" '[ "$(why)" = false/0/1 ]'
+git commit -qam gate; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
+check "只剩這組、沒抽驗夠：⏸ 不放、叫本線" 'said "⏸.*是新考試、詳解還差 1 題抽驗" && grep -q "check pre" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+chk "{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#5\"]}"; check "抽驗夠了：可以放" '[ "$(why)" = true/0/0 ]'
+node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));(S[process.argv[1]]=S[process.argv[1]]||[]).push({n:1,kind:"damaged",reason:"測試"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")' "$P0"
+check "有壞題：不能放" '[ "$(why)" = false/1/0 ]'
+git commit -qam dam; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
+check "只剩這組、有壞題：⏸ 不放、叫本線" 'said "⏸.*1 題轉檔毀損還沒修" && grep -q "kind=damaged" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 printf '{"li' > "$REVIEW_STATE/check.json"; check "抽驗紀錄壞掉：不能放" '[[ "$(ready)" = false/* ]]'
 fi
 git checkout -q -- tools/release-next.js 2>/dev/null

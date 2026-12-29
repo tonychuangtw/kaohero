@@ -53,7 +53,7 @@ undo() {
   git checkout -q -- index.html llms.txt 2>/dev/null   # build-index 會順手重算首頁數字，退回時一起還原
 }
 
-WHY='g=>"「"+g.name+"」有 "+(g.left?g.left+" 題詳解沒寫完":g.nocheck?"讀不到抽驗紀錄 check.json":g.law?g.law+" 題引的法條修過、還沒核對":g.unsigned+" 卷的詳解抽驗還沒簽核")'
+WHY='g=>"「"+g.name+"」有 "+(g.left?g.left+" 題詳解沒寫完":g.nocheck?"讀不到抽驗紀錄 check.json":g.law?g.law+" 題引的法條修過、還沒核對":g.unsigned?g.unsigned+" 卷的詳解抽驗還沒簽核":g.damaged?g.damaged+" 題轉檔毀損還沒修":"是新考試、詳解還差 "+g.sample+" 題抽驗")'
 # 同一組被擋第幾天（記在 kaohero-release-lawhold：組名、天數、日期），印天數。$1 一律是不帶「」的組名，
 # 「全擋」與「跳過、放後面的」兩條路共用，天數才接得上（2026-12-28 夜檢）
 holdday() {
@@ -107,6 +107,12 @@ release() {
     if [ "$left" = 0 ] && [ "$(js '!!x.nocheck' "$st")" = true ]; then   # 抽驗紀錄讀不到就停放（2026-12-24 夜檢）
       say "🔴 每日小更新：今天沒放。讀不到詳解抽驗紀錄（check.json），不知道「$name」抽驗過沒有，先停放；已叫本線處理，修好隔天早上 7 點自動上架。"
       [ $DRY = 1 ] || bash "$WAKE" kaohero --say "系統派工（daily-release）：讀不到 ~/.cache/kaohero/review/check.json（不見或壞掉），待上架下一組「$name」先停放。查檔案為什麼不見、把抽驗紀錄補回來（簽核結果在 PROGRESS.md 與 git log 的「抽驗第 N 份」），node tools/release-next.js 印 ready:true 就好；不要為了放行寫一份空的。" >/dev/null 2>&1 || log "叫線失敗"
+      return 0
+    fi
+    if [ "$left" = 0 ] && [ "$(js '(x.law||0)+(x.unsigned||0)' "$st")" = 0 ]; then   # 壞題沒修、新考試沒抽驗（2026-12-29 夜檢）
+      local why; why=$(js "($WHY)(x)" "$st")
+      say "⏸ 每日小更新：今天沒放。下一組$why，已叫本線處理，處理完隔天早上 7 點自動上架。"
+      [ $DRY = 1 ] || bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組$why，今天沒上架。壞題：exp-skips.json 裡 kind=damaged 的題對原卷 PDF 修好、放回寫詳解；新考試抽驗：python3 tools/exp-review.py check pre 題號.json 開單、逐題對出處後簽。node tools/release-next.js 印 ready:true 就好，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
       return 0
     fi
     if [ "$left" = 0 ] && [ "$(js 'x.law||0' "$st")" = 0 ]; then   # 空白題補寫的抽驗還沒簽（2026-12-23 夜檢）
@@ -201,7 +207,7 @@ release() {
       local hd icon="⏸"; hd=$(holdday "$HELDN"); [ "$hd" -ge 2 ] && icon="🔴"
       note="$note
 $icon 這幾組先跳過$([ "$hd" -ge 2 ] && echo "（第 $hd 天）")：$HELD。今天放了 $K 組，已叫本線處理，處理完隔天早上 7 點自動上架。"
-      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架$HELD，今天跳過、放了其他 $K 組。修法題：node tools/release-next.js --law --json $HELDP 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
+      bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架$HELD，今天跳過、放了其他 $K 組。修法題：node tools/release-next.js --law --json $HELDP 看名單、python3 tools/law-review.py <pid> 逐題核、--ok；抽驗：python3 tools/exp-review.py check；壞題：exp-skips.json 裡 kind=damaged 的對原卷修好；新考試沒抽驗：check pre 題號.json 開單。明早 7 點前處理完，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"
     fi
     # 案子頁的組數、題數、放完日自動更新（2026-12-27 夜檢：頁上停在 12/20）；失敗要進今天的通知（2026-12-28 夜檢，以前只記 log）
     timeout 300 ${RELEASE_PLANSYNC:-python3 tools/plan-sync.py} "上架 $NAME（$n 卷 $nq 題），待上架剩 $rem 組" >> "$LOG" 2>&1 \

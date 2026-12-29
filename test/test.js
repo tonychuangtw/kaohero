@@ -151,6 +151,16 @@ EXAMS.forEach(e => {
   ].forEach(([s, want]) => ok(kindOf(s) === want, `跳過分類：${s.reason} 應為 ${want}，實得 ${kindOf(s)}`));
 }
 
+// 還沒有任何一卷上架的考試，第一次上架前要抽驗（tools/release-gate.json，release-next.js 照它擋；2026-12-29 夜檢）
+if (!process.env.KH_NOHOLD) {
+  const Q = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8')), ex = p => p.split('-')[0];
+  const held = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids), hs = new Set(held);
+  const live = new Set(fs.readdirSync(path.join(ROOT, 'js/data/exam')).map(f => f.replace(/\.js$/, '')).filter(p => !hs.has(p)).map(ex));
+  const gate = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-gate.json'), 'utf8'));
+  const miss = [...new Set(held.map(ex))].filter(e => !live.has(e) && !gate[e]);
+  ok(miss.length === 0, `新考試都有設抽驗題數（缺 ${miss.join('、') || '無'}；在 tools/release-gate.json 加一筆，例 "ins": 40）`);
+}
+
 // 收了新的考試種類，就要有關鍵字才查得到它的新考期
 {
   const kw = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/moex-kw.json'), 'utf8'));

@@ -11,9 +11,11 @@
          node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
    上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
-   被擋的組（詳解沒寫完、修法未核、抽驗沒簽）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
+   另外兩個關卡（2026-12-29 夜檢）：damaged＝組內還有轉檔毀損沒修的題（exp-skips 的 kind damaged）；
+   sample＝新收的考試詳解還差幾題抽驗（tools/release-gate.json：每種考試要簽過幾題上架前抽驗單）。
+   被擋的組（詳解沒寫完、修法未核、抽驗沒簽、壞題沒修、新考試沒抽驗）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
    全部都被擋時印第一組與原因；讀不到抽驗紀錄（check.json）一律停放。
-   輸出一行 JSON：{name, pids, ready, left, law, unsigned, queued, skipped:[{name, left, law, unsigned, pids}]}；--pop 成功時多 popped:true。 */
+   輸出一行 JSON：{name, pids, ready, left, law, unsigned, damaged, sample, queued, skipped:[{同左幾欄}]}；--pop 成功時多 popped:true。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const QF = path.join(ROOT, 'tools/release-queue.json');
@@ -142,13 +144,16 @@ if (args.includes('--summary')) {
   const n = gs => gs.reduce((a, g) => a + g.pids.length, 0);
   const STOP = 19500, WARN = 17000, files = now + 2 * n(Q.queue) + 2 * n(Q.preparing || []);
   // 警告看「現在」到 17,000，或全部放完後離停止線不到 1,500（2026-12-27 夜檢：原本拿放完的估計數比 17,000，還有四個月就每週喊搬）
-  const tight = now >= WARN || STOP - files < 1500, end = lastDay(Math.ceil(ready / perDay));
-  if (args.includes('--json')) { console.log(JSON.stringify({ queued: Q.queue.length, ready, preparing: (Q.preparing || []).length, perDay, end, now, files, stop: STOP, tight })); process.exit(0); }
+  const tight = now >= WARN || STOP - files < 1500, end = lastDay(Math.ceil(ready / perDay)),
+    endAll = lastDay(Math.ceil((Q.queue.length + (Q.preparing || []).length) / perDay));   // 準備中的也算進去（2026-12-29 夜檢）
+  if (args.includes('--json')) { console.log(JSON.stringify({ queued: Q.queue.length, ready, preparing: (Q.preparing || []).length, perDay, end, endAll, now, files, stop: STOP, tight })); process.exit(0); }
   const high = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids)
     .map(pid => { const b = blanks([pid]); return { pid, k: (skips[pid] || []).length, total: b.total }; })
     .filter(x => x.k / x.total > 0.15).sort((a, b) => b.k / b.total - a.k / a.total);
   const week = Q.queue.slice(0, Math.min(ready, perDay * 7)).map(g => g.name);
-  console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${end} 放完）；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組。`);
+  console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${end} 放完）；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組，全部放完約台北 ${endAll}。`);
+  const held = Q.queue.map(g => ({ g, d: damaged(g.pids), s: sampleLeft(g.pids) })).filter(x => x.d || x.s);
+  if (held.length) console.log(`先擋著的 ${held.length} 組：有壞題沒修的 ${held.filter(x => x.d).length} 組、新考試還沒抽驗的 ${held.filter(x => x.s).length} 組，最前面是「${held[0].g.name}」。`);
   console.log('這週會放：' + (week.join('、') || '沒有'));
   if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (tight ? '，⚠️ 該把題庫 .js 搬到 R2 了。' : '。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
@@ -202,10 +207,25 @@ function unsigned(pids) {
   return pids.filter(p => bad.has(p));
 }
 
+// 轉檔毀損、還沒對原卷修好的題（2026-12-29 夜檢：以前照放，考生看到的是壞題）
+function damaged(pids) { return pids.reduce((a, p) => a + (skips[p] || []).filter(s => s.kind === 'damaged').length, 0); }
+
+// 新收的考試第一次上架前要抽驗過幾題（release-gate.json：{"ins":40}）。只算「上架前」單（check pre）簽過的，手改單是挑錯的題、不算抽樣。回還差幾題，0＝可以放
+function sampleLeft(pids) {
+  const gate = sampleLeft.gate || (sampleLeft.gate = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-gate.json'), 'utf8')); } catch { return {}; } })());
+  const S = process.env.REVIEW_STATE || path.join(require('os').homedir(), '.cache/kaohero/review');
+  let list = []; try { list = JSON.parse(fs.readFileSync(path.join(S, 'check.json'), 'utf8')).list || []; } catch { }   // 讀不到由 unsigned() 擋
+  return Math.max(0, ...[...new Set(pids.map(p => p.split('-')[0]))].filter(e => gate[e]).map(e => {
+    const seen = new Set(list.filter(x => x.status === 'ok' && (x.papers || [])[0] === 'pre').flatMap(x => x.items || []).filter(k => k.startsWith(e + '-')));
+    return gate[e] - seen.size;
+  }));
+}
+
 // 這一組能不能放。內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
 function state(g) {
   const left = remaining(g), law = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0, uns = unsigned(g.pids).length;
-  const o = { name: g.name, pids: g.pids, ready: left === 0 && law === 0 && !uns, left, law, unsigned: uns };
+  const dam = damaged(g.pids), sample = sampleLeft(g.pids);
+  const o = { name: g.name, pids: g.pids, ready: left === 0 && law === 0 && !uns && !dam && !sample, left, law, unsigned: uns, damaged: dam, sample };
   if (unsigned.nocheck) o.nocheck = true;
   return o;
 }
@@ -215,7 +235,7 @@ const force = args.includes('--force'), skipped = [];
 let at = 0, out = state(Q.queue[0]);
 const first = out;
 while (!out.ready && !out.nocheck && !force && ++at < Q.queue.length) {
-  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned, pids: out.pids });
+  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned, damaged: out.damaged, sample: out.sample, pids: out.pids });
   out = state(Q.queue[at]);
 }
 if (!out.ready && !force) { out = first; skipped.length = 0; }   // 沒有一組能放：講第一組的原因
