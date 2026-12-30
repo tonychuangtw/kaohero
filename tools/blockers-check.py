@@ -55,18 +55,19 @@ for page in () if ONLY else ('explanations', 'data-quality'):
         print(f'❌ 案子頁 {page} 的未複查卷數或存疑題數不是現值'); print('   現值：' + now_)
         print('   怎麼修：python3 tools/plan-sync.py（會推 plans repo），或把 <!-- exp-now --> 區段換成現值')
 # 總複查已暫停，頁上卻還寫接著跑（12/24 夜檢：data-quality 的「現況」收工後沒改）。只看維護記錄以前的段落，歷史紀錄不算
-if not ONLY and re.search(r'^STATUS:\s*(blocked|paused)', txt) and re.search(r'^OBJECTIVE:.*暫停', txt, re.M):
-    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion'):
+switch = lambda name: os.path.exists(os.path.expanduser('~/.claude/exp-' + name))
+if not ONLY and (switch('review.stop') or (not switch('review.go') and '詳解複查與新題詳解】Tony' in txt)):
+    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion', 'daily-update'):
         try:
             head = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read().split('\n## 維護記錄')[0]
         except OSError:
             continue
-        for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續)', head):
+        for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續|已復工|已重開)', head):
             bad = True
-            print(f'❌ 案子頁 {page} 寫總複查還在跑，但 PROGRESS 是暫停：「{x.group(0)}」→ 改成停在哪、剩幾份')
+            print(f'❌ 案子頁 {page} 寫總複查還在跑，但複查已停：「{x.group(0)}」→ 改成停在哪、剩幾份')
 # 反過來：總複查的開關開著，頁上卻還寫暫停（12/29 夜檢：復工一天，data-quality、kaohero-site 還寫「暫停、Tony 說再做才接」）
-if not ONLY and os.path.exists(os.path.expanduser('~/.claude/exp-review.go')):
-    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion'):
+if not ONLY and switch('review.go') and not switch('review.stop'):
+    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion', 'daily-update'):
         try:
             head = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read().split('\n## 維護記錄')[0]
         except OSError:

@@ -43,25 +43,26 @@ case "$now" in
 esac
 [ "$now" = claude ] || [ "$DRY" = 1 ] || rm -f "$AUTO"   # 已經不是 claude 當班，舊記號作廢
 
+review_requested(){ [ -e "$REVIEW_GO" ] && [ ! -e "$REVIEW_STOP" ]; }
 ensure_batch(){
   local eng="$1"
   if [ -n "${RELAY_BATCH_STATE:-}" ]; then printf '%s' "$RELAY_BATCH_STATE"; return 0; fi
-  if systemctl --user is-active -q exp-worker; then
+  if unit_active exp-worker; then
     printf '%s' "新擴題詳解 6 條執行中，下一卷自動改由 ${eng} 接手"
-  elif [ -e "$H/.claude/exp-expand.go" ] && [ ! -e "$H/.claude/exp-worker.stop" ] && [ -n "$(node tools/exp-next.js 2>/dev/null | head -1)" ] && ! systemctl --user is-active -q exp-review; then
-    if bash tools/exp-engine.sh restart --par 6 >>"$LOG" 2>&1; then
+  elif unit_active exp-review; then
+    printf '%s' "詳解複查執行中，下一卷自動改由 ${eng} 接手"
+  elif review_requested; then
+    systemctl --user reset-failed exp-review 2>/dev/null
+    if systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1; then
+      printf '%s' "詳解複查已重開接上（${eng}）"
+    else
+      printf '%s' "詳解複查重開失敗，請查 ~/.claude/kaohero-relay.log"
+    fi
+  elif [ -e "$EXPAND_GO" ] && [ ! -e "$WORKER_STOP" ] && [ -n "$(next_left)" ]; then
+    if start_worker >>"$LOG" 2>&1; then
       printf '%s' "新擴題詳解 6 條已接上（${eng}）"
     else
       printf '%s' "新擴題詳解啟動失敗，請查 ~/.claude/kaohero-relay.log"
-    fi
-  elif systemctl --user is-active -q exp-review; then
-    printf '%s' "詳解複查 6 條執行中，下一卷自動改由 ${eng} 接手"
-  elif [ -e "$H/.claude/exp-review.go" ] && [ ! -e "$H/.claude/exp-review.stop" ]; then
-    systemctl --user reset-failed exp-review 2>/dev/null
-    if systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1; then
-      printf '%s' "詳解複查 6 條已重開接上（${eng}）"
-    else
-      printf '%s' "詳解複查重開失敗，請查 ~/.claude/kaohero-relay.log"
     fi
   else
     printf '%s' "目前無執行中批次"
@@ -129,7 +130,7 @@ if ! h5_why=$(q_check h5 "$now" --duty); then
   fi
 fi
 
-# ③ 批次順序（#ABKM A：新擴題優先，寫完自動接回詳解複查；連續 2 輪 0 卷先停 30 分）
+# ③ 批次順序（#ABKM A：沒有待啟動的複查，寫完自動接回詳解複查；連續 2 輪 0 卷先停 30 分）
 worker_zero2_info(){   # 若最近 2 輪都是 0 卷，印出 sig<TAB>reason
   python3 - "$WLOG" <<'PY' 2>/dev/null
 import os, re, sys
@@ -153,6 +154,14 @@ if len(sums) >= 2 and '：0 卷、' in sums[-1][1] and '：0 卷、' in sums[-2]
 sys.exit(1)
 PY
 }
+if review_requested; then
+  if unit_active exp-review || unit_active exp-worker; then exit 0; fi
+  say "複查批次沒在跑，重開（$now 當班）"; [ "$DRY" = 1 ] && exit 0
+  systemctl --user reset-failed exp-review 2>/dev/null
+  systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1
+  exit $?
+fi
+
 if [ -e "$EXPAND_GO" ] && [ ! -e "$WORKER_STOP" ]; then
   left=$(next_left)
   if [ -n "$left" ]; then
@@ -183,18 +192,13 @@ if [ -e "$EXPAND_GO" ] && [ ! -e "$WORKER_STOP" ]; then
         fi
       else
         [ "$DRY" = 0 ] && rm -f "$WBACKOFF"
-        say "新擴題優先，啟動 6 條 exp-worker（$now 當班）"
+        say "沒有待啟動的複查，啟動 6 條 exp-worker（$now 當班）"
       fi
       [ "$DRY" = 1 ] && exit 0
       start_worker >>"$LOG" 2>&1
     fi
     exit 0
   else
-    say "新擴題待寫已清零，收掉 exp-expand.go 接回詳解複查"; [ "$DRY" = 1 ] || rm -f "$EXPAND_GO"
+    say "新擴題待寫已清零，收掉 exp-expand.go"; [ "$DRY" = 1 ] || rm -f "$EXPAND_GO"
   fi
-fi
-if [ -e "$REVIEW_GO" ] && [ ! -e "$REVIEW_STOP" ] && ! unit_active exp-review && ! unit_active exp-worker; then
-  say "複查批次沒在跑，重開（$now 當班）"; [ "$DRY" = 1 ] && exit 0
-  systemctl --user reset-failed exp-review 2>/dev/null
-  systemd-run --user --collect --unit exp-review -p WorkingDirectory="$PWD" -E PATH="$PATH" bash tools/exp-review-all.sh >>"$LOG" 2>&1
 fi

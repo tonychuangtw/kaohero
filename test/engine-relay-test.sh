@@ -198,5 +198,13 @@ EOF
 run_relay_batch "$D11" 0 "$NOW"
 ok 'grep -qx "STARTED" "$LAST_D/started" && [ ! -s "$LAST_D/sent" ]' "11. 上一輪有寫出卷 → 正常重開不退避"
 
+D12="$T/b-12"; mkdir -p "$D12"; touch "$D12/review.go"
+run_relay_batch "$D12" 1 "$NOW"
+ok 'grep -q "複查批次沒在跑" "$LAST_D/relay.log" && ! grep -q exp-worker "$LAST_D/relay.log"' "12. 同時有兩個 go，先複查"
+touch "$D12/review.stop" "$D12/worker.stop"
+: > "$D12/relay.log"
+run_relay_batch "$D12" 1 "$NOW"
+ok '[ ! -s "$LAST_D/relay.log" ]' "13. 兩個 stop 都在，兩批都不開"
+
 [ "$SW0" = "$(ls "$HOME"/.claude/exp-{expand,review}.go 2>/dev/null || true)" ] || { echo "✗ 測試動到正式開關檔 ~/.claude/exp-*.go"; exit 1; }
 echo "engine-relay 測試全過（${PASS} 項）"
