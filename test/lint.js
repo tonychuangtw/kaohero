@@ -11,6 +11,8 @@ const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
 const hedge = require('../tools/exp-hedge.js');
 let RJ; const rejudge = () => RJ || (RJ = new Set(Object.entries(require('../tools/exp-rejudge.json')).flatMap(([p, L]) => L.map(n => p + '#' + n))));
+// 看過原卷、圈號本來就會重複的題（配對題、順序題）
+const OK_CIRC = new Set(['gao-111-1-p020#18', 'loc-104-1-b020#16', 'opt-114-2-opt3#1', 'rad-115-2-rad3#55']);
 const RULES = [
   ['等號後缺分數', q => !q.needfig && /[=＝] ?[，。；]|[=＝] ?(為何|為多少|時[，：])|[當為] ?[=＝＞] ?時/.test(q.q), '分數在轉檔時掉了，對原卷補成 a/b（tools/fracmiss.py 可整站掃）'],
   ['指數沒寫成次方', q => /(?<![A-Za-z])e[-−][\d.]+[a-z]?t\b/.test(q.q + '\n' + q.o.join('\n')), '「5e-2000t」→ 寫成 5e^(-2000t)'],
@@ -27,6 +29,8 @@ const RULES = [
     '核種沒上標、括號內多空格、韓文圈字母拆開或折行留空格 → node tools/textfix.js --write <pid>'],
   ['相容字', q => /[⺀-⿟豈-﫿｢｣]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),
     '有相容區漢字或半形引號，搜尋會找不到 → python3 tools/clean_compat.py --write'],
+  ['圈號重複', (q, id) => !OK_CIRC.has(id) && q.o.some(o => /^[①-⑳、，\s]+$/.test(o) && new Set(o.replace(/[、，\s]/g, '')).size < o.replace(/[、，\s]/g, '').length),
+    '同一個選項裡圈號出現兩次（①②③②），多半是 ④⑤ 被轉成別的號 → 裁原卷對過再改；原卷真的這樣印就加進 OK_CIRC'],
   ['選項相同', (q, id) => !q.fig && !OK_SAME.has(id) && new Set(q.o.map(s => key(s, id))).size < q.o.length,
     '兩個選項一模一樣 → 多半是符號或上標掉了，看原卷補字或裁圖掛 fig'],
   ['圈號全同', q => !q.fig && /①[^②-⑳]*①[^②-⑳]*①/.test(q.q) && !/[②-⑳]/.test(q.q),
