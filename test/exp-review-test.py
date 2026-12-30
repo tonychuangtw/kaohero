@@ -102,6 +102,8 @@ lw = m.laws([('擬訂會議多久召開一次？ | 每季一次', '✅ (C) x\n�
 ok('至少每二個月召開一次' in lw and '查' not in lw.split('【')[1] and '最像的現行法規：全民健康保險藥物給付項目及支付標準共同擬訂辦法' in lw, f'名稱寫錯要附最像的那部法：{lw[:300]}')
 lw = m.laws([('教師對學生性騷擾依何法調查？', '✅ (A) 性別平等教育法所稱校園性騷擾，是指一方為教師\n📚 出處：性別平等教育法第 2 條')])
 ok('（這部法的定義條）' in lw and '職員、工友或學生，他方為學生' in lw, '引錯條號時仍附得到該法的定義條')
+lw = m.laws([('要保人對於下列何者之生命或身體有保險利益？', '✅ (A) 本人\n📚 出處：保險法規')], fix=m.fixlaws('ins-115-1-ins005'))
+ok('【保險法 第 16 條' in lw and m.fixlaws('gao-115-1-g006') == [], '沒寫條號的保險題要附科目固定法規裡最像的條文')
 ok('定義條' not in m.laws([('主管機關是誰？', '✅ (A) 教育部\n📚 出處：性別平等教育法第 2 條')]), '沒講到定義的不多附')
 ok(m.laws([('阿斯匹靈的機轉', '✅ (A) x\n📚 出處：Goodman & Gilman')]) == '', '跟法規無關的不附條文')
 # 手冊不在全國法規裡：引錯點號時要附得到對的那點（12/23 第 92 份：寫第 84 點，移送其實在第 197 點）
@@ -148,7 +150,7 @@ ok(f'===== {x0} 撤回勘誤' in tx and q0[1][0]['reason'][:20] in tx, '撤回�
 m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單')
 # 上架前每週抽 40 題（12/27 夜檢）：優先抽寫到數字與條文的、不重抽、要附證據、加抽時那幾組先不放、bad 不叫停批次
 sv = (m.jload(m.CHECK), m.upcoming); m.upcoming = lambda *a, **k: {**{f'pha-115-2-ph1#{i}': ('甲', '✅ (A) 依民法第 1 條') for i in range(1, 51)}, **{f'pha-115-2-ph2#{i}': ('甲', '✅ (A) 沒有\n📚 出處：某書第 3 版') for i in range(1, 60)}, 'pha-113-1-ph1#1': ('丙', '沒有'), 'zz-1-a#1': ('乙', '沒有')}
-rn = lambda p: os.path.exists(m.CHECK) and json.loads(m.run('node', '-e', 'const s=require("fs").readFileSync("tools/release-next.js","utf8");const f=s.slice(s.indexOf("function unsigned"),s.indexOf("// 這一組能不能放"));const fs=require("fs"),path=require("path");console.log(JSON.stringify(eval("("+f+")")(JSON.parse(process.argv[1]))))', json.dumps(p)).stdout)
+rn = lambda p: os.path.exists(m.CHECK) and json.loads(m.run('node', '-e', 'const s=require("fs").readFileSync("tools/release-next.js","utf8");const i=s.indexOf("function unsigned"),f=s.slice(i,s.indexOf("\\n}",i)+2);const fs=require("fs"),path=require("path");console.log(JSON.stringify(eval("("+f+")")(JSON.parse(process.argv[1]))))', json.dumps(p)).stdout)
 m.check(['pre']); w = m.jload(m.CHECK)['list'][-1]; ok(w['papers'] == ['pre'] and len(w['items']) == 40 and not any('ph2' in q for q in w['items']), '上架前抽驗只抽寫到條文、數字的（出處行的版次不算）')
 ok(rn(['pha-115-2-ph1']) == [], '第一張單沒簽不擋上架')
 try: m.check(['ok', str(w['id']), '看過了']); ok(False, '上架前的單沒附證據也簽得過')

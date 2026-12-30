@@ -132,6 +132,13 @@ node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFil
 check "有壞題：不能放" '[ "$(why)" = false/1/0 ]'
 git commit -qam dam; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
 check "只剩這組、有壞題：⏸ 不放、叫本線" 'said "⏸.*1 題轉檔毀損還沒修" && grep -q "kind=damaged" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+git checkout -q HEAD~1 -- tools/exp-skips.json; printf '{"%s":"測試"}' "$EX" > tools/release-recheck.json
+rck() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.recheck>0].join("/")' "$(node tools/release-next.js)"; }
+check "抽驗不過、整卷沒複查：不能放" '[ "$(rck)" = false/true ]'
+git add tools/release-recheck.json; git commit -qam recheck; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
+check "只剩這組、沒複查：⏸ 不放、叫本線" 'said "⏸.*卷沒整卷複查" && grep -q "exp-review.py review" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+node -e 'const x=JSON.parse(require("child_process").execSync("node tools/release-next.js"));require("fs").appendFileSync("tools/exp-review-log.jsonl",x.pids.map(p=>JSON.stringify({mode:"review",pid:p})+"\n").join(""))'
+check "整卷複查過：可以放" '[ "$(rck)" = true/false ]'
 printf '{"li' > "$REVIEW_STATE/check.json"; check "抽驗紀錄壞掉：不能放" '[[ "$(ready)" = false/* ]]'
 fi
 git checkout -q -- tools/release-next.js 2>/dev/null

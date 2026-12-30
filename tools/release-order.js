@@ -26,7 +26,7 @@ function sort(list, opt = {}) {
   const k = new Map(list.map(g => [g, [g.pids.every(p => R.has(p)) ? 0 : 1, next(g, D, today), -year(g)]]));
   return list.sort((a, b) => { const x = k.get(a), y = k.get(b); return x[0] - y[0] || (x[1] < y[1] ? -1 : x[1] > y[1] ? 1 : 0) || x[2] - y[2]; });
 }
-module.exports = { sort, next, year };
+module.exports = { sort, next, year, reviewed };
 
 if (require.main === module) {
   const q = sort(J('tools/release-queue.json', { queue: [] }).queue), n = +process.argv[2] || q.length;

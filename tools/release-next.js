@@ -12,10 +12,11 @@
    上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
    另外兩個關卡（2026-12-29 夜檢）：damaged＝組內還有轉檔毀損沒修的題（exp-skips 的 kind damaged）；
-   sample＝新收的考試詳解還差幾題抽驗（tools/release-gate.json：每種考試要簽過幾題上架前抽驗單）。
+   sample＝新收的考試詳解還差幾題抽驗（tools/release-gate.json：每種考試要簽過幾題上架前抽驗單）；
+   recheck＝抽驗錯 2 題以上的考試還有幾卷沒整卷複查（tools/release-recheck.json：{考試: 原因}，複查紀錄看 exp-review-log.jsonl）。
    被擋的組（詳解沒寫完、修法未核、抽驗沒簽、壞題沒修、新考試沒抽驗）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
    全部都被擋時印第一組與原因；讀不到抽驗紀錄（check.json）一律停放。
-   輸出一行 JSON：{name, pids, ready, left, law, unsigned, damaged, sample, queued, skipped:[{同左幾欄}]}；--pop 成功時多 popped:true。 */
+   輸出一行 JSON：{name, pids, ready, left, law, unsigned, damaged, sample, recheck, queued, skipped:[{同左幾欄}]}；--pop 成功時多 popped:true。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const QF = path.join(ROOT, 'tools/release-queue.json');
@@ -152,8 +153,8 @@ if (args.includes('--summary')) {
     .filter(x => x.k / x.total > 0.15).sort((a, b) => b.k / b.total - a.k / a.total);
   const week = Q.queue.slice(0, Math.min(ready, perDay * 7)).map(g => g.name);
   console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${end} 放完）；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組，全部放完約台北 ${endAll}。`);
-  const held = Q.queue.map(g => ({ g, d: damaged(g.pids), s: sampleLeft(g.pids) })).filter(x => x.d || x.s);
-  if (held.length) console.log(`先擋著的 ${held.length} 組：有壞題沒修的 ${held.filter(x => x.d).length} 組、新考試還沒抽驗的 ${held.filter(x => x.s).length} 組，最前面是「${held[0].g.name}」。`);
+  const held = Q.queue.map(g => ({ g, d: damaged(g.pids), s: sampleLeft(g.pids), r: recheckLeft(g.pids) })).filter(x => x.d || x.s || x.r);
+  if (held.length) console.log(`先擋著的 ${held.length} 組：有壞題沒修的 ${held.filter(x => x.d).length} 組、新考試還沒抽驗的 ${held.filter(x => x.s).length} 組、抽驗不過要整卷複查的 ${held.filter(x => x.r).length} 組，最前面是「${held[0].g.name}」。`);
   console.log('這週會放：' + (week.join('、') || '沒有'));
   if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (tight ? '，⚠️ 該把題庫 .js 搬到 R2 了。' : '。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
@@ -221,11 +222,20 @@ function sampleLeft(pids) {
   }));
 }
 
+// 抽驗錯 2 題以上的考試，每一卷都複查過才放（release-recheck.json：{"ins":"原因"}）。回還沒複查的卷數
+function recheckLeft(pids) {
+  const R = recheckLeft.list || (recheckLeft.list = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-recheck.json'), 'utf8')); } catch { return {}; } })());
+  const need = pids.filter(p => R[p.split('-')[0]]);
+  if (!need.length) return 0;
+  const done = recheckLeft.done || (recheckLeft.done = require('./release-order.js').reviewed());
+  return need.filter(p => !done.has(p)).length;
+}
+
 // 這一組能不能放。內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
 function state(g) {
   const left = remaining(g), law = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0, uns = unsigned(g.pids).length;
-  const dam = damaged(g.pids), sample = sampleLeft(g.pids);
-  const o = { name: g.name, pids: g.pids, ready: left === 0 && law === 0 && !uns && !dam && !sample, left, law, unsigned: uns, damaged: dam, sample };
+  const dam = damaged(g.pids), sample = sampleLeft(g.pids), recheck = recheckLeft(g.pids);
+  const o = { name: g.name, pids: g.pids, ready: left === 0 && law === 0 && !uns && !dam && !sample && !recheck, left, law, unsigned: uns, damaged: dam, sample, recheck };
   if (unsigned.nocheck) o.nocheck = true;
   return o;
 }
@@ -235,7 +245,7 @@ const force = args.includes('--force'), skipped = [];
 let at = 0, out = state(Q.queue[0]);
 const first = out;
 while (!out.ready && !out.nocheck && !force && ++at < Q.queue.length) {
-  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned, damaged: out.damaged, sample: out.sample, pids: out.pids });
+  skipped.push({ name: out.name, left: out.left, law: out.law, unsigned: out.unsigned, damaged: out.damaged, sample: out.sample, recheck: out.recheck, pids: out.pids });
   out = state(Q.queue[at]);
 }
 if (!out.ready && !force) { out = first; skipped.length = 0; }   // 沒有一組能放：講第一組的原因

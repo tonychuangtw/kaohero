@@ -158,8 +158,9 @@ DEFQ = re.compile(r'所稱|定義|是指|係指|指的是'); DEFA = re.compile(r
 def gone(r):
     """已廢止的法規在條文標題標出來（抽驗第 102、104 份：把廢止的辦法當現行依據）。"""
     d = str((r or {}).get('date') or ''); return '' if not (r or {}).get('drop') else f'（⚠ 這部法已於 {int(d[:4]) - 1911} 年 {int(d[4:6])} 月 {int(d[6:8])} 日廢止）' if len(d) == 8 else '（⚠ 這部法已廢止）'
-def laws(pairs, mx=50000):
-    """pairs＝[(題目, 要審的文字)…]。附：引到的條文＋同一部法裡跟題目最像的兩條；只寫法規名沒寫條號的也附最像的兩條；講到定義的附該法的定義條；出處裡查不到的法規名列出來。"""
+def fixlaws(pid): return [n for r in jload('tools/law-fixed.json', []) if re.search(r['re'], pid) for n in r['laws']]
+def laws(pairs, mx=50000, fix=()):
+    """pairs＝[(題目, 要審的文字)…]。附：引到的條文＋同一部法裡跟題目最像的兩條；只寫法規名沒寫條號的也附最像的兩條；fix＝這個科目常考的法規（law-fixed.json），一條都沒引到的題從這裡附最像的三條；講到定義的附該法的定義條；出處裡查不到的法規名列出來。"""
     with _LK:
         m, L = _law(); ks, nr, uk, df = [], [], [], []
         for q, t in pairs:
@@ -167,6 +168,7 @@ def laws(pairs, mx=50000):
             ns = list(dict.fromkeys([x[0] for x in c] + m.named(t, L) + [b for a, b in u if b]))
             if DEFQ.search(q + t): df += [(n, a) for n in ns if n in L for a, x in L[n]['arts'].items() if len(x) < 2500 and DEFA.search(x[:60])]
             for n in ns: nr += [(n, a) for a in near(q, n, {x[1] for x in c if x[0] == n})]
+            if fix and not c: nr += m.near(q, list(fix), L, 3)
         df = [x for x in dict.fromkeys(df) if x not in ks]; nr = [x for x in dict.fromkeys(nr) if x not in ks and x not in df]
     if not ks and not nr and not uk and not df: return ''
     out, used = [], 0
@@ -267,7 +269,7 @@ def rare(pairs):
             out.append((x, (difflib.get_close_matches(x, ok, 1, .6) or [None])[0]))
     return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
 NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
-def ref(pairs): return hbook(pairs) + prules(pairs) + juds(pairs) + rare(pairs) + laws(pairs)
+def ref(pairs, pid=''): return hbook(pairs) + prules(pairs) + juds(pairs) + rare(pairs) + laws(pairs, fix=fixlaws(pid))
 def remote(eng, p, T, sub, outs, tpl, web):
     """送到 runner 給 codex／gemini 答（tools/exp-ask-remote.py）。回 (各檔內容, 錯誤訊息, 用量)。題目的圖和詳解檔一起打包過去，路徑換成那邊的。"""
     D = tempfile.mkdtemp(prefix='kh-rv-', dir=T); RD = '/var/tmp/' + os.path.basename(D); imgs = []
@@ -426,7 +428,7 @@ def review(pid):
                 f = f'{T}/exp-{i // 25 + 1}.txt'; fs.append(f)
                 open(f, 'w', encoding='utf-8').write('\n\n'.join(f'#{it["n"]} 正解={it["ans"]}\n{it["exp"]}' for it in items[i:i + 25]))
             body = '\n'.join(qtext(it, it['n'], False) for it in items); fig = any(it['figs'] for it in items)
-            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': ref([(it['block'], it['exp']) for it in items]), 'QUESTIONS': body,
+            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': ref([(it['block'], it['exp']) for it in items], pid), 'QUESTIONS': body,
                 'FIGSTEP': '先在一則回覆裡一次 Read 全部「圖檔：」。圖看不清楚的題 mine 填 ?。' if fig else ''}, ['answers.json', 'findings.json'], 5 if fig else 4, by, .9)
             add(use, u)
             if res is None: return None
@@ -440,7 +442,7 @@ def review(pid):
             jsave(PF, pt)
         fnd, use = pt['fnd'], pt['use']; cand = [f for f in fnd if 'flip' in f]
         if cand:
-            P = [(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]; lw = ref(P)
+            P = [(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]; lw = ref(P, pid)
             def judge(r):
                 if pt['js'][r]: return
                 b = ''
