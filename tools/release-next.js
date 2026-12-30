@@ -6,7 +6,7 @@
          node tools/release-next.js --peek 2   列出接下來幾組裡可以放的（不改檔）
          node tools/release-next.js --summary [--json]  每週存量摘要（daily-release.sh 週一附在通知；不改檔）
          node tools/release-next.js --law [--week|--year 113] [--json] [pid…]  這幾卷（不給＝整個佇列）有幾題引的法條修過、還沒查（law-impact.json）
-         node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移
+         node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移；組上有 hold 的不移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
          node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
    上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
@@ -170,7 +170,7 @@ if (args.includes('--summary')) {
 if (args.includes('--promote-ready')) {
   const names = [];
   Q.preparing = (Q.preparing || []).filter(g => {
-    if (remaining(g)) return true;
+    if (g.hold || remaining(g)) return true;   // hold＝詳解寫完也先留著的原因（例：題本還沒搬 R2，怕超過部署檔數）；放行就刪掉那欄
     Q.queue.push(g); names.push(g.name); return false;
   });
   sort(Q.queue);

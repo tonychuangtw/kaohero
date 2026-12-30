@@ -63,7 +63,7 @@ def groups(pdf, ls=None):
 
 
 def join(body):
-    ind = min(len(x) - len(x.lstrip()) for x in body); t = ''
+    ind = min((len(x) - len(x.lstrip()) for x in body), default=0); t = ''
     for x in body:
         first = len(x) - len(x.lstrip()) - ind >= 3
         s = re.sub(r'\s+', ' ', x.strip())

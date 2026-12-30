@@ -4,7 +4,7 @@ const ONE = '[1-6]\\d{3}0', SEP = '\\s*[－\\-–‒−~～、]\\s*';
 const RUN = `(?:${ONE}${SEP})?${ONE}(?:(?:${SEP}|\\s*)${ONE})*`;
 const TAIL = new RegExp(`(?<=[一-鿿A-Za-z.”？。）)])\\s*(?=[\\d、－\\-–‒−~～\\s]*\\d${SEP}\\d)${RUN}$`);
 const MID = new RegExp(`(?<=[.”?!])\\s*(?=[\\d、－\\-–‒−~～\\s]*\\d${SEP}\\d)${RUN}(?=\\s+[“A-Z]|\\s*$)`, 'g');
-const civil = id => /^(gao|loc|jud|pol|cus|rai|chu|acc|rea)-/.test(id);
+const civil = id => /^(gao|loc|jud|pol|cus|rai|chu|acc|rea|dip|cbr|ins|geo|arc|cpa|pat|plt)-/.test(id);
 function fixQ(q, id) {
   if (!civil(id)) return null;
   const r = {}, o = q.o.map(s => s.replace(TAIL, ''));

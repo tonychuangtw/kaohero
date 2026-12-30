@@ -7540,6 +7540,1401 @@
        ]
       }
      ]
+    },
+    {
+     "id": "dip",
+     "name": "外交／經貿／民航／原住民族特考",
+     "icon": "🌏",
+     "live": true,
+     "note": "外交領事與外交行政人員、國際經濟商務人員、民航人員、原住民族特考，收測驗題",
+     "stages": [
+      {
+       "no": 1,
+       "name": "三等",
+       "note": "外交／經貿／民航／原住民族特考・三等，大學（含）以上程度",
+       "subjects": [
+        "dipa001",
+        "dipa002",
+        "dipa003",
+        "dipa004",
+        "dipa005",
+        "dipa006",
+        "dipa007",
+        "dipa008",
+        "dipa009",
+        "dipa010",
+        "dipa011",
+        "dipa012",
+        "dipa013",
+        "dipa014",
+        "dipa015",
+        "dipa016",
+        "dipa017",
+        "dipa018",
+        "dipa019",
+        "dipa020",
+        "dipa021",
+        "dipa022",
+        "dipa023",
+        "dipa025",
+        "dipa026",
+        "dipa027",
+        "dipa028",
+        "dipa029",
+        "dipa030",
+        "dipa031",
+        "dipa032",
+        "dipa033",
+        "dipa034",
+        "dipa035",
+        "dipa036",
+        "dipa037",
+        "dipa038",
+        "dipa039",
+        "dipa040",
+        "dipa041",
+        "dipa042",
+        "dipa043",
+        "dipa044",
+        "dipa045",
+        "dipa046",
+        "dipa047",
+        "dipa048",
+        "dipa049",
+        "dipa050",
+        "dipa051",
+        "dipa052",
+        "dipa053"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・一般民政",
+           "name": "原住民族・一般民政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa003",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・一般行政",
+           "name": "原住民族・一般行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa003",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・人事行政",
+           "name": "原住民族・人事行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa003",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・原住民族行政",
+           "name": "原住民族・原住民族行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa003",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・會計",
+           "name": "原住民族・會計",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa010",
+            "dipa011",
+            "dipa012",
+            "dipa013",
+            "dipa014",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・經建行政",
+           "name": "原住民族・經建行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa006",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・財稅行政",
+           "name": "原住民族・財稅行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa005",
+            "dipa006",
+            "dipa007",
+            "dipa008",
+            "dipa009",
+            "dipa015",
+            "dipa048",
+            "dipa049",
+            "dipa052"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・農業行政",
+           "name": "原住民族・農業行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "法律與政風",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・法制",
+           "name": "原住民族・法制",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa004",
+            "dipa005",
+            "dipa015"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・勞工行政",
+           "name": "原住民族・勞工行政",
+           "subjects": [
+            "dipa002",
+            "dipa004",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・教育行政",
+           "name": "原住民族・教育行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・文化行政",
+           "name": "原住民族・文化行政",
+           "subjects": [
+            "dipa002",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・社會工作",
+           "name": "原住民族・社會工作",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・社會行政",
+           "name": "原住民族・社會行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・體育行政",
+           "name": "原住民族・體育行政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa004",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・觀光行政",
+           "name": "原住民族・觀光行政",
+           "subjects": [
+            "dipa002",
+            "dipa015"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "土木建築與都計",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・土木工程",
+           "name": "原住民族・土木工程",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・地政",
+           "name": "原住民族・地政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・測量製圖",
+           "name": "原住民族・測量製圖",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・機械工程",
+           "name": "原住民族・機械工程",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・電力工程",
+           "name": "原住民族・電力工程",
+           "subjects": [
+            "dipa002",
+            "dipa015"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "環境安全與衛生",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・環保技術",
+           "name": "原住民族・環保技術",
+           "subjects": [
+            "dipa002",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・衛生行政",
+           "name": "原住民族・衛生行政",
+           "subjects": [
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "農林漁牧與生態",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・公職獸醫師",
+           "name": "原住民族・公職獸醫師",
+           "subjects": [
+            "dipa002",
+            "dipa015"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・林業技術",
+           "name": "原住民族・林業技術",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          },
+          {
+           "id": "dip1-原住民族・農業技術",
+           "name": "原住民族・農業技術",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "外交與國際經貿",
+         "tracks": [
+          {
+           "id": "dip1-國際經濟商務人員俄文組",
+           "name": "國際經濟商務人員俄文組",
+           "subjects": [
+            "dipa015",
+            "dipa018"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員國際經貿法律組",
+           "name": "國際經濟商務人員國際經貿法律組",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa037",
+            "dipa038"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員德文組",
+           "name": "國際經濟商務人員德文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa045"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員日文組",
+           "name": "國際經濟商務人員日文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa023",
+            "dipa046"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員法文組",
+           "name": "國際經濟商務人員法文組",
+           "subjects": [
+            "dipa015",
+            "dipa018"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員英文組",
+           "name": "國際經濟商務人員英文組",
+           "subjects": [
+            "dipa015",
+            "dipa016",
+            "dipa017"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員葡萄牙文組",
+           "name": "國際經濟商務人員葡萄牙文組",
+           "subjects": [
+            "dipa015",
+            "dipa018"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員西班牙文組",
+           "name": "國際經濟商務人員西班牙文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa020",
+            "dipa047"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員阿拉伯文組",
+           "name": "國際經濟商務人員阿拉伯文組",
+           "subjects": [
+            "dipa015",
+            "dipa018"
+           ]
+          },
+          {
+           "id": "dip1-國際經濟商務人員韓文組",
+           "name": "國際經濟商務人員韓文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa053"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員俄文組",
+           "name": "外交領事人員俄文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa025",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員印尼文組",
+           "name": "外交領事人員印尼文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa036"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員國際法組",
+           "name": "外交領事人員國際法組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa030"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員土耳其文組",
+           "name": "外交領事人員土耳其文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa034",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員德文組",
+           "name": "外交領事人員德文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa022",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員日文組",
+           "name": "外交領事人員日文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa023",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員法文組",
+           "name": "外交領事人員法文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa021",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員泰文組",
+           "name": "外交領事人員泰文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa040"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員義大利文組",
+           "name": "外交領事人員義大利文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa033",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員英文組",
+           "name": "外交領事人員英文組",
+           "subjects": [
+            "dipa015",
+            "dipa016",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員英文組一",
+           "name": "外交領事人員英文組一",
+           "subjects": [
+            "dipa015",
+            "dipa016",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員英文組二",
+           "name": "外交領事人員英文組二",
+           "subjects": [
+            "dipa015",
+            "dipa030",
+            "dipa041",
+            "dipa042",
+            "dipa043",
+            "dipa044",
+            "dipa051"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員葡萄牙文組",
+           "name": "外交領事人員葡萄牙文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa027",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員西班牙文組",
+           "name": "外交領事人員西班牙文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa020",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員越南文組",
+           "name": "外交領事人員越南文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa035"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員阿拉伯文組",
+           "name": "外交領事人員阿拉伯文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員韓文組",
+           "name": "外交領事人員韓文組",
+           "subjects": [
+            "dipa015",
+            "dipa018",
+            "dipa026",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa050"
+           ]
+          },
+          {
+           "id": "dip1-外交領事人員馬來亞文組",
+           "name": "外交領事人員馬來亞文組",
+           "subjects": [
+            "dipa015",
+            "dipa028",
+            "dipa029",
+            "dipa030",
+            "dipa031",
+            "dipa032",
+            "dipa039"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "民航",
+         "tracks": [
+          {
+           "id": "dip1-民航・航務管理",
+           "name": "民航・航務管理",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          },
+          {
+           "id": "dip1-民航・航空通信",
+           "name": "民航・航空通信",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          },
+          {
+           "id": "dip1-民航・適航檢查",
+           "name": "民航・適航檢查",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          },
+          {
+           "id": "dip1-民航・飛航檢查",
+           "name": "民航・飛航檢查",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          },
+          {
+           "id": "dip1-民航・飛航管制",
+           "name": "民航・飛航管制",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          },
+          {
+           "id": "dip1-民航・飛航諮詢",
+           "name": "民航・飛航諮詢",
+           "subjects": [
+            "dipa015",
+            "dipa017",
+            "dipa019"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "dip1-原住民族・家政",
+           "name": "原住民族・家政",
+           "subjects": [
+            "dipa001",
+            "dipa002",
+            "dipa015",
+            "dipa048",
+            "dipa049"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "name": "四等",
+       "note": "外交行政／原住民族特考・四等，高中職（含）以上程度",
+       "subjects": [
+        "dipb001",
+        "dipb002",
+        "dipb003",
+        "dipb004",
+        "dipb005",
+        "dipb006",
+        "dipb007",
+        "dipb008",
+        "dipb009",
+        "dipb010",
+        "dipb011",
+        "dipb012",
+        "dipb013",
+        "dipb014",
+        "dipb015",
+        "dipb016",
+        "dipb017",
+        "dipb018",
+        "dipb019",
+        "dipb020",
+        "dipb021",
+        "dipb022",
+        "dipb023",
+        "dipb024",
+        "dipb025",
+        "dipb026",
+        "dipb027",
+        "dipb028",
+        "dipb029",
+        "dipb030",
+        "dipb031"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・一般民政",
+           "name": "原住民族・一般民政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb003",
+            "dipb004",
+            "dipb005",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・一般行政",
+           "name": "原住民族・一般行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb003",
+            "dipb004",
+            "dipb006",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・人事行政",
+           "name": "原住民族・人事行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb003",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・原住民族行政",
+           "name": "原住民族・原住民族行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb003",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・會計",
+           "name": "原住民族・會計",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb011",
+            "dipb019",
+            "dipb024",
+            "dipb025",
+            "dipb026",
+            "dipb028",
+            "dipb029",
+            "dipb031"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・經建行政",
+           "name": "原住民族・經建行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb018",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・財稅行政",
+           "name": "原住民族・財稅行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb008",
+            "dipb009",
+            "dipb010",
+            "dipb011",
+            "dipb019",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・農業行政",
+           "name": "原住民族・農業行政",
+           "subjects": [
+            "dipb001",
+            "dipb002"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・勞工行政",
+           "name": "原住民族・勞工行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb007"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・圖書資訊管理",
+           "name": "原住民族・圖書資訊管理",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb023"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・教育行政",
+           "name": "原住民族・教育行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・文化行政",
+           "name": "原住民族・文化行政",
+           "subjects": [
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・社會行政",
+           "name": "原住民族・社會行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb007",
+            "dipb028",
+            "dipb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・觀光行政",
+           "name": "原住民族・觀光行政",
+           "subjects": [
+            "dipb001",
+            "dipb002"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "土木建築與都計",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・土木工程",
+           "name": "原住民族・土木工程",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・地政",
+           "name": "原住民族・地政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・測量製圖",
+           "name": "原住民族・測量製圖",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb028",
+            "dipb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・機械工程",
+           "name": "原住民族・機械工程",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・電子工程",
+           "name": "原住民族・電子工程",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb012",
+            "dipb028",
+            "dipb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "環境安全與衛生",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・衛生行政",
+           "name": "原住民族・衛生行政",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb013"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "農林漁牧與生態",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・林業技術",
+           "name": "原住民族・林業技術",
+           "subjects": [
+            "dipb028",
+            "dipb029"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・農業技術",
+           "name": "原住民族・農業技術",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb028",
+            "dipb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "外交與國際經貿",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・外交行政人員",
+           "name": "原住民族・外交行政人員",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb003",
+            "dipb011"
+           ]
+          },
+          {
+           "id": "dip2-外交行政人員",
+           "name": "外交行政人員",
+           "subjects": [
+            "dipb001",
+            "dipb014"
+           ]
+          },
+          {
+           "id": "dip2-外交行政人員行政組",
+           "name": "外交行政人員行政組",
+           "subjects": [
+            "dipb001",
+            "dipb014",
+            "dipb015",
+            "dipb016",
+            "dipb017",
+            "dipb019",
+            "dipb022"
+           ]
+          },
+          {
+           "id": "dip2-外交行政人員資訊組",
+           "name": "外交行政人員資訊組",
+           "subjects": [
+            "dipb001",
+            "dipb014",
+            "dipb016",
+            "dipb017",
+            "dipb020",
+            "dipb021"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "dip2-原住民族・家政",
+           "name": "原住民族・家政",
+           "subjects": [
+            "dipb001",
+            "dipb002"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・法警",
+           "name": "原住民族・法警",
+           "subjects": [
+            "dipb001",
+            "dipb002",
+            "dipb007",
+            "dipb027",
+            "dipb028",
+            "dipb029",
+            "dipb030"
+           ]
+          },
+          {
+           "id": "dip2-原住民族・監所管理員",
+           "name": "原住民族・監所管理員",
+           "subjects": [
+            "dipb001",
+            "dipb002"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "name": "五等",
+       "note": "原住民族特考・五等，不限學歷",
+       "subjects": [
+        "dipc001",
+        "dipc002",
+        "dipc003",
+        "dipc004",
+        "dipc005",
+        "dipc006",
+        "dipc007",
+        "dipc008",
+        "dipc009",
+        "dipc010",
+        "dipc011",
+        "dipc012",
+        "dipc013",
+        "dipc014",
+        "dipc015",
+        "dipc016",
+        "dipc017",
+        "dipc018",
+        "dipc019",
+        "dipc020"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・一般民政",
+           "name": "原住民族・一般民政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc007",
+            "dipc009"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・一般行政",
+           "name": "原住民族・一般行政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc006",
+            "dipc009"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・原住民族行政",
+           "name": "原住民族・原住民族行政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc003",
+            "dipc009"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・戶政",
+           "name": "原住民族・戶政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc009",
+            "dipc019"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・經建行政",
+           "name": "原住民族・經建行政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc009",
+            "dipc020"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "法律與政風",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・庭務員",
+           "name": "原住民族・庭務員",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc010",
+            "dipc016"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・錄事",
+           "name": "原住民族・錄事",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc009",
+            "dipc010"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・圖書資訊管理",
+           "name": "原住民族・圖書資訊管理",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc004",
+            "dipc005"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・社會行政",
+           "name": "原住民族・社會行政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc017",
+            "dipc018"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・交通行政",
+           "name": "原住民族・交通行政",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc008",
+            "dipc011"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "dip3-原住民族・機械工程",
+           "name": "原住民族・機械工程",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc014",
+            "dipc015"
+           ]
+          },
+          {
+           "id": "dip3-原住民族・電子工程",
+           "name": "原住民族・電子工程",
+           "subjects": [
+            "dipc001",
+            "dipc002",
+            "dipc012",
+            "dipc013"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -11932,6 +13327,521 @@
    "name": "植物有害生物綜合管理學",
    "note": "",
    "stage": 1
+  },
+  "dipa001": {
+   "name": "國文（原住民族特考）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 1
+  },
+  "dipa002": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、原住民族行政及法規、英文）",
+   "stage": 1
+  },
+  "dipa003": {
+   "name": "行政學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa004": {
+   "name": "行政法",
+   "note": "",
+   "stage": 1
+  },
+  "dipa005": {
+   "name": "民法",
+   "note": "",
+   "stage": 1
+  },
+  "dipa006": {
+   "name": "經濟學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa007": {
+   "name": "財政學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa008": {
+   "name": "租稅各論",
+   "note": "",
+   "stage": 1
+  },
+  "dipa009": {
+   "name": "會計學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa010": {
+   "name": "中級會計學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa011": {
+   "name": "成本與管理會計",
+   "note": "",
+   "stage": 1
+  },
+  "dipa012": {
+   "name": "政府會計",
+   "note": "",
+   "stage": 1
+  },
+  "dipa013": {
+   "name": "審計學",
+   "note": "",
+   "stage": 1
+  },
+  "dipa014": {
+   "name": "會計審計法規",
+   "note": "會計審計法規（包括預算法、會計法、決算法與審計法）",
+   "stage": 1
+  },
+  "dipa015": {
+   "name": "國文",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 1
+  },
+  "dipa016": {
+   "name": "外國文（英文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa017": {
+   "name": "英文",
+   "note": "",
+   "stage": 1
+  },
+  "dipa018": {
+   "name": "外國文（基礎英文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa019": {
+   "name": "法學知識",
+   "note": "法學知識（包括中華民國憲法、法學緒論）",
+   "stage": 1
+  },
+  "dipa020": {
+   "name": "外國文（西班牙文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa021": {
+   "name": "外國文（法文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa022": {
+   "name": "外國文（德文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa023": {
+   "name": "外國文（日文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa025": {
+   "name": "外國文（俄文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa026": {
+   "name": "外國文（韓文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa027": {
+   "name": "外國文（葡萄牙文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa028": {
+   "name": "國際關係與近代外交史",
+   "note": "",
+   "stage": 1
+  },
+  "dipa029": {
+   "name": "國際傳播",
+   "note": "",
+   "stage": 1
+  },
+  "dipa030": {
+   "name": "綜合法政知識",
+   "note": "綜合法政知識（包括中華民國憲法、兩岸關係、比較政府與政治）",
+   "stage": 1
+  },
+  "dipa031": {
+   "name": "國際法",
+   "note": "",
+   "stage": 1
+  },
+  "dipa032": {
+   "name": "國際經濟",
+   "note": "",
+   "stage": 1
+  },
+  "dipa033": {
+   "name": "外國文（義大利文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa034": {
+   "name": "外國文（土耳其文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa035": {
+   "name": "外國文（越南文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa036": {
+   "name": "外國文（印尼文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa037": {
+   "name": "英文（國際貿易政策與法規之摘譯與論述）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa038": {
+   "name": "基礎法學",
+   "note": "基礎法學（民法、刑法及行政法）",
+   "stage": 1
+  },
+  "dipa039": {
+   "name": "外國文（馬來亞文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa040": {
+   "name": "外國文（泰文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa041": {
+   "name": "國際傳播（以英文命題及作答）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa042": {
+   "name": "國際關係與近代外交史（以英文命題及作答）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa043": {
+   "name": "國際法（以英文命題及作答）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa044": {
+   "name": "國際經濟（以英文命題及作答）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa045": {
+   "name": "外國文（經貿・德文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa046": {
+   "name": "外國文（經貿・日文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa047": {
+   "name": "外國文（經貿・西班牙文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa048": {
+   "name": "基礎能力測驗",
+   "note": "基礎能力測驗（作文、英文及中華民國憲法）",
+   "stage": 1
+  },
+  "dipa049": {
+   "name": "原住民族行政及法規",
+   "note": "",
+   "stage": 1
+  },
+  "dipa050": {
+   "name": "國際公法",
+   "note": "",
+   "stage": 1
+  },
+  "dipa051": {
+   "name": "國際公法（以英文命題及作答）",
+   "note": "",
+   "stage": 1
+  },
+  "dipa052": {
+   "name": "稅務法規",
+   "note": "",
+   "stage": 1
+  },
+  "dipa053": {
+   "name": "外國文（經貿・韓文）",
+   "note": "",
+   "stage": 1
+  },
+  "dipb001": {
+   "name": "國文",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 2
+  },
+  "dipb002": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、原住民族行政及法規、英文）",
+   "stage": 2
+  },
+  "dipb003": {
+   "name": "行政學概要（原住民族特考）",
+   "note": "行政學概要",
+   "stage": 2
+  },
+  "dipb004": {
+   "name": "政治學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb005": {
+   "name": "地方自治概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb006": {
+   "name": "公共管理概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb007": {
+   "name": "行政法概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb008": {
+   "name": "民法概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb009": {
+   "name": "財政學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb010": {
+   "name": "稅務法規概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb011": {
+   "name": "會計學概要（原住民族特考）",
+   "note": "會計學概要",
+   "stage": 2
+  },
+  "dipb012": {
+   "name": "計算機概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb013": {
+   "name": "衛生行政學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb014": {
+   "name": "英文",
+   "note": "",
+   "stage": 2
+  },
+  "dipb015": {
+   "name": "行政學概要（外交特考）",
+   "note": "行政學概要",
+   "stage": 2
+  },
+  "dipb016": {
+   "name": "國際關係與國際現勢",
+   "note": "",
+   "stage": 2
+  },
+  "dipb017": {
+   "name": "綜合法政知識",
+   "note": "綜合法政知識（包括中華民國憲法、兩岸關係、比較政府與政治）",
+   "stage": 2
+  },
+  "dipb018": {
+   "name": "經濟學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb019": {
+   "name": "會計學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb020": {
+   "name": "資訊安全與網路管理概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb021": {
+   "name": "系統分析及設計與資料庫應用概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb022": {
+   "name": "會計學概要（外交特考）",
+   "note": "會計學概要",
+   "stage": 2
+  },
+  "dipb023": {
+   "name": "圖書館管理概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb024": {
+   "name": "成本與管理會計概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb025": {
+   "name": "審計學概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb026": {
+   "name": "政府會計概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb027": {
+   "name": "刑法概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb028": {
+   "name": "基礎能力測驗",
+   "note": "基礎能力測驗（作文、英文及中華民國憲法）",
+   "stage": 2
+  },
+  "dipb029": {
+   "name": "原住民族行政及法規",
+   "note": "",
+   "stage": 2
+  },
+  "dipb030": {
+   "name": "刑法與刑事訴訟法概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipb031": {
+   "name": "會計法規概要",
+   "note": "",
+   "stage": 2
+  },
+  "dipc001": {
+   "name": "國文",
+   "note": "國文（包括公文格式用語）",
+   "stage": 3
+  },
+  "dipc002": {
+   "name": "原住民族行政及法規大意與英文",
+   "note": "",
+   "stage": 3
+  },
+  "dipc003": {
+   "name": "臺灣原住民族史大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc004": {
+   "name": "圖書館學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc005": {
+   "name": "中文圖書分類編目大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc006": {
+   "name": "行政學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc007": {
+   "name": "地方自治大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc008": {
+   "name": "企業管理大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc009": {
+   "name": "法學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc010": {
+   "name": "民事訴訟法大意與刑事訴訟法大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc011": {
+   "name": "運輸學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc012": {
+   "name": "基本電學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc013": {
+   "name": "電子學大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc014": {
+   "name": "機械原理大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc015": {
+   "name": "機械工程製圖大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc016": {
+   "name": "法院組織法大意",
+   "note": "法院組織法大意（包括法庭席位布置規則、法庭旁聽規則、臺灣高等法院以下各級法院或分院臨時開庭辦法、法庭錄音錄影及其利用保存辦法、法院便民禮民實施要點）",
+   "stage": 3
+  },
+  "dipc017": {
+   "name": "社政法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc018": {
+   "name": "社會工作大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc019": {
+   "name": "戶籍法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "dipc020": {
+   "name": "經濟學大意",
+   "note": "",
+   "stage": 3
   }
  }
 }

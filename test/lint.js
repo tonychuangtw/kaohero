@@ -3,7 +3,7 @@
 // 看過原卷、確定沒錯的題：<pid>#<題號>
 const OK_SAME = new Set(('tou-104-1-d016#41 tou-103-1-d007#22 soc-107-2-s005#19 tou-103-1-l006#21 tou-109-1-l007#7 ' +
   'phs-112-1-phs005#9 rai-108-1-raia011#2 loc-109-1-c023#20 tou-109-1-d007#49 mid-113-2-mid2#41 acc-106-1-k002#17 loc-113-1-b023#30 ' +
-  'ins-114-1-ins001#17 ins-114-1-ins005#17').split(' '));
+  'ins-114-1-ins001#17 ins-114-1-ins005#17 dip-102-2-dipa012#14 dip-105-1-dipa026#5 dip-109-1-dipa025#10').split(' '));
 const ns = s => (s || '').replace(/\s+/g, '');
 // 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
@@ -13,6 +13,8 @@ const hedge = require('../tools/exp-hedge.js');
 let RJ; const rejudge = () => RJ || (RJ = new Set(Object.entries(require('../tools/exp-rejudge.json')).flatMap(([p, L]) => L.map(n => p + '#' + n))));
 // 看過原卷、圈號本來就會重複的題（配對題、順序題）
 const OK_CIRC = new Set(['gao-111-1-p020#18', 'loc-104-1-b020#16', 'opt-114-2-opt3#1', 'rad-115-2-rad3#55']);
+// 看過原卷、原卷就沒有把底線印出來的題
+const OK_LINE = new Set(['dip-115-1-dipa023#15', 'dip-115-1-dipa023#16', 'dip-115-1-dipa023#17']);
 const RULES = [
   ['等號後缺分數', q => !q.needfig && /[=＝] ?[，。；]|[=＝] ?(為何|為多少|時[，：])|[當為] ?[=＝＞] ?時/.test(q.q), '分數在轉檔時掉了，對原卷補成 a/b（tools/fracmiss.py 可整站掃）'],
   ['指數沒寫成次方', q => /(?<![A-Za-z])e[-−][\d.]+[a-z]?t\b/.test(q.q + '\n' + q.o.join('\n')), '「5e-2000t」→ 寫成 5e^(-2000t)'],
@@ -49,7 +51,7 @@ const RULES = [
     '矩陣或分段函數的大括號被拆成碎片 → 對原卷改寫成一行文字，太複雜就裁圖掛 fig'],
   ['如圖沒圖', q => !q.fig && /(如下圖|下圖所示|附圖所示|如附圖|如圖所示|下圖為)/.test(q.q),
     '題幹說看圖卻沒有 fig → tools/figfill.py 從原卷裁'],
-  ['畫底線沒圖', q => !q.fig && /(밑줄 친|下線部|畫底線|劃底線|畫線部分|劃線部分)/.test(q.q) && !/[「‘㉠-㉤]|＿{3}|접촉|전염/.test(q.q),
+  ['畫底線沒圖', (q, id) => !q.fig && !OK_LINE.has(id) && !/【/.test(q.q + q.o.join('') + (q.psg || '')) && /(밑줄 친|下線部|畫底線|劃底線|畫線部分|劃線部分)/.test(q.q) && !/[「‘㉠-㉤]|＿{3}|접촉|전염/.test(q.q),
     '文字看不出底線畫在哪（題幹有引出那個詞的不算） → 裁原卷掛 fig'],
   ['克漏字沒標格', q => { const m = /^依短文選出第 (\d+) 格/.exec(q.q); return !!m && !!q.psg && !new RegExp('[（(【\\[〔_＿]\\s*' + m[1] + '(?!\\d)|(?<!\\d)' + m[1] + '\\s*[）)】\\]〕.．_＿]|[①-⑳]|＿').test(q.psg); },
     '文章裡看不出第幾格 → tools/underfix.py 或手動把題號改成（41）'],

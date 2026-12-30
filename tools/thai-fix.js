@@ -10,7 +10,7 @@ function tok(s){const r=[];for(const c of s){if(MK.test(c)&&r.length&&!r[r.lengt
  r.push({k:(PU[c]||c)==='ำ'?'า':(PU[c]||c),t:c,gap:''})}return r}
 
 const S={fix:0,same:0,miss:0};
-for(const y of Object.keys(R)){const p=`tou-${y}-1-d010`,{P}=L.get(p);const T=tok(R[y].join('\n')).filter(x=>x.k);const sk=T.map(x=>x.k);const str=sk.join('');
+for(const y of Object.keys(R)){const p=y.includes('-')?y:`tou-${y}-1-d010`,{P}=L.get(p);const T=tok(R[y].join('\n')).filter(x=>x.k);const sk=T.map(x=>x.k);const str=sk.join('');
  // k 皆單一 UTF-16 字元才可直接用 indexOf
  if(str.length!==sk.length)console.log('長度不合',p);let cur=0;
  const al=(s,tag,from)=>{const a=tok(s);const k=a.map(x=>x.k).join('');if(!k)return null;let i=str.indexOf(k,from);if(i<0)i=str.indexOf(k);if(i<0){S.miss++;console.log('✗',p,tag,s);return null}

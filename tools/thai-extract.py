@@ -1,4 +1,4 @@
-# 泰文卷從原卷抽正確文字：thai-extract.py out.json 年…（tou-<年>-1-d010）。輸出 {年:[行…]}，␣＝大間距、¶＝行沒排滿。
+# 泰文卷從原卷抽正確文字：thai-extract.py out.json 年或完整卷號…（年＝tou-<年>-1-d010）。輸出 {年或卷號:[行…]}，␣＝大間距、¶＝行沒排滿。
 # 聲調在造字區或 É Ê Ë Ì Í，空格要依實際字距判斷；接著 node tools/thai-fix.js out.json [-v] [--write]
 import fitz,json,re,sys
 M={0xF700:'ฐ',0xF70F:'ญ',0xF710:'ั',0xF711:'ํ',0xF712:'็',0xF718:'ุ',0xF719:'ู',0xF71A:'ฺ',0xc9:'่',0xca:'้',0xcb:'๊',0xcc:'๋',0xcd:'์'}
@@ -7,8 +7,8 @@ for b in (0xF705,0xF70A,0xF713):
     for i in range(5): M[b+i]='่้๊๋์'[i]
 MK=re.compile('[ัิ-ฺ็-๎]')
 pp=json.load(open('tools/pid-pdf.json'));R={}
-for y in map(int,sys.argv[2:]):
-    m=pp[f'tou-{y}-1-d010'];d=fitz.open(f'{m[0]}/pdf/{m[1]}_q.pdf');out=[]
+for y in sys.argv[2:]:
+    pid=y if '-' in y else f'tou-{y}-1-d010';y=int(y) if y.isdigit() else y;m=pp[pid];d=fitz.open(f'{m[0]}/pdf/{m[1]}_q.pdf');out=[]
     for p in d:
         for b in p.get_text('rawdict',flags=fitz.TEXTFLAGS_RAWDICT & ~fitz.TEXT_PRESERVE_IMAGES)['blocks']:
             for l in b.get('lines',[]):
