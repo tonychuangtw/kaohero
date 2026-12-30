@@ -30,8 +30,8 @@ global.window = {};
 require(path.join(ROOT, 'js/data/exams.js'));
 const liveSet = new Set(window.APP_EXAMS.map(e => e.id));
 if (args.includes('--week')) {
-  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
-  require('./release-order').sort([...R.queue]).slice(0, (+process.env.PER_DAY || 2) * 7).forEach(g => g.pids.forEach(p => liveSet.add(p)));
+  const ids = require('child_process').execFileSync(process.execPath, [path.join(ROOT, 'tools/release-next.js'), '--week-pids'], { encoding: 'utf8' });
+  JSON.parse(ids).forEach(p => liveSet.add(p));
 }
 const rows = [];
 let passed = 0;

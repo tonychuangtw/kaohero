@@ -136,10 +136,17 @@ git commit -qam gate; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git r
 check "只剩這組、沒抽驗夠：⏸ 不放、叫本線" 'said "⏸.*是新考試、詳解還差 1 題抽驗" && grep -q "check pre" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 chk "{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#5\"]}"; check "抽驗夠了：可以放" '[ "$(why)" = true/0/0 ]'
 node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));(S[process.argv[1]]=S[process.argv[1]]||[]).push({n:1,kind:"damaged",reason:"測試"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")' "$P0"
+summary_ready() { node -pe 'JSON.parse(process.argv[1]).ready' "$(node tools/release-next.js --summary --json)"; }
+fixture() {
+  node -e 'const fs=require("fs"),f="js/data/exam/"+process.argv[1]+".js";global.window={};require("./"+f);const q=window.APP_EXAM_PAPERS[process.argv[1]].qs.find(q=>q.n===1);delete q.exp;delete q.note;if(process.argv[2])q[process.argv[2]]="測試";fs.writeFileSync(f,"window.APP_EXAM_PAPERS=window.APP_EXAM_PAPERS||{};window.APP_EXAM_PAPERS["+JSON.stringify(process.argv[1])+"]="+JSON.stringify(window.APP_EXAM_PAPERS[process.argv[1]])+";\n")' "$P0" "$1"
+}
+fixture note; check "原卷誤植已有勘誤可放" '[ "$(why)" = true/0/0 ] && [ "$(summary_ready)" = 1 ]'
+fixture exp; check "已有詳解可放" '[ "$(why)" = true/0/0 ]'
+fixture ""; check "壞題不算進摘要與週檢" '[ "$(summary_ready)" = 0 ] && [ "$(node tools/release-next.js --week-pids)" = "[]" ]'
 check "有壞題：不能放" '[ "$(why)" = false/1/0 ]'
 git commit -qam dam; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
 check "只剩這組、有壞題：⏸ 不放、叫本線" 'said "⏸.*1 題轉檔毀損還沒修" && grep -q "kind=damaged" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
-git checkout -q HEAD~1 -- tools/exp-skips.json; printf '{"%s":"測試"}' "$EX" > tools/release-recheck.json
+git checkout -q HEAD~1 -- tools/exp-skips.json "js/data/exam/$P0.js"; printf '{"%s":"測試"}' "$EX" > tools/release-recheck.json
 rck() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.recheck>0].join("/")' "$(node tools/release-next.js)"; }
 check "抽驗不過、整卷沒複查：不能放" '[ "$(rck)" = false/true ]'
 git add tools/release-recheck.json; git commit -qam recheck; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run

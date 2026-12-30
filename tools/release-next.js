@@ -70,10 +70,15 @@ function lawHits(pids) {
   return [...m.values()].sort((a, b) => b.hit - a.hit || b.after - a.after);
 }
 
+if (args.includes('--week-pids')) {
+  fs.writeSync(1, JSON.stringify(upcoming((+process.env.PER_DAY || 2) * 7).flatMap(g => g.pids)));
+  process.exit(0);
+}
+
 if (args.includes('--law')) {
   let p = args.filter(a => !a.startsWith('--') && !/^\d+$/.test(a));
   const scoped = p.length > 0 || args.includes('--week') || args.includes('--year');   // 帶了範圍就不退回整個佇列（篩到空＝0 題）
-  if (args.includes('--week')) { let r = 0; while (r < Q.queue.length && remaining(Q.queue[r]) === 0) r++; p = Q.queue.slice(0, Math.min(r, (+process.env.PER_DAY || 2) * 7)).flatMap(g => g.pids); }
+  if (args.includes('--week')) p = upcoming((+process.env.PER_DAY || 2) * 7, true).flatMap(g => g.pids);
   if (args.includes('--year')) p = Q.queue.filter(g => year(g) >= +args[args.indexOf('--year') + 1]).flatMap(g => g.pids);
   const r = lawHits(scoped ? p : Q.queue.flatMap(g => g.pids));
   fs.writeSync(1, (args.includes('--json') ? JSON.stringify(r) : r.length) + '\n');   // console.log 接管線時 process.exit 會截斷大輸出
@@ -97,7 +102,7 @@ function workLeft() {
 // 接下來 N 天要上架的空白題（沒詳解、沒勘誤、非送分）{pid:[題號]}；skip-recheck 先看這些（2026-12-13 夜檢）
 if (args.includes('--upcoming-list')) {
   const days = +(args.find(a => /^\d+$/.test(a)) || 7), out = {};
-  for (const g of Q.queue.slice(0, (+process.env.PER_DAY || 2) * days)) for (const pid of g.pids) {
+  for (const g of upcoming((+process.env.PER_DAY || 2) * days)) for (const pid of g.pids) {
     const f = path.join(ROOT, 'js/data/exam', pid + '.js');
     if (!fs.existsSync(f)) continue;
     require(f);
@@ -109,7 +114,7 @@ if (args.includes('--upcoming-list')) {
 }
 
 if (args.includes('--upcoming-notes')) {   // 2026-12-11 夜檢：上架前預警
-  const days = +(args.find(a => /^\d+$/.test(a)) || 7), groups = Q.queue.slice(0, (+process.env.PER_DAY || 2) * days);
+  const days = +(args.find(a => /^\d+$/.test(a)) || 7), groups = upcoming((+process.env.PER_DAY || 2) * days);
   const bySubj = {}; let blank = 0, total = 0;
   for (const g of groups) for (const pid of g.pids) {
     const f = path.join(ROOT, 'js/data/exam', pid + '.js');
@@ -136,31 +141,34 @@ if (args.includes('--blank')) {
 
 if (args.includes('--summary')) {
   const perDay = +process.env.PER_DAY || 2;
-  let ready = 0;
-  while (ready < Q.queue.length && remaining(Q.queue[ready]) === 0) ready++;
+  const states = Q.queue.map(state), available = states.filter(x => x.ready), ready = available.length;
+  const held = states.filter(x => !x.ready);
   // 檔案數：上次部署的數字＋每卷 2 檔（靜態頁＋題庫 .js；12/11 起待上架的 .js 全不上 Pages，release-hidden-assets.js）。
   // Pages 一次部署上限 2 萬，cf-deploy 到 19,500 就停（2026-12-13 夜檢：原本 queue 只算 1 檔、少估約 2 千）
   let now = 0;
   try { now = +(fs.readFileSync(path.join(require('os').homedir(), '.claude/cf-deploy.log'), 'utf8').match(/（(\d+) 檔）/g) || ['0']).pop().replace(/\D/g, ''); } catch {}
   const n = gs => gs.reduce((a, g) => a + g.pids.length, 0);
-  const STOP = 19500, WARN = 17000, files = now + 2 * n(Q.queue) + 2 * n(Q.preparing || []);
+  const STOP = 19500, WARN = 17000, files = now + 2 * n(Q.queue) + 2 * n((Q.preparing || []).filter(g => !g.hold));
+  const filesWithHold = files + 2 * n((Q.preparing || []).filter(g => g.hold));
   // 警告看「現在」到 17,000，或全部放完後離停止線不到 1,500（2026-12-27 夜檢：原本拿放完的估計數比 17,000，還有四個月就每週喊搬）
   const tight = now >= WARN || STOP - files < 1500, end = lastDay(Math.ceil(ready / perDay)),
     endAll = lastDay(Math.ceil((Q.queue.length + (Q.preparing || []).length) / perDay));   // 準備中的也算進去（2026-12-29 夜檢）
-  if (args.includes('--json')) { console.log(JSON.stringify({ queued: Q.queue.length, ready, preparing: (Q.preparing || []).length, perDay, end, endAll, now, files, stop: STOP, tight })); process.exit(0); }
+  if (args.includes('--json')) { console.log(JSON.stringify({ queued: Q.queue.length, ready, blocked: held.length, filesWithHold, nocheck: !!unsigned.nocheck, preparing: (Q.preparing || []).length, perDay, end, endAll, now, files, stop: STOP, tight })); process.exit(0); }
   const high = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids)
     .map(pid => { const b = blanks([pid]); return { pid, k: (skips[pid] || []).length, total: b.total }; })
     .filter(x => x.k / x.total > 0.15).sort((a, b) => b.k / b.total - a.k / a.total);
-  const week = Q.queue.slice(0, Math.min(ready, perDay * 7)).map(g => g.name);
-  console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${end} 放完）；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組，全部放完約台北 ${endAll}。`);
-  const held = Q.queue.map(g => ({ g, d: damaged(g.pids), s: sampleLeft(g.pids), r: recheckLeft(g.pids) })).filter(x => x.d || x.s || x.r);
-  if (held.length) console.log(`先擋著的 ${held.length} 組：有壞題沒修的 ${held.filter(x => x.d).length} 組、新考試還沒抽驗的 ${held.filter(x => x.s).length} 組、抽驗不過要整卷複查的 ${held.filter(x => x.r).length} 組，最前面是「${held[0].g.name}」。`);
+  const week = available.slice(0, perDay * 7).map(g => g.name);
+  console.log(`📦 待上架 ${Q.queue.length} 組，現在能放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天（台北 ${end} 放完）；準備區另有 ${(Q.preparing || []).length} 組，全部解除後估計放完日為台北 ${endAll}。`);
+  if (unsigned.nocheck) console.log('⚠️ 讀不到抽驗紀錄，暫停放行。');
+  if (held.length) console.log('先擋著的 ' + held.length + ' 組（原因可重疊）：' +
+    Object.entries({ left:'未寫完', law:'修法', unsigned:'未簽', damaged:'壞題', sample:'待抽驗', recheck:'待整卷複查' })
+      .map(([k,label]) => label + ' ' + held.filter(x => x[k]).length).join('、'));
   console.log('這週會放：' + (week.join('、') || '沒有'));
-  if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (tight ? '，⚠️ 該把題庫 .js 搬到 R2 了。' : '。'));
+  if (now) console.log(`現在部署 ${now} 檔，含 hold 估計 ${filesWithHold} 檔，不含 hold 估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (tight ? '，⚠️ 該把題庫 .js 搬到 R2 了。' : '。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
     high.slice(0, 5).map(x => `${x.pid}（${x.k}／${x.total}）`).join('、') + '。');
   console.log(workLeft());
-  const lw = lawHits(Q.queue.slice(0, Math.min(ready, perDay * 7)).flatMap(g => g.pids)), top = lw.filter(x => x.hit);
+  const lw = lawHits(upcoming(perDay * 7, true).flatMap(g => g.pids)), top = lw.filter(x => x.hit);
   if (lw.length) console.log(`這週要放的卷有 ${lw.length} 題引的法條修過、還沒查，內文真的提到改動處的 ${top.length} 題` +
     (top.length ? '：' + top.slice(0, 10).map(x => `${x.pid} 第 ${x.n} 題（${x.law}${x.after ? '，考後才修' : ''}）`).join('、') + (top.length > 10 ? '…' : '') : '') + '。');
   process.exit(0);
@@ -209,7 +217,31 @@ function unsigned(pids) {
 }
 
 // 轉檔毀損、還沒對原卷修好的題（2026-12-29 夜檢：以前照放，考生看到的是壞題）
-function damaged(pids) { return pids.reduce((a, p) => a + (skips[p] || []).filter(s => s.kind === 'damaged').length, 0); }
+function damaged(pids) {
+  let count = 0;
+  for (const p of pids) {
+    const bad = (skips[p] || []).filter(s => s.kind === 'damaged');
+    if (!bad.length) continue;
+    const file = path.join(ROOT, 'js/data/exam', p + '.js');
+    if (fs.existsSync(file)) require(file);
+    const qs = window.APP_EXAM_PAPERS?.[p]?.qs || [];
+    count += bad.filter(s => { const q = qs.find(x => x.n === s.n); return !q?.exp && !q?.note; }).length;
+  }
+  return count;
+}
+
+// 實際放行順序。週檢另保留擋在遞補組前面的修法題。
+function upcoming(limit, includeLaw = false) {
+  const groups = [];
+  let count = 0;
+  for (const g of Q.queue) {
+    const st = state(g);
+    if (st.ready || (includeLaw && st.law)) groups.push(g);
+    if (st.ready && ++count >= limit) break;
+  }
+  return groups;
+}
+
 
 // 新收的考試第一次上架前要抽驗過幾題（release-gate.json：{"ins":40}）。只算「上架前」單（check pre）簽過的，手改單是挑錯的題、不算抽樣。回還差幾題，0＝可以放
 function sampleLeft(pids) {

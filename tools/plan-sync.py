@@ -23,8 +23,8 @@ def main():
     line = run('node', 'tools/exp-stats.js', '--summary-line')
     st = run('node', 'tools/exp-stats.js', '--status-line')
     q = json.loads(run('node', 'tools/release-next.js', '--summary', '--json'))
-    head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，照 release-next 算 {q["end"]} 放完、連待寫的一起算 {q["endAll"]}；'
-            f'現在部署 {q["now"]:,} 檔、全部放完估 {q["files"]:,} 檔，離停止線 {q["stop"]:,} 還剩 {q["stop"] - q["files"]:,} 檔'
+    head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，目前能放 {q["ready"]} 組、擋住 {q["blocked"]} 組，能放的到 {q["end"]} 放完、全部解除後估到 {q["endAll"]}；'
+            f'現在部署 {q["now"]:,} 檔、含 hold 估 {q["filesWithHold"]:,} 檔、不含 hold 估 {q["files"]:,} 檔，離停止線 {q["stop"]:,} 還剩 {q["stop"] - q["files"]:,} 檔'
             f'{"（⚠ 該把題庫 .js 搬到 R2 了）" if q["tight"] else ""}。')
     def edit(d):
         out = {}
