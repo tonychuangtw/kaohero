@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['arc-105-1-arc003'] = {
     ""
    ],
    "needfig": true,
-   "fig": "img/q/105170_801_0103_54.webp",
+   "fig": "img/q/105170_801_0103_54-r1.webp",
    "a": 0
   },
   {

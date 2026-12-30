@@ -451,7 +451,8 @@ window.APP_EXAM_PAPERS['geo-108-1-geo003'] = {
     "25 cm",
     "28 cm"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108060_103_0403_31-r1.webp"
   },
   {
    "n": 32,

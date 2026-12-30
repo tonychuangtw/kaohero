@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['geo-112-1-geo002'] = {
     ""
    ],
    "needfig": true,
-   "fig": "img/q/112060_103_0402_11.webp",
+   "fig": "img/q/112060_103_0402_11-r1.webp",
    "a": 2
   },
   {
