@@ -115,7 +115,13 @@ def answer_line(res):
 
 def manual_line(res):
     n = sum(1 for v in res.values() if v[0] == 'indexed'); e = sum(1 for v in res.values() if v[0] == 'error'); home = res.get(B, ('',))[0] == 'indexed'
-    return (f"手動送審 {len(res)} 頁（另計，不算 H1 成效）：" + ('首頁早就有收；其餘 ' if home else '') + f"{len(res) - home} 頁" + (f"有 {n - home} 頁開始被收" if n > home else '還沒開始被收')
+    pharma = [v for u,v in res.items() if u != B and u not in ANSWERS[2:]]
+    indexed = sum(v[0] == 'indexed' for v in pharma)
+    visited = sum(v[0] in ('indexed','crawled') or bool(len(v) > 2 and v[2]) for v in pharma)
+    detail = f'藥師手送 {len(pharma)} 頁，來過 {visited} 頁、收錄 {indexed} 頁。'
+    if len(pharma) == 13 and not indexed and not any(v[0] == 'error' for v in pharma):
+        detail += '不再加送藥師卷頁。'
+    return detail + (f"手動送審 {len(res)} 頁（另計，不算 H1 成效）：" + ('首頁早就有收；其餘 ' if home else '') + f"{len(res) - home} 頁" + (f"有 {n - home} 頁開始被收" if n > home else '還沒開始被收')
             + (f"，{e} 頁這次查不到" if e else '') + '。')
 
 

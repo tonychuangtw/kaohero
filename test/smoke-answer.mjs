@@ -3,7 +3,7 @@ process.env.TMPDIR = '/var/tmp';
 // 用法：node test/smoke-answer.mjs [截圖目錄]　三種考試的公布前後頁由 answer-save-hook.js 現產，不連外、不動正式檔
 import { createServer } from 'node:http'; import { createRequire } from 'node:module'; import { execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-const { chromium } = createRequire(import.meta.url)('/home/tony/TelegramClaude/muming-clinic/node_modules/playwright-core');
+const { chromium } = createRequire(import.meta.url)(process.env.KH_PLAYWRIGHT || path.join(os.homedir(), 'TelegramClaude/muming-clinic/node_modules/playwright-core'));
 const ROOT = path.resolve(import.meta.dirname, '..'), SHOT = process.argv[2]; if (SHOT) fs.mkdirSync(SHOT, { recursive: true });
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'kh-ans-')), IDS = ['pha-116-1', 'mlt-116-1', 'pt-116-1'];
 process.once('exit', () => fs.rmSync(T, { recursive: true, force: true }));

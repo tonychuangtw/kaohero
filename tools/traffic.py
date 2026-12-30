@@ -70,7 +70,18 @@ rows = [r for r in rows if r[0] >= since]   # 底下的入口、來源、事件�
 if win: print(f"7 天平均（{win[0]}～{win[-1]}，{len(win)} 天，沒人來的日子算 0）：每日訪客 {sum(len(by.get(d, [()])[0]) for d in win) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, ())) for d in win) / len(win):.1f}")
 if win:
     b = lambda d: bot.get(d, set()) | tab.get(d, set())
-    print(f"  扣掉疑似爬蟲與重開分頁：每日訪客 {sum(len(by[d][0] - b(d)) for d in win if d in by) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, set()) - b(d)) for d in win) / len(win):.1f}（推廣判定看這組）")
+    # 只作敏感度分析。保留原扣法，另外列出電腦單頁、Google 來源、無互動的申論頁訪客。
+    suspect = {(d, v) for (d, v), h in per_v.items() if d in win and len(h) == 1
+               for p, e, ref, m in h if not e and not m and p.startswith('/essay/')
+               and re.fullmatch(r'(?:www\.)?google\.(?:com|com\.tw|com\.hk|co\.jp)', ref or '', re.I)}
+    clean = {(d,v) for d in win if d in by for v in by[d][0] - b(d)}
+    pharm = {(d,v) for d,v in clean if v in pha.get(d, ())}
+    print(f"  Google 來源、電腦只看一頁申論且無互動：{len(clean & suspect)} 人次（未認定為爬蟲）")
+    for visitors, limit, label in [(clean,50,'全站'),(pharm,3,'藥師')]:
+        high, low = len(visitors), len(visitors - suspect)
+        cut = limit * len(win)
+        result = '達標' if low >= cut else '無法判定' if high >= cut else '未達標'
+        print(f'  {label}扣掉疑似爬蟲與重開分頁後日均：含上述訪客 {high/len(win):.1f}、不含 {low/len(win):.1f}，門檻 {limit}，{result}（推廣與金流同用）')
 land = {}
 for d, v, p, e, ref, m in rows:
     if not e: land.setdefault((d, v), p)
