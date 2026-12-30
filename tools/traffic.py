@@ -27,7 +27,7 @@ q0 = min([since] + win[:1])
 rows = c.execute('select day,vid,path,ev,ref,mob from kgh_hits where day>=? order by ts', (q0,)).fetchall()
 LOCAL = ('127.0.0.1', 'localhost', '[::1]')
 drop = {r[1] for r in rows if r[4] and any(h in r[4] for h in LOCAL)}   # 整個代號都排除：同一位測試者後續的頁面沒有 ref
-OWN = (('2026-12-24', 'c345218f'), ('2026-12-25', 'ffb64ae7'))   # 自家逛站（時間對過），代號前 8 碼
+OWN = (('2026-12-31', '8e8834fc'), ('2026-12-24', 'c345218f'), ('2026-12-25', 'ffb64ae7'))   # 自家逛站（時間對過），代號前 8 碼
 own = {(r[0], r[1]) for r in rows if (r[0], r[1][:8]) in OWN}
 rows = [r for r in rows if r[1] not in drop and (r[0], r[1]) not in own]
 if own: print(f'（排除自家逛站：{len(own)} 個訪客代號）')

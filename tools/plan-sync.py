@@ -52,7 +52,7 @@ def main():
             edit(d)
             if dry: print(run('git', 'diff', '--unified=0', cwd=d)); return
             if not run('git', 'status', '--porcelain', cwd=d): print('案子頁：數字沒變'); return
-            run('git', 'commit', '-q', '-am', f'[kaohero] 案子頁數字自動更新 {today}', cwd=d)
+            run('git', 'commit', '-q', '-am', f'[{os.environ.get("KH_COMMIT_TAG", "kaohero")}] 案子頁數字自動更新 {today}', cwd=d)
             if subprocess.run(['git', 'push', '-q', 'origin', 'HEAD:main'], cwd=d, capture_output=True, timeout=300).returncode == 0:
                 print('案子頁：已更新並推上去'); return
         finally:

@@ -760,7 +760,9 @@ def sheet(kind, h, **more):
     if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【{word}抽驗第 {i} 份】讀 {p}，{len(h)} 題逐題重開出處（條文、教科書頁、算式重算），一題記一筆 {{"q":"pid#n","src":"出處","quote":"那裡的原句或算式"}} 存成 json → python3 tools/exp-review.py check ok {i} <那個 json> "備註"；有錯先用 hand-fix.py 改好再簽。')
 def upcoming(days=7, per=2, ex=None):
     """未來 7 天會上架、還沒複查過的題：{pid#n: 那組的名稱}（順序照 release-order.js）。ex＝只看這幾種考試（pid 第一段）。"""
-    q = json.loads(run('node', 'tools/release-order.js', str(days * per)).stdout)
+    # 加抽需涵蓋已擋下的組；一般週檢依實際放行順序。
+    selector = ['tools/release-order.js'] if ex else ['tools/release-next.js', '--ready-groups']
+    q = json.loads(run('node', *selector, str(days * per)).stdout)
     own = {p: g['name'] for g in q for p in g['pids'] if (not ex or p.split('-')[0] in ex) and not os.path.exists(f'{ST}/review/{p}.json')}
     js = 'const L=require("./tools/bank-lib.js"),o=[];for(const p of JSON.parse(require("fs").readFileSync(0))){const b=L.get(p).b;for(const n in b)if(b[n].exp)o.push([p,+n,b[n].exp])}console.log(JSON.stringify(o))'
     return {f'{p}#{n}': (own[p], e) for p, n, e in json.loads(run('node', '-e', js, input=json.dumps(list(own))).stdout)}
@@ -772,8 +774,28 @@ def pre(a):
     if more:
         if len(a) < 3: sys.exit('用法：check pre more N "pid#n pid#n"（錯的題號）')
         ex = {q.split('-')[0] for q in a[2].split()}; U = upcoming(9999, ex=ex); xs = [q for q in U if q.split('-')[0] in ex and q not in seen]   # 2026-12-28 夜檢：以前只擋同一年次
+        src = next((x for x in c['list'] if x['id'] == int(a[1])), {})
+        if src.get('year'):
+            prefix = src['year']
+            xs = [q for q in xs if q.startswith(prefix)]
+            if not xs: sys.exit('該年度已無可加抽題目，須人工複核')
+            pids = {p for g in jload('tools/release-queue.json')['queue'] for p in g['pids'] if p.startswith(prefix)}
+            return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs)))), hold=sorted(pids), of=int(a[1]))
         return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs)))), hold=sorted({q.split('#')[0] for q in U if q.split('-')[0] in ex}), of=int(a[1])) if xs else print('這幾種考試沒有還沒抽到的題')
     if a: return sheet('pre', jload(a[0]))
+    # 關務按年度分單；每年度抽滿 40 題，未簽的原單不重開。
+    years = sorted({q.split('-')[1] for q in U if q.startswith('cus-')}, reverse=True)
+    if years:
+        for year in years:
+            prefix = 'cus-' + year + '-'
+            if any(x.get('year') == prefix for x in c['list']): continue
+            pool = [q for q in U if q.startswith(prefix) and q not in seen]
+            risk = [q for q in pool if RISK.search(U[q][1].split('📚')[0])]
+            pick = random.sample(risk, min(EVERY, len(risk)))
+            rest = sorted(set(pool) - set(pick))
+            pick += random.sample(rest, min(EVERY - len(pick), len(rest)))
+            if pick: sheet('pre', sorted(pick), year=prefix)
+        return
     xs = [q for q, (_, e) in U.items() if q not in seen and RISK.search('\n'.join(l for l in e.split('\n') if not l.startswith('📚')))]
     return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs))))) if xs else print('未來 7 天沒有要抽的')
 def evidence(x, f):

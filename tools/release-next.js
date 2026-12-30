@@ -70,6 +70,11 @@ function lawHits(pids) {
   return [...m.values()].sort((a, b) => b.hit - a.hit || b.after - a.after);
 }
 
+if (args.includes('--ready-groups')) {
+  const limit = +args[args.indexOf('--ready-groups') + 1] || 14;
+  fs.writeSync(1, JSON.stringify(upcoming(limit)));
+  process.exit(0);
+}
 if (args.includes('--week-pids')) {
   fs.writeSync(1, JSON.stringify(upcoming((+process.env.PER_DAY || 2) * 7).flatMap(g => g.pids)));
   process.exit(0);
