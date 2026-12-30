@@ -166,7 +166,8 @@ window.APP_EXAM_PAPERS['cbr-115-1-cbr001'] = {
     "ICC(A), ICC(B), and ICC(C) do not cover war risks and strike risks.",
     "ICC(B) and ICC(C) present all coverage items in a comprehensive manner."
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。ICC(B) 與 ICC(C) 採列舉式（named perils），只承保條款中逐一列出的危險；採概括式（all risks）承保的是 ICC(A)。\n❌ (A) 敘述正確。ICC(A) 承保除外事項以外的一切滅失或毀損危險，承保範圍最廣。\n❌ (B) 敘述正確。ICC(C) 只承保火災、爆炸、船舶擱淺、沉沒、碰撞等重大事故，範圍最窄，保險費最低。\n❌ (C) 敘述正確。三種條款都把戰爭與罷工危險列為除外，需要時須另行加保協會戰爭險條款與協會罷工險條款。\n📚 出處：海上貨物運輸保險—協會貨物保險條款 ICC(A)、(B)、(C) 之承保範圍與除外危險"
   },
   {
    "n": 12,
