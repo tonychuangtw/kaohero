@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # exp-worker-warn-test.sh — 驗證 exp-codex.py 透出 events.jsonl 錯誤訊息，以及 exp-worker.sh 告警節流（6 條共用 1 小時限 1 則、帶真實原因）。
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

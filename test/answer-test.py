@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """answer-fetch.py 的測試：用假的考選部（不連網）。PDF 讀取用 parse.py 的假文字。跑法 python3 test/answer-test.py"""
 import importlib.util, io, json, os, sys, tempfile, contextlib
+os.environ['TMPDIR'] = '/var/tmp'
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, R + '/tools')
-D = tempfile.mkdtemp(); os.environ['ANSWER_DIR'] = D
+_tmp = tempfile.TemporaryDirectory(dir='/var/tmp'); D = _tmp.name; os.environ['ANSWER_DIR'] = D
 sp = importlib.util.spec_from_file_location('af', R + '/tools/answer-fetch.py'); F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F)
 W = {'_x': '', 'p1': {'exam': 'pharm', 'roc': 116, 'nth': 1, 'code': '', 'kw': '藥師', 'from': '2027-01-16', 'to': '2027-03-31', 'cs': {'a': '1_1', 'b': '1_2'}, 'n': {'a': 5, 'b': 5}}}
 json.dump(W, open(D + '/watch.json', 'w'))

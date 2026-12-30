@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* 整卷作答與付費方案頁的流程檢查（2026-12-25 客人逛站回報的幾項）：node test/smoke-paper.mjs
    約 10 秒，跟 smoke.mjs 分開、可以同時跑。離開碼 1＝有失敗、2＝找不到瀏覽器 */
 import { createRequire } from 'node:module';

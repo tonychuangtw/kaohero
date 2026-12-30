@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # 「看過不寫勘誤」(nonote) 經過 放回佇列→再被跳過 之後還在（2026-12-21 夜檢 12/20）。用暫存目錄，不動正式檔
 set -u
 R="$(cd "$(dirname "$0")/.." && pwd)"

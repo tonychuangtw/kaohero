@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* 資料完整性測試：node test/test.js */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');

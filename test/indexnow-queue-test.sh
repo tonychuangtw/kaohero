@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # indexnow-queue.sh 的測試（迷你 repo＋假送出，不連網，1 秒）
 set -u
 SRC=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d) || exit 1; trap 'rm -rf "$T"' EXIT

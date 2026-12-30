@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """exp-review.py 的測試：假模型、暫存的狀態目錄，不動題庫（不帶 --apply）、不花額度。python3 test/exp-review-test.py（約 5 秒）"""
 import importlib.util, json, os, stat, subprocess, sys, tempfile
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = tempfile.mkdtemp(prefix='exp-review-test-'); n = 0
+os.environ['TMPDIR'] = '/var/tmp'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); _tmp = tempfile.TemporaryDirectory(prefix='exp-review-test-', dir='/var/tmp'); T = _tmp.name; n = 0
 def ok(c, m):
     global n; n += 1
     if not c: sys.exit(f'✗ {m}（{T}）')

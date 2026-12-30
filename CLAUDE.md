@@ -497,6 +497,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 ## release-test.sh 不准兩份同時跑（2026-12-11 事故）
 
+- 整站複本與測試暫存一律用 /var/tmp（硬碟），手動試轉也用 mktemp -d /var/tmp/kaohero.XXXXXXXX，結束清掉本次建立的目錄。runner 的 /tmp 會占用記憶體。
 - **症狀**：正式 repo `~/TelegramClaude/kaoguhero` 突然多一個 commit「base」、`tools/cf-deploy.sh` 變成 3 行的假部署腳本（`rsync … release-test/site/`）、`moex-watch.py`／`corr-watch.py`／`indexnow-ping.mjs` 也變成假檔，而且被 push 到 GitHub；工作目錄本來沒 commit 的改動全部消失（`git reset --hard` 的效果），`git status` 卻出現剛上架的卷。
 - **原因**：兩份 `test/release-test.sh` 同時跑，兩份都用 `$HOME/.cache/kaohero/work/release-test`。第二份開頭的 `rm -rf "$W"` 把第一份的工作目錄刪掉；第一份的 cwd 消失後，`tools/daily-release.sh` 的 `cd "$(dirname "$0")/.."` 與測試的 `reset()`（`git reset --hard`、`git clean -fdq`、`git push -qf`）就落到正式 repo 上，把測試用的假檔連同「base」commit 推上去。
 - **以後**：① 這支測試一次只能跑一份（12/11 起開頭 `flock` 擋，第二份直接退出），工作目錄帶 PID、HTTP 埠也跟著 PID 錯開；② 每個破壞性動作前先 `inrepo` 確認 cwd 還是測試 repo，不是就停；③ 任何測試前先確認沒有同一支還在背景跑。

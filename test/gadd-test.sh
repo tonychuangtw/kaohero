@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # tools/gadd.sh 的情境測試：清單裡有不存在的路徑時其他檔照樣暫存、刪除的檔也進得去
 set -u
 G="$(cd "$(dirname "$0")/.." && pwd)/tools/gadd.sh"

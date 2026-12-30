@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """moex-watch.py／corr-watch.py 的測試：斷線、空清單、一月、抓到更正檔、到期。不連網。  python3 test/moex-test.py"""
 import contextlib, datetime, importlib.util, io, os, sys, tempfile
-os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); T = tempfile.mkdtemp()
+os.environ['TMPDIR'] = '/var/tmp'
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); _tmp = tempfile.TemporaryDirectory(dir='/var/tmp'); T = _tmp.name
 os.environ['MOEX_STATE'], os.environ['CORR_STATE'] = T + '/a.json', T + '/b.json'; sys.argv = ['x']
 def load(n):
     s = importlib.util.spec_from_file_location(n.replace('-', '_'), f'tools/{n}.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m

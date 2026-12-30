@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # answer-watch-test.sh — tools/answer-watch.sh 的上架流程測試（0 token、不連網，約 5 秒；2026-12-17 夜檢）
 #   迷你 repo＋假部署、假網站：部署成功才通知、部署失敗不誤報、下一小時重驗成功才補通知
 set -u

@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* clarity-mask.mjs — 會顯示暱稱、好友碼、信箱、頭像字母的地方，都要有 Clarity 遮蔽（2026-12-28，派工 1228-0642-t9）。
    用假登入、假後端把站走一遍，畫面每次變動都找有沒有個資；沒有 data-clarity-mask、那頁又在錄，就失敗並印出是哪個元素。
    順便驗自家測試（?nohit）不載 Clarity。不連 clarity.ms、不連外，約 10 秒。真的送出去的內容由 clarity-leak.mjs 驗（要連外，手動跑）。

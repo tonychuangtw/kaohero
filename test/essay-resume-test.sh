@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # essay-resume-test.sh — tools/essay-ref-resume-check.sh 的情境測試（0 token，約 5 秒；2026-12-13 夜檢）
 #   假額度檔＋假送訊，測：額度條件、同一週期去重（reset 飄 ≤ 6 小時算同一期）、新週期再提醒
 set -u

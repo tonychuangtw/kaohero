@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* 衝刺卷整條流程（2026-12-28 夜檢）：node test/smoke-sprint.mjs [截圖目錄]
    開卷 → 作答 → 重整 → 接續 → 做完 → 分享，並確認進頁記的是 #/sprint/pharm、做完送出一次 sprint_done。
    網域假裝成 kaohero.com、檔案讀本機，計數攔下來看、不會真的送到後端。約 20 秒。離開碼 1＝有失敗、2＝找不到瀏覽器 */

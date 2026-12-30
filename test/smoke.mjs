@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* 瀏覽器 smoke test：用 CDP 驅動 chrome-headless-shell 把站點實際走一遍。
    找不到 shell 就跳過（exit 0）。用法：node test/smoke.mjs */
 import { spawn } from 'node:child_process';

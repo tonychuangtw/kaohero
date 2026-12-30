@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 /* clarity-leak.mjs — Clarity 不准送出敏感頁與遮蔽頁的文字（2026-12-23，seoaeo 派工 1223-0647-nf）。
    用真的 Clarity 程式（從 clarity.ms 下載）跑本機的站，把它要送出的內容攔下來看，不會真的送出去。
    為什麼要實跑：看程式碼有沒有 stop／data-clarity-mask 都對，實際卻照送——stop 下得太晚、事後才加遮蔽屬性都無效。

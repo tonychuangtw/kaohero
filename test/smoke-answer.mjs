@@ -1,3 +1,4 @@
+process.env.TMPDIR = '/var/tmp';
 // 考後答案頁「先存作答」實跑（三種 Duo 尺寸）：存 → 複製 → 公布後帶入對分 → 清除；不能存的瀏覽器要提示。約 15 秒
 // 用法：node test/smoke-answer.mjs [截圖目錄]　三種考試的公布前後頁由 answer-save-hook.js 現產，不連外、不動正式檔
 import { createServer } from 'node:http'; import { createRequire } from 'node:module'; import { execFileSync } from 'node:child_process';
@@ -5,6 +6,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 const { chromium } = createRequire(import.meta.url)('/home/tony/TelegramClaude/muming-clinic/node_modules/playwright-core');
 const ROOT = path.resolve(import.meta.dirname, '..'), SHOT = process.argv[2]; if (SHOT) fs.mkdirSync(SHOT, { recursive: true });
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'kh-ans-')), IDS = ['pha-116-1', 'mlt-116-1', 'pt-116-1'];
+process.once('exit', () => fs.rmSync(T, { recursive: true, force: true }));
 let phase = 'before', bad = 0; const ok = (n, v, got) => { if (!v) { bad++; console.log('✗', n, '→', got); } };
 for (const ID of IDS) for (const AFTER of ['', ID.replace('116-1', '115-2')]) {
   fs.mkdirSync(`${T}/${ID}`, { recursive: true });
@@ -51,5 +53,5 @@ try {
   }));
   phase = 'before'; const p = await b.newPage(); await p.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('x'); } }));
   await p.goto(U + '/answer/pha-116-1/'); await p.locator('.sc textarea').first().fill('ABC'); const o = (await tx(p))[0]; ok('不能存的瀏覽器有提示', o.includes('這個瀏覽器不能存'), o);
-} finally { await b.close(); srv.close(); fs.rmSync(T, { recursive: true, force: true }); }
+} finally { await b.close(); srv.close(); }
 console.log('smoke-answer：' + (bad ? bad + ' 項沒過' : '全部通過')); process.exit(bad ? 1 : 0);

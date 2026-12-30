@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # 流量計數站外實測（2026-12-21 夜檢 12/20）：用手機 UA 的真 Chrome 開正式站幾個藥師頁，
 # 再查後端 kgh_hits 有沒有記到、路徑能不能被 traffic.py 的藥師規則認出來。0 token。
 #

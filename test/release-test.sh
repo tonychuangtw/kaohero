@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+if [ -z "${RT_PART:-}" ]; then export TMPDIR=/var/tmp; fi
 # release-test.sh — daily-release.sh 的失敗情境測試（分 4 份平行跑，約 2 分鐘；改那支腳本後跑）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
 # ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
@@ -9,22 +10,26 @@ SRC=$(cd "$(dirname "$0")/.." && pwd)
 # 母程式上鎖，再開 4 份各跑幾個情境；每份有自己的工作目錄與 HTTP 埠（RT_PART＝第幾份，只由母程式設）
 if [ -z "${RT_PART:-}" ]; then
   LK="$HOME/.cache/kaohero/work/release-test.lock"
-  exec 9> "$LK"; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
-  O=$(mktemp -d); trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
+  mkdir -p "$(dirname "$LK")" || exit 1
+  exec 9> "$LK" || exit 1; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
+  O=$(mktemp -d /var/tmp/kaohero-release.XXXXXXXX) || exit 1; trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
   J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}; [ "$J" = 4 ] || echo "記憶體不多，同時只跑 $J 份（要快改到 runner 跑）"
-  P=(); for i in 1 2 3 4; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P+=($!); done
+  P=(); for i in 1 2 3 4; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P+=($!); done
   X=0; for i in 1 2 3 4; do wait "${P[$((i - 1))]}" || X=1; cat "$O/$i"; done
   [ $X = 0 ] && echo 全部通過 || echo 有失敗
   exit $X
 fi
 part() { [ "$RT_PART" = "$1" ]; }
-W="$HOME/.cache/kaohero/work/release-test.$$"; rm -rf "$W"; mkdir -p "$W/cache"
+[[ ${TMPDIR:-} == /var/tmp/kaohero-release.* ]] || exit 1
+W=$(mktemp -d "$TMPDIR/part.XXXXXXXX") || exit 1
+export TMPDIR="$W"
 PORT=$((8793 + RT_PART * 100 + ($$ % 100)))
-trap 'kill $SRV 2>/dev/null; rm -rf "$W"' EXIT; trap 'exit 130' INT TERM
-git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git"
-git clone -q "$W/origin.git" "$W/repo"
-cd "$W/repo"
+trap '[ -z "${SRV:-}" ] || kill "$SRV" 2>/dev/null; rm -rf "$W"' EXIT; trap 'exit 130' INT TERM
+mkdir "$W/cache" || exit 1
+git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git" || exit 1
+git clone -q "$W/origin.git" "$W/repo" || exit 1
+cd "$W/repo" || exit 1
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid   # 只准用在這個測試 repo；正式 repo 出現這個值 test.js 會擋（2026-12-22）
 cp "$SRC"/tools/{release-gate.json,daily-release.sh,essay-ref-resume-check.sh,release-next.js,release-order.js,exam-dates.json,build-index.js,build-pages.js,how-page.js,disputed-page.js,static-shell.js,asset-hash.js,home-stats.js,index-keep.js,answer-pages.js,build-essay-pages.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/

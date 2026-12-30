@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export TMPDIR=/var/tmp
 # engine-relay-test.sh — 假額度數字驗證 tools/engine-relay.sh 的 5 小時互換、冷卻、quota-until 與週額度規則（0 token，不碰正式單位／不發真 TG）。
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """考後答案頁「先存作答」（#EX5W）的檢查：藥師、醫檢師、物理治療師公布前後兩頁與行事曆檔對不對。約 10 秒，不動正式檔。瀏覽器實跑看 smoke-answer.mjs"""
 import os, re, subprocess, tempfile
+os.environ['TMPDIR'] = '/var/tmp'
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 bad = 0
 def ok(name, v, how=''):
@@ -24,7 +25,7 @@ def pages(b, a, ID):
     ok(ID + ' 公布後有疑義期限', due in re.sub('<[^>]+>', '', a), '看 .as-due')
     ok(ID + ' 疑義期限在第一科答案前面', 0 < a.find('as-due') < a.find('<textarea '), '放在開頭')
     ok(ID + ' 公布後的輸入框接到答案格', len(re.findall(r'data-g="', a)) == 6 and 'data-n=' not in a.split('<script')[0], 'box() 要帶 gid')
-with tempfile.TemporaryDirectory() as T:
+with tempfile.TemporaryDirectory(dir='/var/tmp') as T:
     for ID in ('mlt-116-1', 'pt-116-1', 'pha-116-1'):      # 藥師放最後：下面驗它的 .ics
         pages(build(T, ID), build(T, ID, ID.replace('116-1', '115-2')), ID)
         ics = open(f'{T}/remind.ics', encoding='utf8', newline='').read()
