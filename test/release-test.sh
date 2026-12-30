@@ -15,6 +15,7 @@ if [ -z "${RT_PART:-}" ]; then
   O=$(mktemp -d /var/tmp/kaohero-release.XXXXXXXX) || exit 1; trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
   J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}; [ "$J" = 4 ] || echo "記憶體不多，同時只跑 $J 份（要快改到 runner 跑）"
+  if [[ ${KH_RELEASE_JOBS:-} =~ ^[1-4]$ ]] && (( KH_RELEASE_JOBS < J )); then J=$KH_RELEASE_JOBS; fi
   P=(); for i in 1 2 3 4; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P+=($!); done
   X=0; for i in 1 2 3 4; do wait "${P[$((i - 1))]}" || X=1; cat "$O/$i"; done
   [ $X = 0 ] && echo 全部通過 || echo 有失敗
