@@ -3177,6 +3177,15 @@
    ]
   },
   {
+   "name": "115 年建築師",
+   "pids": [
+    "arc-115-1-arc001",
+    "arc-115-1-arc002",
+    "arc-115-1-arc003",
+    "arc-115-1-arc004"
+   ]
+  },
+  {
    "name": "114 年建築師",
    "pids": [
     "arc-114-1-arc001",
@@ -3192,6 +3201,33 @@
     "arc-113-1-arc002",
     "arc-113-1-arc003",
     "arc-113-1-arc004"
+   ]
+  },
+  {
+   "name": "112 年建築師",
+   "pids": [
+    "arc-112-1-arc001",
+    "arc-112-1-arc002",
+    "arc-112-1-arc003",
+    "arc-112-1-arc004"
+   ]
+  },
+  {
+   "name": "111 年建築師",
+   "pids": [
+    "arc-111-1-arc001",
+    "arc-111-1-arc002",
+    "arc-111-1-arc003",
+    "arc-111-1-arc004"
+   ]
+  },
+  {
+   "name": "110 年建築師",
+   "pids": [
+    "arc-110-1-arc001",
+    "arc-110-1-arc002",
+    "arc-110-1-arc003",
+    "arc-110-1-arc004"
    ]
   },
   {
@@ -3228,6 +3264,15 @@
     "arc-106-1-arc002",
     "arc-106-1-arc003",
     "arc-106-1-arc004"
+   ]
+  },
+  {
+   "name": "105 年建築師",
+   "pids": [
+    "arc-105-1-arc001",
+    "arc-105-1-arc002",
+    "arc-105-1-arc003",
+    "arc-105-1-arc004"
    ]
   },
   {
@@ -3455,6 +3500,41 @@
     "rai-107-1-raic021",
     "rai-107-1-raic022",
     "rai-107-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "106 年鐵路特考",
+   "pids": [
+    "rai-106-1-raia002",
+    "rai-106-1-raia004",
+    "rai-106-1-raia005",
+    "rai-106-1-raia006",
+    "rai-106-1-raia007",
+    "rai-106-1-raia009",
+    "rai-106-1-raib002",
+    "rai-106-1-raib003",
+    "rai-106-1-raib005",
+    "rai-106-1-raib006",
+    "rai-106-1-raib008",
+    "rai-106-1-raic002",
+    "rai-106-1-raic003",
+    "rai-106-1-raic004",
+    "rai-106-1-raic006",
+    "rai-106-1-raic007",
+    "rai-106-1-raic009",
+    "rai-106-1-raic011",
+    "rai-106-1-raic012",
+    "rai-106-1-raic014",
+    "rai-106-1-raic015",
+    "rai-106-1-raic016",
+    "rai-106-1-raic017",
+    "rai-106-1-raic018",
+    "rai-106-1-raic019",
+    "rai-106-1-raic020",
+    "rai-106-1-raic021",
+    "rai-106-1-raic022",
+    "rai-106-1-raic023"
    ],
    "holdAssets": true
   },
@@ -4248,86 +4328,6 @@
     "cpa-102-1-cpa006",
     "cpa-102-1-cpa007"
    ]
-  },
-  {
-   "name": "115 年建築師",
-   "pids": [
-    "arc-115-1-arc001",
-    "arc-115-1-arc002",
-    "arc-115-1-arc003",
-    "arc-115-1-arc004"
-   ]
-  },
-  {
-   "name": "112 年建築師",
-   "pids": [
-    "arc-112-1-arc001",
-    "arc-112-1-arc002",
-    "arc-112-1-arc003",
-    "arc-112-1-arc004"
-   ]
-  },
-  {
-   "name": "111 年建築師",
-   "pids": [
-    "arc-111-1-arc001",
-    "arc-111-1-arc002",
-    "arc-111-1-arc003",
-    "arc-111-1-arc004"
-   ]
-  },
-  {
-   "name": "110 年建築師",
-   "pids": [
-    "arc-110-1-arc001",
-    "arc-110-1-arc002",
-    "arc-110-1-arc003",
-    "arc-110-1-arc004"
-   ]
-  },
-  {
-   "name": "105 年建築師",
-   "pids": [
-    "arc-105-1-arc001",
-    "arc-105-1-arc002",
-    "arc-105-1-arc003",
-    "arc-105-1-arc004"
-   ]
-  },
-  {
-   "name": "106 年鐵路特考",
-   "pids": [
-    "rai-106-1-raia002",
-    "rai-106-1-raia004",
-    "rai-106-1-raia005",
-    "rai-106-1-raia006",
-    "rai-106-1-raia007",
-    "rai-106-1-raia009",
-    "rai-106-1-raib002",
-    "rai-106-1-raib003",
-    "rai-106-1-raib005",
-    "rai-106-1-raib006",
-    "rai-106-1-raib008",
-    "rai-106-1-raic002",
-    "rai-106-1-raic003",
-    "rai-106-1-raic004",
-    "rai-106-1-raic006",
-    "rai-106-1-raic007",
-    "rai-106-1-raic009",
-    "rai-106-1-raic011",
-    "rai-106-1-raic012",
-    "rai-106-1-raic014",
-    "rai-106-1-raic015",
-    "rai-106-1-raic016",
-    "rai-106-1-raic017",
-    "rai-106-1-raic018",
-    "rai-106-1-raic019",
-    "rai-106-1-raic020",
-    "rai-106-1-raic021",
-    "rai-106-1-raic022",
-    "rai-106-1-raic023"
-   ],
-   "holdAssets": true
   }
  ]
 }
