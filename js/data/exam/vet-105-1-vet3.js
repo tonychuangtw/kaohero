@@ -1049,7 +1049,12 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
     "高丁醛酮症",
     "貓之尿路症候群"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布的答案是 (C)，原卷印的「高丁醛酮症」應是「高醛固酮症」之誤。\n醛固酮促進腎臟排鉀、留鈉，分泌過多會造成低血鉀，所以它「不會引起高血鉀」。\n其餘三項都可能使血鉀上升：胰島素不足時鉀離子不易進入細胞；大量組織壞死會釋出細胞內的鉀；貓下泌尿道阻塞時，鉀無法由尿液排出。",
+   "ref": [],
+   "checked": "2026-12-30",
+   "basis": "教科書",
+   "src": "MedlinePlus Medical Encyclopedia「Hyperaldosteronism - primary and secondary」 https://medlineplus.gov/ency/article/000330.htm"
   },
   {
    "n": 75,

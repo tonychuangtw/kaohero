@@ -840,7 +840,12 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "21 nm～30 nm",
     "31 nm～40 nm"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布的答案是 (A)，但四個選項的單位都印成 nm（奈米），應是 μm（微米）之誤。\n世界衛生組織的說明以直徑小於 5 μm 的顆粒為飛沫核，大於 5～10 μm 的為呼吸道飛沫；換成 μm 後，(A) 2～10 是最接近的一項。\n作答時記住數量級：飛沫核是微米等級，能長時間懸浮在空氣中，是空氣傳播的媒介。",
+   "ref": [],
+   "checked": "2026-12-30",
+   "basis": "指引",
+   "src": "WHO「Modes of transmission of virus causing COVID-19: implications for IPC precaution recommendations」 https://www.who.int/news-room/commentaries/detail/modes-of-transmission-of-virus-causing-covid-19-implications-for-ipc-precaution-recommendations"
   },
   {
    "n": 60,
