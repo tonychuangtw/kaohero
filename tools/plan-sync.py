@@ -23,7 +23,7 @@ def main():
     line = run('node', 'tools/exp-stats.js', '--summary-line')
     st = run('node', 'tools/exp-stats.js', '--status-line')
     q = json.loads(run('node', 'tools/release-next.js', '--summary', '--json'))
-    head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，照 release-next 算 {q["end"]} 放完；'
+    head = (f'待上架 {q["queued"]} 組、{q["preparing"]} 組待寫，每天放 {q["perDay"]} 組，照 release-next 算 {q["end"]} 放完、連待寫的一起算 {q["endAll"]}；'
             f'現在部署 {q["now"]:,} 檔、全部放完估 {q["files"]:,} 檔，離停止線 {q["stop"]:,} 還剩 {q["stop"] - q["files"]:,} 檔'
             f'{"（⚠ 該把題庫 .js 搬到 R2 了）" if q["tight"] else ""}。')
     def edit(d):
@@ -42,6 +42,8 @@ def main():
             if core(s) != core(open(f, encoding='utf-8').read()):   # 只有日期變就不動那頁，「更新日」才有意義（2026-12-28 夜檢）
                 out[f] = re.sub(r'^updated: .*$', f'updated: {today}', s, count=1, flags=re.M)
         for f, s in out.items(): open(f, 'w', encoding='utf-8').write(s)
+        # data-quality 的總表與存疑表也用腳本換（2026-12-29 夜檢：頁上「還沒寫 0 題」掛了一天，其實有九千多題）
+        subprocess.run(['node', 'tools/quality-stat.js', '--page'], cwd=ROOT, env={**os.environ, 'KH_PLANS': d}, capture_output=True, timeout=300, check=True)
     for i in range(3):      # 別條線剛好也在推就重來，每次都從最新的重做
         tmp = tempfile.mkdtemp(prefix='plan-sync-'); d = os.path.join(tmp, 'w')
         try:

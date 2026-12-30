@@ -60,7 +60,7 @@ function doubtTable() {
   return `${day}：重 ${DL.count(m.重)} 題、輕 ${DL.count(m.輕)} 題（只算已上架）\n\n${t('原因', why)}\n\n${t('考試', ex)}`;
 }
 if (process.argv.includes('--page')) {
-  const f = path.join(process.env.HOME, 'TelegramClaude/plans/kaohero/data-quality.md'), s = fs.readFileSync(f, 'utf8');
+  const f = path.join(process.env.KH_PLANS || path.join(process.env.HOME, 'TelegramClaude/plans'), 'kaohero/data-quality.md'), s = fs.readFileSync(f, 'utf8');
   const re = /<!-- stat -->[\s\S]*?<!-- \/stat -->/;
   if (!re.test(s)) throw new Error('案子頁沒有 <!-- stat --> 區段');
   const rd = /<!-- doubt -->[\s\S]*?<!-- \/doubt -->/;

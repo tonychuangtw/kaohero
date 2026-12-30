@@ -64,6 +64,16 @@ if not ONLY and re.search(r'^STATUS:\s*(blocked|paused)', txt) and re.search(r'^
         for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續)', head):
             bad = True
             print(f'❌ 案子頁 {page} 寫總複查還在跑，但 PROGRESS 是暫停：「{x.group(0)}」→ 改成停在哪、剩幾份')
+# 反過來：總複查的開關開著，頁上卻還寫暫停（12/29 夜檢：復工一天，data-quality、kaohero-site 還寫「暫停、Tony 說再做才接」）
+if not ONLY and os.path.exists(os.path.expanduser('~/.claude/exp-review.go')):
+    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion'):
+        try:
+            head = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read().split('\n## 維護記錄')[0]
+        except OSError:
+            continue
+        for x in re.finditer(r'總複查[^\n]{0,60}?(再做才接|暫停中|先暫停|12/24 暫停)', head):
+            bad = True
+            print(f'❌ 案子頁 {page} 寫總複查暫停，但它的開關開著（~/.claude/exp-review.go）：「{x.group(0)}」→ 改成現況')
 # 交接檔表頭：提到的計時器要真的存在、排定的日期不能已經過了（2026-12-25 夜檢：不存在的 stop1225 寫成「留著當保險」、做完的上架還列著）
 if not ONLY:
     head = txt.split('\n## ')[0]
@@ -91,4 +101,4 @@ if not ONLY:
 if miss or gone:
     print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
 if bad and not (miss or gone): sys.exit(1)
-print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值，沒有頁把暫停寫成在跑，表頭的計時器都在、沒有過期日期')
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值，沒有頁把總複查的暫停／在跑寫反，表頭的計時器都在、沒有過期日期')
