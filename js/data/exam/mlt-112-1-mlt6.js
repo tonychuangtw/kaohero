@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
     "nitrate reduction"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：以 Staphylococcus aureus 作 CAMP test，L. ivanovii 呈強陽性（與 aureus 之 β-hemolysin 產生協同溶血），L. monocytogenes 呈弱陽性，可用以鑑別。\n❌ (B) 兩者皆具溶血性，僅強弱不同，單憑溶血性不易明確區分。\n❌ (C) hippurate hydrolysis 在 L. monocytogenes 為陽性，L. ivanovii 為陰性，但其特異性不如 CAMP test 常用於兩者鑑別。\n❌ (D) nitrate reduction 兩者皆為陰性，無法鑑別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Listeria 章節；臨床微生物學 CAMP test。"
+   "exp": "✅ (A) 以 Staphylococcus aureus 做 CAMP test，L. monocytogenes 在靠近金黃色葡萄球菌處溶血增強（陽性），L. ivanovii 則是陰性；L. ivanovii 要改用 Rhodococcus equi 才會出現明顯的協同溶血。兩者反應相反，可以用來鑑別。\n❌ (B) 兩種菌都有 β 溶血，L. ivanovii 的溶血帶通常較強、呈雙層，但只是程度差別，單看溶血性不夠明確。\n❌ (C) hippurate hydrolysis 不是區分這兩種菌的主要項目，不能只靠它鑑別。\n❌ (D) 兩種菌的 nitrate reduction 都是陰性，無法區分。\n📚 出處：Listeria ivanovii 之 CAMP test 與雙層溶血（PubMed 2400534）"
   },
   {
    "n": 19,

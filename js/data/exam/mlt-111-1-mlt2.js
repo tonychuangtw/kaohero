@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Chemotaxis"
    ],
    "a": 0,
-   "exp": "✅ (A) Chédiak-Higashi syndrome 患者嗜中性球的黏附（adhesion）與趨化、吞噬、殺菌功能缺損，其中黏附相關的細胞膜功能相對影響最小，故選黏附。\n❌ (B) 吞噬作用（phagocytosis）因微管組裝缺陷而受損。\n❌ (C) 殺菌功能因巨大溶酶體無法正常與吞噬體融合而明顯缺損。\n❌ (D) 趨化作用（chemotaxis）因微管及膜流動異常而受損害。\n📚 出處：Wintrobe's Clinical Hematology；Chédiak-Higashi syndrome 嗜中性球功能缺陷。",
+   "exp": "✅ (A) 承上題，本病為 Chédiak-Higashi 症候群，問題在細胞內顆粒的融合與運送，嗜中性球帶有異常的巨大顆粒。四個選項中，黏附（adhesion）不是本病的典型缺陷；黏附異常是白血球黏附缺陷症（LAD）的特徵。\n❌ (B) 吞噬作用有不同報告：較早的研究認為吞噬正常、只有殺菌變慢，後來以螢光法測定則發現吞噬也會延遲，所以不能算最不受影響。\n❌ (C) 巨大顆粒不易與吞噬體融合，殺菌速度變慢，這是本病的主要缺陷。\n❌ (D) 趨化作用下降，病人的嗜中性球往感染處移動的能力較差。\n📚 出處：Chédiak-Higashi 症候群嗜中性球之吞噬與殺菌（PubMed 1343673）；趨化作用測定（N Engl J Med 1976；PubMed 184391）",
    "fig": "img/q/111020_308_22_41.webp"
   },
   {

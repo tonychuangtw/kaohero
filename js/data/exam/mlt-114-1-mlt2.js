@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Type 3 VWD"
    ],
    "a": 0,
-   "exp": "✅ (A) Type 2B VWD 為 GPIb 對 VWF 親和力異常增高，血中大型 VWF multimer 相對減少，且低濃度 ristocetin 即可引起血小板凝集（對 ristocetin 高敏感），與圖示相符。\n❌ (B) Type 1 VWD 為 VWF 量減少但 multimer 分布正常，需正常 ristocetin 濃度才有反應。\n❌ (C) Type 2A VWD 為大型 multimer 明顯缺失、血小板對 ristocetin 反應減弱（需高濃度），與低濃度即凝集不同。\n❌ (D) Type 3 VWD 為 VWF 幾乎完全缺失，任何 ristocetin 濃度皆不凝集。\n📚 出處：Wintrobe's Clinical Hematology VWD 分類章節；VWF multimer 分析與 ristocetin 凝集試驗。",
+   "exp": "✅ (A) 圖 A 病人缺少大型 VWF multimer，圖 B 病人只要 0.4～0.5 mg/mL 的 ristocetin 就凝集，正常人要 1.0 mg/mL 以上。這是 Type 2B 的特徵：突變的 VWF 對血小板 GPIb 親和力增高，低濃度 ristocetin 就引發凝集。缺陷在 VWF；若是 GPIb 本身異常，則是血小板型（pseudo）VWD，兩者要另外鑑別。\n❌ (B) Type 1 是 VWF 部分減少，各種大小的 multimer 都還在，不會只缺大型的，也不會對低濃度 ristocetin 特別敏感。\n❌ (C) Type 2A 也缺大型 multimer，但對 ristocetin 的反應是減弱，與圖 B 相反。\n❌ (D) Type 3 的 VWF 幾乎完全缺乏，電泳看不到圖中的中、小型 multimer，對 ristocetin 也幾乎沒有反應。\n📚 出處：Type 2B VWD 病例之低濃度 ristocetin 凝集與大型 multimer 缺失（PubMed 11475150）",
    "fig": "img/q/114020_308_0501_60.webp"
   },
   {

@@ -2200,19 +2200,6 @@
   "bad": null
  },
  {
-  "pid": "mlt-111-1-mlt2",
-  "n": 42,
-  "cat": "正解存疑",
-  "sev": "重",
-  "wrong": "吞噬作用（phagocytosis）因微管組裝缺陷而受損。",
-  "why": "Chédiak-Higashi syndrome 的嗜中性球缺陷主要是趨化作用、去顆粒（顆粒與吞噬體融合）與殺菌延遲；吞噬（ingestion）能力在主流血液學文獻中記載為正常甚至增加。因此 (B) phagocytosis 也符合「最不受影響」，與 (A) adhesion 難以區分，現有詳解說吞噬受損並無依據，且首句同時說黏附也缺損，自相矛盾。",
-  "exp": "",
-  "judge": null,
-  "bad": null,
-  "checked": "2026-12-25",
-  "checkedwhy": "查過檢索「Chediak-Higashi neutrophils chemotaxis ingestion bactericidal」與官方答案檔、更正檔，沒有找到能直接引用的句子"
- },
- {
   "pid": "nur-111-1-nur5",
   "n": 12,
   "cat": "正解存疑",
@@ -7060,36 +7047,6 @@
   }
  },
  {
-  "pid": "mlt-114-2-mlt2",
-  "n": 73,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "故體外血量 = 225 ÷ (1 − 0.46) ÷ 血液密度校正。以 225 mL 缽容量換算全血約 225 ÷ 0.54 ≈ 417 mL，約最接近 390 mL。",
-  "why": "算式錯誤。分離缽是被濃縮紅血球填滿，應由紅血球量除以捐血者 Hct 回推全血量，不是除以血漿比例（1 − Hct），也沒有密度校正這一步；照錯式會得到 Hct 越高、體外血量越大的相反結論。以缽內紅血球濃縮至約 80% 計，225 × 0.8 ÷ 0.46 ≈ 391 mL，正好對上 390 mL。",
-  "exp": "✅ (B) 間歇式流動血小板分離術每循環須以濃縮紅血球填滿 225 mL 的分離缽，缽內紅血球濃縮至血球容積約 80%，故所需全血量 = 225 × 0.8 ÷ 0.46 ≈ 391 mL，最接近 390 mL；捐血者 Hct 越低，體外血量越大。\n❌ (A) 300 mL 過低，未考慮 Hct 修正後之全血體積。\n❌ (C) 450 mL 過高，與 225 mL 缽容量搭配 Hct 46% 的計算結果不符。\n❌ (D) 500 mL 明顯偏高，超出每循環的實際體外血量。\n📚 出處：AABB Technical Manual 血液分離術章節；間歇式流動血小板分離術體外血量計算。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲用 225÷(1−0.46)≈417 mL 並加上無根據的密度校正，算式邏輯錯；分離缽是由紅血球填滿，應以缽內血球容積約 80% 計算：225×0.8÷0.46≈391 mL。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "calc",
-    "why": "乙用 225÷(1−0.46)≈417 mL，誤以血漿比例換算，又套用沒有根據的密度校正，算不出 390；應以缽內紅血球濃縮至約 80% 計，225×0.8÷0.46≈391 mL。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "體外血量的算法：225×0.8÷0.46，或 225÷(1−0.46)",
-   "why": "甲的算式算得出約 391 mL，乙算出 417 mL 卻說接近 390 mL，並不自洽。但查不到可靠來源直接寫出缽內血球容積約 80% 或這條公式，不能定。",
-   "src": []
-  }
- },
- {
   "pid": "mlt-114-2-mlt5",
   "n": 41,
   "cat": "錯選項理由",
@@ -8367,55 +8324,6 @@
    "point": "膽汁（膽囊）的密度、音速與音波阻抗是否都低於肝臟，或只是相差不大",
    "why": "查到的組織聲學資料只有肝、腎等數值，沒有找到直接列出膽汁密度、音速或阻抗並可與肝臟比較的可靠來源，無法判定。",
    "src": []
-  }
- },
- {
-  "pid": "mlt-114-1-mlt2",
-  "n": 60,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "Type 2B VWD 為 GPIb 對 VWF 親和力異常增高",
-  "why": "Type 2B 的缺陷在 VWF（A1 區功能增強型突變），是突變的 VWF 對血小板 GPIb 親和力增高；GPIb 本身異常而對 VWF 親和力增高的是 platelet-type（pseudo）VWD，兩者正是需要鑑別的疾病。",
-  "exp": "✅ (A) Type 2B VWD 為 VWF 突變（A1 區）使其對血小板 GPIb 親和力異常增高，血中大型 VWF multimer 相對減少，且低濃度 ristocetin 即可引起血小板凝集（對 ristocetin 高敏感），與圖示相符。\n❌ (B) Type 1 VWD 為 VWF 量減少但 multimer 分布正常，需正常 ristocetin 濃度才有反應。\n❌ (C) Type 2A VWD 為大型 multimer 明顯缺失、血小板對 ristocetin 反應減弱（需高濃度），與低濃度即凝集不同。\n❌ (D) Type 3 VWD 為 VWF 幾乎完全缺失，任何 ristocetin 濃度皆不凝集。\n📚 出處：Wintrobe's Clinical Hematology VWD 分類章節；VWF multimer 分析與 ristocetin 凝集試驗。",
-  "judge": [
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "甲寫「GPIb 對 VWF 親和力異常增高」，主詞易與血小板型（GPIb 突變）混淆；Type 2B 是 VWF A1 區突變使 VWF 對 GPIb 親和力增高。但親和力是雙向的，也可視為用詞不精確，故不確定是否算錯。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說 Type 2B 是 GPIb 對 VWF 親和力增高，缺陷方寫反；2B 是 VWF（A1 區）突變使 VWF 對 GPIb 親和力增高，GPIb 異常者是 platelet-type（pseudo）VWD。"
-   }
-  ],
-  "bad": "上網查證：盲評意見不一，來源又不是仿單／政府／指引／教科書",
-  "web": {
-   "pick": "new",
-   "point": "Type 2B VWD 的缺陷在 VWF（A1 區）還是在血小板 GPIb",
-   "why": "來源說 type 2B 是 VWF 基因 A1 區的功能增強突變，使 VWF 對 GPIb 親和力增高，與甲相符；GPIb 本身的功能增強缺陷造成的是 platelet-type VWD，乙寫成 GPIb 對 VWF 親和力增高，把缺陷位置說反。圖中大型 multimer 缺失、低濃度 ristocetin 即凝集，與 2B 相符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480883",
-     "type": "paper",
-     "quote": "encoding for the A1 domain of VWF, are responsible for type 2B VWD",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480883",
-     "type": "paper",
-     "quote": "characterised by a greater affinity of von Willebrand factor (VWF) for platelet glycoprotein Ib (GPIb)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5600156",
-     "type": "paper",
-     "quote": "A similar gain-of-function defect in platelet GPIb causes platelet-type VWD",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {
@@ -11292,36 +11200,6 @@
   }
  },
  {
-  "pid": "mlt-112-2-mlt5",
-  "n": 28,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "前列腺分泌液含較高量檸檬酸，使精液呈微酸性。",
-  "why": "呈微酸性的是前列腺液，不是精液。精液因含大量鹼性的精囊液，正常 pH 約 7.2～8.0，為微鹼性。",
-  "exp": "✅ (D) 前列腺分泌液含較高量檸檬酸，使前列腺液呈微酸性；整體精液則因混入鹼性的精囊液而呈微鹼性（pH 約 7.2～8.0）。\n❌ (A) 前列腺素非造成前列腺液酸鹼度的主要成分。\n❌ (B) 酸性磷酸酶為前列腺分泌之酵素，不主導酸鹼度。\n❌ (C) 抗壞血酸為抗氧化物質，並非前列腺液呈微酸性的主因。\n📚 出處：臨床鏡檢學精液分析章節（前列腺分泌液成分與酸鹼值）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說檸檬酸使精液呈微酸性，錯；呈微酸性的是前列腺液，整體精液為微鹼性（約pH 7.2～8.0）。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲說檸檬酸使精液呈微酸性；呈微酸性的是前列腺液，整體精液因混入鹼性精囊液而呈微鹼性（約pH 7.2～8.0）。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "呈微酸性的是前列腺液還是整體精液，以及精液 pH 是否約 7.2～8.0",
-   "why": "有論文寫精液為鹼性、前列腺分泌液 pH 6.4，方向支持甲；但也有研究測得前列腺液平均 pH 7.31 為鹼性，來源互相矛盾，且 7.2～8.0 這組數字沒有在可收的來源頁面上確認到。",
-   "src": []
-  }
- },
- {
   "pid": "mlt-112-2-mlt6",
   "n": 30,
   "cat": "錯選項理由",
@@ -11583,36 +11461,6 @@
    "pick": "none",
    "point": "兩份只差出處書名與章節：Rodak's Hematology 非腫瘤性白血球疾病章節或 Sakamoto's Hematology",
    "why": "搜尋結果顯示 Rodak's 第5版有 Nonmalignant Leukocyte Disorders 一章，也找不到 Sakamoto's Hematology；但沒有來源直接證明後者不存在，也未核對 Rodak's 內文，故不判。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-112-1-mlt2",
-  "n": 27,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "Charcot-Leyden 結晶蛋白（galectin-10）主要源自次級顆粒釋放後凝聚，敘述方向可議",
-  "why": "血液學教科書把 Charcot-Leyden 結晶蛋白列在嗜酸性球初級顆粒（近年研究則見於細胞質），不是次級顆粒；次級顆粒主成分是 MBP、ECP、EPO。照原句讀，選項 B 反而會變成對的。另外沒有「Sakamoto's Hematology」這本書，一併換掉。",
-  "exp": "✅ (D) 成熟嗜酸性球的細胞核典型為雙葉（bilobed）型，胞質充滿橘紅色嗜酸性大型顆粒，此為其正字標記。\n❌ (A) 初級顆粒（嗜天青顆粒）含 MPO 與酸性磷酸酶等，並非以酸性蛋白質為主；具嗜酸性的是次級顆粒。\n❌ (B) Charcot-Leyden 結晶蛋白（galectin-10）在教科書中列為初級顆粒的內容物，並非次級顆粒的主要成分；次級顆粒主成分為 MBP、ECP、EPO 等。\n❌ (C) 骨髓中嗜酸性球多屬後髓細胞或帶狀核等較成熟階段，並非以 promyelocyte 為主。\n📚 出處：Rodak's Hematology 白血球發育章節；嗜酸性球型態與顆粒。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙 (B) 說 Charcot-Leyden 結晶蛋白主要源自次級顆粒，等於支持錯選項；教科書列為初級顆粒內容物，次級顆粒主成分為 MBP、ECP、EPO。乙的出處 Sakamoto's Hematology 也查無此書。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(B)稱 Charcot-Leyden 結晶蛋白主要源自次級顆粒，錯；傳統教科書列於初級顆粒（近年文獻認為主要在胞質），次級顆粒主成分為 MBP、ECP、EPO。甲的出處 Sakamoto's Hematology 也查無此書。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "Charcot-Leyden 結晶蛋白（galectin-10）主要來自次級顆粒（甲）或列為初級顆粒內容物（乙）；另差出處書名",
-   "why": "來源互相矛盾：PMC5491677 說初級顆粒是其主要所在，PMC4067173 說主要在細胞質、僅少量在初級顆粒，PMC6013358 則稱初級顆粒是舊說，並在特異顆粒也驗到。乙引用的 Rodak's 內文也未能核對。",
    "src": []
   }
  },
@@ -12367,42 +12215,6 @@
   }
  },
  {
-  "pid": "mlt-112-1-mlt5",
-  "n": 65,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "選項將不適用治療之結論與基因變異對應錯誤，屬最不適當。",
-  "why": "K-RAS 活化突變的 mCRC 本來就不適用 cetuximab，這個臨床對應沒有錯，照原句讀會學反。確定有誤的是變異註記：K-RAS 第 12 密碼子為 GGT，c.35 的參考鹼基是 G（常見 c.35G>A，p.G12D），不是 A；NM_0333123 也不是有效的 RefSeq 編號格式（NM_ 後為 6 或 9 位數），且未註明胺基酸變化。",
-  "exp": "✅ (D) 此項的變異註記有誤：K-RAS 第 12 密碼子為 GGT，c.35 的參考鹼基是 G（常見變異如 c.35G＞A，p.G12D），不會寫成 c.35A＞C，參考序列編號也不正確，且未註明胺基酸變化，不宜據此直接下用藥結論，屬最不適當。至於 K-RAS 活化突變的 mCRC 不適用 cetuximab，這個臨床觀念本身是對的。\n❌ (A) 註明檢體種類為 mCRC 組織屬適當。\n❌ (B) 載明收件日期為報告必要資訊。\n❌ (C) 說明熱區突變低於 3% 可能驗不出，屬檢測限制之適當揭露。\n📚 出處：LDTS 實驗室開發檢測報告內容規範（精準醫療分子檢測實驗室指引）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說不適用治療的結論與基因變異對應錯誤，錯；K-RAS 活化突變的 mCRC 本來就不適用 cetuximab，問題在變異註記：c.35 參考鹼基是 G 不是 A，參考序列編號也不正確。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說不適用治療的結論與基因變異對應錯誤，錯；K-RAS 活化突變本來就不適用 cetuximab，問題在變異註記：c.35 參考鹼基是 G 不是 A，參考序列編號也不對。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "選項 D 不適當的原因：變異註記的參考鹼基與參考序列編號有誤（甲），還是用藥結論與變異對應錯誤（乙）",
-   "why": "論文寫 KRAS 第 12 密碼子為 GGT、c.35 的參考鹼基是 G，支持甲對 c.35A＞C 的質疑。但甲說參考序列編號不正確，沒有開到可引用的原文；乙的說法籠統，也沒有來源直接否定，故填 none。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3624899/",
-     "type": "paper",
-     "quote": "c.35G>T (p.G12V, codon 12 GGT>GTT)"
-    }
-   ]
-  }
- },
- {
   "pid": "pt-112-2-pt4",
   "n": 19,
   "cat": "錯選項理由",
@@ -13005,42 +12817,6 @@
    "point": "泌乳素分泌高峰是在足月分娩前後，還是產後哺乳時",
    "why": "搜尋摘要有「懷孕期間上升、分娩時達高峰」的說法，傾向支持乙，但該頁打不開，無法確認原文；另有 1988 年研究的摘要說產後第 2 至 4 天最高，來源不一致。",
    "src": []
-  }
- },
- {
-  "pid": "mlt-112-1-mlt6",
-  "n": 18,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "以 Staphylococcus aureus 作 CAMP test，L. ivanovii 呈強陽性（與 aureus 之 β-hemolysin 產生協同溶血），L. monocytogenes 呈弱陽性，可用以鑑別。",
-  "why": "標準鑑別剛好相反：以 Staphylococcus aureus 作 CAMP test 時，L. monocytogenes 呈陽性（協同溶血增強），L. ivanovii 呈陰性；L. ivanovii 則是對 Rhodococcus equi 呈強陽性而 L. monocytogenes 對 R. equi 陰性。此為診斷微生物學 Listeria 鑑定表的通則，寫反會讓考生記住相反的判讀。",
-  "exp": "✅ (A) 說明：以 Staphylococcus aureus 作 CAMP test，L. monocytogenes 於 S. aureus β-hemolysin 作用區呈協同溶血增強（陽性），L. ivanovii 則為陰性（其以 Rhodococcus equi 作 CAMP test 才呈強陽性），故可用以鑑別兩者。\n❌ (B) 兩者皆具溶血性，僅強弱不同，單憑溶血性不易明確區分。\n❌ (C) hippurate hydrolysis 在 L. monocytogenes 為陽性，L. ivanovii 為陰性，但其特異性不如 CAMP test 常用於兩者鑑別。\n❌ (D) nitrate reduction 兩者皆為陰性，無法鑑別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Listeria 章節；臨床微生物學 CAMP test。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "err",
-    "src": "core",
-    "why": "甲把 CAMP 寫反：對 S. aureus 呈陽性的是 L. monocytogenes，L. ivanovii 為陰性（對 Rhodococcus equi 才陽性），乙此句正確。但兩份的 (C) 都寫 L. ivanovii 馬尿酸水解陰性，實際上兩者皆為陽性，所以無法鑑別（此點屬 lit）。"
-   },
-   {
-    "old": "err",
-    "new": "err",
-    "src": "lit",
-    "why": "兩份的(C)都寫 L. ivanovii hippurate 陰性，實際上兩菌皆為陽性，所以才不能鑑別。乙另把(A)的 CAMP 寫反：對 S. aureus 是 L. monocytogenes 陽性、L. ivanovii 陰性，L. ivanovii 是對 Rhodococcus equi 才陽性；甲的(A)正確。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "以 S. aureus 作 CAMP test 時，L. monocytogenes 與 L. ivanovii 何者陽性",
-   "why": "FDA BAM 直接支持乙的 CAMP 說法，甲寫反了。但兩份都寫 L. ivanovii 的 hippurate 為陰性，搜尋所見資料把 hippurate 水解列為 Listeria 屬的共同特徵，這句很可能有錯且未能查證，故不選乙。",
-   "src": [
-    {
-     "url": "https://www.fda.gov/media/157717/download",
-     "type": "gov",
-     "quote": "Hemolysis of L. monocytogenes and L. seeligeri is enhanced near the S. aureus streak; L. ivanovii hemolysis is enhanced near the R. equi streak."
-    }
-   ]
   }
  },
  {
@@ -15368,49 +15144,6 @@
  },
  {
   "pid": "mlt-111-1-mlt4",
-  "n": 11,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "①抗體作用位置方面，rearrangement 作用於重鏈與輕鏈的變異區（正確）；③與抗原結合方面，class switch 只改變重鏈固定區，不改變抗原結合特異性，故 class switch 與抗原結合「有關」為錯誤敘述。",
-  "why": "①錯在class switch只發生在重鏈固定區，輕鏈不做類別轉換；③錯在rearrangement於骨髓進行、不需抗原（antigen-independent），class switch則在抗原刺激後發生，表中『有關』對class switch是對的。現有詳解把③錯的欄位講反，(A)又說①正確，與正解①③矛盾。",
-  "exp": "✅ (B) 說明：①抗體作用位置方面，rearrangement 作用於重鏈與輕鏈的變異區（正確），但 class switch 只發生在重鏈的固定區，輕鏈不進行類別轉換，故表中「重輕鏈之固定區」錯誤；③與抗原結合方面，rearrangement 在骨髓中進行，不需抗原刺激（antigen-independent），表中「有關」錯誤，class switch 則是 B 細胞受抗原刺激後才發生（有關）。①③為錯誤項。\n❌ (A) ①④中①確為錯誤項，但④「rearrangement 由 RAG1/2、TdT 參與，class switch 需 helper T cell 協助」正確，不構成錯誤組合。\n❌ (C) ②③中②「class switch 於次級淋巴組織」正確，但③為錯誤項，此選項混入正確的②。\n❌ (D) ③④中④正確但③錯誤，亦非全錯組合。\n📚 出處：Janeway's Immunobiology 抗體基因重排與類別轉換章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "unsure",
-    "src": "calc",
-    "why": "甲在(A)說①亦正確，與正解及自己「①③為錯誤項」矛盾；①錯在類別轉換只發生於重鏈固定區，輕鏈不轉換。乙對①正確，但③把「與抗原結合」解為是否需抗原刺激，若指抗原結合特異性則應是 class switch 那格錯，題意不明，沒把握。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "calc",
-    "why": "乙在(A)說「①亦正確」，與自己結論「①③為錯誤項」及正解矛盾；①錯在類別轉換只發生於重鏈固定區，輕鏈不參與。"
-   }
-  ],
-  "bad": "上網查證：盲評意見不一，來源又不是仿單／政府／指引／教科書",
-  "web": {
-   "pick": "new",
-   "point": "①錯在 class switch 只動重鏈固定區；③錯在 rearrangement 不需抗原，而 class switch 在抗原活化後發生",
-   "why": "綜述說變異區外顯子在接觸抗原之前就於胎肝與骨髓組裝，抗原依賴性活化時 B 細胞才改變 IgH 鏈的固定區。乙在 (A) 項說①正確，與來源不符，也和自己選的①③矛盾。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481323",
-     "type": "paper",
-     "quote": "are assembled during early B cell development prior to antigen exposure in the fetal liver and bone marrow",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481323",
-     "type": "paper",
-     "quote": "B cells can also change the constant region of their IgH chain",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-111-1-mlt4",
   "n": 12,
   "cat": "錯選項理由",
   "sev": "輕",
@@ -15437,42 +15170,6 @@
    "point": "naïve CD4 T 細胞是基本上不表現 MHC class II，還是表現少量",
    "why": "打開的來源只說 HLA-DR 是活化 T 細胞的標記、健康人血中少數 CD4 T 細胞也有 HLA-DR，沒有直接寫到 naïve CD4 T 細胞的表現量，無法定奪。",
    "src": []
-  }
- },
- {
-  "pid": "mlt-111-1-mlt4",
-  "n": 46,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "②③④皆正確但未包含①的口服特性，且⑤才是錯的，故非最佳組合。",
-  "why": "若④正確，(C)②③④就同樣成立，與正解(A)矛盾。沙賓疫苗是口服，不是『施打』（注射），④的敘述不成立；須注射的是沙克疫苗。",
-  "exp": "✅ (A) 說明：沙賓疫苗（Sabin）為①口服、②活性減毒小兒麻痺疫苗，且③能誘發腸道黏膜IgA抗體；故①②③正確，選A。\n❌ (B) ④「須多次施打」錯誤，沙賓疫苗為口服而非注射施打（注射的是沙克疫苗）；⑤「不可能」轉變成有致病力病毒株也錯誤（極少數可回復突變造成VAPP）。\n❌ (C) ②③正確，但④「須多次施打」與沙賓疫苗的口服給予方式不符，組合不成立。\n❌ (D) ①③正確但⑤錯誤，組合不成立。\n📚 出處：Murray Medical Microbiology 小兒麻痺病毒與疫苗章節；CDC Polio Vaccine（Sabin/Salk）資料。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "unsure",
-    "src": "calc",
-    "why": "甲說④正確、②③④皆正確，則(C)也成立，與正解只選 A 矛盾，且(C)根本不含⑤卻以⑤錯為由。乙判④錯與正解一致，但理由只是口服非注射的字面解釋，實務上口服疫苗仍需多劑，沒把握。"
-   },
-   {
-    "old": "unsure",
-    "new": "unsure",
-    "src": "none",
-    "why": "口服沙賓疫苗實務上需多劑才有完整保護；甲以「口服非注射施打」的字面理由判④錯，理由牽強；乙判④正確符合實務，但這樣(C)也成立，與單一正解不易相容。兩者都難斷定為事實錯誤。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "④「須多次施打才具有保護力」對沙賓疫苗是否正確，以及錯在哪裡",
-   "why": "CDC 說單劑 tOPV 約 50% 的人對三型都免疫，三劑超過 95%，支持需多劑；但乙的理由是「施打」指注射、與口服不符，屬題目用字解讀，來源無法判定。甲認為④正確，又使 (C) ②③④全對，只能以「非最佳組合」排除，也不能算無誤。",
-   "src": [
-    {
-     "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-18-poliomyelitis.html",
-     "type": "gov",
-     "quote": "a single dose of tOPV produces immunity to all three vaccine viruses in approximately 50% of recipients"
-    }
-   ]
   }
  },
  {
@@ -18154,36 +17851,6 @@
  },
  {
   "pid": "mlt-109-2-mlt5",
-  "n": 16,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "白色或灰色乾酪狀、見於支氣管擴張者為痰圓柱體（bronchial casts），非支氣管石。",
-  "why": "乾酪狀、大小不一、見於支氣管擴張病人痰液的是 Dittrich 氏栓子（Dittrich's plugs）；支氣管圓柱體是由纖維蛋白與黏液構成的樹枝狀管型，不是乾酪狀小塊。",
-  "exp": "✅ (D) 支氣管石常與組織漿菌病（histoplasmosis）有關，因縱膈淋巴結鈣化侵蝕支氣管壁，鈣化物質進入痰中。\n❌ (A) 白色或灰色乾酪狀、大小不一、見於支氣管擴張者為 Dittrich 氏栓子（Dittrich's plugs），非支氣管石。\n❌ (B) 由吞噬碳顆粒之肺泡巨噬細胞形成者為塵細胞（dust cells）。\n❌ (C) 支氣管細胞壞死後由纖維蛋白與黏液組成者為痰圓柱體。\n📚 出處：臨床鏡檢學痰液檢驗章節（支氣管石之成因與組織漿菌病關聯）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把選項A的乾酪狀物說成痰圓柱體，錯；白色或灰色乾酪狀、大小不一、見於支氣管擴張者為Dittrich氏栓子，痰圓柱體是由纖維蛋白和黏液構成的樹枝狀物。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲把選項A的白或灰色乾酪狀物說成痰圓柱體；支氣管擴張病人痰中的乾酪狀小塊是Dittrich氏栓子，痰圓柱體是纖維蛋白與黏液構成的樹枝狀物（選項C）。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "支氣管擴張病人痰中的白或灰色乾酪狀物是 Dittrich 氏栓子還是支氣管圓柱體",
-   "why": "搜尋結果的摘要偏向甲（Dittrich 栓子），但 Medscape、ResearchGate、DeepDyve 等頁面都打不開，無法確認原文；其餘多為學生筆記，不能採用。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-109-2-mlt5",
   "n": 24,
   "cat": "數字計算",
   "sev": "輕",
@@ -19262,85 +18929,6 @@
   }
  },
  {
-  "pid": "mlt-109-1-mlt5",
-  "n": 49,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "95 A→G 為地中海型等其他地區常見變異，非臺灣最常見。",
-  "why": "95 A→G 是 G6PD Gaohe 型，見於華人（含臺灣）族群；地中海型（Mediterranean）是 563 C→T。",
-  "exp": "✅ (D) 臺灣 G6PD 缺乏症最常見的點突變為 1376 G→T（Arg459Leu），約占半數以上病例。\n❌ (A) 95 A→G（Gaohe 型）在臺灣等華人族群可見，但發生率低於 1376 G→T；地中海型則是 563 C→T。\n❌ (B) 392 G→T 雖在臺灣可見，但發生率低於 1376 G→T。\n❌ (C) 493 A→G 為臺灣可見變異，但非發生率最高者。\n📚 出處：分子檢驗學（臺灣 G6PD 基因常見突變型）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱 95 A→G 為地中海型，錯誤；95 A→G 是 Gaohe 型，見於華人族群，地中海型是 563 C→T。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱 95 A→G 為地中海型變異，錯；95 A→G 是華人族群可見的 Gaohe 型，地中海型為 563 C→T。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "95 A→G 是 Gaohe 型還是地中海型",
-   "why": "來源寫 95A>G 為 Gaohe 型，地中海型是 563C>T；臺灣 94 例中 nt 95 占 7.4%，低於 nt 1376 的 50%。乙把 95 A→G 說成地中海型不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208249/",
-     "type": "paper",
-     "quote": "G6PD Mediterranean is in exon 6 (c.563C > T, p.Ser188Phe).",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7555859/",
-     "type": "paper",
-     "quote": "Gaohe (c.95A>G)",
-     "ok": "頁面裡找不到那句"
-    },
-    {
-     "url": "https://pubannotation.org/projects/DisGeNET/docs/sourcedb/PubMed/sourceid/1323345/spans/170-185",
-     "type": "paper",
-     "quote": "7.4% (7 of 94) were A to G mutation at nt 95",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-109-1-mlt5",
-  "n": 70,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "親和力與片段長度成反比，同長度片段滯留時間取決於序列與構型。",
-  "why": "dHPLC 為離子對逆相層析，片段愈長、磷酸根愈多，經 TEAA 與管柱結合愈強、滯留愈久，不是成反比。偵測點突變靠的是部分變性溫度下異源雙股與同源雙股的滯留差異，不是比長度。",
-  "exp": "✅ (C) 異雙股DNA中若有錯配核苷酸，與層析管柱（DNASep）親和力下降，滯留時間縮短，據此偵測突變。\n❌ (A) dHPLC須先以PCR放大目標片段，再進行異雙股分析。\n❌ (B) 非變性條件下片段愈長雖滯留愈久，但偵測點突變的原理是在部分變性溫度下，比較同長度的異源雙股與同源雙股之滯留差異，而非片段長度。\n❌ (D) 管柱溫度須精確控制且可依片段調整至部分變性溫度，並非任意恆定即可。\n📚 出處：變性高效能液相層析法原理（異雙股分析與錯配親和力）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱親和力與片段長度成反比，錯誤；離子對逆相層析中，非變性條件下雙股 DNA 片段愈長，與管柱結合愈強、滯留愈久。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說親和力與片段長度成反比，錯；離子對逆相層析在非變性條件下，片段愈長結合愈強、滯留愈久。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "雙股 DNA 片段長度與管柱滯留是正向還是反比關係",
-   "why": "開到的頁面只證實異源雙股在部分變性下滯留時間縮短，沒有開到直接寫「片段愈長滯留愈久」的原文。長度這個爭點缺少可核對的來源。",
-   "src": []
-  }
- },
- {
   "pid": "pt-109-1-pt3",
   "n": 66,
   "cat": "錯選項理由",
@@ -20033,36 +19621,6 @@
    "pick": "none",
    "point": "NAD+ 試劑是否比 NADH 不穩定",
    "why": "來源不一致：1979 年 Clin Chem 摘要說用 NADH 的逆向法試劑較穩定，另有來源說正向法試劑較穩定；2024 年 Molecules 則寫 NAD+ 在高 pH、NADH 在低 pH 各自降解。無法判定哪一份正確。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-108-2-mlt6",
-  "n": 65,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "運送時以室溫（約 35–37℃）保溫為宜",
-  "why": "室溫約 20–25℃，35–37℃ 是培養溫度。淋菌檢體應置運送培養基於室溫運送、不可冷藏，並儘速接種。",
-  "exp": "✅ (C) 說明：革蘭氏染色抹片陰性無法完全排除 Neisseria gonorrhoeae 感染，尤其女性無症狀帶菌者菌量低，抹片敏感度差；確診仍須靠培養或核酸檢驗，故「即無發現 GN 雙球菌即可排除」的敘述錯誤。\n❌ (A) 生殖道檢體抹片鏡檢可觀察菌叢、白血球及病原形態，對感染判斷有幫助，敘述正確。\n❌ (B) Chlamydia trachomatis 為常見生殖道感染病原，敘述正確。\n❌ (D) 淋病雙球菌對低溫敏感，檢體應以室溫（約 20–25℃）運送、不可冷藏，並儘速接種（35–37℃ 為培養溫度），敘述正確。\n📚 出處：臨床微生物學「淋病雙球菌檢驗與生殖道感染抹片」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙把室溫寫成約 35–37℃；室溫約 20–25℃，35–37℃ 是培養溫度。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲(D)把室溫寫成約 35–37℃；那是培養溫度，室溫約 20–25℃。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "淋病雙球菌檢體運送的室溫是 20–25℃ 還是 35–37℃，可否冷藏",
-   "why": "搜尋摘要偏向甲（室溫約 20–25℃、不可冷藏），但寫有該溫度的頁面都打不開，無法確認原文；打得開的檢驗室頁面只寫 ambient，且部分拭子也接受冷藏。",
    "src": []
   }
  },
@@ -23519,55 +23077,6 @@
   }
  },
  {
-  "pid": "mlt-108-1-mlt2",
-  "n": 32,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "③冷凝性疾病（cold agglutinin disease）雖可有補體附著，但典型 DAT 主要測 IgG",
-  "why": "常規 DAT 先用多特異性 AHG，同時測 IgG 與 C3d；冷凝集素疾病的典型結果正是 DAT 以 anti-C3d 陽性、anti-IgG 陰性。原句會讓人誤以為冷凝集素疾病 DAT 陰性、DAT 只測 IgG。",
-  "exp": "✅ (B) DAT 陽性代表紅血球表面附有抗體或補體，可見於①自體免疫性溶血、②溶血性輸血反應、④母親抗體引起的新生兒溶血症；這三者典型可在紅血球上測得 IgG。\n❌ (A) ③冷凝性疾病的抗體多為 IgM，於低溫結合、回溫後脫落，紅血球上只留補體，故用 anti-IgG 測為陰性，用 anti-C3d（或多特異性 AHG）才呈陽性；此組合也漏了④新生兒溶血症。\n❌ (C) ③與④的組合不完整，缺少②溶血性輸血反應。\n❌ (D) 缺少①自體免疫性溶血，組合不完整。\n📚 出處：AABB Technical Manual DAT 章節；DAT 陽性之適應症。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲以典型DAT主要測IgG排除冷凝性疾病；常規多特異性AHG同時測IgG與C3d，冷凝集素病是IgM脫落後留下補體，anti-IgG陰性而anti-C3d陽性。"
-   },
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "乙以「典型 DAT 主要測 IgG」排除冷凝性疾病，說法不精確（多特異性 AHG 也測 C3d，冷凝集素病可呈陽性），但也已寫明可有補體附著，是否算錯沒有把握。"
-   }
-  ],
-  "bad": "上網查證：盲評意見不一，來源又不是仿單／政府／指引／教科書",
-  "web": {
-   "pick": "new",
-   "point": "冷凝集素疾病的DAT表現：anti-IgG多為陰性、C3d為陽性，抗體回溫後脫落",
-   "why": "綜述寫明回溫至37°C時冷凝集素脫落而C3b留在紅血球上，DAT對C3成分（尤其C3d）強陽性、對IgG通常陰性，與乙相符；甲只說典型DAT主要測IgG，並把冷凝性疾病排除在陽性之外，與來源不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154122/",
-     "type": "paper",
-     "quote": "DAT for IgG is usually negative, but can be weakly positive in up to 20% of the patients.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154122/",
-     "type": "paper",
-     "quote": "will result in a strongly positive DAT for C3 components, in particular C3d",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154122/",
-     "type": "paper",
-     "quote": "On rewarming to 37°C in the central circulation and detachment of CA, C3b remains bound",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
   "pid": "den-107-1-dent5",
   "n": 70,
   "cat": "錯選項理由",
@@ -24476,36 +23985,6 @@
      "quote": "the ankle is placed in full planter flexion and the foot in inversion"
     }
    ]
-  }
- },
- {
-  "pid": "mlt-106-2-mlt6",
-  "n": 42,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "wagon-wheel appearance 為 N. meningitidis 在血瓊脂上因莢膜使菌落邊緣呈輪狀，是在一般 blood agar，不是巧克力培養基的典型特徵。",
-  "why": "wagon-wheel appearance 是 Moraxella catarrhalis 培養較久（約48小時後）菌落的描述，不是 N. meningitidis 的特徵；N. meningitidis 菌落為圓形、光滑濕潤、灰白色，有莢膜者呈黏液狀。",
-  "exp": "✅ (C) 說明：N. meningitidis 目前以第三代 cephalosporins（如 ceftriaxone、cefotaxime）為首選抗生素，penicillin 抗藥性日益增加。\n❌ (A) 現行疫苗主要針對 A、C、W-135、Y 及 B 血清群，無法涵蓋所有血清型（如部分 B 群菌株），同語「皆有很好預防效果」說法不成立。\n❌ (B) ONPG 試驗陰性；N. meningitidis 不產 β-galactosidase，此試驗主要用於 N. lactamica 陽性區分。\n❌ (D) wagon-wheel appearance 是 Moraxella catarrhalis 培養較久後菌落的描述；N. meningitidis 菌落為圓形、光滑濕潤、灰白色，有莢膜的菌株可呈黏液狀。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節；臨床微生物學課本「腦膜炎雙球菌鑑定與治療」。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱wagon-wheel是N. meningitidis在血瓊脂的菌落特徵；該描述屬Moraxella catarrhalis，腦膜炎雙球菌菌落為圓形光滑灰白（可黏液狀）。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(D)說wagon-wheel是N. meningitidis在血瓊脂上因莢膜形成的菌落；這是Moraxella catarrhalis較老菌落的描述，腦膜炎雙球菌菌落為圓形光滑濕潤、灰白，有莢膜者可呈黏液狀。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "wagon-wheel 菌落屬於 Moraxella catarrhalis 還是 N. meningitidis",
-   "why": "只在字卡與學生筆記類網站查到 M. catarrhalis 老化菌落呈 wagon wheel，沒有找到可收的來源直接寫到。",
-   "src": []
   }
  },
  {
@@ -28146,49 +27625,6 @@
   }
  },
  {
-  "pid": "mlt-105-1-mlt5",
-  "n": 27,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "「計算四大格後乘以 50000」的敘述與標準計數盤換算不符，係錯誤。",
-  "why": "每大格體積 0.1 µL，四大格共 0.4 µL，稀釋 20 倍時每 µL 精蟲數＝N×20÷0.4＝N×50，每 mL＝N×50000。所以四大格乘 50000 的換算本身成立，錯的是單位：得到的是每 mL，不是每 µL。",
-  "exp": "✅ (C) 每大格體積為 0.1 µL，四大格共 0.4 µL；稀釋 20 倍時，每 µL 精蟲數＝四大格總數×20÷0.4＝總數×50，再乘 1000 才是每 mL 的數量。因此乘以 50000 得到的是每 mL（而非每 µL）精液所含精蟲數，敘述錯誤。\n❌ (A) 精液須先液化再取樣計數，敘述正確。\n❌ (B) 精液黏稠，通常以生理食鹽水或稀釋液稀釋約 20 倍後計數，敘述正確。\n❌ (D) 精蟲計數一般以 400 倍（40× 物鏡）觀察，敘述正確。\n📚 出處：臨床鏡檢學精液分析（血球計數盤精蟲計數與換算）",
-  "judge": [
-   {
-    "old": "ok",
-    "new": "ok",
-    "src": "none",
-    "why": "甲換算正確（×20÷0.4＝×50 為每µL，×50000 為每mL）；乙只籠統說換算不符，沒指出單位錯誤，但無明確事實錯誤。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "calc",
-    "why": "甲(C)說四大格乘以50000與標準計數盤換算不符；實際上稀釋20倍時 N×20÷0.4×1000＝N×50000，正是每mL的數量，選項錯在單位寫成每µL（每µL應乘50）。"
-   }
-  ],
-  "bad": "上網查證：來源只能間接推論",
-  "web": {
-   "pick": "both",
-   "point": "四大格總數乘以 50000 是否為每 µL 的精蟲數，以及錯在哪裡",
-   "why": "教材寫每大格 0.1 µL，濃度（每 mL）＝細胞數×10,000÷格數，再依稀釋換算；四大格、稀釋 20 倍代入即為 ×50,000／mL（代入為自行計算）。乙的算式成立；甲只說換算不符、須依格數與稀釋倍數決定，較籠統但不算錯。",
-   "src": [
-    {
-     "url": "https://mural.uv.es/basgaros/Cell-counting-Neubauer-chamber.pdf",
-     "type": "school",
-     "quote": "The volume will be the total volume of all the squares counted.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://mural.uv.es/basgaros/Cell-counting-Neubauer-chamber.pdf",
-     "type": "school",
-     "quote": "In case a dilution was applied, the concentration obtained should be converted to the original concentration before the dilution.",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
   "pid": "nur-105-1-nur3",
   "n": 8,
   "cat": "正解理由",
@@ -31657,36 +31093,6 @@
  },
  {
   "pid": "mlt-103-1-mlt1",
-  "n": 6,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "電極置於 V1（+）、右肩（-）、左肩（G）為 MCL1 的標準配置，敘述正確。",
-  "why": "MCL1 的標準配置是正極在 V1、負極在左肩（左鎖骨下）、接地在右肩；詳解把負極與接地左右顛倒，正解那一行也有同樣錯誤。lead III 是左臂（-）、左腳（+），與題目所述的右肩（-）、V1（+）方向不同，所以 (C) 仍為錯誤敘述。",
-  "exp": "✅ (C) 電極導 III 記錄的是左臂（-）與左腳（+）的電位差；監視器以右肩為負極、V1 為正極時，記錄方向是由右肩指向胸前，與電極導 III 不同，故此敘述錯誤。\n❌ (A) 心臟監視器至少需三個貼式電極（正、負、地）才能記錄一個導程，敘述正確。\n❌ (B) 電極置於 V1（+）、右肩（-）、左肩（G）是三電極監視器的一種雙極胸前導貼法，本題視為正確敘述；但要注意標準的改良式胸前導 MCL1 是正極在 V1、負極在左肩、接地在右肩，兩者不可混淆。\n❌ (D) 因電極體積小、貼附方便且可持續監測心律，十分適合外科開刀房使用，敘述正確。\n📚 出處：臨床生理學與病理學－心電圖學，心臟監視器與改良式胸前導（MCL1）之電極配置",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲稱 V1(+)、右肩(-)、左肩(G) 為 MCL1 標準配置，錯；標準 MCL1 是正極在 V1、負極在左肩、接地在右肩。乙已正確區分。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱 V1（+）、右肩（-）、左肩（G）為 MCL1 標準配置，錯；MCL1 是正極 V1、負極左肩、接地右肩。甲已正確區分。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "MCL1 的負極與接地電極位置",
-   "why": "來源寫 MCL1 負極在左鎖骨下近左肩，乙寫右肩不符；但甲說標準接地在右肩也查不到支持，來源寫接地可放任何位置或放在第六、七肋間腋前線。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-103-1-mlt1",
   "n": 23,
   "cat": "錯選項理由",
   "sev": "重",
@@ -31729,55 +31135,6 @@
      "url": "https://faculty.etsu.edu/currie/gasexchange.htm",
      "type": "school",
      "quote": "venous 40 46 573 47 706",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-103-1-mlt1",
-  "n": 26,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "47 mmHg為肺泡或呼出氣中CO2分壓，非吸入氣。",
-  "why": "47 mmHg 是 37°C 時的飽和水蒸氣壓；正常肺泡 CO2 分壓約 40 mmHg，混合呼出氣更低（約 27～32 mmHg）。",
-  "exp": "✅ (A) 吸入空氣中CO2濃度約0.04%，在760 mmHg下其分壓為760×0.0004≈0.3 mmHg，最接近0.25 mmHg，故選A。\n❌ (B) 47 mmHg為37°C時的飽和水蒸氣壓，非CO2分壓；肺泡氣的CO2分壓約為40 mmHg。\n❌ (C) 160 mmHg為吸入空氣中氧分壓（760×0.21），非CO2。\n❌ (D) 560 mmHg接近吸入氣中氮分壓，非CO2。\n📚 出處：臨床生理學與病理學－呼吸生理，吸入空氣各氣體分壓計算（CO2約0.3 mmHg）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲稱 47 mmHg 為肺泡或呼出氣的 CO2 分壓，錯；47 mmHg 是 37°C 飽和水蒸氣壓，肺泡 CO2 分壓約 40 mmHg。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱 47 mmHg 為肺泡或呼出氣 CO2 分壓，錯；47 mmHg 是 37°C 飽和水蒸氣壓，肺泡 CO2 分壓約 40 mmHg。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：37",
-  "web": {
-   "pick": "new",
-   "point": "47 mmHg 是飽和水蒸氣壓還是肺泡氣的二氧化碳分壓",
-   "why": "大學教材寫水蒸氣壓為 47 mmHg、肺泡二氧化碳分壓為 40 mmHg；乙把 47 mmHg 說成肺泡或呼出氣的二氧化碳分壓，不符。37°C 這個數字沒有出現在引文裡。",
-   "src": [
-    {
-     "url": "https://med.libretexts.org/Courses/Virginia_Tech_Carilion_School_of_Medicine/Pulmonary_Physiology_for_Pre-Clinical_Students_(Binks)/07:_Fundamentals_of_Gas_Exchange/7.01:_Partial_pressures",
-     "type": "textbook",
-     "quote": "Water vapor exerts a pressure of 47 mmHg.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://med.libretexts.org/Courses/Virginia_Tech_Carilion_School_of_Medicine/Pulmonary_Physiology_for_Pre-Clinical_Students_(Binks)/07:_Fundamentals_of_Gas_Exchange/7.01:_Partial_pressures",
-     "type": "textbook",
-     "quote": "compared to alveolar PCO2 that is 40 mmHg.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://faculty.etsu.edu/currie/gasexchange.htm",
-     "type": "school",
-     "quote": "H2O vapor has increased from an average of 5 mmHg in ambient air to 47 mmHg",
      "ok": "ok"
     }
    ]

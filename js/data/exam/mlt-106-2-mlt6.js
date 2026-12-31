@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "在巧克力培養基上可以長成有車輪形狀（wagon-wheel appearance）之特殊菌落"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：N. meningitidis 目前以第三代 cephalosporins（如 ceftriaxone、cefotaxime）為首選抗生素，penicillin 抗藥性日益增加。\n❌ (A) 現行疫苗主要針對 A、C、W-135、Y 及 B 血清群，無法涵蓋所有血清型（如部分 B 群菌株），同語「皆有很好預防效果」說法不成立。\n❌ (B) ONPG 試驗陰性；N. meningitidis 不產 β-galactosidase，此試驗主要用於 N. lactamica 陽性區分。\n❌ (D) wagon-wheel appearance 為 N. meningitidis 在血瓊脂上因莢膜使菌落邊緣呈輪狀，是在一般 blood agar，不是巧克力培養基的典型特徵。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節；臨床微生物學課本「腦膜炎雙球菌鑑定與治療」。"
+   "exp": "✅ (C) ceftriaxone、cefotaxime 等第三代頭芽孢素可用來治療腦膜炎雙球菌感染，重症時還要配合積極的支持治療。\n❌ (A) 疫苗只針對特定血清群，例如 A、C、W、Y 與 B，沒有一種能對所有血清型都有很好的保護力。\n❌ (B) ONPG 測的是 β-galactosidase，N. meningitidis 為陰性；同屬中呈陽性的是 N. lactamica。\n❌ (D) N. meningitidis 在巧克力培養基上的菌落是圓形、光滑、濕潤、灰白色，有莢膜的菌株可呈黏液狀，沒有車輪形狀的特徵。\n📚 出處：腦膜炎雙球菌感染之治療（PubMed 12553503）"
   },
   {
    "n": 43,
