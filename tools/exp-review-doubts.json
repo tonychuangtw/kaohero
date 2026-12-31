@@ -9520,36 +9520,6 @@
  },
  {
   "pid": "pt-113-1-pt3",
-  "n": 32,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "正常值為髖關節中立位下膝關節可被動屈曲至至少 110 度以上（約 110～120 度）",
-  "why": "Norkin 的 Ely 測試以髖關節正中位時膝可屈曲至至少90度為股直肌長度正常；現有說明寫的正常值等於選項B本身，又說B錯，自相矛盾。",
-  "exp": "✅ (B) 說明：Norkin 的 Ely 測試中，髖關節維持正中位置時，膝關節能屈曲至至少 90 度，即表示股直肌長度正常；選項寫成「至少大於110度」，數值錯誤，故為錯誤敘述。\n❌ (A) 確實採用 Ely 測試並量膝角度，敘述正確。\n❌ (C) 量角器支點對準股骨外上髁，敘述正確。\n❌ (D) 遠端臂對齊腓骨外側中線、以外踝與腓骨頭為參考，敘述正確。\n📚 出處：Norkin, Measurement of Joint Motion（股直肌長度 Ely 測試）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說正常值為至少110度，又說選項寫至少大於110度是錯的，自相矛盾；Norkin 的標準是髖正中位下膝可屈曲至少90度。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "calc",
-    "why": "乙先說正常值為至少 110 度以上，又說大於 110 度不算正常，自相矛盾；Norkin 的標準是髖中立位下膝屈曲至少 90 度。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "Norkin 的 Ely 測試中，股直肌長度正常的膝屈曲標準是至少 90 度或 110 度以上",
-   "why": "搜尋摘要中有物理治療講義與字卡寫至少 90 度，傾向乙。但沒有開到 Norkin 原書或其他合格來源的原句，其他資料另有 120 至 135 度的說法，無法確認。",
-   "src": []
-  }
- },
- {
-  "pid": "pt-113-1-pt3",
   "n": 34,
   "cat": "出處",
   "sev": "輕",
@@ -9605,36 +9575,6 @@
    "pick": "none",
    "point": "伸腕肌群徒手肌力測試的出處是 Daniels and Worthingham 或 Norkin",
    "why": "兩份解說逐字相同，只有出處書名不同。Norkin 的書目介紹以關節活動度與肌肉長度測試為主，傾向甲，但沒有來源直接寫明該書不含徒手肌力測試，只能間接推論。",
-   "src": []
-  }
- },
- {
-  "pid": "pt-113-1-pt3",
-  "n": 37,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "肩關節內轉會引起肱二頭肌長頭代償，應避免",
-  "why": "方向相反：肱二頭肌代償肩屈曲時是先把肩關節外轉。Daniels and Worthingham 要求手臂維持在內外轉之間的中間位置來避免。出處的 Norkin 是關節角度測量專書，也不對。",
-  "exp": "✅ (C) 說明：肩屈曲等級 3 以上測試時，手臂抬至肩高度即可，允許肩胛骨向上旋轉以完成動作，此為正確擺位。\n❌ (A) 測試肩屈曲應掌心朝下（前臂旋前），掌心朝上為肱二頭肌代償姿勢，敘述錯誤。\n❌ (B) 手臂抬超過 70 度易出現的是斜方肌或前鋸肌代償，非胸大肌，敘述錯誤。\n❌ (D) 肱二頭肌代償時會先將肩關節外轉，要避免代償應讓手臂維持在內轉與外轉之間的中間位置，而非維持內轉，敘述錯誤。\n📚 出處：Daniels and Worthingham's Muscle Testing（肩屈曲肌力測試擺位）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "unsure",
-    "src": "lit",
-    "why": "乙說肩內轉會引起肱二頭肌代償；實際是肩外轉時肱二頭肌代償，應維持在內外轉中間位置。兩份在(B)都否定胸大肌代償，此點存疑。"
-   },
-   {
-    "old": "err",
-    "new": "unsure",
-    "src": "core",
-    "why": "甲說肩內轉會引起肱二頭肌長頭代償；肱二頭肌代償是出現在肩外轉時。兩份都說超過 70 度易出現斜方肌或前鋸肌代償，此點沒把握。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "肩屈曲測試時，肱二頭肌代償伴隨肩外轉（甲）或肩內轉（乙）",
-   "why": "搜尋摘要中的投影片與字卡都說肱二頭肌代償時會先肩外轉，傾向甲。但沒有開到教科書或其他合格來源的原句，也沒有查到「維持在內外轉中間位置」的直接依據。",
    "src": []
   }
  },
@@ -11210,95 +11150,6 @@
  },
  {
   "pid": "pt-112-2-pt5",
-  "n": 4,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "屬高度警訊徵象，可能為腫瘤、感染或血管病變等嚴重病理",
-  "why": "低頭時出現症狀、上頸椎後側突起、頂住額頭症狀消失，是寰樞椎不穩定的典型表現（與 Sharp-Purser 測試同一原理：額頭向後推使前移的寰椎復位），突起是C2棘突變明顯，題目要考的是上頸椎不穩，不是腫瘤或感染。",
-  "exp": "✅ (D) 說明：低頭時頭暈無力、上頸椎後側出現突起且用手頂住額頭症狀消失，是上頸椎（寰樞椎，C1～C2）不穩定的典型警訊：低頭時寰椎相對樞椎前移，C2棘突因而在後側突出，並可能壓迫脊髓或影響椎動脈；頂住額頭等於把頭與寰椎往後推回復位，症狀便消失（與 Sharp-Purser 測試同一原理）。應立即轉介醫師進一步檢查，不可逕行物理治療。\n❌ (A) 訓練頸椎屈肌：在未排除嚴重病理前貿然訓練可能延誤診斷。\n❌ (B) 放鬆枕骨下肌：腫塊與神經學警訊非單純肌肉緊繃，放鬆無法治本。\n❌ (C) 視動協調訓練：適用於頸性眩暈的後期治療，不適用於有腫塊的警訊個案。\n📚 出處：Magee《Orthopedic Physical Assessment》頸椎紅旗徵象；頸椎腫塊與頭暈為轉介警訊。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙把低頭誘發、頂住額頭即緩解的表現歸因於腫瘤、感染或血管病變；這是上頸椎（C1～C2）不穩定的典型表現，與 Sharp-Purser 測試復位原理相同，突起為 C2 棘突。"
-   },
-   {
-    "old": "ok",
-    "new": "ok",
-    "src": "none",
-    "why": "甲寫得籠統但警訊轉介無誤；乙以寰樞椎不穩定與 Sharp-Purser 原理解釋正確。"
-   }
-  ],
-  "bad": "上網查證：盲評意見不一，來源又不是仿單／政府／指引／教科書",
-  "web": {
-   "pick": "new",
-   "point": "低頭出現症狀、頂住額頭即消失、上頸後側突起，是寰樞椎不穩定，還是腫瘤、感染或血管病變",
-   "why": "Sharp-Purser 測試的陽性定義就是低頭誘發的症狀在額頭向後施力時消失；寰樞椎半脫位病例的理學檢查也記載 C2 棘突突出，都支持甲。乙歸因於腫瘤、感染或血管病變，無法解釋頂額即緩解。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7170372",
-     "type": "paper",
-     "quote": "The test is considered positive if the myelopathic symptoms that were produced with upper cervical flexion resolve",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.ccjm.org/content/ccjom/37/2/81.full.pdf",
-     "type": "paper",
-     "quote": "The head protruded forward and the spinous process of the second cervical vertebra was prominent.",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "pt-112-2-pt5",
-  "n": 26,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "外展 90 度、肘屈 90 度後內轉使手指朝下再施壓，是 Hawkins-Kennedy 夾擠測試。",
-  "why": "Hawkins-Kennedy 是肩前屈90度、肘屈90度後由檢查者被動內轉，不在手肘施向下的力。選項C（外展90度、肘屈90度、內轉使手指朝地、手肘受向下阻力）是 lateral Jobe test，檢查旋轉肌袖。另外 Patte test 是在肩抬高90度下抗阻外轉，不是手臂垂在身側。",
-  "exp": "✅ (B) 說明：吹號手徵象用以評估棘下肌與小圓肌功能；請患者將手帶到嘴前（如吹號手），若出現手臂代償性過多外展動作即為陽性，表示外轉肌無力。\n❌ (A) 手臂垂側、肘屈 90 度、抗內轉阻力，是測試外轉肌群（以棘下肌為主）的阻力測試，非吹號手徵象。\n❌ (C) 外展 90 度、肘屈 90 度後內轉使手指朝下，再於手肘施以向下的力，是 lateral Jobe test，用於檢查旋轉肌袖（棘上肌為主）病變。\n❌ (D) 肩胛平面抬至 90 度後被動外轉並維持，是外轉延遲測試（external rotation lag sign），評估棘下肌。\n📚 出處：Magee, Orthopedic Physical Assessment「肩部特殊測試」；肩旋轉肌群肌力測試。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙把選項 C 說成 Hawkins-Kennedy，錯；Hawkins 是肩屈曲 90 度後被動內轉，選項 C 的外展 90 度、內轉後於手肘施向下的力是 lateral Jobe test。Patte 測試也不是在手臂垂側做。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把選項 C 說成 Hawkins-Kennedy，錯；外展90度、手指朝下再於手肘下壓是 lateral Jobe test，Hawkins-Kennedy 是肩屈90度後被動內轉。甲把手臂垂側抗內轉稱 Patte 也不對。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "選項 C 是 lateral Jobe test 還是 Hawkins-Kennedy；選項 A 是否可稱 Patte 測試；選項 D 的名稱",
-   "why": "選項 C 有原始論文直接支持甲（lateral Jobe test），乙寫成 Hawkins-Kennedy 不符。但選項 A 的差異（棘下肌為主／Patte）查不到直接來源；兩份又都把 90 度抬舉的選項 D 稱為外轉延遲測試，而查到的綜述寫該測試在 20 度施行，故不選。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2966749",
-     "type": "paper",
-     "quote": "shoulder abducted 90° in the coronal plane and internally rotated"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2966749",
-     "type": "paper",
-     "quote": "pain or weakness on resisting an inferiorly directed force applied to the distal arms"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4935057",
-     "type": "paper",
-     "quote": "The arm is held in 20° of flexion with the elbow bent to 90°."
-    }
-   ]
-  }
- },
- {
-  "pid": "pt-112-2-pt5",
   "n": 32,
   "cat": "錯選項理由",
   "sev": "輕",
@@ -11517,66 +11368,6 @@
    "pick": "none",
    "point": "Norkin 測盂肱關節屈曲時只固定肩胛骨，或胸廓與肩胛骨都固定",
    "why": "搜尋摘要顯示 Norkin 是固定肩胛骨以防後傾、上轉與上提，傾向乙；但書頁內容打不開，無法確認原句，也查不到固定胸廓屬於肩複合體屈曲測量的原文。",
-   "src": []
-  }
- },
- {
-  "pid": "pt-112-1-pt3",
-  "n": 32,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "前臂置於支持面並採完全旋前（pronation）以利量測",
-  "why": "Norkin 量拇指腕掌關節外展時，前臂置於旋前與旋後的中間位置，支點對齊橈骨莖突外側，近端臂對齊第二掌骨外側中線，遠端臂對齊第一掌骨外側中線。原文的完全旋前與大多角骨支點都不對。",
-  "exp": "✅ (C) 說明：依 Norkin 方法測量腕掌關節外展時，量角尺近端臂對齊第二掌骨外側中線（作為固定參考），遠端臂對齊第一掌骨外側中線，支點對齊橈骨莖突外側；故選 C。\n❌ (A) 量測腕掌關節外展時，前臂置於支持面並採旋前與旋後的中間位置，而非完全旋後（supination）。\n❌ (B) 量角尺支點應對齊橈骨莖突外側，並非大多角骨。\n❌ (D) 遠端臂應對齊第一掌骨，近端臂對齊第二掌骨；「遠端臂對齊橈骨腹側中線」為錯誤對位。\n📚 出處：Norkin《Measurement of Joint Motion》拇指腕掌關節外展之量測方法",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱前臂完全旋前、支點在大多角骨附近；Norkin為前臂旋前旋後中間位置，支點對齊橈骨莖突外側。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說前臂完全旋前、支點在大多角骨附近或第一腕掌關節；Norkin 為前臂旋前旋後中間位置，支點對齊橈骨莖突外側。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "拇指腕掌關節外展量測的前臂擺位（旋前或中間位置）與量角尺支點（第一腕掌關節或橈骨莖突）",
-   "why": "搜尋摘要傾向乙（前臂中立、支點在橈骨莖突外側），但大學教材頁回應 403，Norkin 書頁也讀不到內文，無法確認原句。",
-   "src": []
-  }
- },
- {
-  "pid": "pt-112-1-pt3",
-  "n": 51,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "Kaltenborn減痛手法是利用牽拉達到關節內「休息位置」而非轉變地帶",
-  "why": "Kaltenborn 減痛手法是在休息位置下，以第一、二級牽拉在鬆弛區（slack zone）內施行，不進入轉變地帶。與轉變地帶相對的是鬆弛區，休息位置是關節擺位，不是牽拉達到的區域。第三級是牽張手法的劑量。",
-  "exp": "✅ (D) 說明：②錯誤，Kaltenborn減痛手法是以牽拉在關節內「鬆弛區（slack zone）」施行，不到達轉變地帶；③錯誤，放鬆手法屬第一、二級劑量，第三級為牽張手法的劑量。①牽張手法維持約30秒為正確敘述，故選②③。\n❌ (A) ①②③：①為正確敘述，不應選。\n❌ (B) 僅①②：①正確、②錯誤，組合不符。\n❌ (C) 僅①③：③為錯誤敘述，不應入選。\n📚 出處：Kaltenborn關節鬆動術（牽拉、減痛與放鬆手法之劑量與定義）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱減痛手法是以牽拉達到「休息位置」；休息位置是關節擺位，減痛牽拉是在鬆弛區內施行、不到轉變地帶。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說減痛手法是牽拉達到休息位置，錯；休息位置是關節擺位，減痛牽拉是在鬆弛區內施行、不到轉變地帶。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "Kaltenborn 減痛手法是在鬆弛區施行或達到休息位置，以及放鬆手法屬第幾級",
-   "why": "搜尋摘要傾向乙（減痛在 slack zone、不進入 transition zone），但該說法只見於簡報分享站等不收的來源。開到的大學講義只定義三個等級，沒有寫減痛與放鬆手法的劑量。",
    "src": []
   }
  },
@@ -12736,110 +12527,6 @@
   }
  },
  {
-  "pid": "pt-111-2-pt4",
-  "n": 25,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "屬布朗斯壯聯合反應（associated reaction），為第3期特徵：無自主動作但張力升高、痙攣明顯",
-  "why": "聯合反應出現、痙攣開始產生而尚無自主動作是第2期；第3期是已能自主做出協同動作且痙攣達高峰。出處行的「聯合反應屬第3期」同樣錯誤。",
-  "exp": "✅ (B) 健側下肢抗阻外展時患側出現同樣動作，屬布朗斯壯聯合反應（associated reaction，下肢外展／內收者即雷密特現象），為第2期特徵：尚無自主動作，但肌肉張力開始升高、出現痙攣；進到第3期則已能自主做出協同動作。\n❌ (A) 軟癱無力屬第1期，此期不會因健側用力而出現患側協同動作。\n❌ (C) 平躺膝伸直下可主動外展髖關節屬第4期，已能做出部分脫離協同模式的動作。\n❌ (D) 站姿髖伸直下能單獨屈膝屬第5期，屬進一步的選擇性動作控制。\n📚 出處：神經物理治療學－布朗斯壯中風動作恢復七階段（聯合反應屬第2期）章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙把聯合反應且無自主動作歸為第3期，錯；應為第2期，第3期已能自主做出協同動作。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲把無自主動作、張力升高並有聯合反應說成第3期；應為第2期，第3期已能自主做出協同動作。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "聯合反應、無自主動作且痙攣開始出現屬第2期還是第3期",
-   "why": "來源載第2期有些許痙攣張力、無自主動作，協同動作可以聯合反應出現；第3期已能自主引出協同動作。乙相符，甲歸為第3期不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10707646/table/jcm-12-07497-t001",
-     "type": "paper",
-     "quote": "Some spastic tone. No voluntary movement. A small amount of movement may be elicited through facilitation.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10707646/table/jcm-12-07497-t001",
-     "type": "paper",
-     "quote": "Spasticity is marked. Synergistic movements may be elicited voluntarily.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/Brunnstorm-Approach.pdf",
-     "type": "school",
-     "quote": "Basic limb synergies may appear as associated reactions",
-     "ok": "頁面裡找不到那句"
-    },
-    {
-     "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/Brunnstorm-Approach.pdf",
-     "type": "school",
-     "quote": "Resisted abduction or adduction of the sound limb evokes a similar response in the affected limb",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "pt-111-2-pt4",
-  "n": 42,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "題表顯示感覺節數為 C4、運動節數為 C4；運動機能節數應為 C4，非 C7。",
-  "why": "運動節數是肌力≥3且其上各節皆為5分的最尾端節。題表右側 C5＝5、C6＝4，故為C6；左側 C5＝4 且 C4 感覺正常，故為C5。運動節數不是C4；神經節數C4是由左側C5輕觸覺僅1分（感覺節數C4）決定。",
-  "exp": "✅ (C) 神經機能節數（neurological level）取感覺與運動機能節數中最高（最頭端）者。感覺：左側 C5 輕觸覺僅 1 分，C4 以上皆為 2 分，故左側感覺節數為 C4（右側針刺覺 C7 為 1 分，故右側為 C6）。運動：右側 C5 為 5 分、C6 為 4 分，故為 C6；左側 C5 為 4 分，故為 C5。四者最頭端為 C4，故神經機能節數為 C4。\n❌ (A) C6 只是右側的感覺節數；左側 C5 輕觸覺已缺損，感覺機能節數應取較頭端的 C4。\n❌ (B) C7 肌力雖有 4 分，但其上的 C6 兩側都只有 4 分、未達 5 分，不能定為 C7；運動節數為右側 C6、左側 C5。\n❌ (D) 神經機能節數取感覺與運動節數中最頭端者，為 C4，不是 C7。\n📚 出處：ASIA/ISNCSCI 神經機能節數定義：感覺與運動機能節數中最頭端者；神經物理治療學脊髓損傷評估章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "calc",
-    "why": "甲稱運動機能節數為C4，錯；依表右側C5為5分、C6為4分故為C6，左側C5為4分故為C5，運動節數不是C4，C4來自左側感覺節數。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說運動機能節數為 C4；依表左側 C5 肌力4分（≥3分且以上節段正常）應為 C5，右側 C5 為5分、C6 為4分應為 C6，C4 是由感覺節數決定。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：2、4",
-  "web": {
-   "pick": "new",
-   "point": "依題表，運動機能節數是 C4，還是右側 C6、左側 C5",
-   "why": "標準定義運動節數為肌力至少3分、且其上各節皆為5分的最低關鍵肌。題表右側 C5 為5分、C6 為4分，故為 C6；左側 C5 為4分，故為 C5，乙相符，甲寫運動節數 C4 不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636",
-     "type": "guideline",
-     "quote": "is defined by the lowest key muscle function that has a grade of at least 3",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636",
-     "type": "guideline",
-     "quote": "providing the key muscle functions represented by segments above that level are judged to be intact (graded as a 5",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3232636",
-     "type": "guideline",
-     "quote": "The sensory level is the most caudal, intact dermatome for both pin prick and light touch sensation.",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
   "pid": "nut-111-2-nut5",
   "n": 5,
   "cat": "錯選項理由",
@@ -13026,47 +12713,6 @@
    "point": "SCOPE-IT的英文全名",
    "why": "查到的全名都偏向乙，但能打開的只有商業部落格與職能治療理論整理網站，不屬可收來源；論文頁面打不開，無法確認原文。",
    "src": []
-  }
- },
- {
-  "pid": "pt-111-2-pt4",
-  "n": 76,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "體重減輕5公斤、疲倦（1～2天/週）、10秒坐站（<12秒），符合兩項，為服務對象。",
-  "why": "SOF 的疲憊項目以一週三天以上提不起勁為陽性，1～2天不算；D 只符合體重減輕（5/70≈7%）一項。SOF 判定為符合一項屬衰弱前期、兩項以上屬衰弱，出處行的「任兩項（或含體重減輕）」也不對。",
-  "exp": "✅ (C) SOF 衰弱定義包含三項：①非刻意體重減輕（一年>3公斤或>5%體重）；②疲憊感；③5次椅子坐站>12秒。C 個案雖體重減輕2.5公斤（未達標準）、無疲倦且坐站12秒（未超過標準），三項皆不符合，故非服務對象。\n❌ (A) 每天感覺很疲憊且20秒完成5次坐站（>12秒），符合兩項條件，為服務對象。\n❌ (B) 一年非刻意減重2.5公斤合併疲倦（3～4天/週）與20秒坐站，符合條件，為服務對象。\n❌ (D) 非刻意減重5公斤（約7%體重），符合體重減輕一項；疲倦僅1～2天/週（未達一週3天以上）、坐站10秒（<12秒）則不符合。符合一項即屬衰弱前期，並非三項皆無，仍為服務對象。\n📚 出處：長照2.0－SOF 衰弱指標：體重減輕、疲憊、5次起立坐下，符合一項為衰弱前期、兩項以上為衰弱。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱D個案疲倦1～2天/週也算符合、共符合兩項，錯；疲憊須一週3天以上，D只符合體重減輕一項，屬衰弱前期。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說 D 個案符合兩項；疲憊僅1～2天/週未達一週3天以上、坐站10秒也未超標，只符合體重減輕一項，屬衰弱前期，符合一項即為服務對象，並非須任兩項。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "D 個案一週1～2天疲憊算不算一項；符合一項是衰弱前期還是衰弱；衰弱前期是否為長照2.0服務對象",
-   "why": "高雄市政府的 SOF 評估表寫疲憊要一週三天以上、1項為衰弱前期、2項以上為衰弱期，甲把 D 算成兩項不符。但同一份表的坐站標準是15秒（兩份都寫12秒），且只有2項以上才轉介長照2.0，衰弱前期轉介另一計畫，乙「仍為服務對象」查不到直接支持，故兩份都不能整段採用。",
-   "src": [
-    {
-     "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/463/relfile/77741/370280/f307b443-aa81-404b-a49b-6b4a4fe09629.pdf",
-     "type": "gov",
-     "quote": "一個禮拜三天以上有這個感覺"
-    },
-    {
-     "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/463/relfile/77741/370280/f307b443-aa81-404b-a49b-6b4a4fe09629.pdf",
-     "type": "gov",
-     "quote": "建議5次起坐時間15秒內完成，如超過15秒未完成者，則該題為異常"
-    }
-   ]
   }
  },
  {
@@ -13363,36 +13009,6 @@
   }
  },
  {
-  "pid": "pt-111-2-pt3",
-  "n": 78,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "圖中求助鈴 1 的 60 公分是從求助鈴 2 往上量，而非從馬桶座墊量起，高度不符規定。",
-  "why": "圖中 60 公分的下方基準線與馬桶座墊上緣同高，高度並沒有錯。規範要求此求助鈴的按鈕中心點在馬桶前緣往後 15 公分、馬桶座墊上 60 公分；圖中卻畫在馬桶前緣的前方（L 型扶手垂直段再往前 15 公分），錯的是水平位置。",
-  "exp": "✅ (A) 規範要求此求助鈴的按鈕中心點設在「距離馬桶前緣往後 15 公分、馬桶座墊上 60 公分」處，讓坐在馬桶上的人伸手可及。圖中求助鈴 1 的高度為座墊上 60 公分，但水平位置畫在馬桶前緣的前方（扶手垂直段再往前 15 公分），而非前緣往後 15 公分，位置不符規定。\n❌ (B) 求助鈴 2 距地板 35 公分，符合「距地板 35 公分範圍內設置一處」供跌倒後使用的規定。\n❌ (C) 馬桶側牆設 L 型扶手，形式符合規範。\n❌ (D) 馬桶無水箱時應設置背靠，圖中背靠設於馬桶後方，形式符合規範。\n📚 出處：建築物無障礙設施設計規範－廁所盥洗室：馬桶、扶手、背靠與求助鈴設置規定",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說圖中60公分是從求助鈴2往上量、高度不符，錯；圖中60的下緣基準線對齊馬桶座墊面，高度符合。錯在水平位置：規範為馬桶前緣往後15公分，圖中畫在前緣前方。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說圖中 60 公分是從求助鈴 2 往上量、高度不符；圖中尺寸線下端對齊馬桶座墊面，高度並無問題，錯在水平位置：規範為馬桶前緣往後 15 公分，圖中卻畫在前緣前方。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "求助鈴1錯在高度基準還是水平位置；求助鈴2距地35公分是否合規",
-   "why": "內政部規範504.4.1為馬桶前緣往後15公分、座墊上60公分，圖中求助鈴1畫在前緣前方，這點支持乙、不支持甲。但同一份修正對照表已把跌倒用求助鈴由35公分範圍內改為15至25公分，兩份都仍寫35公分合規，依修正後規定兩份都有錯。",
-   "src": []
-  }
- },
- {
   "pid": "den-111-1-dent1",
   "n": 27,
   "cat": "錯選項理由",
@@ -13681,55 +13297,6 @@
    "point": "兩份只差選項編號：乙把蔬果標成①②、油脂標成②③，甲標①、②",
    "why": "兩份的營養學內容相同，差別只在編號對應；依題幹①是蔬果、②是油脂種類，甲的編號與題幹相符，乙標錯。但這只能由題幹對照得知，沒有外部來源可直接證明。",
    "src": []
-  }
- },
- {
-  "pid": "pt-111-1-pt4",
-  "n": 77,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "6分代表需輔具或監督即可獨立執行（modified independence）。",
-  "why": "FIM 6分（修正式獨立）是需要輔具、較長時間或有安全顧慮，但不需他人在旁；需要監督或口頭提示是5分。",
-  "exp": "✅ (A) FIM 各項為1至7分，1分代表完全依賴（執行程度＜25%），李奶奶完全依賴他人轉位，轉位項目即為1分。\n❌ (B) FIM 沒有0分的計分，最低為1分。\n❌ (C) 6分代表需使用輔具或花較長時間，但不需他人協助或監督即可獨立執行（modified independence）；需要他人監督則為5分。\n❌ (D) 7分代表完全獨立且不需輔具，與完全依賴完全相反。\n📚 出處：功能獨立量表（FIM）評分準則－轉位項目1至7分之意義。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說6分包含需監督；FIM 6分為使用輔具或較費時但不需他人，需監督為5分。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲說FIM 6分含需監督；6分是用輔具或較費時但不需他人，需監督為5分。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：5",
-  "web": {
-   "pick": "new",
-   "point": "FIM 6 分是否包含需要他人監督",
-   "why": "FAM 教材把 6 分列為不需他人（No Helper），條件是需輔具或花較長時間等；需他人在旁監督、提示屬 5 分。甲把監督算進 6 分，不符。",
-   "src": [
-    {
-     "url": "https://www.tbims.org/FAM/famsyl.html",
-     "type": "school",
-     "quote": "Activity requires any one or more of the following: An assistive device, more than reasonable time",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.tbims.org/FAM/famsyl.html",
-     "type": "school",
-     "quote": "Another person is not required for the activity (NO HELPER).",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.tbims.org/FAM/famsyl.html",
-     "type": "school",
-     "quote": "Subject requires no more help than standby, cueing or coaxing, without physical contact.",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {
