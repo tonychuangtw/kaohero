@@ -126,6 +126,24 @@ rr = m.rare([('受理失蹤人口應核對證件', '❌ (D) 依失蹤人口查�
 ok('失蹤人口查訪搜尋處理作業規定（名稱最像的常見規定：失蹤人口查尋作業要點）' in rr and '精進作為' in rr and '；失蹤人口查尋作業要點' not in rr, f'少見名稱：{rr[:200]}')
 ok(m.rare([('依海岸巡防機關甲乙丙丁作業規定應如何', '✅ (A) 海岸巡防機關甲乙丙丁作業規定')]) == '' and m.juds([('民法', 'x')]) == '', '題目自己寫到的名稱不列；沒引解釋的不附')
 ok(all(x in m.rare([('攔檢車輛', '✅ (C) x\n📚 出處：警察人員執勤安全規範；水下搜救與潛水作業安全規範。')]) for x in ('警察人員執勤安全規範', '水下搜救與潛水作業安全規範')), '第 99 份：執勤安全規範也是查無的名稱')
+# 讀題程式被系統停掉（記憶體不夠）不能當成空清單繼續做（12/31 主線指出；以前寫 stdout or '[]'）
+def raises(fn):
+    try: fn(); return ''
+    except Exception as e: return str(e) or repr(e)
+run0, jd0, log0 = m.run, dict(m._JD), m.log; CP = subprocess.CompletedProcess
+for rc_, so in ((-9, ''), (137, '[["半'), (1, '[]'), (0, '')):
+    m._JD.pop('c', None); m.run = lambda *a, **k: CP(a, rc_, so, 'x')
+    ok(all('沒跑成' in raises(f) for f in (lambda: m.rare([('q', 'e')]), lambda: m.nowexp({P}), lambda: m.njson('node'))), f'離開碼 {rc_}、輸出 {so!r} 要報錯'); ok('c' not in m._JD, '沒讀到的名稱表不能留著用')
+ok('記憶體不夠' in raises(lambda: m.njson('node') if not setattr(m, 'run', lambda *a, **k: CP(a, -9, '', '')) else 0), '被停掉要寫明原因'); ok(m.dirty(), 'git 沒跑成要當成有改動')
+# 詳解寫進檔案之後才讀不到：要還原、不提交；兩份以上會拆開再試，不往外丟例外
+def fake_run(*a, **k):
+    ran.append(a); dump = a[1:2] == ('tools/exp-review-dump.js',); wrote = any(x[1:2] == ('tools/set-exp.js',) for x in ran[-9:])
+    return CP(a, -9, '', '') if dump and wrote else CP(a, 0, json.dumps([{'pid': a[2], 'n': 1, 'exp': '舊'}]) if dump else '', '')
+RC = lambda p: {'pid': p, 'title': p, 'n': 1, 'at': '', 'use': {'models': {}, 'cost': 0, 'sec': 0}, 'findings': [{'n': 1, 'take': True, 'old': '舊', 'exp': '新', 'cat': '法條'}]}
+ran, lg_, js0 = [], [], m.jsave; m.run = fake_run; m.log = lg_.append; m.jsave = lambda f, o: js0(f, o) if f.startswith('/var/tmp/') else sys.exit('✗ 不該寫 ' + f)
+ok(m.apply('review', [RC(P)]) == [] and any(x[:3] == ('git', 'checkout', '--') and f'js/data/exam/{P}.js' in x for x in ran) and not any(x[:2] == ('git', 'commit') for x in ran) and '已還原' in ''.join(lg_), f'寫到一半讀不到要還原：{lg_}')
+ran, lg_[:] = [], []; m.run = lambda *a, **k: CP(a, -9, '', ''); ok(m.apply('review', [RC(P), RC('pha-115-2-ph2')]) == [] and '沒寫' in ''.join(lg_), '一開始就讀不到，整批不寫也不當掉')
+m.run, m.log, m.jsave = run0, log0, js0; m._JD.clear(); m._JD.update(jd0)
 # 引用研究卻編數字（第 9 份抽驗）：研究句裡、題目與理由都沒有的數字要抓到；題目已有、年份、出處行不抓
 fz = lambda t, src='': m.fresh(t, src); ok(fz('Schairer 等人 2007 年研究寫約低 10 dB。', '2007 年研究') == (['10'], ['10']), f"研究句的新數字要抓到：{fz('Schairer 等人 2007 年研究寫約低 10 dB。')}")
 ok(fz('研究顯示約低 10 dB', '題目寫 10 dB') == ([], []) and fz('正常。\n📚 出處：某研究第 12 章') == ([], []) and fz('研究在 1998 年發表') == ([], []), '題目已有、出處行、年份不抓')
@@ -248,12 +266,12 @@ else: print(json.dumps({'structured_output': r, 'usage': {'input_tokens': 5, 'ou
 os.makedirs(T + '/home/.npm-global/bin')
 for x in ('codex', 'agy'): open(f'{T}/home/.npm-global/bin/{x}', 'w').write(RF); os.chmod(f'{T}/home/.npm-global/bin/{x}', 0o755)
 def remote_case(eng, me, case):
-    d = f'{T}/r-{eng}-{case}'; os.makedirs(d + '/st'); pid = P if case else 'rad-111-1-rad3'      # 各用各的狀態目錄，六種一起跑
+    d = f'{T}/r-{eng}-{case}'; os.makedirs(d + '/st'); pid = P if case else 'rad-111-1-rad3'      # 各用各的狀態目錄；每種會開一個吃 1 GB 左右的 node，一次只跑兩種（12/31 六種一起跑超過本線 4 GB，被砍 4 個）
     if case: open(f'{d}/{case}', 'w').close()
     r = go('review', '--pids', pid, REVIEW_ENGINE=eng, EXP_REMOTE_SH=f'env HOME={T}/home bash -c', FAKE_DIR=d, REVIEW_STATE=d + '/st', REVIEW_LOG=d + '/log', REVIEW_STOP=d + '/stop')
     o = f'{d}/st/review/{pid}.json'; return eng, me, case, d, json.load(open(o)) if os.path.exists(o) else None, r.stderr[-300:]
 import concurrent.futures as cf
-with cf.ThreadPoolExecutor(6) as ex: rs = list(ex.map(lambda x: remote_case(*x), [(e, m_, c) for e, m_ in (('codex', 'codex'), ('gemini', 'agy')) for c in ('', 'quota', 'junk')]))
+with cf.ThreadPoolExecutor(2) as ex: rs = list(ex.map(lambda x: remote_case(*x), [(e, m_, c) for e, m_ in (('codex', 'codex'), ('gemini', 'agy')) for c in ('', 'quota', 'junk')]))
 for eng, me, case, d, o, er in rs:
     ok(o, f'{eng} {case} 要做完：{er}{open(d + "/log").read()[-600:]}'); rc_ = open(d + '/rcalls').read().split()
     ok(len(o['findings']) == 3 and all([(j['old'], j['new']) for j in x['judge']] == [('err', 'ok')] * 2 for x in o['findings']), f'{eng} {case} 三題都要盲評兩次、甲乙要對回新舊'); ok(not os.path.exists(d + '/calls'), f'{eng} 當班不能叫到 claude')

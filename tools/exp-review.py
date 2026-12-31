@@ -50,6 +50,14 @@ def log(s):
     with lk: open(LOG, 'a').write(f'{now()} {s}\n'); print(now(), s, flush=True)
 def tg(s): subprocess.run([TG, 'kaohero'], input=s.encode(), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 def run(*a, **k): return subprocess.run(a, capture_output=True, text=True, stdin=subprocess.DEVNULL if 'input' not in k else None, **k)
+def njson(*a, **k):
+    """跑一支輸出 JSON 的程式。離開碼不是 0 或沒有輸出就報錯停下：以前寫成 stdout or '[]'，記憶體不夠被系統停掉也會當成空清單繼續做（12/31 主線指出）。"""
+    r = run(*a, **k)
+    if r.returncode or not r.stdout.strip(): raise RuntimeError(f'{" ".join(map(str, a))[:80]} 沒跑成（離開碼 {r.returncode}{"，被系統停掉，多半是記憶體不夠" if r.returncode in (-9, 137) else ""}）：{r.stderr.strip()[-200:]}')
+    return json.loads(r.stdout)
+def changed(*p):
+    """這些檔有沒有還沒 commit 的改動。git 沒跑成也當成有，不冒險往下寫。"""
+    r = run('git', 'status', '--porcelain', *p); return bool(r.returncode or r.stdout.strip())
 def jload(f, d=None):
     try: return json.load(open(f, encoding='utf-8'))
     except Exception: return d
@@ -259,7 +267,7 @@ def rare(pairs):
         L = _law()[1]
         if 'c' not in _JD:
             c, st = collections.Counter(), set()
-            for q, x in json.loads(run('node', '-e', NDUMP).stdout or '[]'): st.update(rnames(q)); c.update(rnames(x))
+            for q, x in njson('node', '-e', NDUMP): st.update(rnames(q)); c.update(rnames(x))
             _JD.update(c=c, st=st)
     c, st = _JD['c'], _JD['st']; out = []
     for x in NOTREAL: c[x] = 0
@@ -386,7 +394,7 @@ def fresh(text, src):
     al = [x for x in newnum('', b, src) if not yr(x)]
     return al, sorted({x for s in re.split(r'[。；\n]', b) if STUDY.search(s) for x in newnum('', s, src) if not yr(x)})
 GUESS = re.compile(r'(?:配合|依|由|照|按|從)(?:公布|官方)?(?:的)?(?:正解|答案)[^。；]{0,8}(?:推得|推定|反推|回推|倒推|推回)|為(?:了)?(?:符合|配合)(?:公布|官方)?(?:的)?(?:正解|答案)')
-def nowexp(pids): return {(it['pid'], it['n']): it['exp'] for p in sorted(pids) for it in json.loads(run('node', 'tools/exp-review-dump.js', p).stdout or '[]')}
+def nowexp(pids): return {(it['pid'], it['n']): it['exp'] for p in sorted(pids) for it in njson('node', 'tools/exp-review-dump.js', p)}
 def still(wrong, exp):
     """被指為錯的句子還在不在現文：跟站上掛標示同一套（tools/exp-doubt-live.js 的 still，測試逐題比對兩邊）。
     模型引的錯句常是「前半…後半」或只有開頭照抄，整段比會以為改掉了——12/26 查到這樣會誤刪 161 筆。沒有可比的句子回 None。"""
@@ -417,7 +425,7 @@ def verdict(f, src):
     return (False, '改出的新數字在條文與題目裡找不到：' + '、'.join(nn)) if nn else (True, '')
 def review(pid):
     """做完整才回紀錄；沒做完回 None，第一步的結果留在 <卷>.part，下次只補缺的盲評。"""
-    items = json.loads(run('node', 'tools/exp-review-dump.js', pid).stdout); by = {it['n']: it for it in items}; PF = f'{ST}/review/{pid}.part'
+    items = njson('node', 'tools/exp-review-dump.js', pid); by = {it['n']: it for it in items}; PF = f'{ST}/review/{pid}.part'
     if not items: return {'pid': pid, 'title': pid, 'at': now('%Y-%m-%d %H:%M'), 'n': 0, 'use': {'cost': 0, 'sec': 0}, 'findings': [], 'ansdiff': []}
     T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp'))
     try:
@@ -527,7 +535,7 @@ def doubts(pids):
 def verify(key, lst):
     T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp')); use = {}
     try:
-        jsave(T + '/items.json', [{'pid': x['pid'], 'n': x['n']} for x in lst]); items = json.loads(run('node', 'tools/exp-review-dump.js', '--items', T + '/items.json').stdout); by = {(i['pid'], i['n']): i for i in items}
+        jsave(T + '/items.json', [{'pid': x['pid'], 'n': x['n']} for x in lst]); items = njson('node', 'tools/exp-review-dump.js', '--items', T + '/items.json'); by = {(i['pid'], i['n']): i for i in items}
         rows, b = [], ''
         for k, x in enumerate((x for x in lst if by.get((x['pid'], x['n']), {}).get('exp') == x['old']), 1):
             x = {**x, 'k': k, 'flip': random.random() < .5}; rows.append(x); q = by[x['pid'], x['n']]; a = (x['old'], x['exp']) if x['flip'] else (x['exp'], x['old'])
@@ -553,7 +561,7 @@ def verify(key, lst):
 def blank(key, lst):
     T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp')); PF = f'{ST}/blank/{key}.part'; pt = jload(PF) or {}; use = pt.get('use', {})
     try:
-        jsave(T + '/items.json', lst); items = json.loads(run('node', 'tools/exp-review-dump.js', '--items', T + '/items.json').stdout)
+        jsave(T + '/items.json', lst); items = njson('node', 'tools/exp-review-dump.js', '--items', T + '/items.json')
         for k, it in enumerate(items, 1): it['k'] = k
         for it, x in zip(items, lst): it['why'] = x.get('why', '')     # 重排的存疑題帶上次的審題意見
         by = {it['k']: it for it in items}; fig = any(it['figs'] for it in items)
@@ -614,7 +622,7 @@ def blank(key, lst):
 
 isdoubt = lambda f: f['end'] == 'open' if 'end' in f else not f['take'] and f.get('way') != 'skip'
 GEN = ['js/data/exams.js', 'js/data/noexp.js', 'index.html', 'llms.txt', 'sitemap.xml', 'tools/exp-skips.json']
-def dirty(): return bool(run('git', 'status', '--porcelain', '-uno', '--', *GEN, 'js/data/exam').stdout.strip())
+def dirty(): return changed('-uno', '--', *GEN, 'js/data/exam')
 def ready(tries, gap=30):
     """有人改到一半（例：線本體在改 index.html）就等，不要當失敗丟掉。12/23 06:52 一次 62 份沒套用就是這樣。"""
     for i in range(tries):
@@ -622,7 +630,8 @@ def ready(tries, gap=30):
         if i < tries - 1: time.sleep(gap)
     return False
 def apply(mode, recs):
-    ok = _apply(mode, recs)
+    try: ok = _apply(mode, recs)
+    except Exception as e: log(f'🔴 寫進題庫時出錯，這批沒寫：{e}'); ok = []
     if ok or len(recs) < 2 or os.path.exists(STOP): return ok
     m = len(recs) // 2; log(f'{len(recs)} 份整批沒寫成，拆半再試'); return apply(mode, recs[:m]) + apply(mode, recs[m:])
 def _apply(mode, recs):
@@ -630,7 +639,7 @@ def _apply(mode, recs):
     with open(H + '/.cache/kaohero-exp-commit.lock', 'w') as L:
         fcntl.flock(L, fcntl.LOCK_EX)
         if mode == 'review':
-            cur = {(it['pid'], it['n']): it['exp'] for r in recs if any(f['take'] for f in r['findings']) for it in json.loads(run('node', 'tools/exp-review-dump.js', r['pid']).stdout)}
+            cur = {(it['pid'], it['n']): it['exp'] for r in recs if any(f['take'] for f in r['findings']) for it in njson('node', 'tools/exp-review-dump.js', r['pid'])}
             for r in recs:            # 複查之後有人改過那題，就不蓋
                 for f in r['findings']:
                     if f['take'] and cur.get((r['pid'], f['n'])) != f['old']: f['take'] = False; f['bad'] = '複查後題庫已被改過'
@@ -638,7 +647,7 @@ def _apply(mode, recs):
             db = [{'pid': rec['pid'], 'n': f['n'], **{k: f.get(k) for k in ('cat', 'sev', 'wrong', 'why', 'exp', 'judge', 'bad')}} for rec in recs for f in rec['findings'] if not f['take']]
         elif mode == 'verify':
             rs = [r for rec in recs for r in rec['rows']]; jsave(ST + '/tmp-verify.json', [r['p'] for r in rs])
-            cur = {(it['pid'], it['n']): it['exp'] for it in json.loads(run('node', 'tools/exp-review-dump.js', '--items', ST + '/tmp-verify.json').stdout)}
+            cur = {(it['pid'], it['n']): it['exp'] for it in njson('node', 'tools/exp-review-dump.js', '--items', ST + '/tmp-verify.json')}
             for r in rs:
                 if r['take'] and cur.get((r['pid'], r['n'])) not in (r['old'], r['exp']): r['take'] = False; r['end'] = 'changed'
             ex = [r['p'] for r in rs if r['take']]; nt = []; gone = {(r['pid'], r['n']) for r in rs}
@@ -653,7 +662,7 @@ def _apply(mode, recs):
         gen = GEN[:4]
         live = [p for p in pids if os.path.isdir('exam/' + p)]; own = [*gen, 'sitemap.xml', 'tools/exp-skips.json', *[f'js/data/exam/{p}.js' for p in pids], *['exam/' + p for p in live]]
         back = lambda why: (run('git', 'checkout', '--', *own), log(f'🔴 {name} 套用失敗，已還原：{why[-250:]}'))
-        if (pids or sks) and run('git', 'status', '--porcelain', '--', *own).stdout.strip():
+        if (pids or sks) and changed('--', *own):
             log(f'🔴 {name} 沒套用：題庫檔有別人沒 commit 的改動'); return []
         for a, kd in ((ex, 'exp'), (nt, 'note')):
             if not a: continue
@@ -673,8 +682,10 @@ def _apply(mode, recs):
             for c in (('tools/build-index.js', '--write'), *([('tools/build-pages.js', '--only', ','.join(live), '--write')] if live else []), ('test/test.js',)):
                 r = run('node', *c)
                 if r.returncode: back(c[0] + '：' + r.stdout + r.stderr); return []
+        try: cur = nowexp({r['pid'] for r in recs}) if mode == 'review' else {}
+        except Exception as e: back(f'讀現在的詳解：{e}'); return []      # 詳解已寫進檔案、還沒提交，要還原
         hv0 = marked()
-        jsave(DOUBTS, mergedoubt(jload(DOUBTS, []), db, gone if mode != 'review' else set(), {(r['pid'], f['n']) for r in recs for f in r['findings'] if f['take']} if mode == 'review' else set(), nowexp({r['pid'] for r in recs}) if mode == 'review' else {}))
+        jsave(DOUBTS, mergedoubt(jload(DOUBTS, []), db, gone if mode != 'review' else set(), {(r['pid'], f['n']) for r in recs for f in r['findings'] if f['take']} if mode == 'review' else set(), cur))
         with open(HIST, 'a', encoding='utf-8') as h:
           for rec in recs:
             fs = rec.get('findings', rec.get('rows')); ch = [f"{rec['pid']}#{f['n']}" if mode == 'review' else f"{f['p']['pid']}#{f['p']['n']}" for f in fs if f['take']]
@@ -729,7 +740,7 @@ def mkcheck(pool, seen=(), k=EVERY):
     all_ = len(xs); xs = strat(xs) if not seen and pool and all(m == 'blank' for m, _ in pool) else random.sample(xs, min(k, all_)); out = [f'抽驗第 {i} 份：{len(pool)} 份共改 {all_} 題，抽 {len(xs)} 題。逐題對原文，錯 1 題而且佔 5% 以上 → 改好再加抽 20 題（check more N）；錯 2 題以上 → check bad。']; its = []
     for mode, pid, x in xs:
         n = x.get('n') or x['p']['n']; its.append(f'{pid}#{n}'); jsave(f'{ST}/tmp-items.json', [{'pid': pid, 'n': n}])
-        d = json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout)[0]
+        d = njson('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json')[0]
         new = x['exp'] if mode == 'review' else x['p'].get('exp') or x['p'].get('note'); df = diff(x['old'], new) if 'old' in x else new
         with _LK: ks = L[0].cited(d['block'] + '\n' + df.replace('【', '').replace('】', ''), L[1])
         out.append(f'\n===== {pid}#{n} {x.get("cat", x.get("way"))} {"／".join(j.get("src", "") for j in x.get("judge", []))}{"" if mode != "blank" else x.get("waskind", "") + "；當初跳過：" + (x.get("reason") or "")}\n{d["block"]}\n正解={d["ans"]}\n{df}\n理由：{x.get("why", "")}\n' + ''.join(f'來源 {s["url"]}\n「{s["quote"]}」\n' for s in x.get('web', {}).get('src', []))
@@ -747,12 +758,12 @@ def sheet(kind, h, **more):
     """要逐題附證據才能簽的單：hand＝手改；pre＝未來 7 天要上架的卷每週抽 40 題（2026-12-27 夜檢，四個案子提的抽驗併成這一套）。"""
     word = {'hand': '手改', 'pre': '上架前'}[kind]; c = jload(CHECK) or {'list': []}
     i = len(c['list']) + 1; p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); L = _law(); out = [f'抽驗第 {i} 份：{word} {len(h)} 題，全部看。逐題重開出處，核對那句話真的寫在那裡、官方答案沒抄錯。']
-    jsave(f'{ST}/tmp-items.json', [{'pid': x.split('#')[0], 'n': int(x.split('#')[1])} for x in h]); now_ = json.loads(run('node', '-e', 'const L=require("./tools/bank-lib.js"),I=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(JSON.stringify(I.map(x=>L.get(x.pid).b[x.n])))', f'{ST}/tmp-items.json').stdout)
+    jsave(f'{ST}/tmp-items.json', [{'pid': x.split('#')[0], 'n': int(x.split('#')[1])} for x in h]); now_ = njson('node', '-e', 'const L=require("./tools/bank-lib.js"),I=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(JSON.stringify(I.map(x=>L.get(x.pid).b[x.n])))', f'{ST}/tmp-items.json')
     kept = set()   # 最後一次手查判「原文沒錯」的
     for l in open(HIST, encoding='utf-8') if os.path.exists(HIST) else []:
         if '"mode": "hand"' in l: r = json.loads(l); kept = (kept - set(r.get('changed') or [])) | set(r.get('kept') or [])
     sk = jload('tools/exp-skips.json', {})
-    for x, d, q in zip(h, json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout), now_):
+    for x, d, q in zip(h, njson('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json'), now_):
         t = q.get('exp') or q.get('note') or '（已撤回）' + next((s['reason'] for s in sk.get(x.split('#')[0], []) if s['n'] == int(x.split('#')[1])), '')
         kd = ('詳解' if q.get('exp') else '勘誤' if q.get('note') else '撤回勘誤，看撤回的理由對不對') + ('（判定原文沒錯，看判得對不對）' if x in kept else '')
         with _LK: ks = L[0].cited(d['block'] + '\n' + t + '\n' + '；'.join(q.get('ref') or []), L[1])
@@ -763,10 +774,10 @@ def upcoming(days=7, per=2, ex=None):
     """未來 7 天會上架、還沒複查過的題：{pid#n: 那組的名稱}（順序照 release-order.js）。ex＝只看這幾種考試（pid 第一段）。"""
     # 加抽需涵蓋已擋下的組；一般週檢依實際放行順序。
     selector = ['tools/release-order.js'] if ex else ['tools/release-next.js', '--ready-groups']
-    q = json.loads(run('node', *selector, str(days * per)).stdout)
+    q = njson('node', *selector, str(days * per))
     own = {p: g['name'] for g in q for p in g['pids'] if (not ex or p.split('-')[0] in ex) and not os.path.exists(f'{ST}/review/{p}.json')}
     js = 'const L=require("./tools/bank-lib.js"),o=[];for(const p of JSON.parse(require("fs").readFileSync(0))){const b=L.get(p).b;for(const n in b)if(b[n].exp)o.push([p,+n,b[n].exp])}console.log(JSON.stringify(o))'
-    return {f'{p}#{n}': (own[p], e) for p, n, e in json.loads(run('node', '-e', js, input=json.dumps(list(own))).stdout)}
+    return {f'{p}#{n}': (own[p], e) for p, n, e in njson('node', '-e', js, input=json.dumps(list(own)))}
 RISK = re.compile(r'第\s*[\d-]+\s*條|指引|準則|規範|要點|公約|\d')
 def pre(a):
     """check pre：抽 40 題，優先抽寫到法條、數字、規範的（錯最多的三種）。check pre 題號.json：指定題。
@@ -854,14 +865,14 @@ def main():
     except OSError: sys.exit('同一種批次已經在跑')
     if os.path.exists(STOP): os.remove(STOP)
     if a.mode != 'blank':
-        pids = a.pids.split(',') if a.pids else [x['pid'] for x in json.loads(run('node', 'tools/exp-review-dump.js', '--order').stdout) if x['stage'] == a.stage] if a.stage else sorted((f[:-3] for f in os.listdir('js/data/exam') if re.search(a.match, f[:-3])), key=lambda p: [-int(x) if x.isdigit() else 0 for x in p.split('-')[1:3]] + [p])
+        pids = a.pids.split(',') if a.pids else [x['pid'] for x in njson('node', 'tools/exp-review-dump.js', '--order') if x['stage'] == a.stage] if a.stage else sorted((f[:-3] for f in os.listdir('js/data/exam') if re.search(a.match, f[:-3])), key=lambda p: [-int(x) if x.isdigit() else 0 for x in p.split('-')[1:3]] + [p])
         jobs = [(p, None) for p in pids if not (a.apply and isdone(p))]
         if a.mode == 'verify':        # 先接查完還沒進題庫的，再查新的
             D = f'{ST}/verify'; jobs = [(x[:-5], None) for x in sorted(os.listdir(D)) if a.apply and x.endswith('.json') and not isdone(x[:-5])]
             ds = doubts(pids); ds = ds[:a.limit] if a.limit else ds; a.limit = 0
             jobs += [(f'{ds[i]["pid"]}_{ds[i]["n"]}+{len(ds[i:i + 8])}', ds[i:i + 8]) for i in range(0, len(ds), 8)]
     else:
-        lst = json.load(open(a.items)) if a.items else [x for x in json.loads(run('node', 'tools/exp-review-dump.js', '--blank', a.match).stdout)]
+        lst = json.load(open(a.items)) if a.items else [x for x in njson('node', 'tools/exp-review-dump.js', '--blank', a.match)]
         if not a.items:   # 重跑時跳過做過的題
             seen = {(r['p']['pid'], r['p']['n']) for f in os.listdir(f'{ST}/blank') if f.endswith('.json') for r in (jload(f'{ST}/blank/{f}') or {}).get('rows', [])}
             seen |= {(y['pid'], y['n']) for x in blocked().values() if x['mode'] == 'blank' for y in x.get('lst') or []}     # 被擋的先排除再分份
