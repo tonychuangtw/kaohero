@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
     "瞳孔連線（interpupillary line）"
    ],
    "a": 2,
-   "exp": "✅ (C) 發 S 音檢查的是最小說話空間，用來驗證「垂直距離」是否恰當；咬合平面的高低與傾斜是由渦輪高度、臼齒後墊與瞳孔連線這些解剖標記決定的，與 S 音最無關。\n❌ (A) 渦輪（口角肌肉交會處）的高度是決定後牙咬合平面高度的參考。\n❌ (B) 咬合平面後端應落在臼齒後墊的中點到下三分之一。\n❌ (D) 前段咬合平面應與瞳孔連線平行，以確保美觀對稱。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Occlusal plane orientation）。"
+   "exp": "✅ (C) 發 S 音時上下牙最接近而不接觸，用來檢查最小說話空間，也就是確認「垂直距離」是否恰當，與咬合平面的高低、傾斜最不相關。\n❌ (A) 渦輪（modiolus）是口角外側肌肉交會處，下顎咬合平面的高度常參考口角與渦輪的位置，讓頰肌能把食物維持在咬合面上。\n❌ (B) 咬合平面後端以臼齒後墊區為準，一般定在它的中三分之一到上三分之一。\n❌ (D) 前牙區的咬合平面由正面看應與瞳孔連線平行，外觀才不會歪斜。\n📚 出處：Zarb 等, Prosthodontic Treatment for Edentulous Patients（咬合平面的決定；語音法檢查垂直距離）"
   },
   {
    "n": 8,

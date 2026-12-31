@@ -6460,36 +6460,6 @@
  },
  {
   "pid": "den-115-1-dent6",
-  "n": 13,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "「傾斜所需力量最小」在教科書中常被這樣描述，但那是與整體移動、壓入等比較的相對說法，並非本題要問的力學特性；官方答案取 (D)。",
-  "why": "Proffit 的最適矯正力表：傾斜約 35～60 g，壓入約 10～20 g，所需力量最小的是壓入而非傾斜。C 是事實錯誤，現有說法卻稱傾斜比壓入所需力量小。",
-  "exp": "✅ (D) 傾斜移動時牙齒繞著抵抗中心旋轉，越靠近抵抗中心位移越小（該點理論上不動），最大位移出現在牙冠與根尖兩端。\n❌ (A) 傾斜移動只需要「單一力」作用在牙冠；需要兩個力（力偶）的是整體移動與轉矩控制。\n❌ (B) 壓力集中在受力側的牙頸部與對側的根尖兩處，不是只集中在根尖。\n❌ (C) 所需力量最小的是壓入（intrusion，約 10～20 g）；傾斜移動約 35～60 g，雖比整體移動（約 70～120 g）小，但不是所有移動類型中最小的。\n📚 出處：Proffit's Contemporary Orthodontics, 6th ed.（Biomechanics：center of resistance 與 tipping）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說傾斜所需力量最小是與整體移動、壓入比較的相對說法，等於說傾斜比壓入省力，也沒指出 C 錯在哪；正確是壓入所需力量最小（約 10～20 g），傾斜約 35～60 g。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲對C說傾斜移動力量最小是與壓入等比較的相對說法，等於承認C成立；實際上壓入所需力量最小（約10～20 g），傾斜約35～60 g，故C是事實錯誤。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "所需力量最小的是壓入（10～20 g）還是傾斜移動，以及傾斜 35～60 g、整體移動 70～120 g 的數值",
-   "why": "這組數值只在投影片、題庫、專利等不收的來源看到，都轉引 Proffit。打開的 PMC 論文只說最適力量尚未定義，沒有列出數值。",
-   "src": []
-  }
- },
- {
-  "pid": "den-115-1-dent6",
   "n": 51,
   "cat": "錯選項理由",
   "sev": "重",
@@ -6545,36 +6515,6 @@
    "pick": "none",
    "point": "莖突下顎韌帶在張口時是鬆弛（甲），還是也會限制過度張口（乙）",
    "why": "能打開的來源只支持它限制過度前突，沒有寫張口時的狀態。搜尋摘要中的說法互相矛盾：有解剖研究說張口時鬆弛，也有綜述說用力張到最大時會繃緊，兩頁都打不開。",
-   "src": []
-  }
- },
- {
-  "pid": "den-115-1-dent5",
-  "n": 60,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "臨床規範多要求離下齒槽神經管／頦孔 2 mm 為底線——本題以「至少 2 mm」為誤是因為安全距離應以「至少 2 mm 加上前環變異」考量",
-  "why": "把兩個不同的數值混為一談：離下齒槽神經管是至少 2 mm，離頦孔則因神經前環而要求至少 5 mm。這是固定義齒學與植牙教科書植體位置原則的標準數字，選項 D 錯在把 5 mm 寫成 2 mm。",
-  "exp": "✅ (D) 錯的是這一個：植體與頦孔之間應至少相距 5 mm，因為下齒槽神經在出頦孔前常向前繞行形成前環（anterior loop）；「至少 2 mm」是植體與下齒槽神經管上緣之間的安全距離，不能套用在頦孔。\n❌ (A) 正確：4×10 mm 植體需要約 10 mm 高、6 mm 寬的骨量。\n❌ (B) 正確：頰舌側各留至少 1 mm 骨壁。\n❌ (C) 正確：植體之間至少相距 3 mm 以維持骨嵴血供。\n📚 出處：Misch, Contemporary Implant Dentistry, 4th ed.（Available bone and safety zones）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說離頦孔的標準建議與底線是2 mm，又說2 mm不足，自相矛盾；與頦孔應至少距5 mm（考慮前環），2 mm是距下齒槽神經管的安全距離。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱離頦孔 2 mm 為底線且是標準建議，錯且與正解矛盾；2 mm 是與下齒槽神經管的距離，與頦孔因前環應至少相距 5 mm。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "植體與頦孔的最小安全距離是 5 mm（甲）還是以 2 mm 為底線（乙）",
-   "why": "來源互相矛盾：搜尋摘要中有教科書章節寫至少在頦孔前 5 mm，也有綜述寫 2 mm 安全區；打開的 PMC 綜述則建議 4 mm，並引述他人的 1 mm。教科書那一頁檔案過大，無法打開確認。",
    "src": []
   }
  },
@@ -6636,42 +6576,6 @@
    "point": "平台形成與工作長度的關係：是長度估計過長所致，還是根管本身越長越容易發生",
    "why": "查到的綜述列出長度測定錯誤、彎曲度、細窄或鈣化根管、沖洗不足等原因，沒有直接寫到根管長短與平台發生率的關係，兩份的說法都無法直接證實。",
    "src": []
-  }
- },
- {
-  "pid": "den-115-1-dent3",
-  "n": 20,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "已經推出根尖孔外的馬來膠無法靠溶劑與 H 銼針取出，通常需外科手術移除。",
-  "why": "教科書對超出根尖孔的馬來膠，建議先以新的 H 銼針穿入超出的馬來膠、略過根尖孔後緩慢拉出，不成功才考慮手術；錯的是「使用溶劑」，因為軟化後 H 銼針就抓不住、容易斷留在根尖外。說 H 銼針無法取出、通常要開刀是錯的。",
-  "exp": "✅ (B) 錯的是這一個：錯在使用尤加利油。超出根尖孔的馬來膠不應先用溶劑軟化，否則 H 銼針抓不住，超出的部分容易斷留在根尖外；正確做法是不加溶劑，用新的 H 銼針輕輕旋入超出的馬來膠再緩慢拉出，取不出且有症狀或病灶時才考慮手術。\n❌ (A) 正確：往反彎曲方向（遠離平台）預彎器械是繞過平台的標準技巧。\n❌ (C) 正確：過度充填造成的急性發炎可短期使用類固醇緩解。\n❌ (D) 正確：超音波震動移除斷針時，殘餘器械可能再次斷裂。\n📚 出處：Cohen's Pathways of the Pulp, 12th ed.（Management of procedural accidents）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說推出根尖孔外的馬來膠無法用 H 銼針取出、通常需手術；正確是可先不加溶劑，用 H 銼針旋入超出的馬來膠後緩慢拉出，錯在使用尤加利油軟化。"
-   },
-   {
-    "old": "err",
-    "new": "err",
-    "src": "lit",
-    "why": "乙說超出根尖孔的馬來膠無法用 H 銼針取出、通常需手術；正確是可先不加溶劑，用新的 H 銼針旋入後緩慢拉出，失敗且有症狀或病灶才手術（甲此句正確）。另外兩份的 A 都說往反彎曲方向預彎器械，平台多在彎曲外側壁，器械尖端應順著根管彎曲方向預彎；反彎曲方向指的是冠側開展修形。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "超出根尖孔的馬來膠能否用H銼針取出、溶劑是否不宜使用，以及何時才需手術",
-   "why": "病例報告支持乙的不用溶劑、以新H銼針取出，甲說無法用H銼針取出與此不符；但同一篇也寫一般以手術移除，且查不到乙所說取不出且有症狀或病灶才手術的直接來源，爭點未能全部證實。",
-   "src": [
-    {
-     "url": "https://www.ijhsr.org/IJHSR_Vol.5_Issue.11_Nov2015/57.pdf",
-     "type": "paper",
-     "quote": "Generally surgical technique is indicated to remove the overextended material but this technique is conservative, safe, is easy and quick to perform."
-    }
-   ]
   }
  },
  {
@@ -7434,43 +7338,6 @@
      "url": "https://dermnetnz.org/topics/aspergillosis-pathology",
      "type": "textbook",
      "quote": "Aspergillus species are thinner, septate, with regular branching and branch at acute angles",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "den-114-2-dent6",
-  "n": 36,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "兩顆咬合面齲齒的齲齒面數未達該年齡的標準（4 歲需 dmfs ≧5）",
-  "why": "3 歲 10 個月是 3 歲，不是 4 歲。AAPD 的 S-ECC 定義在 3～5 歲為：上顎乳前牙平滑面有 1 個以上蛀洞、缺牙（因齲）或填補，或 dmfs 3 歲 ≧4、4 歲 ≧5、5 歲 ≧6。本題應套用 3 歲的 ≧4。",
-  "exp": "✅ (B) 人類母乳的乳糖濃度（約 7%）高於牛乳（約 4.5%），夜間長時間含著乳頭入睡同樣會讓牙面長時間泡在可發酵的醣類中，因此純哺餵母乳的嬰兒一樣有早發性齲齒的風險。\n❌ (A) 3 歲 10 個月的孩子以 3 歲的標準判斷，兩顆咬合面齲齒的齲齒面數只有 2，未達該年齡的標準（3 歲需 dmfs ≧4；4 歲 ≧5、5 歲 ≧6），也沒有侵犯上顎乳前牙的平滑面，不構成嚴重早發性齲齒。\n❌ (C) 早發性齲齒典型侵犯上顎乳門齒，嚴重時再加上乳臼齒；下顎前牙受舌頭與下顎唾液腺保護，是最不易受侵犯的部位。\n❌ (D) 睡著時唾液分泌量大幅「減少」，這正是夜間奶瓶餵食最危險的原因。\n📚 出處：AAPD Policy on Early Childhood Caries；McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲對 3 歲 10 個月的孩子套用 4 歲標準（dmfs≧5）；AAPD 以實足年齡計，3 歲應為 dmfs≧4（4 歲≧5、5 歲≧6），乙正確。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙(A)對3歲10個月的孩子套用「4歲需dmfs≧5」；AAPD定義依足歲，3歲的標準是dmfs≧4（4歲≧5、5歲≧6），甲的寫法正確。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：2",
-  "web": {
-   "pick": "new",
-   "point": "3 歲 10 個月應套用 3 歲（≧4）還是 4 歲（≧5）的 S-ECC 齲齒面數標準",
-   "why": "AAPD 政策逐歲列出門檻：3 歲 ≧4、4 歲 ≧5、5 歲 ≧6，並把 3～5 歲上顎乳前牙平滑面齲齒另列一項，與甲完全相符。乙對 3 歲 10 個月的孩子引用 4 歲的 ≧5，套錯年齡。",
-   "src": [
-    {
-     "url": "https://www.aapd.org/globalassets/media/policies_guidelines/p_eccconsequences.pdf",
-     "type": "guideline",
-     "quote": "a decayed, missing, or filled score of greater than or equal to 4 (age 3), greater than or equal to 5 (age 4), or greater than or equal to 6 (age 5)",
      "ok": "ok"
     }
    ]
@@ -8404,49 +8271,6 @@
    "point": "出處書名：Kisner《Physical Therapy for Musculoskeletal Disorders》或 Kisner & Colby《Therapeutic Exercise》",
    "why": "兩份只差出處書名。搜尋只查到 Kisner 著有《Therapeutic Exercise》，查不到甲的書名，但沒有來源直接說該書不存在，只能間接推論（傾向乙）。",
    "src": []
-  }
- },
- {
-  "pid": "den-114-1-dent6",
-  "n": 30,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "4.4 mg/kg 這個係數正確，但「最多 500 mg」是成人的絕對上限；用在兒童身上必須以體重換算，絕不能套用這個數字。",
-  "why": "Lidocaine 以 4.4 mg/kg 計算時，配對的絕對上限是 300 mg（AAPD 建議值）；500 mg 是配 7 mg/kg（含 epinephrine）的上限。選項錯在把兩套數值混搭，現有寫法會讓人記成 4.4 mg/kg 配 500 mg。",
-  "exp": "✅ (A) 局部麻醉的最大劑量是按體重計算的，兒童體重輕，很容易在打了看似不多的藥量後就逼近甚至超過上限，因此兒童發生局麻中毒的風險比成人高。\n❌ (B) 濃度直接影響麻醉的深度與持續時間，1% 與 2% 的效果並不相同。\n❌ (C) 以 4.4 mg/kg 計算時，lidocaine 的絕對上限是 300 mg，不是 500 mg；500 mg 是搭配 7 mg/kg（含 epinephrine）那套建議值的上限，兩組數字不能混用。\n❌ (D) 逆轉麻醉用的 phentolamine 製劑不建議用於體重未滿 15 公斤的兒童，10 公斤的孩子並不適用。\n📚 出處：Malamed, Handbook of Local Anesthesia, 7th ed.（Local anesthesia for the pediatric patient）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙(C)把500 mg當成4.4 mg/kg的成人絕對上限；4.4 mg/kg對應的上限是300 mg，500 mg是搭配7 mg/kg（含epinephrine）的上限。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把500 mg當成4.4 mg/kg這套的成人絕對上限；4.4 mg/kg對應的上限是300 mg，500 mg是含epinephrine、7 mg/kg那套的上限。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "4.4 mg/kg 搭配的絕對上限是 300 mg 還是 500 mg",
-   "why": "AAPD 指引的表格把 lidocaine 4.4 mg/kg 與總量上限 300 mg 列在同一列；含 epinephrine 的 Xylocaine Dental 仿單則是 500 mg 配 7 mg/kg。甲只說 500 mg 是成人絕對上限，沒指出它不是 4.4 mg/kg 那套的上限，與表格不符。",
-   "src": [
-    {
-     "url": "https://www.aapd.org/assets/1/7/G_LocalAnesthesia.pdf",
-     "type": "guideline",
-     "quote": "Lidocaine 4.4 2.0 300",
-     "ok": "頁面裡找不到那句"
-    },
-    {
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14b55cf9-f7cd-4bb4-a7c5-aba61abadef1",
-     "type": "label",
-     "quote": "should be kept below 500 mg, and in any case, should not exceed 7 mg/kg (3.2 mg/lb) of body weight.",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {
@@ -9545,36 +9369,6 @@
   }
  },
  {
-  "pid": "den-113-2-dent3",
-  "n": 67,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "探測深度超過約 2.9 mm 時刮治才開始有淨增益，超過約 4.2 mm 時翻瓣手術的效果才開始優於非手術治療；把門檻寫成 6 mm 與原始研究的數值不符",
-  "why": "Lindhe 1982 的 2.9 mm 與 4.2 mm 分別是刮治根面整平、翻瓣手術「各自」由附連喪失轉為附連獲得的臨界深度，4.2 mm 不是手術優於非手術的交叉點。兩種治療相比的交叉點另計，Lindhe 教科書記載整體約 5.5 mm，門齒與小臼齒約 6～7 mm，臼齒約 4.5 mm；選項把臼齒寫成大於 6 mm 才錯。",
-  "exp": "✅ (A) Lindhe 等人的臨界探測深度指的是：初期探測深度超過該值，治療後才會有附連獲得，刮治與牙根整平約為 2.9 mm，翻瓣手術約為 4.2 mm。若比較兩種治療，翻瓣手術優於非手術治療的分界，在門齒與小臼齒約為 6～7 mm，在臼齒則約為 4.5 mm；把臼齒的門檻寫成 6 mm 與研究的數值不符，所以這句錯誤。\n❌ (B) 敘述正確：非手術治療後仍有 ≥4～5 mm 囊袋且探測出血者，是手術的常見適應症。\n❌ (C) 敘述正確：牙齒動搖度與牙根長度（支持比）都是決定是否手術與能否保留的因子。\n❌ (D) 敘述正確：乳頭保存翻瓣在骨內缺損的病例可獲得較好的軟組織覆蓋與再生結果。\n📚 出處：Lindhe et al.（1982）；Newman and Carranza's Clinical Periodontology, 13th ed.（Critical probing depth）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把 4.2 mm 說成翻瓣手術開始優於非手術治療的分界是錯的；4.2 mm 是翻瓣手術本身開始有附連獲得的臨界深度（刮治為 2.9 mm），兩種治療相比的分界是另一組數值，臼齒約 4.5 mm、門齒與小臼齒約 6～7 mm。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說探測深度超過約 4.2 mm 時翻瓣手術就開始優於非手術治療，錯；4.2 mm 是翻瓣手術本身開始有附連獲得的臨界值。兩種治療比較的分界，門齒與小臼齒約 6～7 mm，臼齒約 4.5 mm，乙的寫法正確。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "翻瓣手術優於非手術治療的分界：4.2 mm，或門齒與小臼齒6～7 mm、臼齒4.5 mm",
-   "why": "Lindhe 1982原文的2.9與4.2 mm是各治療由附連喪失轉為獲得的臨界值，不是兩種治療的分界，甲的解讀有疑問；但乙的4.5 mm與6～7 mm在原文沒有直接寫出，只能由表1的斜率與截距推算，找不到直接寫到的可靠來源。",
-   "src": []
-  }
- },
- {
   "pid": "den-113-2-dent5",
   "n": 46,
   "cat": "錯選項理由",
@@ -10414,47 +10208,6 @@
   }
  },
  {
-  "pid": "den-113-1-dent5",
-  "n": 7,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "咬合平面後端應落在臼齒後墊的中點到下三分之一。",
-  "why": "全口義齒咬合平面後端的標準參考是臼齒後墊高度的中點到上三分之一(常說的「後墊高度的三分之二處」),不是下三分之一;照原句排牙會使咬合平面過低。",
-  "exp": "✅ (C) 發 S 音檢查的是最小說話空間，用來驗證「垂直距離」是否恰當；咬合平面的高低與傾斜是由渦輪高度、臼齒後墊與瞳孔連線這些解剖標記決定的，與 S 音最無關。\n❌ (A) 渦輪（口角肌肉交會處）的高度是決定後牙咬合平面高度的參考。\n❌ (B) 咬合平面後端約落在臼齒後墊高度的中點到上三分之一交界（約三分之二高度處）。\n❌ (D) 前段咬合平面應與瞳孔連線平行，以確保美觀對稱。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Occlusal plane orientation）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(B)寫咬合平面後端落在臼齒後墊中點到下三分之一，方向錯；一般是中點到上三分之一交界（約三分之二高度）。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙(B)說咬合平面後端落在臼齒後墊中點到下三分之一，錯；一般教科書為約三分之二高度處（中、上三分之一交界），最低不過中點附近。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "咬合平面後端落在臼齒後墊的哪個高度",
-   "why": "綜述所列文獻互相矛盾：有的主張上、中三分之一交界或上三分之一，有的主張中三分之一、下半部或下三分之一，無法判定單一份正確。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3732734/",
-     "type": "paper",
-     "quote": "the approximate juncture of the upper and middle thirds of the retromolar pad"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3732734/",
-     "type": "paper",
-     "quote": "the plane terminated in the lower half of the retromolar pad"
-    }
-   ]
-  }
- },
- {
   "pid": "den-113-1-dent6",
   "n": 20,
   "cat": "正解理由",
@@ -10758,55 +10511,6 @@
    "point": "選項 7.12 是否約為三個 pK 值的平均",
    "why": "來源只寫到等電點取哪兩個 pKa 平均，沒有直接寫到 7.12 或 7.13 的由來；乙的算式只能靠自行計算推得，不是來源直接支持。",
    "src": []
-  }
- },
- {
-  "pid": "den-112-2-dent2",
-  "n": 14,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "ACR／EULAR 的分類條件要求眼部染色分數「大於或等於 5」（或 Schirmer 試驗≦5 mm／5 分鐘）才計分",
-  "why": "題目四個選項逐字對應的是 2012 年 ACR 分類條件（抗 SSA／SSB 陽性，或 RF 陽性且 ANA≧1:320；唇腺 focus score≧1；乾性角膜結膜炎且眼部染色分數≧3），三項中符合兩項即可。≧5 分與 Schirmer 試驗是 2016 年 ACR/EULAR 的計分項目，而 2016 版已不採 SS-B 單獨陽性與 RF 加 ANA，用它解釋會與選項 A、B 矛盾。2012 版也沒有權重計分。",
-  "exp": "✅ (D) 美國風濕病學會（ACR）2012 年的分類條件要求乾性角膜結膜炎且眼部染色分數「大於或等於 3」；寫成小於或等於二，方向剛好相反，因此不屬於診斷條件。（2016 年 ACR／EULAR 版改為大於或等於 5 才計分。）\n❌ (A) 抗 SS-A 或抗 SS-B 陽性是重要的血清學條件。\n❌ (B) 風濕因子陽性合併高效價抗核抗體是替代的血清學條件之一。\n❌ (C) 唇腺切片呈局部淋巴球性唾腺炎、病灶分數每 4 mm² 大於等於 1，是三項條件之一。\n📚 出處：2012 American College of Rheumatology Classification Criteria for Sjögren's Syndrome。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "題目選項是2012年ACR條件（眼部染色分數≥3）；乙改用2016 ACR/EULAR的≥5，但該版並無RF合併ANA這項、也不計抗SS-B，卻仍說B是其血清學條件；且唇腺切片與抗SS-A同為3分，並非單獨最具權重。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把題目的條件當成 2016 ACR/EULAR 版（眼部染色≥5）；但 RF 陽性合併 ANA≥1:320 是 2012 ACR 版才有的條件，2016 版沒有，抗 SS-B 單獨陽性也不計分。題目依據的 2012 ACR 版眼部染色分數為≥3，乙正確。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：2012、2016",
-  "web": {
-   "pick": "new",
-   "point": "含 RF 合併 ANA≥1:320 的是哪一版條件，其眼部染色分數門檻是 3 或 5",
-   "why": "2012 年 ACR 條件為眼部染色分數≥3，並列有 RF 陽性合併 ANA≥1:320；2016 年 ACR/EULAR 版改為≥5，且已刪除 RF 與 ANA 項目。乙以 ACR/EULAR 版解題，卻仍稱 RF 合併 ANA 為條件之一，與來源不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349440",
-     "type": "paper",
-     "quote": "Keratoconjunctivitis sicca with ocular staining score ≥ 3",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5650478/",
-     "type": "paper",
-     "quote": "an abnormal ocular staining score ≥ 5 (or van Bijsterveld score ≥ 4)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5650478/",
-     "type": "paper",
-     "quote": "Additional modifications include removal of the high-titer ANA and positive RF as items.",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {

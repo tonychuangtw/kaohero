@@ -212,7 +212,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
     "乾性角膜結膜炎（keratoconjunctivitis sicca）且眼部染色分數小於或等於二"
    ],
    "a": 3,
-   "exp": "✅ (D) ACR／EULAR 的分類條件要求眼部染色分數「大於或等於 5」（或 Schirmer 試驗≦5 mm／5 分鐘）才計分；寫成小於或等於二，方向剛好相反，因此不屬於診斷條件。\n❌ (A) 抗 SS-A 或抗 SS-B 陽性是重要的血清學條件。\n❌ (B) 風濕因子陽性合併高效價抗核抗體是替代的血清學條件之一。\n❌ (C) 唇腺切片的病灶分數每 4 mm² 大於等於 1 是最具權重的條件。\n📚 出處：ACR/EULAR Classification Criteria for Sjögren's Syndrome。"
+   "exp": "✅ (D) 美國風濕病學會 2012 年的分類條件，眼部這一項要求乾性角膜結膜炎且眼部染色分數「大於或等於 3」；寫成小於或等於 2，方向相反，所以不屬於條件。\n❌ (A) 屬於條件：抗 SS-A 或抗 SS-B 抗體陽性（其一或兩者），是血清學那一項。\n❌ (B) 屬於條件：風濕因子陽性且抗核抗體效價 ≥ 1:320，可替代抗 SS-A／SS-B，算血清學那一項。\n❌ (C) 屬於條件：唇小唾液腺切片呈局部淋巴球性唾液腺炎，病灶分數每 4 mm² 大於等於 1。三項中符合兩項即可分類為謝格連氏症候群。\n📚 出處：Shiboski SC 等（2012）, American College of Rheumatology Classification Criteria for Sjögren's Syndrome"
   },
   {
    "n": 15,

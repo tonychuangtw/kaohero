@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
     "體重 10 公斤兒童需注射 OraVerse 來 reverse dental anesthesia 時，其最高劑量為 1/2 管"
    ],
    "a": 0,
-   "exp": "✅ (A) 局部麻醉的最大劑量是按體重計算的，兒童體重輕，很容易在打了看似不多的藥量後就逼近甚至超過上限，因此兒童發生局麻中毒的風險比成人高。\n❌ (B) 濃度直接影響麻醉的深度與持續時間，1% 與 2% 的效果並不相同。\n❌ (C) 4.4 mg/kg 這個係數正確，但「最多 500 mg」是成人的絕對上限；用在兒童身上必須以體重換算，絕不能套用這個數字。\n❌ (D) 逆轉麻醉用的 phentolamine 製劑不建議用於體重未滿 15 公斤的兒童，10 公斤的孩子並不適用。\n📚 出處：Malamed, Handbook of Local Anesthesia, 7th ed.（Local anesthesia for the pediatric patient）。"
+   "exp": "✅ (A) 局部麻醉劑的最大劑量按體重計算，兒童體重輕，打了看似不多的藥量就可能逼近上限，因此比成人容易發生麻醉中毒。\n❌ (B) 同樣體積下，1% 的藥量只有 2% 的一半，麻醉深度與持續時間都不同，不能說效果差不多。\n❌ (C) 4.4 mg/kg 是兒童牙科慣用的保守上限，對應的總量上限是 300 mg；500 mg 是搭配 7 mg/kg（含 epinephrine）那一套的總量上限，兩組數字不能混用。\n❌ (D) OraVerse（phentolamine）用於兒童有體重下限，未滿 15 公斤不建議使用，10 公斤的孩子不適用。\n📚 出處：AAPD, Use of Local Anesthesia for Pediatric Dental Patients；Xylocaine 仿單（最大建議劑量）"
   },
   {
    "n": 31,

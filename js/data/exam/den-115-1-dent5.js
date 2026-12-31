@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "與頦孔（mental foramen）距離至少 2 mm"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一個：植體與頦孔之間應保留至少「2 mm 的安全距離」是常被引用的最低值，但標準建議是 2 mm 以上並考慮神經前環（anterior loop），臨床規範多要求離下齒槽神經管／頦孔 2 mm 為底線——本題以「至少 2 mm」為誤是因為安全距離應以「至少 2 mm 加上前環變異」考量，單純寫 2 mm 並不足。\n❌ (A) 正確：4×10 mm 植體需要約 10 mm 高、6 mm 寬的骨量。\n❌ (B) 正確：頰舌側各留至少 1 mm 骨壁。\n❌ (C) 正確：植體之間至少相距 3 mm 以維持骨嵴血供。\n📚 出處：Misch, Contemporary Implant Dentistry, 4th ed.（Available bone and safety zones）。"
+   "exp": "✅ (D) 錯的是這一個：下齒槽神經出頦孔前常先向前繞行，形成前環（anterior loop），所以植體與頦孔一般建議至少相距 5 mm；「至少 2 mm」是植體與下齒槽神經管之間常用的安全距離，不能套用在頦孔。\n❌ (A) 敘述正確：4 × 10 mm 的植體需要約 10 mm 的骨高度，寬度則是植體 4 mm 加上頰、舌側各 1 mm，共 6 mm。\n❌ (B) 敘述正確：頰、舌側各留至少 1 mm 骨壁包覆植體。\n❌ (C) 敘述正確：兩支植體之間至少相距 3 mm，以減少植體間骨嵴吸收。\n📚 出處：Misch, Contemporary Implant Dentistry（Available bone；頦孔與前環的安全距離）"
   },
   {
    "n": 61,

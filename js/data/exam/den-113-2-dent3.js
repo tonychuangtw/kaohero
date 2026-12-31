@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "當殘餘囊袋合併有骨內缺損（intrabony defects）時，乳頭保存翻瓣手術（papilla preservation flap）的效果會優於傳統翻瓣手術（modified Widman flap）"
    ],
    "a": 0,
-   "exp": "✅ (A) Lindhe 等人的臨界探測深度指的是：探測深度超過約 2.9 mm 時刮治才開始有淨增益，超過約 4.2 mm 時翻瓣手術的效果才開始優於非手術治療；把門檻寫成 6 mm 與原始研究的數值不符，所以這句錯誤。\n❌ (B) 敘述正確：非手術治療後仍有 ≥4～5 mm 囊袋且探測出血者，是手術的常見適應症。\n❌ (C) 敘述正確：牙齒動搖度與牙根長度（支持比）都是決定是否手術與能否保留的因子。\n❌ (D) 敘述正確：乳頭保存翻瓣在骨內缺損的病例可獲得較好的軟組織覆蓋與再生結果。\n📚 出處：Lindhe et al.（1982）；Newman and Carranza's Clinical Periodontology, 13th ed.（Critical probing depth）。"
+   "exp": "✅ (A) 錯的是這一個：Lindhe 等人（1982）的臨界探測深度，是初期探測深度超過該值，治療後才會有臨床附連獲得；刮治與牙根整平為 2.9 mm，合併改良 Widman 翻瓣手術為 4.2 mm。題目把臼齒區的分界寫成 6 mm，與臨界探測深度理論不符，臼齒區不必深到 6 mm 以上，手術才比較有利。\n❌ (B) 敘述正確：非手術治療後再評估，探測深度仍大於 4 mm 且有探測出血，表示發炎沒有控制住，是建議手術的常見情形。\n❌ (C) 敘述正確：牙齒動搖度與牙根長度關係到剩餘支持與預後，是決定要不要手術的評估因子。\n❌ (D) 敘述正確：骨內缺損處用乳頭保存翻瓣，較能維持齒間組織的完整覆蓋，效果優於傳統翻瓣。\n📚 出處：Lindhe J 等（1982）, \"Critical probing depths\" in periodontal therapy, J Clin Periodontol 9:323-336"
   },
   {
    "n": 68,
