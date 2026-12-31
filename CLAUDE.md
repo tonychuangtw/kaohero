@@ -542,6 +542,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - 抽驗單要用 `check ok|bad N` 簽（手改單要附證據：`check ok N 證據.json "備註"`，每題一筆 q／src／quote），沒簽的卷 `release-next.js` 不讓上架；`check open`、`check pre` 都是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
   - 訊息有「safeguards flagged」：換 Opus 5.5 試一次，再擋就進 `blocked.json`、不重送、問 Tony。⛔ 不改寫題目或提示詞去閃
   - 改 index.html、app.js 這些站台檔也要先拿 `~/.cache/kaohero-exp-commit.lock`：12/23 沒拿，批次看到沒提交的檔，約 60 份當輪沒套用
+  - 讀題的 node 被停掉（記憶體上限）時，舊寫法把輸出當空清單繼續做、不報錯；12/31 起離開碼不是 0 就停。改這支後測試同時最多開 2 種，6 種一起會超過本線 4G
   - log「沒寫齊：success… safeguards flagged this message」（獸醫病原、毒物類的卷會遇到）＝模型安全過濾誤擋；處理照上一條
   週額度分段只擋「開新的一卷」，規則在 `cap()`；log「不開新卷：週額度 N%，上限 M%」是在等，不是當掉
   - ⚠ 停檔、額度、逾時讓盲評沒做完的卷只留 `<卷>.part`，下次補盲評。12/22 第一版直接存成做完，20 題沒人評過就進了存疑清單（症狀：log「報 5 取 0」整排、盲評全是 none）
@@ -574,6 +575,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - ⛔ 抓考選部全機最多 2 條、同一條連線重複用（`moexlib` 已內建）：開 6～8 條會占滿對外連線，全線查不到網址、連不出去；要快就放 runner 跑
   - gen_civil 切出 0 題或少一截、PDF 明明有字＝題號是小圖，或題號單獨一行被當頁碼丟掉：`~/.venvs/pdf/bin/python tools/numimg.py <題本.pdf> <題數> --write` 補上題號再重轉（原檔留 `.orig.pdf`）
   - 題本放進 `js/data/exam/` 到測試通過、提交為止，整段要握住 `~/.cache/kaohero-exp-commit.lock`：12/30 中途放掉，6 條 worker 有 5 卷因全站測試不過被退回重寫
+  - `KH_NOHOLD=1` 測試只剩「詳解待複核標示跟靜態頁對不上 112 卷（cus-…）」是正常的：待上架卷還沒有靜態頁，每日上架會先產（12/31 拿沒加新卷的版本比過，一樣 112）
+  - 考期表 `wwwc.moex.gov.tw/main/exam/wFrmExamInformation.aspx?y=2027&menu_id=145` 用 curl／python 回「unable to get local issuer certificate」：那台少送中繼憑證。照伺服器憑證的 CA Issuers 網址抓中繼憑證，接在系統 ca-certificates.crt 後面給 `--cacert`，⛔ 不關憑證檢查
   - 裁圖 `cropfig` 回「找不到第 N 題」而 PDF 確實存在＝那卷題號是圖片（102 年第一次國文），整卷不收
 
 ## 其他
