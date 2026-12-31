@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "由澎湖縣制定地方自治條例，並執行相關維護事項",
     "由澎湖縣制定地方自治條例，交由中央執行相關維護事項"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 憲法把「有關文化之古籍、古物及古蹟之保存」列為由中央立法並執行之，或交由省縣執行之的事項。因此國定古蹟的保存由中央制定全國性法律，可以由中央自己執行，也可以交由澎湖縣政府執行相關維護事項。\n❌ (A) 只說由中央立法並執行，漏掉「或交由省縣執行」這個憲法明定的方式；單看中央自行執行並沒有錯，但不如 (B) 完整。\n❌ (C) 古蹟保存的立法權在中央，不是由縣以自治條例作為國定古蹟保存的主要規範並自行執行。\n❌ (D) 憲法規定的是中央立法、可交由地方執行，(D) 說成地方立法、交由中央執行，方向顛倒。\n📚 出處：中華民國憲法「中央與地方之權限」章，關於中央立法並執行或交由省縣執行事項之規定"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "文義解釋",
     "歷史解釋"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 歷史解釋是探求立法者或制憲者當時的意思，作法是參考制憲、修憲與立法過程的資料，例如草案、理由說明與會議紀錄。題目所說「參考制憲、修憲及立法資料」正是歷史解釋。題目所引的《司法院大法官審理案件法》是出題當時的規定，該法其後已修正並更名為《憲法訴訟法》。\n❌ (A) 體系解釋是從條文在整部法律或整個法秩序中的位置，以及與其他條文的關聯來確定意義，不以立法資料為依據。\n❌ (B) 客觀解釋著重法律在適用當時所具有的客觀意旨，不受立法者當時的主觀想法拘束；參考制憲與立法資料則偏向探求立法者的原意。\n❌ (C) 文義解釋是依條文用語的通常意義或法律專業上的意義來理解，看的是文字本身，不是立法過程的資料。\n📚 出處：法學緒論教科書「法律的解釋」章；《司法院大法官審理案件法》（出題當時的規定，已修正更名為《憲法訴訟法》）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "地方法院法官",
     "檢察官"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 釋字第 371 號解釋認為，法官依據法律獨立審判，不得自行認定法律違憲而拒絕適用；各級法院法官審理案件時，對應適用的法律依合理確信認為有牴觸憲法之疑義者，得以此為先決問題裁定停止訴訟程序，聲請大法官解釋。這項權限以「審理案件的法官」為對象，檢察官負責偵查與追訴，不是審判的法官，所以不得依該號解釋逕行聲請。\n❌ (A) 最高行政法院法官審理行政訴訟案件，屬於法官，可以聲請。\n❌ (B) 高等法院法官屬於「各級法院」的法官，可以聲請。\n❌ (C) 地方法院法官同樣屬於「各級法院」的法官；該號解釋的重點正是不限於終審法院，下級審法官也可以聲請。\n📚 出處：司法院釋字第 371 號解釋（大法官解釋憲法為出題當時的制度，其後已依《憲法訴訟法》改由憲法法庭審理）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "技術人員",
     "專門職業人員"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 釋字第 655 號解釋指出，記帳士是專門職業的一種，依憲法規定，其執業資格應經考試院依法考選之。因此當時的記帳士法讓未經考選的記帳及報稅代理業務人登錄換領記帳士證書，被認為牴觸憲法。\n❌ (A) 記帳士是受民間委任辦理記帳、報稅等事務的執業者，並非服役的軍職人員。\n❌ (B) 記帳士為自行執業的民間專業人士，不是在政府機關任職的公務人員；公務人員的任用資格雖然也要經考試院考選，但那是另一類。\n❌ (C) 憲法將「專門職業及技術人員執業資格」並列為應經考選的範圍，容易混淆；但該號解釋明確把記帳士歸為「專門職業」，不是技術人員。\n📚 出處：司法院釋字第 655 號解釋；中華民國憲法「考試」章關於應經考試院考選資格之規定"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "條約之內容若係重複法律之規定者，仍須送立法院審議",
     "條約之內容不得違反我國憲法之規定"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 題目問錯誤的敘述。依釋字第 329 號解釋，國際書面協定如果是經法律授權簽訂、事先經立法院同意簽訂，或內容與國內法律相同，就不必再送立法院審議。(C) 說內容重複法律規定者「仍須送審」，與解釋意旨相反。\n❌ (A) 敘述正確：該號解釋所稱條約，包括以條約、公約或協定等為名稱的國際書面協定，不拘泥於名稱。\n❌ (B) 敘述正確：經法律授權而簽訂者，立法院已事先以法律表示同意，所以無須再送審議。\n❌ (D) 敘述正確：憲法是國家最高規範，條約經立法院審議通過後的位階相當於法律，內容自不得牴觸憲法。\n📚 出處：司法院釋字第 329 號解釋"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "對審計長行使同意權",
     "決議變更行政院重要政策"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 憲法增修條文規定，立法院於每年集會時，得聽取總統國情報告。這是憲法本文沒有賦予立法院、由增修條文新增的職權。\n❌ (B) 對行政院院長的同意權是憲法本文原有的規定；增修條文改為行政院院長由總統任命，反而取消了立法院的這項同意權。\n❌ (C) 審計長由總統提名、經立法院同意任命，是憲法本文就有的職權，不是增修條文新增的。\n❌ (D) 立法院得以決議移請行政院變更重要政策，是憲法本文原有的制度；增修條文已停止適用該規定，並另行規定覆議與不信任案等機制。\n📚 出處：中華民國憲法增修條文關於立法院職權及行政院對立法院負責之規定；中華民國憲法「行政」「立法」「監察」各章"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "彈劾成立時，被彈劾人應即解職",
     "總統之彈劾由憲法法庭判決"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 題目問錯誤的敘述。依憲法增修條文，總統、副總統的彈劾案由立法院提出，經法定人數決議後，聲請司法院大法官審理，過程中沒有公民複決。需要由人民投票決定的是總統、副總統的罷免案，(B) 把兩種制度混淆了。\n❌ (A) 敘述正確：對總統、副總統的彈劾案由立法院提出，不是由監察院提出。\n❌ (C) 敘述正確：經憲法法庭判決彈劾成立時，被彈劾人應即解職。\n❌ (D) 敘述正確：總統、副總統的彈劾案由司法院大法官組成憲法法庭審理並作成判決。\n📚 出處：中華民國憲法增修條文關於總統、副總統彈劾與罷免，以及司法院大法官組成憲法法庭之規定"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "禁止非視障者從事按摩業，係屬對非視障者選擇職業自由主觀條件之限制",
     "國家保障視障者工作權，係屬重要公共利益，應為合憲之目的"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 題目問錯誤的敘述。釋字第 649 號解釋認為，禁止非視障者從事按摩業，是對選擇職業自由的「客觀條件」限制。是否為視障者，不是個人能藉由努力或訓練取得的專業能力或資格，因此不屬於主觀條件。\n❌ (A) 敘述正確：該號解釋指出，規定施行多年仍未能大幅改善視障者的經社地位，目的與手段之間難謂具備實質關聯性，因此與平等權的保障不符。\n❌ (B) 敘述正確：主觀條件是指從事特定職業的個人本身所應具備的專業能力或資格，例如知識、學位、體能等，可以經由訓練培養而獲得。\n❌ (D) 敘述正確：該號解釋肯定保障視障者工作權的目的合憲，違憲的原因在於所採的手段，而不是目的。\n📚 出處：司法院釋字第 649 號解釋及其理由書"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "基本權利可作適度的限制",
     "法人可作為特定基本權利之主體"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 題目問錯誤的敘述。憲法第 22 條規定，凡人民之其他自由及權利，不妨害社會秩序公共利益者，均受憲法之保障。這是概括保障條款，隱私權、姓名權、婚姻自由等雖然沒有在憲法條文中逐一列出，仍經大法官解釋承認受憲法保障，所以基本權利並非全部都由憲法明文規定。\n❌ (B) 敘述正確：基本權利拘束行政、立法、司法等所有國家機關，國家行使公權力都必須尊重基本權利。\n❌ (C) 敘述正確：基本權利並非絕對不可限制，為了公共利益等正當目的，在符合法律保留與比例原則時，可以作適度的限制。\n❌ (D) 敘述正確：法人在性質許可的範圍內，可以享有財產權、訴訟權等特定基本權利；專屬於自然人的權利，如人身自由，則不適用。\n📚 出處：中華民國憲法第 22 條；憲法教科書「基本權利總論」章（基本權主體、效力與限制）"
   },
   {
    "n": 10,
@@ -156,7 +165,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "墮胎合法化",
     "通姦除罪化"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 通姦除罪化討論的是國家可否用刑罰介入婚姻忠誠義務，涉及性自主權、隱私與婚姻制度的保障，並不涉及生命的存續或基本生活的維持，與生存權無關。\n❌ (A) 死刑由國家剝奪人的生命，存廢爭議的核心就是生命權的尊重，屬生存權的討論範圍。\n❌ (B) 安樂死涉及個人能否提前終結生命、國家應否保護生命到最後，直接牽動對生命的尊重。\n❌ (C) 墮胎合法化除了涉及婦女的身體自主，也涉及胎兒生命應受何種程度的保護，與生命的尊重有關。\n📚 出處：中華民國憲法「人民之權利義務」章（生存權之保障）"
   },
   {
    "n": 12,
@@ -169,7 +179,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "結社自由",
     "參政權"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 集會自由保障的是多數人為共同目的「暫時」聚集在一起表達意見；組織政黨是成立「持續性」的團體，兩者性質不同，所以組黨本身並非集會自由的保障內容。政黨成立後舉辦造勢或遊行，才另外涉及集會自由。\n❌ (B) 政黨以共同的政治理念為基礎，組黨並宣揚政治主張，是政治性意見的表達，與表現自由有關。\n❌ (C) 政黨是政治性的結社，組織政黨是結社自由最典型的內容。\n❌ (D) 政黨的主要功能是推薦候選人參與選舉、協助形成國民政治意志，與人民的參政權密切相關。\n📚 出處：中華民國憲法「人民之權利義務」章（集會及結社自由、參政權）"
   },
   {
    "n": 13,
@@ -182,7 +193,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "集會自由",
     "著作自由"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 宗教自由保障人民信仰與不信仰任何宗教、參與或不參與宗教活動的自由，核心是內在信仰及其實踐，憲法另外單獨列為信仰宗教之自由，不歸在表現自由的範疇。傳教雖然也會用到言論，但整體上宗教自由仍是獨立的基本權。\n❌ (A) 言論自由保障意見的表達與資訊的流通，是表現自由的核心。\n❌ (C) 大法官解釋認為，集會自由與言論、講學、著作、出版自由同屬表現自由，是人民以集體行動表達意見的方式。\n❌ (D) 著作自由是以文字等形式表達思想，與言論、講學、出版自由並列，屬於表現自由。\n📚 出處：中華民國憲法「人民之權利義務」章；司法院釋字第 445 號解釋（集會自由屬表現自由）、釋字第 490 號解釋（宗教信仰自由）"
   },
   {
    "n": 14,
@@ -195,7 +207,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "任何黨派不得以軍隊為政爭工具",
     "軍隊應超出地域之外，效忠國家"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 憲法明定現役軍人「不得」兼任文官，用意是維持文武分治、避免軍人干政，所以「得兼任文官」的敘述錯誤，為本題答案。\n❌ (B) 憲法規定中華民國之國防，以保衛國家安全，維護世界和平為目的，敘述正確。\n❌ (C) 憲法規定任何黨派及個人不得以武裝力量為政爭之工具，選項意旨與此相符，敘述正確。\n❌ (D) 憲法規定全國陸海空軍須超出個人、地域及黨派關係以外，效忠國家，愛護人民，敘述正確。\n📚 出處：中華民國憲法「基本國策」章第一節國防"
   },
   {
    "n": 15,
@@ -208,7 +221,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "為鞏固國權，保障民權而制定",
     "為奠定社會安寧，增進人民福利而制定"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 憲法前言寫的是國民大會「受全體國民之付託」而制定憲法，不是依國民大會的自由意志。這表示制憲的權力來自全體國民，敘述錯誤，為本題答案。\n❌ (B) 前言載明「依據孫中山先生創立中華民國之遺教」，敘述正確。\n❌ (C) 前言載明制憲目的包括「鞏固國權，保障民權」，敘述正確。\n❌ (D) 前言載明制憲目的包括「奠定社會安寧，增進人民福利」，敘述正確。\n📚 出處：中華民國憲法前言"
   },
   {
    "n": 16,
@@ -221,7 +235,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "原住民族語言發展法第 25 條規定，本法施行 5 年後，原住民參與公費留學考試，應取得原住民族語言能力認證",
     "中央主管機關應辦理原住民族語言能力認證，並免徵規費"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族語言發展法第 25 條規定的是本法施行「三年」後，原住民參與公務人員特種考試原住民族考試、公費留學考試，應取得原住民族語言能力認證。選項寫成 5 年，敘述錯誤，為本題答案。\n❌ (A) 同法第 5 條規定，原住民人口一千五百人以上之非原住民族地區之鄉（鎮、市、區）公所，應置專職原住民族語言推廣人員，敘述正確。\n❌ (B) 同法第 23 條規定，政府捐助之原住民族電視及廣播機構，其節目及課程使用原住民族語言之比例，不得低於該機構總時數之百分之五十，敘述正確。\n❌ (D) 同法要求中央主管機關辦理原住民族語言能力認證並免徵規費，以減輕族人應考負擔，敘述正確。\n📚 出處：原住民族語言發展法第 5 條、第 23 條、第 25 條"
   },
   {
    "n": 17,
@@ -260,7 +275,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "原住民地區之各級政府機關、公立學校及公營事業機構，其進用須具公務人員任用資格者，其進用原住民人數應不得低於現有員額之百分之 2",
     "原住民地區之各級政府機關、公立學校及公營事業機構，其進用須具公務人員任用資格者，應於原住民族工作權保障法施行後 5 年內完成比例進用"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族工作權保障法規定，原住民地區之各級政府機關、公立學校及公營事業機構，進用須具公務人員任用資格者，其進用原住民人數不得低於現有員額之百分之二，敘述正確。\n❌ (A) 每滿 100 人應有原住民 1 人的規定，明文排除澎湖、金門、連江縣，選項說「包括澎湖」錯誤。\n❌ (B) 原住民地區僱用特定人員（如約僱人員、技工、工友等）之總額，應有「三分之一」以上為原住民，不是 1/4。\n❌ (D) 進用須具公務人員任用資格者的比例，應於該法施行後「三年」內完成，不是 5 年。\n📚 出處：原住民族工作權保障法「比例進用原則」章"
   },
   {
    "n": 20,
@@ -273,7 +289,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "依政府採購法得標之廠商，於國內員工總人數逾 100 人者，應於履約期間僱用不得低於總人數 1%之原住民，未達標準者，應向原住民族綜合發展基金之就業基金繳納怠金",
     "民間機構僱用原住民 50 人以上者，得置社會工作人員，提供職場諮商及生活輔導"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族工作權保障法規定，民間機構僱用原住民五十人以上者，「得」置社會工作人員，提供職場諮商及生活輔導，敘述正確。\n❌ (A) 該法所稱原住民合作社，是指原住民社員超過該合作社社員總人數「百分之八十」以上者，不是 70%。\n❌ (B) 原住民合作社依法經營者，自該法施行之日起「六年」內應免徵所得稅及營業稅，不是 5 年。\n❌ (C) 得標廠商國內員工總人數逾 100 人者，履約期間僱用原住民不得低於總人數 1%，這部分沒錯；但未達標準時應繳納的是「代金」，不是怠金。怠金是行政執行上促使義務人履行義務的間接強制手段，性質不同。\n📚 出處：原住民族工作權保障法「原住民合作社」、「公共工程及政府採購之保障」、「促進就業」各章"
   },
   {
    "n": 21,
@@ -286,7 +303,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "部落會議置部落會議主席 1 人，以部落成員為限，由部落會議選任之，負責召集並主持部落會議，任期2 年，連選得連任一次",
     "部落設部落會議，以議決同意事項。第一次部落會議由部落成員依傳統領袖、各家（氏）族代表、居民之順序，擔任發起人"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 原住民族基本法第 21 條規定的範圍是「原住民族土地或部落及其周邊一定範圍內之『公有』土地」。選項把公有土地寫成「私有土地」，敘述錯誤，為本題答案。\n❌ (B) 依第 21 條授權訂定的諮商取得同意辦法，原住民族或部落同意是指過半數關係部落召開部落會議議決通過，敘述正確。\n❌ (C) 同辦法規定部落會議置主席 1 人，以部落成員為限，由部落會議選任，負責召集並主持會議，任期 2 年，連選得連任一次，敘述正確。\n❌ (D) 同辦法規定第一次部落會議的發起人，依傳統領袖、各家（氏）族代表、居民的順序擔任，敘述正確。\n📚 出處：原住民族基本法第 21 條；諮商取得原住民族部落同意參與辦法"
   },
   {
    "n": 22,
@@ -325,7 +343,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "智慧創作專用權，指智慧創作財產權及智慧創作人格權",
     "智慧創作專用權人如消失者，其專用權之保護，視同存續，歸屬於全部原住民族享有"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 原住民族傳統智慧創作保護條例規定，智慧創作的申請人以「原住民族或部落」為限，不包括原住民個人。因為傳統智慧創作是族群世代累積的集體文化成果，權利採集體享有的設計。選項把個人列入，敘述錯誤，為本題答案。\n❌ (A) 該條例所稱智慧創作，包括原住民族傳統之宗教祭儀、音樂、舞蹈、歌曲、雕塑、編織、圖案、服飾、民俗技藝或其他文化成果之表達，敘述正確。\n❌ (C) 該條例所稱智慧創作專用權，指智慧創作財產權及智慧創作人格權，敘述正確。\n❌ (D) 專用權人消失時，專用權之保護視同存續，並歸屬於全部原住民族享有，避免文化成果因此失去保護，敘述正確。\n📚 出處：原住民族傳統智慧創作保護條例（智慧創作之定義、申請人、專用權之內容與存續）"
   },
   {
    "n": 25,
@@ -338,7 +357,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "七成",
     "八成"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民保留地禁伐補償的實施，須經勘查確認竹、木覆蓋率達「七成」以上，且無濫墾、濫伐的情事。制度目的是補償族人因禁伐而不能利用林木的損失，所以要先確認土地上確實維持相當程度的竹木覆蓋。\n❌ (A) 五成低於法定的覆蓋率門檻，未達補償要件。\n❌ (B) 六成仍低於法定的七成門檻，未達補償要件。\n❌ (D) 八成雖然已符合補償要件，但題目問的是最低門檻，法定門檻是七成，不必達到八成。\n📚 出處：原住民保留地禁伐補償條例（補償之勘查要件）"
   },
   {
    "n": 26,
@@ -377,7 +397,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "2/3",
     "3/4"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族基本法規定，行政院為審議、協調該法相關事務所設的推動組織，由行政院院長召集，其中「三分之二」之委員席次，由原住民族各族按人口比例分配，使原住民族代表在涉及自身權益的審議中占多數。\n❌ (A) 1/3 會讓原住民族代表成為少數，與法定的三分之二不符。\n❌ (B) 1/2 只是半數，低於法定的三分之二。\n❌ (D) 3/4 高於法律所定的比例，法條明定的是三分之二。\n📚 出處：原住民族基本法（行政院推動組織之設置與委員席次分配規定）"
   },
   {
    "n": 29,
@@ -416,7 +437,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "臺灣原住民或其他少數民族因改漢姓造成家族姓氏誤植，得申請改姓",
     "姓名條例規範最多僅能改名 2 次，但臺灣原住民或少數民族可提出文化特殊性證明，不在此限"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 這句錯在兩處：姓名條例對「字義粗俗不雅、音譯過長或有特殊原因」的改名，次數上限是三次，不是兩次；條例也沒有「原住民提出文化特殊性證明就不受次數限制」的規定。\n❌ (A) 敘述正確。原住民及其他少數民族的姓名登記依其文化慣俗；已登記漢人姓名者可申請回復傳統姓名，回復後也可再申請回復原有漢人姓名，但以一次為限。\n❌ (B) 敘述正確。出題當時的條文規定，傳統姓名或漢人姓名都可以和傳統姓名的羅馬拼音並列登記。這部分文字後來有修正，準備考試時要看最新條文。\n❌ (C) 敘述正確。因改漢姓造成家族姓氏誤植，是條例明列可以申請改姓的事由之一。\n📚 出處：姓名條例（原住民姓名登記、改姓事由及改名次數限制之規定）"
   },
   {
    "n": 32,
@@ -429,7 +451,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "原住民家戶代表係指年滿十八歲且具原住民身分之原住民家戶戶長，或由戶長指派年滿十八歲且具原住民身分之家屬一人",
     "原住民家戶係指設籍於部落區域範圍，有原住民兩人以上之家戶"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「關係部落」就是因同意事項，致其原住民族土地或自然資源權利受影響的部落。判斷重點是權利有沒有受影響，這也呼應原住民族基本法第 21 條要求開發利用前先取得部落同意的意旨。\n❌ (B) 年齡寫錯。出題當時的辦法規定，部落成員是年滿二十歲且設籍於部落區域範圍的原住民，不是十八歲。\n❌ (C) 同樣錯在年齡。出題當時的規定是，家戶代表為年滿二十歲且具原住民身分的戶長，或由戶長指派年滿二十歲且具原住民身分的家屬一人。\n❌ (D) 人數寫錯。原住民家戶是設籍於部落區域範圍、有原住民「一人」以上的家戶，不需要兩人。\n📚 出處：諮商取得原住民族部落同意參與辦法（用詞定義之規定）；原住民族基本法第 21 條"
   },
   {
    "n": 33,
@@ -481,7 +504,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "rebelled",
     "regretted"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) released 是「發布、推出」。release a list 指公布名單，句意為「這本雜誌最近公布了一份世界百大最佳旅遊地點名單」。\n❌ (B) radiated 是「輻射、散發」，受詞多為光、熱或某種氣質，不能接名單。\n❌ (C) rebelled 是「反叛」，為不及物動詞，要用 rebel against 才能接對象，後面不能直接接 a list。\n❌ (D) regretted 是「後悔、遺憾」，雜誌「後悔一份名單」語意不通。\n📚 出處：《Oxford Advanced Learner's Dictionary》release 詞條"
   },
   {
    "n": 37,
@@ -494,7 +518,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "genres",
     "gangs"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) germs 是「細菌、病菌」。汙水中能感染（infect）免疫力較弱者的，就是病菌。\n❌ (B) genius 是「天才、天賦」，和汙水、感染無關。\n❌ (C) genres 是「（文學、音樂、電影等的）類型」，不會使人感染。\n❌ (D) gangs 是「幫派、一夥人」，不會存在水中使人感染。\n📚 出處：《Oxford Advanced Learner's Dictionary》germ 詞條"
   },
   {
    "n": 38,
@@ -507,7 +532,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "inaccessible",
     "incredible"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) incredible 是「驚人的、難以置信的」。at an incredible speed 意為「以驚人的速度」，符合全球化使疾病與病毒快速散播的語意。\n❌ (A) inflexible 是「不可彎曲的、沒有彈性的」，多形容規定、態度或材質，不用來形容散播速度。\n❌ (B) indecisive 是「優柔寡斷的、非決定性的」，形容人或結果，不能修飾速度。\n❌ (C) inaccessible 是「難以到達的、無法取得的」，形容地點或資訊，與速度不搭配。\n📚 出處：《Oxford Advanced Learner's Dictionary》incredible 詞條"
   },
   {
    "n": 39,
@@ -520,7 +546,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "idealist",
     "outcast"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) outcast 是「被排斥的人、被社會遺棄的人」。湯姆會攻擊任何想接近他的人，結果就是餘生在村裡都遭到孤立，前後因果相符。\n❌ (A) hypocrite 是「偽君子」，指言行不一的人，與攻擊他人無關。\n❌ (B) activist 是「積極從事社會或政治運動的人」，句中沒有提到任何倡議行動。\n❌ (C) idealist 是「理想主義者」，無法由攻擊接近者的行為推出。\n📚 出處：《Oxford Advanced Learner's Dictionary》outcast 詞條"
   },
   {
    "n": 40,
@@ -533,7 +560,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "extracted",
     "swallowed"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) absorbed 是「吸收」。句意為曬太陽後身體獲得維生素 D，四個選項中只有「被身體吸收」能表達身體取得養分。嚴格說，日曬後的維生素 D 是由皮膚合成，但選項中沒有 produced 或 synthesized，absorbed 最適當。\n❌ (B) depleted 是「耗盡、使減少」，與日曬有助於獲得維生素 D 的意思相反。\n❌ (C) extracted 是「提取、萃取」，多指用外力或加工方法從某物取出成分，不適合描述身體日曬後獲得維生素。\n❌ (D) swallowed 是「吞嚥」，指經由口腔吞下食物或藥物，與日曬的情境不合。\n📚 出處：《Oxford Advanced Learner's Dictionary》absorb 詞條"
   },
   {
    "n": 41,
@@ -546,7 +574,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "pole",
     "pore"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) poll 是「民意調查」。CNN 的四月民調揭露（revealed）某位女性候選人的支持者有較高比例擁有大學學歷，語意完整。\n❌ (B) pool 是「水池、共用的資源」，拼字與 poll 相近，但不能揭露選民特徵。\n❌ (C) pole 是「竿、柱、地極」，與選舉調查無關。\n❌ (D) pore 是「毛孔」，作動詞時 pore over 指仔細研讀，都不合句意。\n📚 出處：《Oxford Advanced Learner's Dictionary》poll 詞條"
   },
   {
    "n": 42,
@@ -559,7 +588,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "inevitable",
     "ultimate"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) inevitable 是「不可避免的」。下一句說每個人都曾跌倒過，正說明失敗是人生中避免不了的事實。\n❌ (A) obsessive 是「著迷的、強迫性的」，形容人的想法或行為，不能形容人生的事實。\n❌ (B) excessive 是「過度的」，指數量或程度超過合理範圍，與後句「人人都會跌倒」接不上。\n❌ (D) ultimate 是「最終的、極致的」。若說失敗是人生的最終事實，語氣過於絕對，也與後句「跌倒過不代表我們是失敗者」的鼓勵語意不合。\n📚 出處：《Oxford Advanced Learner's Dictionary》inevitable 詞條"
   },
   {
    "n": 43,
@@ -572,7 +602,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "exploiting",
     "liberating"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) boosting 是「提升、增強」。boost self-esteem 為常見搭配，意為提升自尊；它與 gaining new skills 以 and 並列，都是志工服務的正面影響（positive impact）。\n❌ (B) diminishing 是「減少、削弱」，削弱自尊是負面結果，與 positive impact 矛盾。\n❌ (C) exploiting 是「剝削、利用」，不與 self-esteem 搭配表示正面效果。\n❌ (D) liberating 是「解放」，受詞通常是受束縛的人或地方，不說解放自尊。\n📚 出處：《Oxford Advanced Learner's Dictionary》boost 詞條"
   },
   {
    "n": 44,
@@ -585,7 +616,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "conserve",
     "confuse"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) convert 是「轉換」，句型為 convert A to/into B。convert ideas to actions 即「把想法化為行動」，正是成功的祕訣。\n❌ (A) converse 作動詞是「交談」，用法為 converse with someone，不能表示把 A 變成 B。\n❌ (C) conserve 是「保存、節約」，受詞多為能源或自然資源，也不接 A to B 的轉換結構。\n❌ (D) confuse 是「使困惑、混淆」，用法為 confuse A with B，語意與成功的祕訣不合。\n📚 出處：《Oxford Advanced Learner's Dictionary》convert 詞條"
   },
   {
    "n": 45,
@@ -598,7 +630,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "splash",
     "squeeze"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) squeeze 是「擠、榨」。wedges of lemon 是檸檬角，上桌後用手擠汁淋在烤魚上，動詞用 squeeze。\n❌ (A) spin 是「旋轉」，檸檬角不是用來在餐桌上旋轉的。\n❌ (B) spill 是「（不小心）灑出、溢出」，多指液體意外打翻，不是刻意調味的動作。\n❌ (C) splash 是「潑濺」，指液體飛濺，對象不會是切好的檸檬角。\n📚 出處：《Oxford Advanced Learner's Dictionary》squeeze 詞條"
   },
   {
    "n": 46,
@@ -611,7 +644,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "meddle",
     "upgrade"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) upgrade 是「升級、改善」。目的是改善服務（improve their service），所以採取措施升級銀行系統，前後語意一致。\n❌ (A) download 是「下載」，對象是檔案或軟體，國家不會下載整個銀行體系。\n❌ (B) hack 是「駭入」，屬破壞或非法侵入，與改善服務的目的矛盾。\n❌ (C) meddle 是「干預、插手」，帶負面意味，而且是不及物動詞，要接 in 或 with 才能帶受詞。\n📚 出處：《Oxford Advanced Learner's Dictionary》upgrade 詞條"
   },
   {
    "n": 47,
@@ -624,7 +658,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "reviewing",
     "revising"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) removing 是「移除」，句型為 remove A from B。腎臟製造尿液，並把血液中的廢物清除，符合腎臟的功能。\n❌ (B) renewing 是「更新、續期」，腎臟不會更新廢物。\n❌ (C) reviewing 是「複習、審查」，屬於人的思考活動，不能用來描述器官的作用。\n❌ (D) revising 是「修訂」，對象多為文章、計畫或意見，與廢物無關。\n📚 出處：《Oxford Advanced Learner's Dictionary》remove 詞條"
   },
   {
    "n": 48,
@@ -638,7 +673,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "A job as a vice president of his company."
    ],
    "psg": "Mary Rodas’s parents came to New York from El Salvador when she was four years old. Their neighbor, Donald Spector, owned a toy company. One day Donald gave Mary a new toy, and she said, “This is fun!” A few weeks later Donald gave her another toy, but she said, “I don’t like this toy. It doesn’t work.” Donald liked her honesty, and they became friends. For years Donald gave Mary new toys, and she gave him very good ideas about the toys.\nWhen Mary was thirteen years old, Donald showed her a new ball with a balloon inside it. Mary told him to fill the balloon with water, paint the ball crazy colors, and put beans in it to make it noisy. The company sold thousands of the balls. That Christmas Donald gave Mary an incredible gift. He made her a vice president of his toy company. Her job was to see if the new toys were fun, and she made $200,000 a year. In high school, she took a limousine from her school to her office in New York City. She worked for three or four hours a day at her job.\nToday Mary works at a college. She helps students make decisions about their careers.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 第二段寫道 “That Christmas Donald gave Mary an incredible gift. He made her a vice president of his toy company.”，所以聖誕禮物是在他的公司擔任副總裁的職位。\n❌ (A) 在球裡放豆子是 Mary 對新玩具提出的改良建議，目的是讓球發出聲響，不是聖誕禮物。\n❌ (B) 內含氣球的新球是 Donald 先前拿給 Mary 看、請她給意見的產品，不是聖誕禮物。\n❌ (C) 有兩處錯誤：職位是 vice president（副總裁），不是 president；公司是 Donald 原有的玩具公司，不是新公司。\n📚 出處：本題閱讀文章第二段"
   },
   {
    "n": 49,
@@ -652,7 +688,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "Straightforward."
    ],
    "psg": "Mary Rodas’s parents came to New York from El Salvador when she was four years old. Their neighbor, Donald Spector, owned a toy company. One day Donald gave Mary a new toy, and she said, “This is fun!” A few weeks later Donald gave her another toy, but she said, “I don’t like this toy. It doesn’t work.” Donald liked her honesty, and they became friends. For years Donald gave Mary new toys, and she gave him very good ideas about the toys.\nWhen Mary was thirteen years old, Donald showed her a new ball with a balloon inside it. Mary told him to fill the balloon with water, paint the ball crazy colors, and put beans in it to make it noisy. The company sold thousands of the balls. That Christmas Donald gave Mary an incredible gift. He made her a vice president of his toy company. Her job was to see if the new toys were fun, and she made $200,000 a year. In high school, she took a limousine from her school to her office in New York City. She worked for three or four hours a day at her job.\nToday Mary works at a college. She helps students make decisions about their careers.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) straightforward 是「坦率的、直接的」。Mary 小時候會直說 “I don’t like this toy. It doesn’t work.”，文中也寫 Donald liked her honesty，可見她誠實直率。\n❌ (A) crazy 在文中只用來形容球的顏色（crazy colors），不是形容 Mary 的個性。\n❌ (B) proud 是「驕傲的」，文章沒有任何描述顯示她自負。\n❌ (C) dishonest 是「不誠實的」，與文中的 honesty 正好相反。\n📚 出處：本題閱讀文章第一段"
   },
   {
    "n": 50,
@@ -666,7 +703,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipb002'] = {
     "Mary made decisions for her students about their future."
    ],
    "psg": "Mary Rodas’s parents came to New York from El Salvador when she was four years old. Their neighbor, Donald Spector, owned a toy company. One day Donald gave Mary a new toy, and she said, “This is fun!” A few weeks later Donald gave her another toy, but she said, “I don’t like this toy. It doesn’t work.” Donald liked her honesty, and they became friends. For years Donald gave Mary new toys, and she gave him very good ideas about the toys.\nWhen Mary was thirteen years old, Donald showed her a new ball with a balloon inside it. Mary told him to fill the balloon with water, paint the ball crazy colors, and put beans in it to make it noisy. The company sold thousands of the balls. That Christmas Donald gave Mary an incredible gift. He made her a vice president of his toy company. Her job was to see if the new toys were fun, and she made $200,000 a year. In high school, she took a limousine from her school to her office in New York City. She worked for three or four hours a day at her job.\nToday Mary works at a college. She helps students make decisions about their careers.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) a hit 是「大受歡迎的成功之作」。Mary 建議在氣球裡裝水、塗上鮮豔色彩並放入豆子，之後公司賣出數千顆（sold thousands of the balls），可見她的點子很成功。\n❌ (A) 文章說她四歲時全家從 El Salvador（薩爾瓦多）來到紐約，並不是在紐約出生。\n❌ (C) 文章提到她高中時搭禮車從學校到辦公室，每天工作三、四個小時，可見她有了工作後仍然上高中。\n❌ (D) 文章說她 helps students make decisions about their careers，是協助學生自己做決定，不是替學生做決定。\n📚 出處：本題閱讀文章第一段至第三段"
   }
  ]
 };
