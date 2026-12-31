@@ -26786,7 +26786,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "114 年第一次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 76,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -27401,7 +27401,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "111 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -27731,7 +27731,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "109 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -27851,7 +27851,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "108 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -88047,4 +88047,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "ebc040bfbf";
+window.APP_NOEXP_V = "ee5e9cbe77";
