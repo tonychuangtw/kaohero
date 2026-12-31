@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "病患從未有結核病史，而培養出之結核菌即為抗藥性菌株，稱為初發抗藥性"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：目前 MDR-TB 通報分類依傳染病防治法規，多重抗藥結核並非第三類法定傳染病之分類敘述（分類屬規範中之特定規定），故本項錯誤。\n❌ (A) MDR-TB 定義為同時對 isoniazid 與 rifampin 抗藥，敘述正確。\n❌ (B) XDR-TB 為對 isoniazid、rifampin、fluoroquinolone 及 amikacin 等二線藥抗藥，敘述正確。\n❌ (D) 未曾治療即培養出抗藥菌株稱初發抗藥性，敘述正確。\n📚 出處：結核病防治指引「MDR-TB 與 XDR-TB 定義」；傳染病防治法相關分類規定。"
+   "exp": "✅ (C) 多重抗藥性結核病列在第二類法定傳染病，要在 24 小時內通報；列在第三類的是一般結核病。把兩者混為一談，所以這項錯誤。\n❌ (A) 同時對 isoniazid 與 rifampin 抗藥，就是 MDR-TB 的定義，敘述正確。\n❌ (B) MDR-TB 再加上對 fluoroquinolone 與二線針劑（如 amikacin）抗藥，是 2020 年以前沿用的 XDR-TB 定義，敘述正確。世界衛生組織 2021 年起改以 fluoroquinolone 加上 bedaquiline 或 linezolid 來定義。\n❌ (D) 沒有結核病史就培養出抗藥菌株，表示一開始感染到的就是抗藥菌，稱為初發抗藥性，敘述正確。\n📚 出處：法定及新興傳染病個案報告單（115 年 4 月版）第二類傳染病欄；XDR-TB 定義沿革（PubMed 34107231）"
   },
   {
    "n": 63,

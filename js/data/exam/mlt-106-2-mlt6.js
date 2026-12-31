@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "motility test"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Bacillus anthracis與Bacillus cereus皆具卵磷脂酶（lecithinase），在egg yolk agar上皆呈陽性反應，故結果相同。\n❌ (A) B. anthracis在PEA上可生長，B. cereus通常受抑制或生長較差，結果不同。\n❌ (B) string of pearls反應為B. anthracis對 penicillin 之特殊反應，B. cereus不呈此反應。\n❌ (D) B. anthracis不具鞭毛無運動性，B. cereus具運動性，結果不同。\n📚 出處：臨床微生物學「Bacillus 屬鑑別試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bacillus 章節。"
+   "exp": "✅ (C) 兩種菌都會產生卵磷脂酶（lecithinase），在蛋黃培養基上菌落周圍出現混濁沉澱圈，結果相同，所以這項試驗分不出兩者。\n❌ (A) B. cereus 能在 PEA 培養基上生長，B. anthracis 受抑制，結果不同。\n❌ (B) 串珠反應是 B. anthracis 在低濃度 penicillin 下菌體腫大成串；B. cereus 多半對 penicillin 有抗藥性，不出現這個反應。\n❌ (D) B. anthracis 沒有運動性，B. cereus 有鞭毛、會運動，結果不同。\n📚 出處：臨床微生物學 Bacillus 屬的鑑別；B. anthracis 不溶血、不運動、對 penicillin 敏感（PubMed 27580326）"
   },
   {
    "n": 4,

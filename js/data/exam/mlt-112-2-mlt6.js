@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "皆具有尿素酶（urease）"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Pseudomonas fluorescens 與 Alcaligenes faecalis 皆為氧化酶（oxidase）陽性，為兩者共同特性。\n❌ (A) 兩者皆為非發酵菌，不能發酵葡萄糖。\n❌ (C) A. faecalis 可還原硝酸鹽，但 P. fluorescens 通常不還原硝酸鹽，故非皆能。\n❌ (D) A. faecalis 具尿素酶，P. fluorescens 通常不具尿素酶，非皆具。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Nonfermentative Gram-Negative Bacilli 章節；臨床微生物學「非發酵菌鑑定」。"
+   "exp": "✅ (B) 兩者都是氧化酶陽性的革蘭氏陰性桿菌，這是四項中唯一的共同點。\n❌ (A) 兩者都是非發酵菌。P. fluorescens 以氧化方式利用葡萄糖，A. faecalis 不分解葡萄糖，都不是發酵。\n❌ (C) A. faecalis 不還原硝酸鹽，但能還原亞硝酸鹽；P. fluorescens 多數菌株也不還原硝酸鹽，所以不能說「皆能」。\n❌ (D) A. faecalis 的尿素酶是陰性，不能說「皆具有」。\n📚 出處：臨床微生物學 非發酵性革蘭氏陰性桿菌的鑑定；A. faecalis 生化反應表（microbenotes）；P. fluorescens 菌株資料（BacDive 12852）"
   },
   {
    "n": 31,
