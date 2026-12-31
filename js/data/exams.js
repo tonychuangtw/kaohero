@@ -25151,7 +25151,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "109 年第一次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -26006,7 +26006,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "105 年第二次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -88047,4 +88047,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "1de62020b1";
+window.APP_NOEXP_V = "1bb48f8188";

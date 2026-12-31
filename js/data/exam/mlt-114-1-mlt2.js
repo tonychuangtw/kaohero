@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "唾液檢驗結果含有 A 及 H 物質"
    ],
    "a": 1,
-   "exp": "✅ (B) Reverse typing 見 A1 cells 1+、B cells 4+，血清有弱 anti-A1，符合 A2 亞型併 anti-A1；A2 紅血球 A 抗原數僅約數千至數萬，不會達百萬，故最不可能。\n❌ (A) A2 亞型之 A transferase 活性弱，酵素測試呈弱陽性屬合理。\n❌ (C) A2 亞型有部分個體產生 anti-A1，與 reverse typing 之 A1 cells 1+ 相符。\n❌ (D) A2 分泌型個體唾液含 A 及 H 物質，敘述合理。\n📚 出處：AABB Technical Manual ABO 亞型章節；A2 與 anti-A1、A antigen density。"
+   "exp": "✅ (B) A1 cells 1+、B cells 4+，表示血清除了 anti-B，還有較弱的 anti-A1，最常見於 A2 等 A 亞型。A2 紅血球的 A 抗原少得多：以抗體定量的研究，A1 平均每顆約 107 萬個，A2 只有約 21 萬個。每顆「百萬之多」是 A1 紅血球的數量，與本題反應型不符，所以最不可能。\n❌ (A) A2 亞型的 A 轉移酶活性比 A1 弱，血清酵素測試呈弱陽性是合理的結果。\n❌ (C) 部分 A2 個體會產生 anti-A1，能與 A1 cells 反應，正好可以解釋 A1 cells 1+。\n❌ (D) A2 若為分泌型，唾液中會有 A 與 H 物質，這種結果有可能出現。\n📚 出處：紅血球 A 抗原數定量研究（PubMed 1776244）；AABB《Technical Manual》ABO 亞型"
   },
   {
    "n": 65,

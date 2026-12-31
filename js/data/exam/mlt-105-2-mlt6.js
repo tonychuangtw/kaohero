@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "TCBS藍綠或黃色菌落"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Vibrio vulnificus 為嗜鹽性弧菌，具嗜鹽性，需 NaCl 才能生長，在 0% NaCl 環境無法生長（0% NaCl 不生長），故「0% NaCl 生長良好」敘述錯誤。\n❌ (A) 革蘭氏陰性為正確敘述。\n❌ (B) 細胞色素氧化酶陽性為弧菌屬共通特性，正確。\n❌ (D) 在 TCBS 上可發酵蔗糖呈黃色菌落（部分描述藍綠或黃色），為正確敘述。\n📚 出處：臨床微生物學「Vibrio vulnificus 鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
+   "exp": "✅ (C) 此敘述錯誤，故為正解。Vibrio vulnificus（創傷弧菌）是棲息在河口與海水的嗜鹽菌，培養基要有氯化鈉才長得好，在 0% NaCl 中不會生長良好。這也是它與霍亂弧菌的區別，後者在不加鹽的培養基仍能生長。\n❌ (A) 敘述正確。弧菌屬是革蘭氏陰性桿菌，外形常呈彎曲狀。\n❌ (B) 敘述正確。創傷弧菌的細胞色素氧化酶為陽性，可與腸內菌科區分。\n❌ (D) 敘述正確。TCBS 上的顏色取決於能否發酵蔗糖：多數菌株不發酵，呈藍綠色；少數菌株可發酵，呈黃色。\n📚 出處：創傷弧菌研究（PubMed 12791145）；Mahon & Lehman《Textbook of Diagnostic Microbiology》Vibrio 章"
   },
   {
    "n": 28,
@@ -855,7 +855,11 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "90"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：依 CLSI M27 指引，fluconazole 對 Candida spp. 的 MIC 判讀，是以抑制 80% 菌生長的濃度為依據（不同於其他 azole 的 50%）。\n❌ (A) 50% 為 itraconazole、voriconazole 等其他 azole 類的判讀標準。\n❌ (B) 70% 非 CLSI 所定標準。\n❌ (D) 90% 通常用於 amphotericin B 的 MIC 判讀。\n📚 出處：CLSI M27 指引「Fluconazole MIC 判讀標準」；臨床微生物學「抗黴菌藥物感受性試驗」章節。"
+   "note": "⚠ 官方公布答案是 (C) 80%，這是早期 M27-A 版本的判讀標準。\nM27-A 規定 fluconazole 在 48 小時判讀，以生長減少 80% 的最低濃度為 MIC。之後的 M27-A3 已改為與對照組相比明顯減少、約 50% 以上，並可在 24 小時判讀，所以依較新的標準應是 (A) 50%。\n考生怎麼辦：遇到本題依公布答案選 (C)；新的考題若註明 M27-A3 以後的版本，要選約 50%。",
+   "ref": [],
+   "checked": "2027-01-01",
+   "basis": "研究",
+   "src": "M27-A 的 80% 判讀：https://pmc.ncbi.nlm.nih.gov/articles/PMC105467/ ；M27-A3 的 50% 以上抑制：https://pmc.ncbi.nlm.nih.gov/articles/PMC3067722/"
   },
   {
    "n": 61,

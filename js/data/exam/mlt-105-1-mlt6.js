@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
     "Prevotella intermedia"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Prevotella intermedia 對 vancomycin（5 µg）及 kanamycin（1 mg）具抗性、對 colistin（10 µg）敏感，符合題述抗生素圖譜（vancomycin 抗性、colistin 敏感）。\n❌ (A) Bilophila wadsworthia 通常對 vancomycin 敏感、對 colistin 具抗性，圖譜不符。\n❌ (B) Bacteroides ovatus 對 kanamycin 抗性但對 vancomycin 亦為抗性、colistin 抗性，圖譜不完全符合。\n❌ (C) Porphyromonas gingivalis 對 colistin 通常具抗性、vancomycin 抗性，圖譜不符。\n📚 出處：臨床微生物學厭氧革蘭氏陰性桿菌鑑定；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antibiotic Disk Patterns 節。"
+   "exp": "✅ (D) Prevotella 對 kanamycin（1 mg）與 vancomycin（5 µg）都有抗性，所以能在含這兩種藥的培養基上選擇分離；P. intermedia 對 colistin（10 µg）敏感，三項都符合題目。\n❌ (A) Bilophila wadsworthia 也是 vancomycin 抗、colistin 敏感，但研究中它對 kanamycin 有的菌株敏感、有的抗，不如 (D) 吻合。\n❌ (B) Bacteroides ovatus 屬 B. fragilis group，對 kanamycin、vancomycin、colistin 三者都有抗性，與「colistin 敏感」不符。\n❌ (C) Porphyromonas gingivalis 對 vancomycin 敏感，與「可抗 vancomycin」不符，這是它與 Prevotella 的重要區別。\n📚 出處：Dalynn PA55、DK15 產品說明（厭氧菌選擇培養基與鑑別紙錠）；Bilophila 紙錠結果見 PMC1233901"
   },
   {
    "n": 46,

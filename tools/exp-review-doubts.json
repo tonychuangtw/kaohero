@@ -3009,19 +3009,6 @@
   "checkedwhy": "查過期刊與教科書檢索「apically displaced flap full-thickness dehiscence fenestration Carranza」與官方答案檔、更正檔，沒有找到能直接引用的句子"
  },
  {
-  "pid": "mlt-109-1-mlt3",
-  "n": 30,
-  "cat": "正解存疑",
-  "sev": "重",
-  "wrong": "檢測先天胺基酸代謝異常不宜長時間禁食，因禁食會改變胺基酸濃度並可能誘發代謝危機，應在正常進食狀態採檢。",
-  "why": "臨床生化教科書（如 Bishop 胺基酸分析的檢體處理）建議血漿胺基酸應在禁食至少6～8小時後採血，以避免飲食吸收之胺基酸干擾，並用heparin抗凝、盡速分離血漿及去蛋白。依此禁食是建議步驟，A 並非不適宜；「應在正常進食狀態採檢」與此相反。只有嬰幼兒或急性期不宜長時間禁食時 A 才說得通，但題幹未限定。",
-  "exp": "",
-  "judge": null,
-  "bad": null,
-  "checked": "2026-12-25",
-  "checkedwhy": "查過檢索「plasma amino acids fasting sample collection guideline」與官方答案檔、更正檔，沒有找到能直接引用的句子"
- },
- {
   "pid": "mlt-109-1-mlt2",
   "n": 45,
   "cat": "出處",
@@ -4200,19 +4187,6 @@
    }
   ],
   "bad": null
- },
- {
-  "pid": "mlt-105-2-mlt6",
-  "n": 60,
-  "cat": "正解存疑",
-  "sev": "重",
-  "wrong": "fluconazole 對 Candida spp. 的 MIC 判讀，是以抑制 80% 菌生長的濃度為依據（不同於其他 azole 的 50%）。",
-  "why": "CLSI M27 的微量液體稀釋法（M27-A2、A3 起）對 fluconazole 與其他 azole 一樣，都以相較生長對照明顯減少（約 50%）為判讀終點，選項 A 才符合；80% 是早期版本及大量（試管）稀釋法的 azole 判讀方式，題目未指明方法，故 C 可能依此而來。另外，「fluconazole 80%、其他 azole 50%」的區分並不存在；amphotericin B 是以完全抑制（100%）判讀，並非詳解所寫的 90%。",
-  "exp": "",
-  "judge": null,
-  "bad": null,
-  "checked": "2026-12-25",
-  "checkedwhy": "查過檢索「CLSI M27 fluconazole Candida MIC endpoint 50% inhibition」、PMC3294908與官方答案檔、更正檔，沒有找到能直接引用的句子"
  },
  {
   "pid": "nur-105-2-nur5",
@@ -8200,36 +8174,6 @@
   }
  },
  {
-  "pid": "mlt-114-1-mlt1",
-  "n": 32,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "膽囊內含膽汁（液體），與周邊肝臟組織的阻抗差不大，不像肝臟與腎臟間有明顯差異，故「膽囊阻抗大於肝臟」的敘述錯誤。",
-  "why": "說反了。膽汁是接近水的液體，密度與音速都低於肝實質，阻抗明顯較低；肝與腎同為軟組織，阻抗（約 1.65 與 1.62 MRayl）反而很接近。選項 B 錯在膽囊阻抗小於肝臟。",
-  "exp": "✅ (B) 音波阻抗＝介質密度×傳導速度，阻抗差異越大反射越強。膽囊內含膽汁（接近水的液體），密度與音速都低於肝臟實質，故膽囊的音波阻抗小於肝臟，「膽囊阻抗大於肝臟」的敘述錯誤。\n❌ (A) 音波阻抗定義即介質密度與音速之乘積，敘述正確。\n❌ (C) 肝臟的音波阻抗略大於腎臟，兩者同為軟組織、差距不大，敘述正確。\n❌ (D) 回音強弱取決於界面兩側介質阻抗差，敘述正確。\n📚 出處：臨床生理學與病理學－超音波原理，音波阻抗之定義與組織反射特性",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說膽囊與肝臟阻抗差不大、肝與腎間有明顯差異，錯；肝腎同為軟組織，阻抗只略有差距，膽汁近似水，阻抗低於肝臟，這才是(B)錯誤的理由。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說膽囊與肝臟阻抗差不大、肝腎間才有明顯差異，說反了；膽汁近似水，阻抗低於肝臟，肝腎同為軟組織、阻抗只差一點。甲說肝臟音速高於腎臟也不可靠，兩者音速相近。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "膽汁（膽囊）的密度、音速與音波阻抗是否都低於肝臟，或只是相差不大",
-   "why": "查到的組織聲學資料只有肝、腎等數值，沒有找到直接列出膽汁密度、音速或阻抗並可與肝臟比較的可靠來源，無法判定。",
-   "src": []
-  }
- },
- {
   "pid": "pt-114-1-pt3",
   "n": 30,
   "cat": "錯選項理由",
@@ -8436,36 +8380,6 @@
    "pick": "none",
    "point": "劈擊法的動作是前臂旋前旋後加手腕橈尺側偏移，還是手腕屈伸",
    "why": "開到的教科書章節寫到前臂旋前旋後，偏向甲，但沒有提到手腕橈尺側偏移，甲的說法只證實一部分。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-114-1-mlt2",
-  "n": 64,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "A2 紅血球 A 抗原數僅約數千至數萬，不會達百萬",
-  "why": "血庫學教科書的數值：成人 A1 紅血球約 81 萬～117 萬個 A 抗原，A2 約 24 萬～29 萬個。數千至數萬低估了約一個數量級，那是更弱亞型的範圍。",
-  "exp": "✅ (B) Reverse typing 見 A1 cells 1+、B cells 4+，血清有弱 anti-A1，符合 A2 亞型併 anti-A1；A2 紅血球 A 抗原數每顆約 24～29 萬，百萬之多是 A1 紅血球（約 81～117 萬）的數量，故最不可能。\n❌ (A) A2 亞型之 A transferase 活性弱，酵素測試呈弱陽性屬合理。\n❌ (C) A2 亞型有部分個體產生 anti-A1，與 reverse typing 之 A1 cells 1+ 相符。\n❌ (D) A2 分泌型個體唾液含 A 及 H 物質，敘述合理。\n📚 出處：AABB Technical Manual ABO 亞型章節；A2 與 anti-A1、A antigen density。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(B)稱 A2 紅血球 A 抗原僅數千至數萬；一般數據為每顆約 24～29 萬，A1 約 81～117 萬。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說 A2 紅血球 A 抗原僅數千至數萬是錯的；A2 每顆約 24～29 萬，A1 約 81～117 萬。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "A2 紅血球每顆 A 抗原數是約 24～29 萬，還是數千至數萬",
-   "why": "多倫多大學教材寫 A2 為 1-4 x 10^5、A1 為 8-12 x 10^5，乙的數千至數萬明顯偏低；但甲的 24～29 萬與 81～117 萬只在搜尋摘要看到，ARUP 講義兩次都開不起來，無法逐字證明。另有學校教材寫 A2 為 50 萬、A1 為 200 萬，各來源數字不一。",
    "src": []
   }
  },
@@ -12820,36 +12734,6 @@
   }
  },
  {
-  "pid": "mlt-111-2-mlt5",
-  "n": 63,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "為避免交叉污染，正確順序應為陰性品管、陽性品管、最後才加病人檢體；先加病人檢體會增加污染風險，此敘述最不適當。",
-  "why": "陽性品管含高量標的核酸，若在病人檢體之前加，反而會把核酸帶進病人檢體造成偽陽性。陰性品管的用途是監測加樣過程的污染，應放在最後加才能反映前面各步驟是否污染；選項A把陰性品管放最先，目的又寫成避免陰性品管被污染，才是不適當之處。",
-  "exp": "✅ (A) 陰性品管的目的在於監測整個加樣過程有無污染，應放在最後加（病人檢體、陽性品管、陰性品管），才能反映前面步驟是否發生污染；最先加陰性品管以避免它被污染，會失去監測作用，此敘述最不適當。\n❌ (B) 濾網吸管尖可阻擋氣膠，防止微量吸管及核酸污染，正確。\n❌ (C) 10% 漂白水可破壞殘留核酸、去污染工作檯面，正確。\n❌ (D) 以棉棒沾無菌水擦拭表面做 wipe test，可偵測核酸污染，正確。\n📚 出處：分子檢驗實驗室污染防制與品管作業（核酸去污染與檢體添加順序）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說正確順序是陰性品管、陽性品管、最後病人檢體；陰性品管應最後加才能監測加樣過程的污染，且陽性品管先於病人檢體會增加污染風險。選項 A 也不是先加病人檢體。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說正確順序是陰性品管、陽性品管、最後才加病人檢體；陽性品管先於病人檢體加入反而增加病人檢體被污染的風險，應先加病人檢體，陰性品管放最後以監測全程污染。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "陰性品管應最後加，還是應先加陰性、陽性品管再加病人檢體",
-   "why": "找不到可收的來源直接寫明陰性品管、病人檢體、陽性品管三者的加樣順序；只有部落格說陰性對照最後加，Roche 說明書則說陽性對照最後加，說法不一。",
-   "src": []
-  }
- },
- {
   "pid": "pt-112-1-pt4",
   "n": 77,
   "cat": "錯選項理由",
@@ -13353,42 +13237,6 @@
      "url": "https://www.dcsh.tp.edu.tw/wp-content/uploads/國人膳食營養素說明書.pdf",
      "type": "gov",
      "quote": "因此將 1 歲以下嬰兒之年齡分層，修訂為 0-6 月及 7-12 月兩個年齡層。"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-111-2-mlt2",
-  "n": 65,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "屬抗體本身的特性，不會造成 A 型病人與 A 型血袋交叉試驗不合",
-  "why": "劑量效應其實可以造成抗體篩檢陰性而交叉試驗不合：篩檢細胞為異型合子、血袋紅血球為同型合子時即會發生。它在本題機會最低，是因為篩檢細胞通常選用主要抗原為同型合子者，有劑量效應的抗體多半在篩檢時就會被測出。",
-  "exp": "✅ (D) Dosage effect 是指抗體與帶有雙套（homozygous）抗原的紅血球反應較強、與單套（heterozygous）反應弱或不反應。抗體篩檢細胞通常選用主要抗原為雙套者，有劑量效應的抗體多半在篩檢時即可測出；病人抗體篩檢已呈陰性，相較其他選項最不可能以此解釋（僅在篩檢細胞為單套、血袋紅血球為雙套時才可能發生）。\n❌ (A) 血袋紅血球若有多重凝集素（polyagglutination）抗原陽性，可與病人血清中相應抗體反應造成交叉不合。\n❌ (B) 血袋標示血型與實際血型不符（如標 A 實為 B）確實會造成交叉試驗不合。\n❌ (C) 病人若曾被動輸入 anti-A 或 anti-B（如輸血漿、IVIG），可與 A 型血袋紅血球反應而不合。\n📚 出處：AABB Technical Manual，Crossmatch 與抗體篩檢章節；抗體篩檢陰性而交叉試驗不合之原因與 dosage effect。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說劑量效應不會造成交叉試驗不合錯；若篩檢細胞為單套、血袋紅血球為雙套，弱抗體可篩檢陰性而交叉不合，只是相對較不可能。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱劑量效應不會造成交叉試驗不合，錯；篩檢細胞為單套、血袋紅血球為雙套時，可出現篩檢陰性而交叉不合，只是相對少見。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "劑量效應是否完全不會造成交叉試驗不合，或僅在篩檢細胞為單套、血袋為雙套時才可能發生",
-   "why": "英國輸血指引只寫到篩檢細胞應含同型合子表現、因此抗體篩檢比交叉試驗敏感，方向上支持乙。但查不到直接寫明「篩檢陰性時劑量效應能否造成交叉不合」的來源，只能間接推論。",
-   "src": [
-    {
-     "url": "https://www.thebloodproject.com/wp-content/uploads/2022/07/ANTIBODY_SCREEN_GUIDELINES.pdf",
-     "type": "guideline",
-     "quote": "Homozygous antigen expression on screening cells compared with variable antigen expression of donor cells"
     }
    ]
   }
@@ -16694,36 +16542,6 @@
  },
  {
   "pid": "mlt-110-1-mlt5",
-  "n": 22,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "關節液濃度約為血漿的60～70%，仍屬相近。",
-  "why": "60～70% 是腦脊髓液葡萄糖對血漿的比例。正常關節液葡萄糖與空腹血漿幾乎相等，兩者差距通常小於 10 mg/dL，差距變大才提示發炎或感染。",
-  "exp": "✅ (B) 正常關節液來自血漿超過濾，纖維蛋白原等大分子凝血蛋白不易通過滑膜，故含量遠低於血漿（關節液不易凝固）。\n❌ (A) 玻尿酸由滑膜B細胞分泌，關節液中濃度反而高於血漿。\n❌ (C) 尿酸為小分子代謝物，關節液與血漿濃度相當。\n❌ (D) 葡萄糖為小分子，可進出滑膜，正常關節液濃度與空腹血漿相近，差距通常小於10 mg/dL。\n📚 出處：臨床鏡檢學體液檢驗（關節液組成與血漿比較）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱正常關節液葡萄糖約為血漿的60～70%，那是腦脊髓液的比例；正常關節液葡萄糖與空腹血漿相近，差距通常小於10 mg/dL。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說關節液葡萄糖約為血漿的60～70%，那是腦脊髓液的比例；正常關節液葡萄糖與空腹血漿相近，差距通常小於10 mg/dL。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "正常關節液葡萄糖與血漿差距小於 10 mg/dL，還是約為血漿的 60～70%",
-   "why": "PMC 綜述寫空腹時兩者相當、差距 ≤ 0.6 mmol/L，方向偏向甲。但直接寫出 10 mg/dL 的頁面沒能打開確認，也沒找到直接寫 60～70% 的可靠來源，所以不判。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-110-1-mlt5",
   "n": 47,
   "cat": "正解理由",
   "sev": "輕",
@@ -19444,36 +19262,6 @@
   }
  },
  {
-  "pid": "mlt-108-2-mlt2",
-  "n": 69,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "正常骨髓紅系細胞比例最高。",
-  "why": "正常成人骨髓M:E ratio約2～4:1，整體以顆粒球系為多，不是紅系最高；正解成立是因為單一階段比較時polychromatic normoblast約占兩成，高於segmented neutrophil。另外分節核嗜中性球在骨髓有大量儲存池，說它主要存在周邊血也不對。",
-  "exp": "✅ (C) 四個選項中以 polychromatic normoblast（正染性／多染性紅血球母細胞）在正常成人骨髓所占比例最高，約占有核細胞兩成，是紅系前驅細胞中最多的一個階段；但就整個細胞系而言，骨髓仍以顆粒球系多於紅系（M:E ratio 約 2～4:1）。\n❌ (A) Blast（芽球）在正常骨髓中比例極低（<5%）。\n❌ (B) Stem cell（造血幹細胞）數量極少，無法以常規計數呈現。\n❌ (D) Segmented form neutrophil 在骨髓中有儲存池，但單一階段所占比例通常低於 polychromatic normoblast。\n📚 出處：Wintrobe's Clinical Hematology 骨髓細胞組成章節；正常骨髓各階段細胞分類計數。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說正常骨髓紅系細胞比例最高；正常骨髓M:E比約2～4:1，顆粒球系多於紅系，polychromatic normoblast只是四個選項中最高。"
-   },
-   {
-    "old": "err",
-    "new": "err",
-    "src": "core",
-    "why": "甲稱正常骨髓紅系細胞比例最高、分葉核嗜中性球主要在周邊血；正常骨髓以顆粒球系多於紅系（M:E約2～4:1），且骨髓有大量嗜中性球儲存池，乙此部分正確。但兩份都把polychromatic normoblast譯為「正染性／多染性」，正染性是orthochromatic，屬另一階段，應只寫多染性。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "多染性紅血球母細胞與分葉嗜中性球在骨髓的比例、M:E 比",
-   "why": "搜尋摘要中的捐髓者研究大致支持乙的兩成，但 M:E 中位數 1.6 與乙的 2～4:1 不同，且未開頁核對原文；兩份又都把 polychromatic 寫成「正染性」，正染性應是 orthochromatic。",
-   "src": []
-  }
- },
- {
   "pid": "ot-109-1-ot4",
   "n": 45,
   "cat": "錯選項理由",
@@ -21578,36 +21366,6 @@
    "pick": "none",
    "point": "藍色血藍素是溶在血淋巴中，還是在阿米巴樣細胞內",
    "why": "開得到的頁面只寫鱟血因含銅的血藍素而呈藍色，沒有直接寫血藍素不在細胞內。寫到血漿位置的論文頁面打不開，無法確認原文。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-108-1-mlt6",
-  "n": 45,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "Porphyromonas spp. 的選擇性培養基為 KVLB（kanamycin-vancomycin laked blood agar），但此配對中真正問題在於 Porphyromonas 更常以 laked blood 加 kanamycin、vancomycin 培養，本題配對錯誤在 KVLB 主要用於 Bacteroides；Porphyromonas 需另加 blood 培養基，故選項 C 錯誤。",
-  "why": "KVLB 含 kanamycin 與 vancomycin，Porphyromonas spp. 對 vancomycin 敏感（臨床上以 vancomycin 5 µg 紙錠敏感作為與 Prevotella、Bacteroides 區別的特徵），在 KVLB 上會被抑制而長不出來，所以此配對才錯；原句卻先寫「Porphyromonas 的選擇性培養基為 KVLB」再自相矛盾，等於教錯抑制原理。",
-  "exp": "✅ (C) 說明：KVLB（kanamycin-vancomycin laked blood agar）含有 vancomycin，而 Porphyromonas spp. 對 vancomycin 敏感（vancomycin 5 µg 紙錠呈敏感，為其與 Prevotella、Bacteroides 區別的特徵），會被此培養基抑制，故 KVLB 並非 Porphyromonas 的選擇性培養基；KVLB 主要用於分離對 vancomycin 具抗性的革蘭氏陰性厭氧桿菌（Prevotella、Bacteroides 等），此配對錯誤。\n❌ (A) Clostridium difficile 使用 CCFA（cycloserine-cefoxitin-fructose agar）為標準選擇性培養基，配對正確。\n❌ (B) Bacteroides fragilis group 使用 BBE（Bacteroides bile esculin agar）可選擇性分離，配對正確。\n❌ (D) Clostridium perfringens 可使用 LD-egg yolk（lactose-egg yolk）培養基觀察卵磷脂酶反應，配對正確。\n📚 出處：臨床微生物學「厭氧菌培養基」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture 章。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "err",
-    "src": "core",
-    "why": "乙的(C)理由錯且自相矛盾：先說 Porphyromonas 的選擇性培養基就是 KVLB，又說配對錯；正確是 Porphyromonas 對 vancomycin 敏感，會被 KVLB 抑制，甲的(C)理由正確。但甲、乙的(D)都把 LD 寫成 lactose，LD 應為 Lombard-Dowell，兩份同錯。"
-   },
-   {
-    "old": "err",
-    "new": "err",
-    "src": "core",
-    "why": "甲先說 Porphyromonas 的選擇性培養基為 KVLB、又說以 laked blood 加 kanamycin、vancomycin 培養，與正解矛盾；正確是 Porphyromonas 對 vancomycin 敏感，會被 KVLB 抑制，乙的 C 選項理由正確。但甲、乙都把 LD-egg yolk 的 LD 寫成 lactose，正確是 Lombard-Dowell，此句兩份同錯。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "KVLB 不適合 Porphyromonas 的原因，以及 vancomycin 5 µg 紙錠呈敏感",
-   "why": "Hardy 的 LKV 說明書寫 vancomycin 會抑制 Porphyromonas，支持乙的主要說法。但乙另寫的 5 µg 紙錠敏感，沒有查到可確認的原文，依規則填 none。",
    "src": []
   }
  },
@@ -24939,36 +24697,6 @@
   }
  },
  {
-  "pid": "mlt-106-1-mlt6",
-  "n": 53,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "而非 1.5 × 10^9 CFU/ml（此為 0.5 McFarland 濁度標準之菌液濃度）",
-  "why": "0.5 McFarland 濁度標準相當於約 1.5 × 10^8 CFU/ml，不是 1.5 × 10^9 CFU/ml；此菌液再稀釋後，最終接種濃度才約為 5 × 10^5 CFU/ml。",
-  "exp": "✅ (B) 說明：broth macrodilution 最終接種菌量應約為 5 × 10^5 CFU/ml（標準化 inoculum）；0.5 McFarland 濁度標準之菌液約為 1.5 × 10^8 CFU/ml，須再稀釋後使用，故 1.5 × 10^9 CFU/ml 之敘述錯誤。\n❌ (A) 說明：接種原調製後應在 30 分鐘內完成接種，以免菌數變動，敘述正確。\n❌ (C) 說明：一般於 35℃ 培養 18～24 小時後判讀結果，敘述正確。\n❌ (D) 說明：能抑制細菌生長（肉眼看無混濁）之最低抗生素濃度即為 MIC，敘述正確。\n📚 出處：CLSI M07-A 系列文件「肉湯稀釋法測定 MIC 之接種菌量與判讀」；臨床微生物學課本「MIC 測定方法」。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲說 1.5 × 10^9 CFU/ml 是 0.5 McFarland 的菌液濃度錯誤；0.5 McFarland 約為 1.5 × 10^8 CFU/ml。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱 1.5 × 10^9 CFU/ml 是 0.5 McFarland 的菌液濃度；0.5 McFarland 約為 1.5 × 10^8 CFU/ml。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "0.5 McFarland 的菌液濃度是 1.5 × 10^8 還是 1.5 × 10^9 CFU/ml",
-   "why": "查到的資料都指向約 1～2 × 10^8 CFU/ml，傾向甲；但直接寫 1.5 × 10^8 的只有機構不明的實驗室網頁等不合格來源，合格來源的原文沒能確認。",
-   "src": []
-  }
- },
- {
   "pid": "pt-106-1-pt3",
   "n": 43,
   "cat": "錯選項理由",
@@ -25654,36 +25382,6 @@
   }
  },
  {
-  "pid": "mlt-105-2-mlt1",
-  "n": 7,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "5 cm/sec並非腦波標準走紙速度（5 mm/sec為心電圖標準）。",
-  "why": "心電圖標準走紙速度是25 mm/sec，不是5 mm/sec。另外3 cm/sec時每頁約30公分只有10秒；每頁30秒是睡眠檢查10 mm/sec的設定。",
-  "exp": "✅ (B) 一般腦波紀錄紙的標準輸送速度為每秒3公分（3 cm/sec，即30 mm/sec），以每頁約30公分計為每頁10秒，方便判讀腦波頻率與波幅。\n❌ (A) 1 cm/sec太慢，無法清楚顯示腦波波形與頻率。\n❌ (C) 5 cm/sec並非腦波標準走紙速度（心電圖標準則為25 mm/sec，即2.5 cm/sec）。\n❌ (D) 10 cm/sec過快，會浪費紀錄紙且非標準設定。\n📚 出處：臨床生理學與病理學－腦波檢查，腦波紀錄標準走紙速度與時間常數設定",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲說心電圖標準走紙為5 mm/sec，錯，應為25 mm/sec；又說3 cm/sec換算每頁30秒，以一般約30公分的頁寬應為每頁10秒。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱3 cm/sec換算每頁30秒，且稱5 mm/sec為心電圖標準，皆錯；每頁約30公分應為10秒，心電圖標準走紙為25 mm/sec。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "腦波每頁是10秒還是30秒；心電圖標準走紙速度是25 mm/sec還是5 mm/sec",
-   "why": "ABRET腦波檢查室標準寫30 mm/sec或每頁10秒，支持甲的第一個爭點；但心電圖25 mm/sec沒有打開可用來源核對到原句（FAA文件403、另一頁404），兩個爭點未全部有來源，故不判。",
-   "src": []
-  }
- },
- {
   "pid": "mlt-105-2-mlt3",
   "n": 1,
   "cat": "正解理由",
@@ -26055,36 +25753,6 @@
    "pick": "none",
    "point": "用椅背圈套、身體前彎減壓時，肩肘肌力需達 Good 還是 Fair+",
    "why": "查到的脊髓損傷資料只提到可用圈套前傾減壓，沒有找到寫明所需徒手肌力等級的可靠來源。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-105-2-mlt6",
-  "n": 27,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "在 TCBS 上可發酵蔗糖呈黃色菌落（部分描述藍綠或黃色），為正確敘述。",
-  "why": "V. vulnificus 多數菌株（約 85%）不發酵蔗糖，TCBS 上主要呈藍綠色菌落，僅少數菌株發酵蔗糖呈黃色；現有寫法把主要表現寫反，會與 V. cholerae、V. alginolyticus 混淆。",
-  "exp": "✅ (C) 說明：Vibrio vulnificus 為嗜鹽性弧菌，具嗜鹽性，需 NaCl 才能生長，在 0% NaCl 環境無法生長（0% NaCl 不生長），故「0% NaCl 生長良好」敘述錯誤。\n❌ (A) 革蘭氏陰性為正確敘述。\n❌ (B) 細胞色素氧化酶陽性為弧菌屬共通特性，正確。\n❌ (D) 多數菌株不發酵蔗糖，在 TCBS 上呈藍綠色菌落，少數菌株可發酵蔗糖而呈黃色菌落，故為正確敘述。\n📚 出處：臨床微生物學「Vibrio vulnificus 鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙(D)把 V. vulnificus 說成可發酵蔗糖呈黃色菌落；實際上多數菌株不發酵蔗糖，TCBS 上呈藍綠色，僅少數菌株呈黃色。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把 V. vulnificus 說成在 TCBS 上發酵蔗糖呈黃色；實際多數菌株不發酵蔗糖，呈藍綠色，僅少數菌株呈黃色。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "V. vulnificus 在 TCBS 上多數為藍綠色（不發酵蔗糖）、少數為黃色，或一般發酵蔗糖呈黃色",
-   "why": "這題的搜尋被工具拒絕，沒有開到任何來源頁，無法查證，故不判。",
    "src": []
   }
  },
@@ -26931,36 +26599,6 @@
      "ok": "頁面裡找不到那句"
     }
    ]
-  }
- },
- {
-  "pid": "mlt-105-1-mlt6",
-  "n": 45,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "Porphyromonas gingivalis 對 colistin 通常具抗性、vancomycin 抗性，圖譜不符。",
-  "why": "厭氧菌特殊效價紙錠圖譜中，Porphyromonas spp. 的典型反應是 kanamycin（1 mg）抗性、vancomycin（5 µg）敏感、colistin（10 µg）抗性；對 vancomycin 敏感正是 Porphyromonas 與 Prevotella 的關鍵區別。詳解寫成 vancomycin 抗性會讓考生記錯此鑑別點。",
-  "exp": "✅ (D) 說明：Prevotella intermedia 對 vancomycin（5 µg）及 kanamycin（1 mg）具抗性、對 colistin（10 µg）敏感，符合題述抗生素圖譜（vancomycin 抗性、colistin 敏感）。\n❌ (A) Bilophila wadsworthia 通常對 vancomycin 敏感、對 colistin 具抗性，圖譜不符。\n❌ (B) Bacteroides ovatus 對 kanamycin 抗性但對 vancomycin 亦為抗性、colistin 抗性，圖譜不完全符合。\n❌ (C) Porphyromonas gingivalis 對 vancomycin 敏感、對 kanamycin 與 colistin 抗性，圖譜不符。\n📚 出處：臨床微生物學厭氧革蘭氏陰性桿菌鑑定；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antibiotic Disk Patterns 節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "err",
-    "src": "lit",
-    "why": "甲(C)說P. gingivalis對vancomycin抗性是錯的，該菌對vancomycin敏感、對kanamycin與colistin抗性，乙(C)正確。但兩份(A)都錯：Bilophila wadsworthia應為vancomycin抗性、kanamycin敏感、colistin敏感，不是vancomycin敏感、colistin抗性。"
-   },
-   {
-    "old": "err",
-    "new": "err",
-    "src": "core",
-    "why": "乙稱 P. gingivalis 對 vancomycin 抗性，錯；Porphyromonas 對 5 µg vancomycin 敏感、對 colistin 抗性，甲此句正確。另兩份共同的「Bilophila 對 vancomycin 敏感、對 colistin 抗性」也錯，正確是 vancomycin 抗性、kanamycin 與 colistin 敏感。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "Porphyromonas gingivalis 對 vancomycin 是敏感還是抗性",
-   "why": "搜尋結果顯示 Porphyromonas 對 vancomycin 敏感，這點甲較符合。但兩份都寫 Bilophila wadsworthia 對 vancomycin 敏感、對 colistin 抗性，而 PMC1233901 的表列為 vancomycin 抗性、colistin 敏感，兩份都有錯。",
-   "src": []
   }
  },
  {

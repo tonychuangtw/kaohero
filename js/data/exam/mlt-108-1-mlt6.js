@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
     "Clostridium perfringens－LD-egg yolk"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Porphyromonas spp. 的選擇性培養基為 KVLB（kanamycin-vancomycin laked blood agar），但此配對中真正問題在於 Porphyromonas 更常以 laked blood 加 kanamycin、vancomycin 培養，本題配對錯誤在 KVLB 主要用於 Bacteroides；Porphyromonas 需另加 blood 培養基，故選項 C 錯誤。\n❌ (A) Clostridium difficile 使用 CCFA（cycloserine-cefoxitin-fructose agar）為標準選擇性培養基，配對正確。\n❌ (B) Bacteroides fragilis group 使用 BBE（Bacteroides bile esculin agar）可選擇性分離，配對正確。\n❌ (D) Clostridium perfringens 可使用 LD-egg yolk（lactose-egg yolk）培養基觀察卵磷脂酶反應，配對正確。\n📚 出處：臨床微生物學「厭氧菌培養基」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture 章。"
+   "exp": "✅ (C) 此配對錯誤，故為正解。KVLB 含 kanamycin 與 vancomycin，用來選擇分離 Bacteroides 與 Prevotella。Porphyromonas 一般對 vancomycin 敏感，會被抑制而長不出來，不適合用 KVLB 分離。\n❌ (A) 配對正確。CCFA 含 cycloserine 與 cefoxitin，可抑制多數腸道菌，用來選擇分離 Clostridium difficile。\n❌ (B) 配對正確。BBE 含膽汁與七葉苷，B. fragilis group 耐膽汁又能水解七葉苷，菌落周圍會變黑。\n❌ (D) 配對正確。C. perfringens 會產生卵磷脂酶，在含蛋黃的培養基上菌落周圍會出現不透明的沉澱區。\n📚 出處：Dalynn PA55、DK15 產品說明；Mahon & Lehman《Textbook of Diagnostic Microbiology》厭氧菌章"
   },
   {
    "n": 46,
