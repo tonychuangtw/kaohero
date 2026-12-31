@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民族土地係指原住民族傳統領域土地及既有原住民保留地",
     "原住民族係指既存於臺灣而為國家管轄內之傳統民族"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 本題選錯誤的敘述。依原住民族基本法的定義，部落是原住民於原住民族地區一定區域內，依其傳統規範共同生活結合而成之團體，經中央原住民族主管機關核定者。部落由中央原住民族主管機關核定即可，不必報請行政院核定；而且部落的性質是「團體」，不是「區域」，選項後段兩處都寫錯。\n❌ (A) 敘述正確，不是答案。原住民族地區才是由中央原住民族主管機關報請行政院核定的地區，(B) 就是把這個程序誤套到部落上。\n❌ (C) 敘述正確，不是答案。原住民族土地包括原住民族傳統領域土地與既有原住民保留地兩類。\n❌ (D) 敘述正確，不是答案。原住民族是指既存於臺灣而為國家管轄內之傳統民族，法條之後再列舉各族名稱，並包括其他自認為原住民族、經核定的民族。\n📚 出處：原住民族基本法（用詞定義之規定）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "財團法人",
     "私法人"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 原住民族基本法為促進原住民族部落健全自主發展，規定部落應設部落會議，部落經中央原住民族主管機關核定者，為公法人。\n❌ (B) 社團法人是以人的結合為基礎的法人類型，民法上的社團法人屬於私法人。經核定的部落由原住民族基本法直接賦予公法人地位，不是依民法設立的社團法人。\n❌ (C) 財團法人是以捐助財產為基礎而成立的法人。部落是依傳統規範共同生活而結合的團體，性質不同。\n❌ (D) 私法人是依私法設立的法人。部落的法人地位來自原住民族基本法的特別規定，且法律明定為公法人。\n📚 出處：原住民族基本法（部落會議與部落公法人之規定）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "採集礦物販售",
     "利用水資源"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族基本法允許原住民在原住民族地區及公告海域依法從事的，限於「非營利行為」，且以傳統文化、祭儀或自用為限。採集礦物本身可以，但拿去「販售」就是營利，不在允許範圍內。\n❌ (A) 獵捕野生動物是該法明列可依法從事的非營利行為，題目也沒有加上營利目的。\n❌ (B) 採集野生植物是該法明列的項目。製作標本若超出傳統文化、祭儀或自用的目的，仍可能不合規定，但選項沒有寫明營利，不如 (C) 的「販售」直接牴觸非營利要件。\n❌ (D) 利用水資源也是該法明列可依法從事的非營利行為。\n📚 出處：原住民族基本法（原住民於原住民族地區從事非營利行為之規定）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民與非原住民結婚，除法律另有規定外，原住民身分不喪失，非原住民取得原住民配偶之身分",
     "非婚生子女經非原住民生父認領者，無條件當然喪失原住民身分"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯在「無條件當然喪失」。依出題當時的原住民身分法，原住民女子的非婚生子女取得原住民身分，經非原住民生父認領後原則上喪失，但約定從母姓或使用原住民傳統名字者不喪失，可見設有例外。故本敘述錯誤，為本題答案。\n❌ (A) 敘述正確。山地原住民的要件是光復前原籍在山地行政區域內，且戶口調查簿登記本人或直系血親尊親屬屬於原住民。\n❌ (B) 敘述正確。平地原住民除了原籍與戶口調查簿的要件外，還須申請戶籍所在地公所登記為平地原住民有案。\n❌ (C) 原住民與非原住民結婚，原住民身分原則上不喪失，這部分正確。後段文字不夠精確：非原住民只是成為「原住民的配偶」，並不因結婚取得「原住民身分」。若讀成取得原住民身分就會是錯的，但照字面是指配偶關係，不如 (D) 的「無條件」明確違反規定。\n📚 出處：原住民身分法（出題當時關於山地與平地原住民定義、結婚及非婚生子女認領之規定；該法其後有修正，作答以現行條文為準）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民民族別之註記不得變更",
     "原住民族註記無數量限制"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 父母均為原住民但族別不同時，子女可從父或從母的民族別，並非固定從其中一方；子女成年後，得依個人意願選擇，所以本敘述正確。\n❌ (A) 規定是從父「或」從母之民族別，沒有一律從父的限制。\n❌ (C) 民族別註記後，符合辦法所定情形時仍可申請變更，並非一概不得變更。\n❌ (D) 每人註記的民族別以一個為限，不是沒有數量限制。\n📚 出處：原住民民族別認定辦法（民族別註記、父母不同族別時子女民族別及變更之規定）"
   },
   {
    "n": 6,
@@ -104,7 +109,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "生活於特定區域範圍",
     "具有相同血緣"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 部落的認定看的是地域與共同生活規範，不看血緣。原住民族基本法把部落定義為原住民於原住民族地區一定區域內，依其傳統規範共同生活結合而成，並經中央原住民族主管機關核定的團體，沒有要求成員具有相同血緣。\n❌ (A) 位於原住民族地區內是定義中的地域要件。\n❌ (B) 有世代承襲並共同遵守的生活規範，對應定義中的「依其傳統規範」，屬於要件。\n❌ (C) 生活於特定區域範圍，對應定義中的「一定區域內」，屬於要件。\n📚 出處：原住民族基本法（部落之定義規定）"
   },
   {
    "n": 8,
@@ -117,7 +123,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "四分之一",
     "五分之一"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 依出題當時的原住民族教育法，中央原住民族主管機關設立的民族教育審議委員會，由教師、家長、專家學者等組成，其中具原住民身分者不得少於二分之一，目的在確保民族教育政策由原住民參與決定。\n❌ (B) 三分之一低於法定下限，無法使原住民委員至少占半數。\n❌ (C) 四分之一同樣低於法定的二分之一。\n❌ (D) 五分之一離法定比例更遠，不符規定。\n📚 出處：原住民族教育法（出題當時關於民族教育審議委員會之規定；該法已於 108 年全文修正，組織設計以現行條文為準）"
   },
   {
    "n": 9,
@@ -143,7 +150,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "服務志工",
     "清潔人員"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族工作權保障法規定，各級政府機關、公立學校及公營事業機構僱用特定人員的總額，每滿一百人應有原住民一人。這些人員包括約僱人員、駐衛警察、技工、駕駛、工友、清潔工、收費管理員，以及其他不須具公務人員任用資格的非技術性工級職務。清潔人員在列。\n❌ (A) 法條列的是「駐衛警察」，不是一般警察；一般警察屬經任用的公務人員，不適用此項僱用比例。\n❌ (B) 技工雖在列，但這項規定針對的是不須具公務人員任用資格的工級職務，選項加上「具公務員任用資格」就不符合。\n❌ (C) 志工是自願服務，並非機關僱用的人員，不計入總額。\n📚 出處：原住民族工作權保障法（各級政府機關等僱用原住民比例之規定）"
   },
   {
    "n": 11,
@@ -156,7 +164,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民合作社之籌設、社員之培訓及營運發展等事項，應由各目的事業主管機關輔導辦理",
     "原住民合作社依法經營者，得免徵所得稅及營業稅"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯在比例。原住民合作社是指原住民社員超過該合作社社員總人數「百分之八十」以上者，不是百分之七十五，故本敘述錯誤，為本題答案。\n❌ (B) 敘述正確。政府應依原住民群體工作習性，輔導設立各種性質的原住民合作社，以開發工作機會。\n❌ (C) 敘述正確。合作社的籌設、社員培訓及營運發展等事項，由各目的事業主管機關輔導辦理。\n❌ (D) 敘述正確。原住民合作社依法經營者，得免徵所得稅及營業稅。\n📚 出處：原住民族工作權保障法（原住民合作社之定義、輔導及租稅優惠規定）"
   },
   {
    "n": 12,
@@ -169,7 +178,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民保留地經編定為林業用地或農牧用地而從事造林",
     "原住民保留地之所有人得申請禁伐補償金"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 本條例的中央主管機關是原住民族委員會，補償及獎勵經費由中央主管機關編列預算，實際受理與執行則交由地方的執行機關辦理，並不是由行政院自己編列預算並執行，故本敘述錯誤，為本題答案。\n❌ (B) 敘述正確。原住民保留地經劃定為禁伐區域而禁伐，屬於條例的適用範圍。\n❌ (C) 敘述正確。原住民保留地經編定為林業用地或農牧用地而從事造林，是出題當時條例所定的造林回饋範圍。\n❌ (D) 敘述正確。原住民保留地的所有人因禁伐而使用受限，得依規定申請禁伐補償金。\n📚 出處：原住民保留地禁伐補償及造林回饋條例（出題當時之名稱與規定；其後有修正，作答以現行條文為準）"
   },
   {
    "n": 13,
@@ -182,7 +192,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "智慧創作專用權非經主管機關同意不得拋棄",
     "拋棄之智慧創作專用權，歸屬於國家"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 智慧創作專用權關係到整個民族或部落的文化利益，不是單純的個人財產，因此專用權人非經主管機關同意，不得拋棄。\n❌ (A) 智慧創作專用權不得讓與，也不得設定質權，以免傳統智慧創作流入他人之手。\n❌ (B) 智慧創作專用權不得作為強制執行的標的。\n❌ (D) 經同意拋棄的智慧創作專用權，歸屬於全部原住民族享有，不是歸屬國家。\n📚 出處：原住民族傳統智慧創作保護條例（智慧創作專用權處分限制及拋棄之規定）"
   },
   {
    "n": 14,
@@ -195,7 +206,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "族語能力認證應由各級政府自行辦理",
     "著有族語相關著作得向主管機關申請族語能力認證"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯在「應由各級政府自行辦理」。族語能力認證由中央原住民族主管機關主管，除自行辦理外，也可以委託其他機關、學校或團體辦理，並非一定要由各級政府自己辦，故本敘述錯誤，為本題答案。\n❌ (A) 敘述正確。原住民族語言能力指對原住民族語言聽、說、讀、寫的能力。\n❌ (B) 敘述正確。參加認證者不受國籍、族別及年齡限制，有利於族語推廣。\n❌ (D) 依出題當時的規定，著有族語相關著作者，得向主管機關申請族語能力認證，敘述正確。\n📚 出處：原住民族語言能力認證辦法（出題當時關於語言能力定義、參加資格及辦理方式之規定）"
   },
   {
    "n": 15,
@@ -221,7 +233,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "原住民族土地、海域、自然資源及傳統生物多樣性知識之調查",
     "規劃原住民族一般教育"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族教育分成「民族教育」與「一般教育」。一般教育依學生需要實施一般性質的教育，由教育主管機關規劃辦理；原住民族委員會掌理的是與民族文化、語言傳承有關的教育事項，故一般教育不屬其執掌。\n❌ (A) 原住民族政策、制度與法規的綜合規劃，是原住民族委員會的核心執掌。\n❌ (B) 原住民族教育、文化、語言的保存與傳承及傳播媒體的規劃，明列於該會掌理事項。這裡的教育指民族文化傳承，與 (D) 的一般教育不同。\n❌ (C) 原住民族土地、海域、自然資源及傳統生物多樣性知識的調查，屬該會掌理事項。\n📚 出處：原住民族委員會組織法（掌理事項之規定）；原住民族教育法（一般教育與民族教育之主管分工規定）"
   },
   {
    "n": 17,
@@ -247,7 +260,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "苗栗縣南庄鄉",
     "臺中市新社區"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 臺中市的原住民族地區是和平區，新社區不在行政院核定的原住民族地區範圍內，也不是公有土地劃編原住民保留地的地區，為本題答案。\n❌ (A) 新北市烏來區是山地原住民區，屬原住民族地區，在劃編地區範圍內。\n❌ (B) 臺東縣臺東市屬平地原住民鄉（鎮、市），為原住民族地區，在劃編地區範圍內。\n❌ (C) 苗栗縣南庄鄉屬平地原住民鄉（鎮、市），為原住民族地區，在劃編地區範圍內。\n📚 出處：原住民族基本法（原住民族地區之定義規定）及行政院核定之原住民族地區範圍"
   },
   {
    "n": 19,
@@ -273,7 +287,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "1,300 人",
     "1,500 人"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族語言發展法規定，原住民族地區，以及原住民人口達一千五百人以上的非原住民族地區鄉（鎮、市、區）公所，應置專職原住民族語言推廣人員。1,500 人即為法定門檻。\n❌ (A) 1,000 人低於法定門檻，尚不負設置專職人員的義務。\n❌ (B) 1,200 人仍未達一千五百人，不是法定標準。\n❌ (C) 1,300 人同樣未達法定門檻。\n📚 出處：原住民族語言發展法（設置專職原住民族語言推廣人員之規定）"
   },
   {
    "n": 21,
@@ -312,7 +327,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "第 13 條有關「保護原住民族傳統智慧創作」",
     "第 17 條有關「工作權之保障」"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 原住民族基本法規定政府應依原住民族意願保障其平等地位及自主發展，實行原住民族自治，相關事項另以法律定之；但原住民族自治的專法雖多次提出草案，出題時並未完成立法，所以是「尚未通過」的一項。\n❌ (B) 語言發展已有專法：原住民族語言發展法於 106 年 6 月 14 日公布。\n❌ (C) 傳統智慧創作已有專法：原住民族傳統智慧創作保護條例，其第 1 條就寫明依原住民族基本法第十三條之規定制定。\n❌ (D) 工作權保障已有專法：原住民族工作權保障法，在原住民族基本法制定之前就已施行。\n📚 出處：原住民族基本法；原住民族傳統智慧創作保護條例第 1 條；原住民族語言發展法；原住民族工作權保障法"
   },
   {
    "n": 24,
@@ -338,7 +354,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "以村里長出具證明為標準",
     "根據出生證明資料為標準"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 公職人員選舉罷免法規定，原住民選舉人名冊，其原住民身分之認定，以戶籍登記資料為準。原住民身分的取得、喪失、回復都要在戶政機關登記，戶籍資料因此是統一、可查核的依據。\n❌ (B) 原住民保留地的登記資料記載的是土地權利關係，不是身分關係；有沒有保留地權利，與是否具原住民身分是兩回事。\n❌ (C) 村里長並非認定原住民身分的機關，其出具的證明不能作為編造選舉人名冊的身分依據。\n❌ (D) 出生證明只證明出生事實與父母，不能反映身分登記及其後的喪失、回復等變動，仍須以戶籍登記為準。\n📚 出處：公職人員選舉罷免法（選舉人名冊之編造規定）"
   },
   {
    "n": 26,
@@ -351,7 +368,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "花蓮市",
     "壽豐鄉"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 薄薄（Pokpok）、荳蘭（Natauran）、里漏（Lidaw）都是南勢阿美的部落，位於今花蓮縣吉安鄉，吉安鄉屬平地原住民族地區。\n❌ (A) 光復鄉的代表部落是太巴塱、馬太鞍，屬秀姑巒阿美，不是南勢阿美這三個部落。\n❌ (C) 花蓮市與吉安鄉相鄰，同樣有南勢阿美族人居住，容易混淆，但這三個部落的所在地是吉安鄉。\n❌ (D) 壽豐鄉在吉安鄉南方，也有阿美族部落，但薄薄、荳蘭、里漏不在該鄉。\n📚 出處：臺灣原住民族史與民族誌中有關南勢阿美部落的通說"
   },
   {
    "n": 27,
@@ -364,7 +382,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "教育文化處",
     "綜合規劃處"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族自治、國際交流屬於整體政策與制度的規劃協調，由綜合規劃處掌理。原住民族委員會組織法列出該會掌理事項，各處的細部分工則規定在處務規程。\n❌ (A) 公共建設處負責部落基礎建設、住宅、交通等公共工程相關業務，不管自治與國際交流。\n❌ (B) 土地管理處負責原住民保留地、傳統領域土地與自然資源等業務；自治雖會牽涉土地，但自治制度的規劃不由該處主辦。\n❌ (C) 教育文化處負責民族教育、語言與文化保存發展；文化交流聽起來相近，但「原住民族國際交流」的規劃協調歸綜合規劃處。\n📚 出處：原住民族委員會組織法；原住民族委員會處務規程"
   },
   {
    "n": 28,
@@ -377,7 +396,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "高雄市",
     "新竹縣"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 雲林縣沒有任何山地鄉，也沒有平地原住民族鄉，不在 30 個山地鄉所分布的 12 個直轄市、縣（市）之內。\n❌ (B) 新北市有烏來區，屬山地原住民族地區。\n❌ (C) 高雄市有桃源區、那瑪夏區、茂林區三個山地原住民區。\n❌ (D) 新竹縣有尖石鄉、五峰鄉兩個山地鄉。\n📚 出處：行政院核定之原住民族地區範圍（30 個山地鄉及 25 個平地原住民族鄉）"
   },
   {
    "n": 29,
@@ -390,7 +410,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "全部阿美族",
     "全部鄒族"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 第 7 條第 3 款的原則是：無法歸屬於較小的特定主體時，就登記為上一層的全體共有。題目中的創作確定出自阿美族，只是分不出是海岸阿美還是秀姑巒阿美的部落，依此精神往上一層，應由全部阿美族取得專用權。注意條文第 3 款的文字是登記為「全部原住民族」，適用於連屬於哪一族或部落都不能認定的情形；本題問的是「精神意涵」，且族別已可確定，選項中以全部阿美族最適當。\n❌ (A) 原住民族委員會是本條例的主管機關，負責認定與登記，不是取得智慧創作專用權的主體。\n❌ (B) 創作由阿美族部落提出，與排灣族無關，沒有登記為全部排灣族的理由。\n❌ (D) 同理，鄒族既非申請人，也不是創作所屬民族，不能取得專用權。\n📚 出處：原住民族傳統智慧創作保護條例第 2 條、第 7 條"
   },
   {
    "n": 30,
@@ -403,7 +424,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "花蓮縣",
     "新竹縣"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 地方通行語是依各原住民族地區通行的族語而定。阿美族主要分布在花蓮、臺東一帶，四個選項中只有花蓮縣以阿美語為地方通行語之一，因此率先以阿美語書寫公文書的是花蓮縣。\n❌ (A) 南投縣的原住民族以布農族、泰雅族、賽德克族、邵族為主，地方通行語不是阿美語。\n❌ (B) 苗栗縣的原住民族以泰雅族、賽夏族為主，不會以阿美語作為該地的公文通行語。\n❌ (D) 新竹縣的原住民族同樣以泰雅族、賽夏族為主，與阿美語不符。\n📚 出處：原住民族語言發展法（地方通行語書寫公文書之規定）"
   },
   {
    "n": 31,
@@ -416,7 +438,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "3年",
     "5年"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 原住民族傳統智慧創作保護條例規定，損害賠償請求權自請求權人知有損害及賠償義務人時起，二年間不行使而消滅；自有侵權行為時起逾十年者亦同。這與民法侵權行為請求權「知悉後二年、行為後十年」的設計相同，可以一起記。\n❌ (A) 1 年短於法定期間，條例沒有採用。\n❌ (C) 3 年不是本條例的期間；知悉後的短期時效是二年。\n❌ (D) 5 年也不是本條例的期間；本條例只有知悉後二年與行為後十年兩個期間。\n📚 出處：原住民族傳統智慧創作保護條例（損害賠償請求權時效規定）；民法侵權行為損害賠償請求權時效規定"
   },
   {
    "n": 32,
@@ -442,7 +465,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "平埔族",
     "卡那卡那富族"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 行政院於 103 年 6 月 26 日核定拉阿魯哇族與卡那卡那富族為原住民族，兩族過去都被歸在鄒族（南鄒）之內，正名後法定原住民族增為 16 族。\n❌ (A) 道卡斯族是平埔族群的一支，不在 103 年核定的民族之列。\n❌ (B) 撒奇萊雅族確實是法定原住民族，但在 96 年就已核定，早於 103 年，時間不符。\n❌ (C) 平埔族是多個平埔族群的統稱，不是單一民族，也不是 103 年 6 月 26 日核定的對象。\n📚 出處：行政院 103 年 6 月 26 日核定拉阿魯哇族、卡那卡那富族為原住民族；原住民族委員會公布之法定原住民族資料"
   },
   {
    "n": 34,
@@ -468,7 +492,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "四分之三",
     "二分之一"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 原住民保留地開發管理辦法規定，保留地所在的鄉（鎮、市、區）公所應設原住民保留地土地權利審查委員會，其委員應有五分之四為原住民，讓保留地權利的審查由原住民主導。\n❌ (B) 三分之二低於辦法所定的比例；這個比例常見於其他委員會的組成規定，容易混淆。\n❌ (C) 四分之三也低於五分之四，不符規定。\n❌ (D) 二分之一只是半數，遠低於辦法要求的五分之四。\n📚 出處：原住民保留地開發管理辦法（土地權利審查委員會之設置規定）"
   },
   {
    "n": 36,
@@ -481,7 +506,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "百分之十以內",
     "百分之二以內"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 依出題當時的原住民保留地開發管理辦法，申請設定耕作權或地上權的面積按戶內原住民人口數合併計算，每戶合計不得超過二十公頃，但基於地形限制，得為百分之十以內之增加。換算上限為 20 ×（1＋10%）＝22 公頃。保留地取得權利的相關規定後來有修正，準備考試時要再核對現行條文。\n❌ (A) 百分之十五超過辦法容許的增加幅度。\n❌ (B) 百分之二十會使每戶上限達 24 公頃，同樣超過容許幅度。\n❌ (D) 百分之二低於辦法所定的幅度，不是條文的數字。\n📚 出處：原住民保留地開發管理辦法（面積限額規定，出題當時條文）"
   },
   {
    "n": 37,
@@ -494,7 +520,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "中央教育主管機關",
     "鄉（鎮）公所"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 族語的書寫系統與地方通行語攸關各族自身的語言權利，因此原住民族語言發展法規定由中央主管機關會商原住民族或部落後公告，尊重使用該語言的民族主體意願。\n❌ (A) 直轄市、縣（市）政府是地方主管機關，負責推動地方的語言發展事務，不是公告文字與地方通行語時的會商對象。\n❌ (C) 中央教育主管機關與族語教學、師資培育有關，但文字與通行語的確定不是與其會商。\n❌ (D) 鄉（鎮）公所是執行公務與使用通行語的機關，並非會商對象。\n📚 出處：原住民族語言發展法（原住民族文字及地方通行語之公告規定）"
   },
   {
    "n": 38,
@@ -507,7 +534,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "農業部",
     "文化部"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族文化資產處理辦法是依文化資產保存法第 13 條訂定，主管機關的劃分與母法一致；文化資產保存法第 4 條規定主管機關在中央為文化部，所以選文化部。\n❌ (A) 原住民族委員會是「中央原住民族主管機關」，依第 13 條只是由中央主管機關會同它訂定辦法，並不是文化資產的中央主管機關，這是本題最容易選錯的地方。\n❌ (B) 內政部不是現行文化資產保存法所定的中央主管機關。\n❌ (C) 農業部只在陸域（含淡水水域）的自然地景及自然紀念物才是中央主管機關，屬於例外；題目問的是一般情形，仍應選文化部。\n📚 出處：文化資產保存法第 4 條、第 13 條；原住民族文化資產處理辦法"
   },
   {
    "n": 39,
@@ -520,7 +548,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "百分之二十",
     "百分之四十"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 原住民族語言發展法第 23 條第 2 項規定，政府捐助之原住民族電視及廣播機構，其族語節目及課程使用原住民族語言之比例，不得低於該機構總時數之百分之五十，也就是至少一半。\n❌ (A) 百分之三十低於法定下限。\n❌ (C) 百分之二十低於法定下限，且差距最大。\n❌ (D) 百分之四十仍未達一半，不符規定。\n📚 出處：原住民族語言發展法第 23 條"
   },
   {
    "n": 40,
@@ -533,7 +562,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "各三枝",
     "各五枝"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 依出題當時的槍砲彈藥刀械許可及管理辦法第 17 條，原住民申請持有自製之獵槍或魚槍，每人以各二枝為限，每戶不得超過各六枝。這是出題當時的規定；該辦法後來修正，現行第 2 條已明定原住民或漁民之自製獵槍、魚槍不適用本辦法，現行第 17 條也改為警察機關進入場所檢查的規定，不可再當成現行條文引用。\n❌ (B) 各四枝是兩人份的數量（2×2），不是當時條文所定的每戶上限。\n❌ (C) 各三枝低於當時的每戶上限，不符條文。\n❌ (D) 各五枝也不是條文的數字，當時每戶上限為各六枝。\n📚 出處：槍砲彈藥刀械許可及管理辦法第 17 條（出題當時條文）；現行同辦法第 2 條、第 17 條"
   },
   {
    "n": 41,
@@ -546,7 +576,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "fraction",
     "gravity"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) assault 是「攻擊、傷害」。be charged with 後面接罪名，空格與 robbery（搶劫）並列，assault with a deadly weapon（持致命武器攻擊）是固定的罪名說法。全句：John 被控搶劫及持致命武器攻擊，並被關進監獄。\n❌ (A) esteem 是「尊重、敬重」，屬正面意思，不是罪名，不能與 robbery 並列。\n❌ (C) fraction 是「小部分；分數」，與犯罪無關。\n❌ (D) gravity 是「重力；嚴重性」，雖可形容罪行的嚴重程度，但本身不是罪名，也不能接 with a deadly weapon。\n📚 出處：英文字彙與搭配詞用法（be charged with＋罪名；assault with a deadly weapon）"
   },
   {
    "n": 42,
@@ -559,7 +590,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "adequate",
     "advertised"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) be aware of 是「知道、察覺到」，fully aware of 表示「完全清楚」。後半句說作者在該醫院工作多年，正好說明為什麼很了解醫院的問題。\n❌ (A) absent 是「缺席的」，搭配介系詞 from，不接 of，意思也與工作多年的理由不合。\n❌ (C) adequate 是「足夠的、適當的」，常接 for 或 to，不能表示人知道某件事。\n❌ (D) advertised 是「被廣告宣傳的」，不能以 be advertised of 表示了解問題，語意不通。\n📚 出處：英文形容詞與介系詞搭配用法（be aware of）"
   },
   {
    "n": 43,
@@ -572,7 +604,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "take",
     "solve"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) solve the problem 是「解決問題」的固定搭配。破折號後說喝酒只是暫時紓解壓力、把問題掩蓋起來（only masks the problem），可知前半句是「喝酒並不能真正解決過勞問題」。\n❌ (A) create the problem 是「製造問題」，與後半句「只是掩蓋問題」接不起來；掩蓋的對比是解決，不是製造。\n❌ (B) make 不與 the problem of overwork 搭配表示「處理、解決」，語意不通。\n❌ (C) take 是「拿、採取」，take the problem 不是表示解決問題的說法。\n📚 出處：英文字彙與搭配詞（動詞＋名詞搭配：solve a problem）；句意線索為破折號後的 only masks the problem"
   },
   {
    "n": 44,
@@ -585,7 +618,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "looked up to",
     "cut back on"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) put up with 是「忍受、容忍」。句意為「因為 John 脾氣很壞，很少人能忍受他」，且助動詞 can 後面接原形動詞，put 為原形，語意與文法都正確。\n❌ (A) made up of 是「由……組成」，常用於 be made up of；can 後面也不能接過去分詞 made。\n❌ (C) looked up to 是「尊敬」的過去式，can 後面須用原形 look；而且空格要填的是與壞脾氣直接相關的「忍受」。\n❌ (D) cut back on 是「削減、減少（花費或用量）」，受詞通常是開支、糖分等事物，不能用來說明對人的態度。\n📚 出處：英文片語動詞（put up with、look up to、cut back on）與助動詞後接原形動詞的文法"
   },
   {
    "n": 45,
@@ -598,7 +632,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "being repaired",
     "having repaired"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 電腦是「被修理」的對象，要用被動；借電腦的原因是自己的「正在修理中」，要用進行式。兩者合起來就是現在進行被動式 is being repaired。\n❌ (A) is repaired 表示「修好了」的狀態或一般性的被動，沒有「正在修理中」的意思；若已修好，就不必向人借電腦。\n❌ (B) is repairing 是主動進行式，會變成「我的電腦正在修理（別的東西）」，主詞與動詞關係錯誤。\n❌ (D) is having repaired 不是正確的動詞形式，be 動詞後不能這樣接完成式。\n📚 出處：英文文法・被動語態（現在進行被動式：am/is/are＋being＋過去分詞）"
   },
   {
    "n": 46,
@@ -612,7 +647,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "delivered"
    ],
    "psg": "Researchers have pointed out that it is important to know one’s blood type. When Harvard scientists （46） more than two decades of data on more than 77,000 people, they found that people with type AB blood had a 23 percent increased risk for heart disease compared to people with type O blood. （47） with type B blood had an 11 percent higher risk and people with type A blood had 5 percent greater risk of heart disease. Researchers aren’t sure （48） , though. But they posit that type A blood is associated with LDL cholesterol and that type O blood, （49） is associated with reduced risk, may contain a chemical that boosts blood flow and prevents clots. However, researchers are quick to point out that lifestyle factors （50） weight, smoking, and diet, which, unlike blood type, are modifiable and have a much greater impact on heart disease.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) analyzed「分析」。受詞是 more than two decades of data（二十多年的資料），後面接 they found that…（他們發現……），研究人員分析資料後得出發現，語意最通順。\n❌ (B) excluded 是「排除」，把資料排除後就無從得到後面的發現，與文意相反。\n❌ (C) resolved 是「解決、決議」，受詞多為問題或爭端，不與 data 搭配表示研究資料。\n❌ (D) delivered 是「遞送、發表」，傳送資料不會直接帶出 they found that 的研究結果。\n📚 出處：英文字彙與搭配詞（analyze data）；線索為本文同句的 they found that…"
   },
   {
    "n": 47,
@@ -626,7 +662,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "These"
    ],
    "psg": "Researchers have pointed out that it is important to know one’s blood type. When Harvard scientists （46） more than two decades of data on more than 77,000 people, they found that people with type AB blood had a 23 percent increased risk for heart disease compared to people with type O blood. （47） with type B blood had an 11 percent higher risk and people with type A blood had 5 percent greater risk of heart disease. Researchers aren’t sure （48） , though. But they posit that type A blood is associated with LDL cholesterol and that type O blood, （49） is associated with reduced risk, may contain a chemical that boosts blood flow and prevents clots. However, researchers are quick to point out that lifestyle factors （50） weight, smoking, and diet, which, unlike blood type, are modifiable and have a much greater impact on heart disease.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Those 作代名詞，等於 the people，後面可接介系詞片語 with type B blood 修飾，表示「B 型血的人」，正好與同句後半的 people with type A blood 對應。\n❌ (A) Some 會變成「有些 B 型血的人風險高 11%」，但這個數字是整個 B 型血群體與 O 型相比的結果，不是只指其中一部分人。\n❌ (B) All 會變成「所有 B 型血的人個個風險都高 11%」，把群體比較的統計結果說成每個人都如此；本文用 people with… 的泛指寫法，對應的代名詞是 those。\n❌ (D) These 指前面已提到或近處的特定人事物，一般不用「these with＋名詞」來泛指某一類人，表示「凡是……的人」要用 those。\n📚 出處：英文文法・代名詞（those＋介系詞片語或關係子句，泛指「……的人」）"
   },
   {
    "n": 48,
@@ -640,7 +677,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "why"
    ],
    "psg": "Researchers have pointed out that it is important to know one’s blood type. When Harvard scientists （46） more than two decades of data on more than 77,000 people, they found that people with type AB blood had a 23 percent increased risk for heart disease compared to people with type O blood. （47） with type B blood had an 11 percent higher risk and people with type A blood had 5 percent greater risk of heart disease. Researchers aren’t sure （48） , though. But they posit that type A blood is associated with LDL cholesterol and that type O blood, （49） is associated with reduced risk, may contain a chemical that boosts blood flow and prevents clots. However, researchers are quick to point out that lifestyle factors （50） weight, smoking, and diet, which, unlike blood type, are modifiable and have a much greater impact on heart disease.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 前文列出各血型的心臟病風險差異，接著說研究人員不確定「為什麼」，後一句 But they posit that… 隨即提出可能的解釋（LDL 膽固醇、促進血流的化學物質），可知空格問的是原因。aren’t sure why 是省略後面子句的寫法。\n❌ (A) what 問「什麼」，but 後面談的是造成差異的原因，而且 aren’t sure what 單獨收尾時所指不明。\n❌ (B) when 問時間，全文沒有討論何時發生。\n❌ (C) who 問人，前文已說明是哪些血型的人風險較高，並非不確定的事項。\n📚 出處：英文文法・間接問句的省略（not sure why）；線索為下一句 But they posit that…"
   },
   {
    "n": 49,
@@ -654,7 +692,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "when"
    ],
    "psg": "Researchers have pointed out that it is important to know one’s blood type. When Harvard scientists （46） more than two decades of data on more than 77,000 people, they found that people with type AB blood had a 23 percent increased risk for heart disease compared to people with type O blood. （47） with type B blood had an 11 percent higher risk and people with type A blood had 5 percent greater risk of heart disease. Researchers aren’t sure （48） , though. But they posit that type A blood is associated with LDL cholesterol and that type O blood, （49） is associated with reduced risk, may contain a chemical that boosts blood flow and prevents clots. However, researchers are quick to point out that lifestyle factors （50） weight, smoking, and diet, which, unlike blood type, are modifiable and have a much greater impact on heart disease.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 空格前有逗號，後面接動詞 is associated with，需要能當主詞的非限定關係代名詞。先行詞是 type O blood（事物），所以用 which。\n❌ (A) who 的先行詞必須是人，這裡的先行詞是 O 型血，不是人。\n❌ (B) what 本身已含先行詞（等於 the thing which），前面不能再有先行詞 type O blood。\n❌ (D) when 是關係副詞，用於表示時間的先行詞，也不能當 is 的主詞。\n📚 出處：英文文法・關係子句（非限定用法：事物先行詞＋逗號＋which）"
   },
   {
    "n": 50,
@@ -668,7 +707,8 @@ window.APP_EXAM_PAPERS['dip-107-1-dipc002'] = {
     "for"
    ],
    "psg": "Researchers have pointed out that it is important to know one’s blood type. When Harvard scientists （46） more than two decades of data on more than 77,000 people, they found that people with type AB blood had a 23 percent increased risk for heart disease compared to people with type O blood. （47） with type B blood had an 11 percent higher risk and people with type A blood had 5 percent greater risk of heart disease. Researchers aren’t sure （48） , though. But they posit that type A blood is associated with LDL cholesterol and that type O blood, （49） is associated with reduced risk, may contain a chemical that boosts blood flow and prevents clots. However, researchers are quick to point out that lifestyle factors （50） weight, smoking, and diet, which, unlike blood type, are modifiable and have a much greater impact on heart disease.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) like 作介系詞，意為「像是、例如」，後面接名詞列舉：lifestyle factors like weight, smoking, and diet（像體重、抽菸、飲食等生活型態因素）。\n❌ (A) such 要寫成 such as 才能用來舉例，單獨一個 such 不能直接接列舉的名詞。\n❌ (B) among 是「在……之中」，會變成「在體重、抽菸、飲食之中的生活型態因素」，語意不合。\n❌ (D) for 若要表示舉例，須用 for example 或 for instance，單獨的 for 沒有舉例的意思。\n📚 出處：英文文法・介系詞與舉例用語（like、such as、for example）"
   }
  ]
 };
