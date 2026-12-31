@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "縣（市）政府",
     "部落"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族工作權保障法所稱主管機關，分為中央、直轄市、縣（市）三級，都是政府機關；部落是原住民族的團體，不是該法的主管機關。\n❌ (A) 原住民族委員會是該法的中央主管機關。\n❌ (B) 直轄市政府是該法在直轄市的主管機關。\n❌ (C) 縣（市）政府是該法在縣（市）的主管機關。\n📚 出處：原住民族工作權保障法（主管機關之規定）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "當事人戶籍所在地之戶政事務所",
     "當事人戶籍所在地之部落"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民身分的取得、喪失、變更或回復，要登載在戶籍資料上，所以由戶政機關受理。依出題當時的原住民身分法，是由當事人戶籍所在地的戶政事務所受理，審查後辦理登記；現行法只寫「由戶政事務所受理」，已不限戶籍所在地，但受理機關仍是戶政事務所。\n❌ (A) 警察分局負責治安與犯罪偵防，不辦理身分登記。\n❌ (B) 法院審理爭訟案件，不是身分登記申請的受理機關。\n❌ (D) 部落不是戶籍登記機關，不受理原住民身分的申請。\n📚 出處：原住民身分法（身分取得、喪失、變更或回復之申請規定；「戶籍所在地」為出題當時的規定，現行法已修正）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "由中央主管教育行政機關會同中央原住民族主管機關",
     "行政院"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族教育同時涉及教育行政與原住民族事務，所以施行細則由中央主管教育行政機關「會同」中央原住民族主管機關訂定。\n❌ (A) 只寫教育主管機關，漏了應會同的中央原住民族主管機關。\n❌ (B) 只寫原住民族主管機關，漏了主辦訂定的中央主管教育行政機關。\n❌ (D) 該法把訂定施行細則的權限授權給主管部會，不是由行政院訂定。\n📚 出處：原住民族教育法（施行細則訂定機關之規定）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "原住民族部落",
     "中華民國"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民保留地是為保障原住民生計、推行原住民行政而保留的土地，原則上屬國有，所有權人登記為中華民國，由原住民族委員會擔任管理機關。\n❌ (A) 地方政府可協助辦理保留地的管理業務，但執行管理不等於擁有所有權。\n❌ (B) 原住民個人符合條件時，可以申請取得個別保留地的所有權；但那是移轉給個人，不是由「原住民族」整體當所有權人，所以仍不如 (D)。\n❌ (C) 部落不是保留地登記的所有權人；保留地制度以國有為原則。\n📚 出處：原住民保留地開發管理辦法（原住民保留地之定義與管理機關規定）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "縣（市）政府",
     "原住民族委員會"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 傳統智慧創作是原住民族集體傳承的文化成果，權利歸屬於民族或部落，所以申請人以原住民族或部落為限，並由選任的代表人提出申請。\n❌ (B) 直轄市政府不是智慧創作的權利主體，不能當申請人。\n❌ (C) 縣（市）政府同樣是行政機關，不是創作所屬的民族或部落。\n❌ (D) 原住民族委員會是主管機關，負責受理與認定，不是申請人。\n📚 出處：原住民族傳統智慧創作保護條例（申請人之規定）"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "文化部",
     "原住民族委員會"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族傳統智慧創作保護條例是保護原住民族集體文化成果的特別立法，主管機關為原住民族委員會，負責受理申請、認定與登記。\n❌ (A) 教育部主管教育事務，不是這部條例的主管機關。\n❌ (B) 經濟部是著作權法、專利法、商標法等一般智慧財產法規的主管機關，容易混淆，但這部條例另由原住民族委員會主管。\n❌ (C) 文化部主管文化資產等事務，不是這部條例的主管機關。\n📚 出處：原住民族傳統智慧創作保護條例（主管機關之規定）"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "縣（市）政府",
     "市政府"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 出題當時的原住民族教育法規定，這類民族教育教材由「直轄市、縣（市）」的民族教育審議委員會依地方需要審議。重點在「地方需要」，所以是地方層級的權責，中央的原住民族委員會不在其中。\n❌ (B) 直轄市設有民族教育審議委員會，屬於規定的審議層級。\n❌ (C) 縣（市）設有民族教育審議委員會，也屬於規定的審議層級。\n❌ (D) 市政府對應條文「縣（市）」中的市，同樣是地方層級，所以不是本題要選的例外。\n📚 出處：原住民族教育法（出題當時關於民族教育教材審議之規定；該法其後已全文修正，現行內容以修正後條文為準）"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "高級中學教育",
     "專科以上學校教育"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 出題當時的原住民族教育法，要求各級政府對學前教育到高級中等教育階段的原住民學生，提供學習族語、歷史及文化的機會；專科以上學校不在這項規定列舉的階段內。\n❌ (A) 學前教育是規定涵蓋的起點，語言文化學習要從幼兒階段開始。\n❌ (B) 國民小學教育屬於國民教育，在涵蓋範圍內。\n❌ (C) 高級中學教育屬於高級中等教育，也在涵蓋範圍內。\n📚 出處：原住民族教育法（出題當時關於提供族語、歷史及文化學習機會之規定；該法其後已全文修正，現行內容以修正後條文為準）"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "中央政府",
     "立法院"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民學生常因就學距離遠而需要住宿，原住民族教育法規定高級中等以下學校得辦理原住民學生住宿，住宿及伙食費用由中央政府編列預算全額補助，避免因地方財力不同而有落差。\n❌ (A) 直轄市政府可管理所轄學校，但這筆全額補助的預算不是由它編列。\n❌ (B) 縣（市）政府財力差異大，法律沒有把這筆費用交給它負擔。\n❌ (D) 立法院負責審議預算，不負責編列補助預算。\n📚 出處：原住民族教育法（原住民學生住宿及伙食費用補助之規定）"
   },
   {
    "n": 10,
@@ -143,7 +152,15 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "立法院",
     "行政院"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D) 行政院，這是依出題當時的舊法：當時原住民身分法第 11 條規定，民族別認定辦法由行政院定之。\n該法其後修正，現行第 9 條改為民族別之認定、登記、變更等辦法「由中央原住民族主管機關定之」，也就是原住民族委員會，對應選項 (B)。現行第 11 條的內容則是誤登記或漏登記的撤銷、更正。\n練習考古題時知道當年答案是 (D) 即可；現在應考，請依現行法記「中央原住民族主管機關」。",
+   "ref": [
+    "原住民身分法 9",
+    "原住民身分法 11"
+   ],
+   "checked": "2027-01-01",
+   "basis": "法規",
+   "src": "原住民身分法第 9 條、第 11 條"
   },
   {
    "n": 11,
@@ -156,7 +173,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "年滿 30 歲且無子女之原住民父母",
     "年滿 50 歲且無子女之原住民父母"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 法定門檻是收養的原住民雙親「年滿四十歲且無子女」，四個選項中只有年滿 50 歲超過這個門檻。現行法還要求雙親共同收養、被收養時未滿七歲，並取用或並列收養者之一所屬民族的傳統名字，或從收養者之一的姓。\n❌ (A) 年滿 18 歲未達四十歲的門檻。\n❌ (B) 年滿 20 歲未達四十歲的門檻。\n❌ (C) 年滿 30 歲仍未達四十歲的門檻。\n📚 出處：原住民身分法第 4 條"
   },
   {
    "n": 12,
@@ -169,7 +187,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "4 年",
     "隨主任委員異動而更易"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 依出題當時的原住民族委員會組織法，原住民族各族代表應至少一人依聘用人員聘用條例聘用，其聘期隨主任委員異動而更易，也就是與主任委員同進退，不另定固定年數。這項規定後來已修正，現行法的委員都是無給職，不再有這種聘用的有給職委員。\n❌ (A) 出題當時，這類有給職委員的聘期不是固定 2 年。現行法規定各族代表委員任期二年、任滿得連任，但那是派（聘）兼的無給職委員，和本題問的有給職聘用委員不同。\n❌ (B) 出題當時的規定是隨主任委員異動，沒有訂 3 年的固定聘期。\n❌ (C) 4 年容易和民選公職的任期混淆，這類委員是聘用人員，當時的規定沒有訂 4 年聘期。\n📚 出處：原住民族委員會組織法（委員聘用及聘期之規定；此為出題當時的規定，現行法已修正）"
   },
   {
    "n": 13,
@@ -182,7 +201,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "原住民之直系血親卑親屬",
     "原住民之直系姻親"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 山地原住民的認定要件是：臺灣光復前原籍在山地行政區域內，且戶口調查簿登記「本人或直系血親尊親屬」屬於原住民。判斷依據是本人登記與直系血親關係，姻親因婚姻而生、沒有血緣，不能據此認定。\n❌ (A) 本人登記為原住民，正是法定要件之一。\n❌ (B) 直系血親尊親屬登記為原住民，是法條明列的另一種認定依據。\n❌ (C) 原住民的直系血親卑親屬，就是「直系血親尊親屬屬於原住民」的人；法條雖沒有直接寫出「卑親屬」，仍與血親認定相符，所以不如 (D) 明確不屬於。\n📚 出處：原住民身分法（山地原住民及平地原住民之定義規定）"
   },
   {
    "n": 14,
@@ -195,7 +215,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "山地原住民之尊親屬",
     "平地原住民之直系姻親"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民身分法所稱原住民包括山地原住民與平地原住民，認定依據是本人登記與直系血親關係。直系姻親是因婚姻產生的親屬，不會因此成為原住民。\n❌ (A) 山地原住民是法律明定的兩類原住民之一。\n❌ (B) 平地原住民是法律明定的另一類原住民。\n❌ (C) 認定山地原住民時，會看戶口調查簿上直系血親尊親屬是否屬於原住民，屬血親關係；與沒有血緣的姻親相比，不是本題最適當的答案。\n📚 出處：原住民身分法（山地原住民及平地原住民之定義規定）"
   },
   {
    "n": 15,
@@ -208,7 +229,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "公務員",
     "駕駛"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 每滿一百人應有原住民一人的僱用比例，針對的是約僱人員、駐衛警察、技工、駕駛、工友、清潔工、收費管理員，以及其他不須具公務人員任用資格的非技術性工級職務。公務員須具任用資格，不在這些類型內。\n❌ (A) 約僱人員是法律明列的類型。\n❌ (B) 駐衛警察是法律明列的類型。\n❌ (D) 駕駛與技工、工友、清潔工列在同一類，也是明列的類型。\n📚 出處：原住民族工作權保障法（各級政府機關、公立學校及公營事業機構僱用原住民比例之規定）"
   },
   {
    "n": 16,
@@ -221,7 +243,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "戶籍資料記載為平地原住民",
     "原住民之非原住民配偶"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 該法的保障對象是「具有原住民身分者」。非原住民不會因為和原住民結婚就取得原住民身分，所以非原住民配偶不在保障範圍內。\n❌ (A) 戶籍資料記載為原住民，表示具有原住民身分，屬保障對象。\n❌ (B) 山地原住民是原住民的一類，屬保障對象。\n❌ (C) 平地原住民也是原住民的一類，同樣受保障。\n📚 出處：原住民族工作權保障法（保障對象之規定）；原住民身分法"
   },
   {
    "n": 17,
@@ -234,7 +257,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "法規命令",
     "法律"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族基本法規定，政府應依原住民族意願，保障其平等地位及自主發展，實行原住民族自治，相關事項另以「法律」定之。自治涉及權限劃分與人民權利義務，須由立法院立法。\n❌ (A) 自治規則由地方行政機關訂定，層級不足以建立原住民族自治制度。\n❌ (B) 行政規則規範機關內部的秩序與運作，不能作為自治制度的依據。\n❌ (C) 法規命令由行政機關依法律授權訂定，而本法要求的是法律本身。\n📚 出處：原住民族基本法（原住民族自治之規定）"
   },
   {
    "n": 18,
@@ -247,7 +271,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "中央原住民族主管機關報請行政院核定",
     "中央原住民族主管機關"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 部落之核定、組織、部落會議之組成、決議程序及其他相關事項之辦法，法律明定由中央原住民族主管機關定之，也就是由原住民族委員會直接訂定。\n❌ (A) 立法院制定法律，這裡是法律授權行政機關訂定的辦法，不由立法院訂定。\n❌ (B) 條文授權的對象是中央原住民族主管機關，不是行政院。\n❌ (C)「報請行政院核定」用在認定其他原住民族及原住民族地區，部落相關辦法不需要這道程序。\n📚 出處：原住民族基本法第 2 條之 1"
   },
   {
    "n": 19,
@@ -260,7 +285,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "立法院核定之民族",
     "中央原住民族主管機關報請行政院核定之民族"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 除法條列名的各族外，其他自認為原住民族者，須「經中央原住民族主管機關報請行政院核定」，提報與核定兩個步驟缺一不可。\n❌ (A) 中央原住民族主管機關負責報請，沒有最後核定權。\n❌ (B) 核定機關確實是行政院，但漏了由中央原住民族主管機關報請的程序，不如 (D) 完整。\n❌ (C) 民族的核定屬行政權，法律沒有規定由立法院核定。\n📚 出處：原住民族基本法第 2 條"
   },
   {
    "n": 20,
@@ -273,7 +299,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "百分之二",
     "百分之三"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 原住民族教育法規定，中央政府應寬列預算，專款辦理原住民族教育，比率合計不得少於中央主管教育行政機關預算總額的百分之一點九。這是最低下限，可以編得更多。\n❌ (A) 百分之一點五低於法定下限。\n❌ (C) 百分之二雖高於下限，編到這個比率並不違法，但題目問的是法定最低比率，所以不選。\n❌ (D) 百分之三同樣高於下限，不是法律所定的數字。\n📚 出處：原住民族教育法（原住民族教育經費比率之規定）"
   },
   {
    "n": 21,
@@ -286,7 +313,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "6 位",
     "8 位"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法增修條文規定立法委員名額中，平地原住民及山地原住民各 3 人，3＋3＝6 位。\n❌ (A) 2 位不符規定；平地、山地是「兩類」選舉區，不是只選兩位。\n❌ (B) 4 位等於每類各 2 人，與各 3 人的規定不符。\n❌ (D) 8 位等於每類各 4 人，超過增修條文所定名額。\n📚 出處：中華民國憲法增修條文（立法委員名額規定）"
   },
   {
    "n": 22,
@@ -312,7 +340,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "經中央原住民族主管機關核定者",
     "中央原住民族主管機關報請行政院核定"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族基本法對「部落」的定義，是原住民於原住民族地區一定區域內，依其傳統規範共同生活結合而成之團體，並經中央原住民族主管機關核定者。中央原住民族主管機關即原住民族委員會。\n❌ (A) 立法院是立法機關，部落核定屬行政事務，不由立法院辦理。\n❌ (B) 容易與「原住民族」或「原住民族地區」的核定混淆：那兩者是由中央原住民族主管機關報請行政院核定，部落則不必報到行政院。\n❌ (D) 「報請行政院核定」是認定原住民族地區等事項的程序，部落由中央原住民族主管機關自行核定即可。\n📚 出處：原住民族基本法（用詞定義規定）"
   },
   {
    "n": 24,
@@ -325,7 +354,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "3 年",
     "4 年"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 原住民族基本法規定，主管機關應於本法施行後 3 年內，依本法之原則修正、制定或廢止相關法令，使其他法令與基本法的原則一致。\n❌ (A) 1 年不是法定期限。\n❌ (B) 2 年不是法定期限。\n❌ (D) 4 年超過法律所定的 3 年期限。\n📚 出處：原住民族基本法（相關法令修正、制定或廢止期限之規定）"
   },
   {
    "n": 25,
@@ -338,7 +368,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "150 人",
     "200 人"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 原住民重點學校依學校所在地分別認定。在非原住民族地區，原住民學生人數達 100 人以上，即符合人數標準；在原住民族地區，則是看原住民學生占全校學生的比率是否達三分之一以上。\n❌ (A) 50 人未達 100 人的人數標準。\n❌ (C) 150 人高於法定門檻，題目問的是最低標準，達 100 人就符合。\n❌ (D) 200 人同樣高於法定門檻，並非規定的人數。\n📚 出處：原住民族教育法及原住民族教育法施行細則（原住民重點學校之認定）"
   },
   {
    "n": 26,
@@ -351,7 +382,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "公營事業機構",
     "私立學校"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族工作權保障法對比例進用義務的規定，對象是各級政府機關、公立學校及公營事業機構，私立學校不在其列，所以是「非屬」的一項。\n❌ (A) 各級政府機關是法條明列的進用義務機關，其約僱人員等所列人員的僱用總額每滿 100 人，應有原住民 1 人。\n❌ (B) 公立學校是法條明列的對象，須注意與私立學校的差別在「公立」二字。\n❌ (C) 公營事業機構也是法條明列的對象。\n📚 出處：原住民族工作權保障法（比例進用原則）"
   },
   {
    "n": 27,
@@ -364,7 +396,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "30",
     "35"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民學生參加大學考試分發入學，一般是以加原始總分 10% 計算；取得原住民文化及語言能力證明者，提高為加原始總分 35% 計算，用意在鼓勵學習族語和文化。\n❌ (A) 20% 不是規定的加分比率。\n❌ (B) 25% 不是取得語言能力證明者的加分比率。\n❌ (C) 30% 與規定的 35% 不符。\n📚 出處：原住民學生升學保障及原住民公費留學辦法（考試分發入學優待方式）"
   },
   {
    "n": 28,
@@ -390,7 +423,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "三分之一",
     "二分之一"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族傳統智慧創作保護條例規定，主管機關（原住民族委員會）「得」遴聘（派）有關機關人員、專家學者及原住民代表，辦理智慧創作之認定及其他法令規定事項；一旦遴聘，其中原住民代表不得少於二分之一。智慧創作屬於原住民族的文化成果，代表至少占半數，才能讓原住民族在認定過程中有足夠的發言權。\n❌ (A) 五分之一低於法定下限，原住民代表會成為少數，不符條例要求。\n❌ (B) 四分之一同樣低於法定的二分之一下限。\n❌ (C) 三分之一容易與其他法規的委員組成比例（例如性別比例常見的三分之一）混淆，本條例對原住民代表的要求是二分之一。\n📚 出處：原住民族傳統智慧創作保護條例（智慧創作認定人員之遴聘與組成規定）"
   },
   {
    "n": 30,
@@ -442,7 +476,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "學術研究",
     "宗教祭典"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族基本法列出須諮商並取得原住民族或部落同意或參與的活動，是土地開發、資源利用、生態保育及學術研究，沒有宗教祭典，所以答案是 (D)。\n❌ (A) 土地開發是法條明列的事項，須踐行諮商同意程序。\n❌ (B) 資源利用是法條明列的事項，須踐行諮商同意程序。\n❌ (C) 學術研究也是法條明列的事項，容易被誤以為不影響土地而漏掉。\n📚 出處：原住民族基本法（諮商同意權規定）"
   },
   {
    "n": 34,
@@ -468,7 +503,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "3%",
     "4%"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 臺灣總人口約 2,350 萬人，55 萬 ÷ 2,350 萬 ≒ 2.3%，最接近 2%。\n❌ (A) 1% 約為 23.5 萬人，遠低於 55 萬。\n❌ (C) 3% 約為 70.5 萬人，與 55 萬的差距比 2%（約 47 萬人）大。\n❌ (D) 4% 約為 94 萬人，明顯高估。\n📚 出處：算式 55 萬 ÷ 2,350 萬 ≒ 2.3%（原住民人口數依題目所給，總人口取概數）"
   },
   {
    "n": 36,
@@ -481,7 +517,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "2500 人",
     "3000 人"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 地方制度法規定，直轄市有平地原住民人口在 2,000 人以上者，應有平地原住民選出之直轄市議員名額。\n❌ (A) 1,500 人是縣（市）議員平地原住民名額的人口門檻，題目問的是直轄市，兩者不可混淆。\n❌ (C) 2,500 人不是法定門檻。\n❌ (D) 3,000 人不是法定門檻。\n📚 出處：地方制度法（直轄市議員、縣（市）議員名額規定）"
   },
   {
    "n": 37,
@@ -494,7 +531,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "專家學者",
     "民意代表"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族委員會的委員來源是原住民族代表、有關機關代表及專家學者，沒有把民意代表列入，所以「不包括」的是 (D)。\n❌ (A) 原住民族代表是委員的主要來源，讓各族意見能進入決策。\n❌ (B) 有關機關代表列為委員，便於跨機關協調原住民族事務。\n❌ (C) 專家學者列為委員，提供專業意見。\n📚 出處：原住民族委員會組織法（委員之組成）"
   },
   {
    "n": 38,
@@ -507,7 +545,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "50",
     "60"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 原住民族委員會組織法規定，該會各官等人員具原住民身分者，均不得低於 60%。注意是「各官等」分別計算，不是全會合計達到即可。\n❌ (A) 30% 低於法定比例。\n❌ (B) 40% 低於法定比例。\n❌ (C) 50% 低於法定比例，只到半數仍不符合規定。\n📚 出處：原住民族委員會組織法（各官等人員具原住民身分之比例）"
   },
   {
    "n": 39,
@@ -536,7 +575,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "收養之原住民父母無子女",
     "需和養父母同住"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 依出題當時的原住民身分法，非原住民因被收養而取得原住民身分的條件，是被收養者未滿 7 歲，且收養的原住民父母年滿 40 歲、無子女。法律沒有把「和養父母同住」列為條件，所以選 (D)。\n❌ (A) 未滿 7 歲是對被收養者的年齡要求，屬於條件之一。\n❌ (B) 收養之原住民父母年滿 40 歲，屬於條件之一。\n❌ (C) 收養之原住民父母無子女，屬於條件之一。\n📚 出處：原住民身分法（收養與原住民身分取得之規定；該法在本題之後曾修正，作答現行法題目時應以最新條文為準）"
   },
   {
    "n": 41,
@@ -549,7 +589,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "delayed",
     "linked"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) delayed 意為「延誤、誤點」。句意是「從臺北到臺中的火車因鐵路被車禍阻塞而誤點」，because 後面的原因正好造成延誤；was delayed 為被動語態。\n❌ (A) boarded 意為「登上（車、船、飛機）」，鐵路受阻不會是火車被登上的原因，語意不合。\n❌ (B) posted 意為「張貼、郵寄、公布」，不能用來說明火車受阻的結果。\n❌ (D) linked 意為「連結」，與鐵路被阻塞沒有因果關係。\n📚 出處：英文字彙題（delay 的字義與被動語態用法）"
   },
   {
    "n": 42,
@@ -562,7 +603,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "get concerned",
     "am concerning with"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 表示「關心、掛念」用形容詞 concerned，句型是 be concerned with／about＋名詞。主詞 I 配 am，後面接受詞 your workload and health，句意為「我關心你的工作量與健康」。（表「擔憂」時 about 更常見，但選項中只有本項結構完整。）\n❌ (A) concern 當動詞時是「使擔心、與…有關」，直接接受詞，不說 I concern with；而且主詞應是引起關心的事物。\n❌ (C) get concerned 後面少了介系詞 about 或 with，不能直接接 your workload and health。\n❌ (D) 表達人的感受要用過去分詞型形容詞 concerned，不用 am concerning with。\n📚 出處：《English Grammar in Use》Adjective + preposition 單元"
   },
   {
    "n": 43,
@@ -575,7 +617,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "where",
     "which"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 先行詞是地點 the U.S.，逗號後的子句 up to seventy percent of food products … could contain a crop … 主詞、動詞、受詞齊全，缺的是表地點的副詞，所以用關係副詞 where（＝in the U.S.），引導非限定關係子句。\n❌ (A) that 不能引導逗號後的非限定關係子句，而且關係代名詞 that 必須在子句中當主詞或受詞，此處子句已經完整。\n❌ (B) when 的先行詞應是時間；句中雖有 now，但緊接在空格前、被補充說明的是地點 the U.S.，後面又談當地超市的情形，應用 where。\n❌ (D) which 是關係代名詞，須在子句中當主詞或受詞；此處子句不缺名詞，若要用須寫成 in which。\n📚 出處：《English Grammar in Use》Relative clauses 單元（where 的用法）"
   },
   {
    "n": 44,
@@ -588,7 +631,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "a few",
     "a little"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) time 作「時間」解是不可數名詞，要用 a little 修飾；a little 帶肯定意味，表示「一些」。說話者現在無法回答，需要「一點時間」考慮，語意吻合。\n❌ (A) few 修飾可數名詞複數，且意思是「幾乎沒有」，數與語意都不合。\n❌ (B) little 雖可修飾不可數名詞，但帶否定意味，表示「幾乎不需要時間」，與前句「現在無法給你答案」矛盾。\n❌ (C) a few 是「幾個」，只能接可數名詞複數，例如 a few minutes，不能接不可數的 time。\n📚 出處：《English Grammar in Use》Quantifiers（little／a little／few／a few）單元"
   },
   {
    "n": 45,
@@ -601,7 +645,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "to come",
     "have come"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) likely 在此是形容詞，固定句型為 be likely to＋原形動詞，表示「很可能會…」。句意為「客人很可能會提早到，所以我們應該加快動作，在他們抵達前把一切準備好」。\n❌ (A) be 動詞 are 加形容詞 likely 之後不能直接接原形動詞 come，少了不定詞的 to。\n❌ (B) likely 後面不接動名詞或現在分詞，沒有 be likely coming early 這種補語句型來表達「可能會做某事」，應接 to V。\n❌ (D) have come 前面同樣少了 to；而且完成式表示已經到了，與後面 before their arrival（在他們抵達之前）不合。\n📚 出處：《English Grammar in Use》Adjective + to … 單元"
   },
   {
    "n": 46,
@@ -615,7 +660,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "maintain"
    ],
    "psg": "At the airport for a business trip, my whole family settled down to wait for the boarding announcement at Gate 35. Then I heard the voice on the public address system saying, “We （46） for the inconvenience, but Cherry Flight 570 will board from Gate 41.” So my family （47） up our luggage and carried it over to Gate 41. Ten minutes later, the public address voice told us that Flight 570 would （48） be boarding from Gate 35. So, again, we gathered our carry-on luggage and returned to the （49） gate. Just as we were settling down, the public address voice spoke again: “Thank you （50） participating in Cherry’s physical fitness program. Now we are ready for boarding.”",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) apologize for＋事由，表示「為…道歉」。航空公司臨時更改登機門，廣播說 We apologize for the inconvenience（造成不便，敬請見諒），是機場廣播的慣用語。\n❌ (A) provide 是「提供」，常用 provide sb. with sth. 或 provide sth. for sb.；「為不便而提供」語意不通。\n❌ (B) celebrate 是「慶祝」，直接接受詞，而造成旅客不便並不是值得慶祝的事。\n❌ (D) maintain 是「維持、主張」，為及物動詞，不與 for the inconvenience 搭配，語意也不合。\n📚 出處：《Oxford Advanced Learner's Dictionary》apologize 條"
   },
   {
    "n": 47,
@@ -629,7 +675,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "picked"
    ],
    "psg": "At the airport for a business trip, my whole family settled down to wait for the boarding announcement at Gate 35. Then I heard the voice on the public address system saying, “We （46） for the inconvenience, but Cherry Flight 570 will board from Gate 41.” So my family （47） up our luggage and carried it over to Gate 41. Ten minutes later, the public address voice told us that Flight 570 would （48） be boarding from Gate 35. So, again, we gathered our carry-on luggage and returned to the （49） gate. Just as we were settling down, the public address voice spoke again: “Thank you （50） participating in Cherry’s physical fitness program. Now we are ready for boarding.”",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) pick up 是「拿起、提起」。廣播說改到 41 號登機門，所以全家提起行李走過去：picked up our luggage and carried it over to Gate 41，動作前後連貫。\n❌ (A) take up 多指「開始從事（嗜好）、占用（時間、空間）」，一般不用來說提起行李。\n❌ (B) bring up 是「提出（話題）、養育」，與行李搭配無法表達「從地上提起來準備帶走」。\n❌ (C) set up 是「設立、架設、安排」，行李不是要架設的東西，語意不合。\n📚 出處：《Oxford Advanced Learner's Dictionary》pick 條（片語動詞 pick up）"
   },
   {
    "n": 48,
@@ -643,7 +690,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "in case"
    ],
    "psg": "At the airport for a business trip, my whole family settled down to wait for the boarding announcement at Gate 35. Then I heard the voice on the public address system saying, “We （46） for the inconvenience, but Cherry Flight 570 will board from Gate 41.” So my family （47） up our luggage and carried it over to Gate 41. Ten minutes later, the public address voice told us that Flight 570 would （48） be boarding from Gate 35. So, again, we gathered our carry-on luggage and returned to the （49） gate. Just as we were settling down, the public address voice spoke again: “Thank you （50） participating in Cherry’s physical fitness program. Now we are ready for boarding.”",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) in fact 是「事實上、其實」，用來更正或補充前面的說法。先前廣播說改到 41 號登機門，十分鐘後又說 570 班機其實還是在 35 號登機門登機，正是更正前言的語氣。\n❌ (A) in sum 是「總之」，用來總結前面的論述；此處是更正消息，並非作結論。\n❌ (C) in turn 是「依次、轉而」，表示輪流或連鎖的結果；此處沒有輪流或因果相連的關係。\n❌ (D) in case 是「以防、萬一」，通常引導子句或放句尾，插在 would 與 be boarding 之間文法與語意都不通。\n📚 出處：《Oxford Advanced Learner's Dictionary》fact 條（慣用語 in fact）"
   },
   {
    "n": 49,
@@ -657,7 +705,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "distant"
    ],
    "psg": "At the airport for a business trip, my whole family settled down to wait for the boarding announcement at Gate 35. Then I heard the voice on the public address system saying, “We （46） for the inconvenience, but Cherry Flight 570 will board from Gate 41.” So my family （47） up our luggage and carried it over to Gate 41. Ten minutes later, the public address voice told us that Flight 570 would （48） be boarding from Gate 35. So, again, we gathered our carry-on luggage and returned to the （49） gate. Just as we were settling down, the public address voice spoke again: “Thank you （50） participating in Cherry’s physical fitness program. Now we are ready for boarding.”",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) original 是「原來的、最初的」。全家一開始在 35 號登機門等候，後來被叫到 41 號，現在廣播又改回 35 號，所以是 returned to the original gate（回到原來的登機門），returned 也呼應「回到」。\n❌ (B) similar 是「相似的」，但他們回到的就是同一個 35 號登機門，不是另一個相似的登機門。\n❌ (C) alternative 是「替代的、另外的」，41 號才是臨時的替代登機門；35 號是最初指定的那個。\n❌ (D) distant 是「遙遠的」，文中沒有描述登機門距離很遠，也無法表達「回到原處」的意思。\n📚 出處：《Oxford Advanced Learner's Dictionary》original 條"
   },
   {
    "n": 50,
@@ -671,7 +720,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipc002'] = {
     "in"
    ],
    "psg": "At the airport for a business trip, my whole family settled down to wait for the boarding announcement at Gate 35. Then I heard the voice on the public address system saying, “We （46） for the inconvenience, but Cherry Flight 570 will board from Gate 41.” So my family （47） up our luggage and carried it over to Gate 41. Ten minutes later, the public address voice told us that Flight 570 would （48） be boarding from Gate 35. So, again, we gathered our carry-on luggage and returned to the （49） gate. Just as we were settling down, the public address voice spoke again: “Thank you （50） participating in Cherry’s physical fitness program. Now we are ready for boarding.”",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) thank sb. for＋名詞／動名詞，表示「感謝某人做了某事」。Thank you for participating in Cherry's physical fitness program 是「感謝各位參加 Cherry 航空的體適能活動」，幽默地自嘲讓旅客提著行李來回走動。\n❌ (A) by＋V-ing 表示「藉由…的方式」，會變成「用參加活動的方式感謝你」，語意不合。\n❌ (C) at 多用於地點、時間點或引起反應的對象，不用來引出感謝的原因。\n❌ (D) in 是 participate in 後面的介系詞，原文 participating 之後已有 in；空格要的是 thank you 後引出原因的介系詞。\n📚 出處：《English Grammar in Use》Preposition + -ing 與 Verb + preposition 單元"
   }
  ]
 };

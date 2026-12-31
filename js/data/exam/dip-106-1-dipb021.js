@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "找出實體與現有硬體的關聯性",
     "找出實體與實體間的關聯性"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 實體關係圖（ERD）屬於概念層次的資料塑模，只描述系統要記錄哪些資料、資料之間有何關聯，與使用什麼硬體無關。硬體配置是實體架構設計階段才處理的事，所以「找出實體與現有硬體的關聯性」不是建立 ERD 的步驟。\n❌ (A) 這是正確步驟：先從需求中找出需要保存資料的人、事、物（如客戶、訂單）作為實體。\n❌ (B) 這是正確步驟：確定實體後，要列出描述它的屬性，並選出能唯一識別每筆資料的識別項。\n❌ (D) 這是正確步驟：找出實體之間的關聯（如客戶「下」訂單）並標示基數，才能構成完整的 ERD。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Data Modeling Using the Entity-Relationship (ER) Model 章"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "姓名",
     "課程編號，員工代碼"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 主鍵必須能唯一識別每一筆資料。姓名可能重複（同名同姓），也可能更改，無法保證唯一，因此不應選為主鍵。\n❌ (A) 員工代碼由公司編定，每位員工一個且不重複，適合作為「員工」表的主鍵。\n❌ (B) 課程編號可唯一識別每門課程，適合作為「課程」表的主鍵。\n❌ (D) 一位員工可選多門課，一門課也有多位員工選，單一欄位無法識別一筆選課紀錄；（課程編號，員工代碼）合起來才唯一，適合作為「選課」表的複合主鍵。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》The Relational Data Model and Relational Database Constraints 章"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "成績",
     "員工代碼"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 外鍵是關係表中用來參照另一個關係表主鍵的欄位。選課表的「員工代碼」參照員工表的主鍵「員工代碼」，所以是外鍵。選課表的「課程編號」同樣是外鍵（參照課程表），只是沒有列在選項中；兩者合起來又是選課表的複合主鍵，一個欄位可以同時是主鍵的一部分與外鍵。\n❌ (A) 課程名稱是課程表的一般屬性，不在選課表中，也不是課程表的主鍵。\n❌ (B) 職稱是員工表的一般屬性，不在選課表中，也沒有參照其他表。\n❌ (C) 成績雖在選課表中，但只是描述該筆選課結果的一般屬性，沒有參照任何表的主鍵。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》The Relational Data Model and Relational Database Constraints 章"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "具唯一性（Unique）",
     "選擇具最少的屬性（Attributes）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 依實體完整性限制（Entity Integrity），主鍵不可為空值。主鍵用來識別每一筆資料，若為空值就無法辨認該筆資料，因此「可以為空值」是錯誤的規則。\n❌ (A) 規則正確：主鍵的作用就是識別每一筆資料，必須具識別性。\n❌ (C) 規則正確：任兩筆資料的主鍵值不可相同，才能唯一對應到一筆資料。\n❌ (D) 規則正確：有多個候選鍵時，通常優先選屬性個數最少的，可簡化參照與索引；主鍵也不應包含多餘的屬性（最小性）。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》The Relational Data Model and Relational Database Constraints 章"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "對應相依性",
     "遞移相依性"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 第二正規化（2NF）要求符合 1NF，且每個非鍵屬性都完全功能相依於主鍵。若主鍵是複合鍵，而某個非鍵屬性只由主鍵的一部分就能決定，便是部分功能相依，必須分割到另一個表以去除。\n❌ (A) 完全功能相依是 2NF 要達成的狀態，應保留而不是去除。\n❌ (C) 「對應相依性」不是正規化各階段要去除的相依類型。\n❌ (D) 遞移相依（非鍵屬性透過另一個非鍵屬性間接相依於主鍵）是第三正規化（3NF）要去除的。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Basics of Functional Dependencies and Normalization for Relational Databases 章"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "遞移相依性",
     "對應相依性"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 關聯（A）的主鍵是訂單編號，而訂單編號 → 客戶編號，客戶編號 → 客戶名稱、客戶地址、客戶電話。客戶資料是透過非鍵屬性「客戶編號」間接相依於主鍵，這就是遞移相依。第三正規化把客戶資料獨立成（A-2），並在（A-1）保留客戶編號作為外鍵，即移除遞移相依性。\n❌ (A) 完全功能相依是正規化要維持的狀態，不是要移除的對象。\n❌ (B) 部分功能相依是第二正規化要移除的，且只會發生在複合主鍵；關聯（A）的主鍵只有訂單編號一個屬性，不會有部分相依。\n❌ (D) 「對應相依性」不是第三正規化要處理的相依類型。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Basics of Functional Dependencies and Normalization for Relational Databases 章"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "系統日誌（System Log）",
     "平行處理（Parallel Processing）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 系統日誌（System Log）依序記錄每個交易的開始、對資料項的更新（含更新前後的值）、確認（commit）或中止（abort）。因此可以全程追蹤交易，故障時也能依日誌執行 UNDO 或 REDO，把資料庫回復到一致狀態。\n❌ (A) 並行控制用來協調多個交易同時存取資料，避免互相干擾，本身不是記錄交易過程的功能。\n❌ (B) 置換排程不是資料庫回復用來追蹤交易的機制。\n❌ (D) 平行處理是用多個處理單元同時運算以提升效能，與追蹤交易、回復資料無關。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Introduction to Transaction Processing Concepts and Theory 章、Database Recovery Techniques 章"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "隔離性（Isolation）：每個交易應該具有獨立性，在交易進行中彼此不應影響執行結果",
     "永久性（Durability）：當一個交易完成且被確認後，其結果應永久記錄在資料庫，除非下一次交易進行改變"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 交易的四個基本特性是 ACID：單元性、一致性、隔離性、永久性，並行控制不在其中，它是達成隔離性的機制。而且敘述內容也錯：並行控制正是為了讓多人同時存取時仍保持資料正確，不可「隨時更新、不須考慮資料的完整性限制」。\n❌ (A) 敘述正確：單元性指交易是不可分割的單位，要嘛全部完成，要嘛全部不做。\n❌ (C) 敘述正確：隔離性指並行的交易彼此不應干擾，執行結果應如同各自獨立執行。\n❌ (D) 敘述正確：永久性指交易一經確認，結果就永久保存，不會因之後的系統故障而遺失，只能由後續交易再改變。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Introduction to Transaction Processing Concepts and Theory 章"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "DELETE",
     "REVOKE"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 任意型存取控制（DAC）以授予與撤銷權限來管理使用者可做的操作。SQL 中撤銷權限的指令是 REVOKE，例如 REVOKE SELECT ON 員工 FROM user1。\n❌ (A) UPDATE 是資料操作指令，用來修改資料表中既有的資料，不處理權限。\n❌ (B) GRANT 也是 DAC 的指令，但作用是授予權限，與撤銷正好相反。\n❌ (C) DELETE 是資料操作指令，用來刪除資料表中的資料列，不是刪除權限。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Database Security 章"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "使用認證伺服器 SSL 協定",
     "使用數位簽章（Digital Signature）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 序列排程（Serial Schedule）是指各交易一個接一個執行、不交錯，屬於交易管理與並行控制的概念，目的是確保執行結果正確，與認證使用者或保護存取安全無關。\n❌ (A) 加密金鑰可用來加密資料或通訊，沒有金鑰的人無法讀取內容，是有效的安全措施。\n❌ (C) SSL 協定可透過憑證認證伺服器身分並加密傳輸內容，防止連線遭冒充或竊聽，是有效的安全措施。\n❌ (D) 數位簽章可驗證訊息來源的身分與內容是否遭竄改，是有效的安全措施。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Database Security 章、Introduction to Transaction Processing Concepts and Theory 章"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "3.5 個月",
     "4.5 個月"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 規劃階段占全部時間的 15%，且規劃需 3 個月，所以全部時間 × 15% ＝ 3，全部時間 ＝ 3 ÷ 0.15 ＝ 20 個月。\n❌ (A) 若總時間是 15 個月，規劃階段應為 15 × 0.15 ＝ 2.25 個月，與 3 個月不符；這是把 15% 誤當成 15 個月。\n❌ (C) 若總時間是 3.5 個月，規劃階段只有 3.5 × 0.15 ＝ 0.525 個月，不符；這約是把 3 × 1.15 ＝ 3.45 當成總時間的誤算。\n❌ (D) 若總時間是 4.5 個月，規劃階段只有 4.5 × 0.15 ＝ 0.675 個月，不符。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Project Management 章"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "漸增模式",
     "瀑布模式"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 瀑布模式依序進行分析、設計、實作、測試，前一階段完成並確認後才進入下一階段，前提是需求一開始就明確。需求不明時，後期才發現要修改，代價很高；使用者也要到後期才看得到系統，不符合快速開發的要求，因此最不適合。\n❌ (A) 螺旋模式以反覆循環進行，每一圈都做風險分析並可修正需求，能應付需求不確定的情形；它的風險分析較費工，但仍比瀑布模式適合。\n❌ (B) 雛型模式快速做出可操作的雛型讓使用者試用並回饋，正好用來釐清不明確的需求。\n❌ (C) 漸增模式把系統分成多個部分逐次交付，可先快速提供核心功能，後續再依回饋調整。\n📚 出處：Pressman《Software Engineering: A Practitioner's Approach》軟體流程模型（Process Models）章"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "可用性測試",
     "系統測試和壓力測試"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 題目描述的是軟體「能運作」，但不能滿足使用者在功能或易用性上的需求。可用性測試是由使用者實際操作系統，檢查是否好用、是否符合使用需要，找出的正是這類缺陷。\n❌ (A) 單元測試針對單一模組或類別，檢查內部邏輯與輸出是否正確，找到的多是程式本身的錯誤。\n❌ (B) 整合測試檢查多個模組組合後，介面與資料傳遞是否正確，重點不在使用者覺得好不好用。\n❌ (D) 系統測試檢查整個系統是否符合規格，壓力測試檢查大量負載下的表現。有些教科書會把可用性測試放在系統測試階段進行，但本選項與壓力測試並列，重點在整體運作與負載，不如可用性測試直接對應「易用性的需求」。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Construction 章（測試）"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "一般化（Generalization）",
     "同步（Concurrent）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 包含（Include）關係表示基本使用案例執行時，一定會用到被包含的使用案例。A 一定會使用到 B，就是 A include B，常用來抽出多個使用案例共用的必要步驟，例如「提款」包含「驗證密碼」。\n❌ (B) 延伸（Extend）表示在特定條件下才會加入的額外行為，屬於選擇性，不是一定會執行。\n❌ (C) 一般化（Generalization）表示一般與特殊的繼承關係，子使用案例繼承父使用案例的行為，不是「使用到」的關係。\n❌ (D) 同步（Concurrent）不是使用案例圖中定義的使用案例間關係。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》使用案例圖相關章節（Business Process and Functional Modeling）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "節點、工作產出（Artifact）、通訊路徑",
     "節點、主要伺服器、中介軟體"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) UML 部署圖的基本元素是節點（Node，如伺服器、用戶端電腦等運算資源）、工作產出（Artifact，如部署在節點上的程式、資料庫檔案）與通訊路徑（Communication Path，節點之間的連線），用來表示軟體部署在哪些硬體上、彼此如何連接。\n❌ (A) 伺服器只是節點的一種；資料存取邏輯是應用程式的功能分層，不是部署圖的元素類型。\n❌ (B) 客戶端 PC 與伺服器都屬於節點的實例；應用邏輯模組的位置是部署圖要表達的內容，不是它的元素種類，也漏了通訊路徑。\n❌ (D) 主要伺服器本來就是節點，中介軟體是可部署或執行於節點上的軟體，這樣列舉既重複又缺少通訊路徑。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Physical Architecture Layer Design 章"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "可以準確定義新系統範疇",
     "工作由專案團隊安排，而不是由專案經理單獨安排"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 敏捷方法假設需求會持續改變，範疇隨每次反覆的回饋與優先順序調整，不會在一開始就固定下來。因此「可以準確定義新系統範疇」不是敏捷專案管理的特性，反而較接近傳統計畫導向的做法。\n❌ (A) 敘述正確：需求持續變動時，整個專案的總時間與總成本很難事先準確估算。\n❌ (B) 敘述正確：敏捷方法傳統上較適合小型團隊與專案，並把工作切成 2 至 4 週左右的短週期，每期交付可用成果。大型專案也有擴充的敏捷做法，但不影響本敘述的一般性說法。\n❌ (D) 敘述正確：敏捷強調自我組織的團隊，由成員共同安排工作，不是由專案經理單獨指派。\n📚 出處：Schwaber & Sutherland《The Scrum Guide》Scrum Team 與 The Sprint 章節；Beck 等人《Agile Manifesto》敏捷宣言十二項原則"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "配置與美學",
     "使用者經驗與一致性"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 人員更換率高，表示使用者多半是新手；訓練經費少，表示必須不太需要教就能上手。「使用者經驗」原則要求依使用者的熟練程度設計，對新手著重容易學習；「一致性」讓各畫面的操作與用語相同，學會一處就能推用到別處，降低學習負擔。兩者正好對應題目的狀況。\n❌ (A) 一致性有幫助，但美學著重畫面美觀、適當留白與配色，不是解決新手多、訓練少的關鍵。\n❌ (B) 內容意識是讓使用者知道自己在系統何處、畫面內容為何；付出最少是減少點選與輸入次數。兩者對任何使用者都有益，但主要改善辨識與操作效率，沒有直接針對新手的學習問題。\n❌ (C) 配置是安排畫面區域，美學是視覺感受，兩者都沒有直接處理使用者經驗不足的問題。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Human–Computer Interaction Layer Design 章（使用者介面設計原則）"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "以固定程序為主",
     "使用案例導向"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 以 UML 進行物件導向開發時，主張的三項特性是使用案例導向、以架構為中心、反覆與漸進。UML 是塑模語言，本身不規定固定的開發程序，可依專案調整流程，因此「以固定程序為主」不是其主張。\n❌ (A) 以架構為中心是主張之一：以系統架構引導規格、建構與文件化，並從功能、靜態、動態等不同觀點描述系統。\n❌ (B) 反覆性與漸進性是主張之一：系統經多次反覆逐步測試、修正與擴充，每次都更接近使用者需求。\n❌ (D) 使用案例導向是主張之一：以使用案例描述系統行為，並貫穿分析、設計與測試。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Introduction to Systems Analysis and Design 章（物件導向系統分析與設計的特性）"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "整體－部分關係",
     "依賴關係"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 系統分析教科書談類別圖的結構塑模時，把類別間的基本關係分為三類：關聯、一般化（一般化－特殊化）、聚合（整體－部分）。依賴關係不在這三類之中，它表示一方改變可能影響另一方，是較弱的使用關係，也常用於套件之間，因此是四者中最適當的答案。\n❌ (A) 關聯關係是類別間最基本的結構關係，如「客戶」與「訂單」，以實線連接並可標示多重性。\n❌ (B) 一般化－特殊化關係即繼承，如「員工」與「業務員」，以空心三角箭頭指向父類別。\n❌ (C) 整體－部分關係即聚合或組合，如「汽車」與「引擎」，以菱形標在整體端。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Structural Modeling 章（類別間的關係）；注意 UML 規格也允許在類別圖上以虛線箭頭畫依賴，本題考的是三種基本關係的分類"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "程序的",
     "偶發的"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 功能內聚力（Functional Cohesion）指一個方法只執行一個與問題相關的任務，例如只計算平均成績。方法內各部分都為同一目的服務，是最理想的內聚類型。\n❌ (B) 循序內聚力指方法結合多個功能，前一個功能的輸出作為下一個功能的輸入，做的不只一個任務。\n❌ (C) 程序內聚力指方法包含多個功能，只因要依特定順序執行而放在一起，彼此的任務不一定相關。\n❌ (D) 偶發內聚力指方法內的各功能沒有明顯關係，只是碰巧放在一起，是最差的內聚類型。\n📚 出處：Dennis, Wixom & Tegarden《Systems Analysis and Design: An Object-Oriented Approach with UML》Class and Method Design 章（內聚力）"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "WBS",
     "CASE 工具"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) PERT 圖（計畫評核術圖）以網路圖的節點與箭線表示任務，箭線方向直接標明哪些任務必須先完成、後續任務才能開始，所有任務依完成順序排列，並可據此找出要徑，最適合表達任務相依性。\n❌ (B) 甘特圖以橫條表示各任務的起訖時間與進度，強項是看時程與重疊情形；部分軟體雖可在橫條間加上連線，但任務一多就不易看清相依關係，仍不如 PERT 圖。\n❌ (C) WBS（工作分解結構）是把專案由上而下拆成階層式的工作項目，說明「有哪些工作」，不表示工作之間的先後順序。\n❌ (D) CASE 工具是輔助系統分析、設計與程式產生的軟體工具，不是表達任務相依性的圖示方法。\n📚 出處：Kendall & Kendall《Systems Analysis and Design》Project Management 章（甘特圖與 PERT 圖）"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "系統循序圖",
     "狀態機圖"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 狀態機圖描述單一物件在生命週期中有哪些狀態、受什麼事件觸發而轉換，以及轉換時執行的動作，正是用來呈現問題領域物件「內部」動態行為的 UML 圖。\n❌ (A) 使用案例描述以文字說明使用案例的參與者、前置條件、流程與例外，補充的是使用案例細節，不是物件內部的狀態變化，本身也不是圖。\n❌ (B) 活動圖描述使用案例或企業流程中各活動的順序、分支與並行，焦點是工作流程，不是某一物件的狀態。\n❌ (C) 系統循序圖描述參與者與系統之間依時間順序往來的訊息（輸入與輸出），把系統視為黑箱，看不到物件內部行為。\n📚 出處：Satzinger, Jackson & Burd《Systems Analysis and Design in a Changing World》Extending the Requirements Models 章"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "WHERE *",
     "AS COUNT(*)"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) GROUP BY 分組之後，要用 HAVING 對「各組的彙總結果」設條件；COUNT(*) 計算每組的資料筆數，所以空格填 HAVING COUNT(*)，與後面的 >6 合成 HAVING COUNT(*) > 6，再以 ORDER BY 訂單編號由小到大（預設 ASC）排序。題目的 SELECT * 搭配 GROUP BY 並不嚴謹，且「6 項以上」若含 6 應寫 >=6，但四個選項中只有本項語法與用意相符。\n❌ (A) HAVING 後面必須是可判斷真假的條件式，「* > 6」中的 * 不是可比較的數值，語法錯誤。\n❌ (C) WHERE 用來在分組前篩選個別資料列，必須寫在 GROUP BY 之前，而且「* > 6」也不是合法條件。\n❌ (D) AS 是替欄位或資料表取別名，不能用來設定分組後的篩選條件。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》More SQL: Complex Queries, Triggers, Views, and Schema Modification 章（GROUP BY 與 HAVING）"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "②③④⑤",
     "①②③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) OLAP 對多維度資料（資料方塊）的基本操作包括切片、切塊（Dice）、上探（Drill-up，又稱 Roll-up）、下鑽（Drill-down）與旋轉（Rotate，又稱 Pivot），因此②③④⑤都是。①資料查詢是一般資料庫都有的泛稱功能，不是專屬於多維度資料的操作。\n❌ (A) 誤把①資料查詢列入，又漏掉③上探；上探是把資料由細彙總到粗，例如由月彙總為季。\n❌ (B) 誤把①資料查詢列入，又漏掉②切塊；切塊是在多個維度上取範圍，得到較小的子方塊。\n❌ (D) 誤把①資料查詢列入，又漏掉⑤旋轉；旋轉是調換維度的行列位置，換角度檢視同一份資料。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Overview of Data Warehousing and OLAP 章"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['dip-106-1-dipb021'] = {
     "①③④",
     "①②③④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 資料倉儲的架構由來源端到使用端，依序是：①以 ETL 工具把各來源資料萃取、清理、轉換並載入；②把整合後的資料存放於資料倉儲或資料超市；③以 OLAP 等前端工具做多維度分析。三者都是架構的組成項目。\n❌ (B) 漏掉③ OLAP 這個分析層，又誤列④；「非序列排程」不是資料倉儲架構的組成項目。\n❌ (C) 漏掉②資料儲存，沒有儲存層就沒有倉儲本體，且誤列④。\n❌ (D) ①②③雖然都對，但多列了④非序列排程，所以不正確。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》Overview of Data Warehousing and OLAP 章"
   }
  ]
 };
