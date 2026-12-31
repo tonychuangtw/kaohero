@@ -56847,5 +56847,41 @@
   "wrong": "圖 A 的雙重壁底下有高起的止水墩擋水",
   "why": "手查只找到間接依據：對照原卷四張剖面圖的差別＋考選部公布答案；沒找到大樣原文",
   "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-106-1-pt3",
+  "n": 43,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "等級 2 的軀幹伸直測試仍採俯臥，看能不能完成部分動作範圍",
+  "why": "手查只找到間接依據：https://www.physio-pedia.com/Manual_Muscle_Testing:_Trunk_Extension",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-115-2-pt5",
+  "n": 34,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "左側薦骨底在後，薦骨是向左轉；左側偏高，薦骨是向右側彎",
+  "why": "手查只找到間接依據：https://www.amboss.com/us/knowledge/pelvic-and-sacral-osteopathy",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-113-1-pt3",
+  "n": 37,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "要避免代償應讓手臂維持在內轉與外轉之間的中間位置",
+  "why": "手查只找到間接依據：https://us.humankinetics.com/blogs/excerpt/assessing-shoulder-flexion-with-manual-muscle-testing",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-112-2-pt5",
+  "n": 26,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "手肘會抬得比手還高，也就是用過多的肩外展來代償",
+  "why": "手查只找到間接依據：https://physicaltherapyweb.com/hornblowers-test-teres-minor",
+  "hand": "2027-01-01"
  }
 ]
