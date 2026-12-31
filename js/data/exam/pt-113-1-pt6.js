@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt6'] = {
     "Class 4"
    ],
    "a": 1,
-   "exp": "✅ (B) AMA 呼吸障礙分級：Class 1（FEV1 ≥ 70%）、Class 2（60～69%）、Class 3（51～59%）、Class 4（≤ 50%）。李先生 FEV1＝65%，屬 Class 2，即低度障礙。\n❌ (A) Class 1 需 FEV1 ≥ 70%，李先生 65% 未達。\n❌ (C) Class 3 為 FEV1 51～59%，不符。\n❌ (D) Class 4 為 FEV1 ≤ 50%，不符。\n📚 出處：AMA Guides 呼吸障礙分級（依 FEV1 百分比）。"
+   "exp": "✅ (B) 呼吸障礙分級同時看 FVC、FEV₁、DLCO 占預測值的百分比。李先生 FEV₁ 65%、DLCO 65%、FVC 70%，三項都落在 60～79% 的輕度範圍（美國胸腔學會同樣以 60～79% 為輕度），對應 Class 2。\n❌ (A) Class 1 是沒有障礙，肺功能要在正常範圍，李先生三項都偏低。\n❌ (C) Class 3 是中度，FEV₁ 或 DLCO 要降到 41～59%，李先生還沒有這麼低。\n❌ (D) Class 4 是重度，FEV₁ 或 DLCO 約在 40% 以下，差距更大。\n📚 出處：美國醫學會《永久障礙評估指引》呼吸系統章；美國胸腔學會呼吸障礙分級"
   },
   {
    "n": 9,

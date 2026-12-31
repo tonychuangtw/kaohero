@@ -15131,7 +15131,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "109 年第一次　牙醫學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -26636,7 +26636,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "115 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -88047,4 +88047,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "d75c8510b3";
+window.APP_NOEXP_V = "2c7fee3a36";
