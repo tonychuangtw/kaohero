@@ -16781,7 +16781,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（三）",
   "label": "114 年第一次　中醫臨床醫學（三）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 90,
   "rv": "2026-12-23"
  },
@@ -17966,7 +17966,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（四）",
   "label": "108 年第二次　中醫臨床醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 90,
   "rv": "2026-12-23"
  },
@@ -18461,7 +18461,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（一）",
   "label": "105 年第二次　中醫臨床醫學（一）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 90,
   "rv": "2026-12-23"
  },
@@ -88047,4 +88047,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "7e816cee7b";
+window.APP_NOEXP_V = "d75c8510b3";
