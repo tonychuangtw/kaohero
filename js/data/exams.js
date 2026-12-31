@@ -15206,7 +15206,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（二）",
   "label": "109 年第二次　牙醫學（二）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -15986,7 +15986,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "105 年第二次　牙醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60,
   "rv": "2026-12-23"
  },
@@ -88047,4 +88047,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "2d39286055";
+window.APP_NOEXP_V = "7e816cee7b";

@@ -1126,7 +1126,11 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
     "prototype diphenhydramine"
    ],
    "a": 3,
-   "exp": "✅ (D) 抗組織胺類（如 diphenhydramine）即使在高劑量下仍屬淺層鎮靜，病人容易被叫醒，安全範圍較大。\n❌ (A) propanediol 類（如 meprobamate）在高劑量下鎮靜程度較深。\n❌ (B) 巴比妥類（phenobarbital）劑量增加會持續加深抑制至麻醉甚至呼吸停止，沒有天花板效應。\n❌ (C) diazepam 高劑量時同樣造成明顯的意識抑制，喚醒難度高於抗組織胺。\n📚 出處：Malamed, Sedation: A Guide to Patient Management，口服鎮靜劑章節"
+   "note": "⚠ 官方公布答案是 (D) diphenhydramine，但這個答案有疑問。\n臨床資料顯示 diphenhydramine 的毒性隨劑量明顯加重：過量時會出現譫妄、抽搐與昏迷，不能說高劑量仍容易喚醒。\n單獨服用過量仍多半叫得醒、生命徵象穩定的，是苯二氮平類，也就是 (C) diazepam 這一類藥。\n命題依據的比較表我們沒有找到。考古題照官方答案記，實際用藥觀念請以藥理學教科書為準。",
+   "ref": [],
+   "checked": "2026-12-31",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9397074/；https://pubmed.ncbi.nlm.nih.gov/11204550/"
   },
   {
    "n": 80,

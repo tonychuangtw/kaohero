@@ -98,7 +98,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent6'] = {
    ],
    "a": 2,
    "fig": "img/q/102100_302_66_6.webp",
-   "exp": "✅ (C) Menton（Me）定義為下顎聯合（symphysis）影像最下緣的點。圖中沿下顎前緣往下走為 50（pogonion，頦部最前點）→52（gnathion，頦前下方轉角）→54，54 位在頦部輪廓的最低處，再往後即轉為下顎骨下緣（55、57），故 menton 為 54 號點。\n❌ (A) 50 位於頦部最突出的前方，是 pogonion，非最下點。\n❌ (B) 52 在 pogonion 與 menton 之間的前下轉角處，為 gnathion。\n❌ (D) 57 已沿下顎體下緣向後，屬下顎下緣而非聯合最下點。\n📚 出處：Proffit, Contemporary Orthodontics，側顱 X 光片分析（cephalometric landmarks：pogonion、gnathion、menton）"
+   "exp": "✅ (C) Menton（Me）是下顎聯合（symphysis）輪廓最下緣的點。圖中沿下顎前緣往下走，50 在下顎門齒根尖高度的齒槽骨前緣，52 在頦部前緣，再繞過前下轉角到 54，54 正是頦部輪廓的最低處，所以是 menton。\n❌ (A) 50 還在下顎門齒根尖高度的齒槽骨前緣，屬 B 點一帶，沒有到頦部最低處。\n❌ (B) 52 在頦部前緣最突出處，是 pogonion，不是最低點。\n❌ (D) 57 已經沿下顎骨下緣往後，離開下顎聯合的輪廓。\n📚 出處：側顱 X 光片分析的標記點定義（pogonion、gnathion、menton）"
   },
   {
    "n": 7,

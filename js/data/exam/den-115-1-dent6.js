@@ -728,7 +728,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
     "上下牙弓周徑都減少"
    ],
    "a": 0,
-   "exp": "✅ (A) Moorrees 的長期追蹤顯示：6 至 18 歲間下顎牙弓周徑平均「減少」約 4 mm（主要因臼齒近心移動與前牙區擁擠），上顎的減少量較小。\n❌ (B) 上顎周徑並不會增加 4 mm。\n❌ (C) 兩弓都增加與研究結果相反。\n❌ (D) 雖然兩弓都有減少的趨勢，但題目要的是「下顎減少 4 mm」這個具體數據。\n📚 出處：Moorrees CFA, The Dentition of the Growing Child；Proffit's Contemporary Orthodontics, 6th ed.。"
+   "exp": "✅ (A) Moorrees 的追蹤資料中，換成恆牙列的過程裡下顎牙弓周徑男孩約減少 3.5 mm、女孩約減少 4.5 mm，平均約 4 mm，主因是乳臼齒脫落後第一大臼齒往近心移動。\n❌ (B) 上顎牙弓周徑只略為增加，沒有增加到 4 mm。\n❌ (C) 增加的只有上顎，下顎是減少的。\n❌ (D) 減少的只有下顎，上顎平均略為增加。\n📚 出處：Moorrees 牙弓周徑長期追蹤資料；齒顎矯正學，混合齒列期的牙弓變化"
   },
   {
    "n": 52,
