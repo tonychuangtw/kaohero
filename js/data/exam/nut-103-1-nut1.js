@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "肝臟是合成膽固醇之主要器官"
    ],
    "a": 1,
-   "exp": "✅ (B) 膽固醇合成過程中，HMG-CoA 還原為 mevalonate 的步驟由 HMG-CoA reductase 催化，所需還原當量來自 NADPH 而非 NADH，故敘述錯誤。\n❌ (A) 由 acetyl-CoA 合成 mevalonate 及後續步驟需消耗 ATP（如 mevalonate 活化、squalene 合成等），共約 3 個 ATP，敘述正確。\n❌ (C) 膽固醇合成的碳源來自 acetyl-CoA，經 HMG-CoA 途徑，其中涉及 acetoacetyl-CoA（乙醯乙醯輔酶 A）參與，屬乙醯乙酸相關代謝中間物，敘述可接受。\n❌ (D) 肝臟為膽固醇合成最主要器官，其次為小腸與腎上腺皮質，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》Cholesterol Biosynthesis 章節。"
+   "exp": "✅ (B) 敘述錯誤。HMG-CoA 還原成 mevalonate 由 HMG-CoA 還原酶催化，用掉 2 分子 NADPH，還原力來自 NADPH 而不是 NADH。\n❌ (A) 每分子 mevalonate 轉成異戊烯焦磷酸（IPP）要用掉 3 個 ATP，選項指的是這一段，敘述可接受。\n❌ (C) 合成起點是乙醯輔酶 A，先縮合成乙醯乙醯輔酶 A 再形成 HMG-CoA，選項所說的中間物指這一類四碳化合物，敘述可接受。\n❌ (D) 肝臟是合成膽固醇的主要器官，小腸、腎上腺皮質等也能合成，敘述正確。\n📚 出處：生物化學「膽固醇的生合成」：HMG-CoA 還原酶與 NADPH"
   },
   {
    "n": 26,
