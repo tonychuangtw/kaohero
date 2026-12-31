@@ -643,7 +643,9 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   ok(!miss.length, `tools/exam-dates.json 少了 ${miss.join('、')}：照考選部計畫表補考期，查不到就填 []`);
   const g = (name, p) => ({ name, pids: [p] }), r = O.sort([g('115 年遠', 'b-1'), g('110 年近', 'a-1'), g('112 年近', 'a-2'), g('100 年查過', 'b-2'), g('114 年無', 'c-1')],
     { dates: { a: ['2026-01-01', '2027-01-16'], b: ['2027-02-01'], c: [] }, reviewed: new Set(['b-2']), today: '2026-12-27' }).map(x => x.name).join();
-  ok(r === '100 年查過,112 年近,110 年近,115 年遠,114 年無', '上架順序不對：' + r);
+  ok(r === '112 年近,110 年近,100 年查過,115 年遠,114 年無', '上架順序不對（21 天內要考的要排最前）：' + r);
+  const r2 = O.sort([g('112 年近', 'a-2'), g('100 年查過', 'b-2')], { dates: { a: ['2027-01-18'], b: ['2027-02-01'] }, reviewed: new Set(['b-2']), today: '2026-12-27' }).map(x => x.name).join();
+  ok(r2 === '100 年查過,112 年近', '還有 22 天才考的不該插到複查過的前面：' + r2);
 }
 
 /* 暱稱、好友碼、頭像字母的 Clarity 遮蔽（2026-12-28）：js/、index.html 或測試本身有改才開瀏覽器跑一次（約 10 秒），

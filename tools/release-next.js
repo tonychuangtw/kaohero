@@ -9,10 +9,10 @@
          node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移；組上有 hold 的不移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
          node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
-   上架順序在 tools/release-order.js：複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
+   上架順序在 tools/release-order.js：21 天內要考的 → 複查過的 → 考期近的 → 年度新的（2026-12-27 Tony #TDF4）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
    另外兩個關卡（2026-12-29 夜檢）：damaged＝組內還有轉檔毀損沒修的題（exp-skips 的 kind damaged）；
-   sample＝新收的考試詳解還差幾題抽驗（tools/release-gate.json：每種考試要簽過幾題上架前抽驗單）；
+   sample＝新收的考試詳解還差幾題抽驗（tools/release-gate.json：每種考試要簽過幾題上架前抽驗單；鍵寫 cus-113 就只管那一年、只算那一年抽的題）；
    recheck＝抽驗錯 2 題以上的考試還有幾卷沒整卷複查（tools/release-recheck.json：{考試: 原因}，複查紀錄看 exp-review-log.jsonl）。
    被擋的組（詳解沒寫完、修法未核、抽驗沒簽、壞題沒修、新考試沒抽驗）會跳過，往後找第一個能放的（2026-12-28 夜檢；以前一組被擋就全站停更），跳過的列在 skipped。
    全部都被擋時印第一組與原因；讀不到抽驗紀錄（check.json）一律停放。
@@ -253,10 +253,9 @@ function sampleLeft(pids) {
   const gate = sampleLeft.gate || (sampleLeft.gate = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-gate.json'), 'utf8')); } catch { return {}; } })());
   const S = process.env.REVIEW_STATE || path.join(require('os').homedir(), '.cache/kaohero/review');
   let list = []; try { list = JSON.parse(fs.readFileSync(path.join(S, 'check.json'), 'utf8')).list || []; } catch { }   // 讀不到由 unsigned() 擋
-  return Math.max(0, ...[...new Set(pids.map(p => p.split('-')[0]))].filter(e => gate[e]).map(e => {
-    const seen = new Set(list.filter(x => x.status === 'ok' && (x.papers || [])[0] === 'pre').flatMap(x => x.items || []).filter(k => k.startsWith(e + '-')));
-    return gate[e] - seen.size;
-  }));
+  const items = list.filter(x => x.status === 'ok' && (x.papers || [])[0] === 'pre').flatMap(x => x.items || []);
+  const keys = new Set(pids.flatMap(p => { const [e, y] = p.split('-'); return [e, e + '-' + y]; }));
+  return Math.max(0, ...[...keys].filter(k => gate[k]).map(k => gate[k] - new Set(items.filter(i => i.startsWith(k + '-'))).size));
 }
 
 // 抽驗錯 2 題以上的考試，每一卷都複查過才放（release-recheck.json：{"ins":"原因"}）。回還沒複查的卷數

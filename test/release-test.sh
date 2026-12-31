@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 if [ -z "${RT_PART:-}" ]; then export TMPDIR=/var/tmp; fi
-# release-test.sh — daily-release.sh 的失敗情境測試（分 4 份平行跑，約 2 分鐘；改那支腳本後跑）
+# release-test.sh — daily-release.sh 的失敗情境測試（分 4 份，同時跑幾份看記憶體；期間不要另外跑 test.js 或開瀏覽器；改那支腳本後跑）
+# 只重跑某幾份：bash test/release-test.sh 4（修好一項後先跑那份；提交前四份都要過）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
 # ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
 # 竟然在「正式 repo」裡跑完 git add -A、commit -m base、push（把 4 支工具換成測試用假檔推上 GitHub）。
@@ -14,10 +15,14 @@ if [ -z "${RT_PART:-}" ]; then
   exec 9> "$LK" || exit 1; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
   O=$(mktemp -d /var/tmp/kaohero-release.XXXXXXXX) || exit 1; trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
-  J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}; [ "$J" = 4 ] || echo "記憶體不多，同時只跑 $J 份（要快改到 runner 跑）"
+  J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}
+  # 本線自己也有 4 GB 上限（mem-guard），整台有空也不能超過：2026-12-31 開 4 份又同時跑 test.js，被砍 5 個程式
+  CG=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup); while [ "$CG" != /sys/fs/cgroup ] && [ "$CG" != / ]; do
+    M=$(cat "$CG/memory.max" 2>/dev/null); [[ $M =~ ^[0-9]+$ ]] && { K=$(awk -v m="$M" '/^anon /{j=int(((m-$2)/1073741824-0.5)/1.3); print (j<1?1:j)}' "$CG/memory.stat"); (( ${K:-1} < J )) && J=${K:-1}; }
+    CG=$(dirname "$CG"); done; echo "同時跑 $J 份"
   if [[ ${KH_RELEASE_JOBS:-} =~ ^[1-4]$ ]] && (( KH_RELEASE_JOBS < J )); then J=$KH_RELEASE_JOBS; fi
-  P=(); for i in 1 2 3 4; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P+=($!); done
-  X=0; for i in 1 2 3 4; do wait "${P[$((i - 1))]}" || X=1; cat "$O/$i"; done
+  PS=${*:-1 2 3 4}; P=(); for i in $PS; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P[i]=$!; done
+  X=0; for i in $PS; do wait "${P[i]}" || X=1; cat "$O/$i"; done
   [ $X = 0 ] && echo 全部通過 || echo 有失敗
   exit $X
 fi
@@ -136,6 +141,12 @@ check "手改單、沒簽的單不算，同題只算一次" '[ "$(why)" = false/
 git commit -qam gate; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
 check "只剩這組、沒抽驗夠：⏸ 不放、叫本線" 'said "⏸.*是新考試、詳解還差 1 題抽驗" && grep -q "check pre" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 chk "{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#5\"]}"; check "抽驗夠了：可以放" '[ "$(why)" = true/0/0 ]'
+# 鍵寫「考試-年度」：只管那一年、別年抽的題不算（2026-12-31 夜檢）
+gate() { node -e 'const fs=require("fs"),f="tools/release-gate.json",G=JSON.parse(fs.readFileSync(f)),[e,k,n]=process.argv.slice(1);for(const x of Object.keys(G))if(x.split("-")[0]===e)delete G[x];if(k)G[k]=+n;fs.writeFileSync(f,JSON.stringify(G)+"\n")' "$EX" "$@"; }
+YR=$(cut -d- -f2 <<<"$P0"); gate "$EX-$YR" 3; check "年度關卡：這一年只抽過 2 題，差 1 題" '[ "$(why)" = false/0/1 ]'
+gate "$EX-1" 3; check "年度關卡：設的是別年，這組不擋" '[ "$(why)" = true/0/0 ]'
+gate "$EX-$YR" 1; chk "{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$EX-1-x#1\"]}"; check "年度關卡：別年抽的題不算" '[ "$(why)" = false/0/1 ]'
+gate; chk ''
 node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));(S[process.argv[1]]=S[process.argv[1]]||[]).push({n:1,kind:"damaged",reason:"測試"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")' "$P0"
 summary_ready() { node -pe 'JSON.parse(process.argv[1]).ready' "$(node tools/release-next.js --summary --json)"; }
 fixture() {
@@ -148,6 +159,8 @@ check "有壞題：不能放" '[ "$(why)" = false/1/0 ]'
 git commit -qam dam; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
 check "只剩這組、有壞題：⏸ 不放、叫本線" 'said "⏸.*1 題轉檔毀損還沒修" && grep -q "kind=damaged" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 git checkout -q HEAD~1 -- tools/exp-skips.json "js/data/exam/$P0.js"; printf '{"%s":"測試"}' "$EX" > tools/release-recheck.json
+# 第一組可能整組複查過（2027-01-01 起 21 天內要考的排最前），先拿掉一卷的複查紀錄才測得到
+grep -v "\"$P0\"" tools/exp-review-log.jsonl > "$W/log.x"; cp "$W/log.x" tools/exp-review-log.jsonl
 rck() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.recheck>0].join("/")' "$(node tools/release-next.js)"; }
 check "抽驗不過、整卷沒複查：不能放" '[ "$(rck)" = false/true ]'
 git add tools/release-recheck.json; git commit -qam recheck; git push -q; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD); run
