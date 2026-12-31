@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "DNA"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Amphotericin B 屬 polyene 類抗真菌藥，與細胞膜上的 ergosterol 結合，形成孔洞使鉀離子等細胞內容物外漏，導致真菌死亡。\n❌ (B) chitin 為真菌細胞壁成分，抑制其合成的是 echinocandins（如 caspofungin）。\n❌ (C) ribosome 為蛋白質合成場所，作用於此的是 flucytosine（干擾核酸）及黴菌抗生素如 griseofulvin 作用於微管；ribosome 非 amphotericin B 標的。\n❌ (D) DNA 為 flucytosine 等抗代謝藥作用之核酸標的，amphotericin B 不作用於 DNA。\n📚 出處：臨床微生物學「Antifungal agents：polyene 類作用機轉」；Murray, Medical Microbiology, Antifungal Chemotherapy 章節。"
+   "exp": "✅ (A) Amphotericin B 屬於 polyene 類，會與真菌細胞膜上的 ergosterol（麥角固醇）結合，使細胞膜通透性增加、內容物外漏，真菌因而死亡。\n❌ (B) chitin（幾丁質）是真菌細胞壁的成分，不是 amphotericin B 的標的；作用在細胞壁的 echinocandins 抑制的則是 β-1,3-葡聚醣的合成。\n❌ (C) ribosome 是合成蛋白質的地方，aminoglycoside、tetracycline 等抗細菌藥以細菌的 ribosome 為標的，與本藥無關。\n❌ (D) 干擾核酸合成的抗真菌藥是 flucytosine，它進入真菌後轉成 5-FU，影響 DNA 與 RNA 的合成。\n📚 出處：StatPearls「Antifungal Agents」（PubMed 31643715）"
   },
   {
    "n": 66,

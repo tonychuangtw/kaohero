@@ -776,30 +776,6 @@
   "bad": null
  },
  {
-  "pid": "mlt-114-2-mlt4",
-  "n": 63,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "HPV 6 與 11 型也可造成部分口咽癌及呼吸道乳突瘤，敘述正確。",
-  "why": "HPV 6、11 為低危險型，典型疾病是生殖道疣與復發性呼吸道乳突瘤；HPV 相關口咽癌絕大多數由高危險型 HPV 16 造成。把 6、11 型造成口咽癌教成正確觀念會誤導考生。D（疫苗用 L1 而非 E 蛋白）確定錯誤，正解仍站得住，但 B 選項本身也有瑕疵。",
-  "exp": "✅ (D) 說明：HPV 疫苗（如 Gardasil、Cervarix）是以 L1 蛋白自我組裝成類病毒顆粒（VLPs）作為抗原，並非使用 E 蛋白，故敘述錯誤。\n❌ (A) HPV 6 與 11 型為低危險型，是生殖道疣（尖形濕疣）的主要病原，敘述正確。\n❌ (B) HPV 6 與 11 型屬低危險型，主要造成生殖道疣與復發性呼吸道乳突瘤；HPV 相關口咽癌絕大多數由高危險型的 HPV 16 造成，此選項敘述並不嚴謹，但 D 把疫苗抗原 L1 寫成 E 蛋白，錯誤最為明確，故本題選 D。\n❌ (C) 多數 HPV 感染為無症狀且可自行清除，敘述正確。\n📚 出處：Fields Virology 第 7 版 Papillomaviridae 章節；Mandell 感染症教科書 HPV 疫苗製備原理。",
-  "judge": [
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "乙(B)說 HPV 6、11 型也可造成部分口咽癌：兩型屬低危險型，口咽癌絕大多數由 HPV 16 造成，但文獻有少數低危險型檢出的報告，且官方答案視 B 為正確，無法確定為錯。"
-   },
-   {
-    "old": "ok",
-    "new": "ok",
-    "src": "none",
-    "why": "甲稱 6、11 型可造成部分口咽癌，雖屬少見但有報告且與正解一致；乙指出口咽癌絕大多數由 HPV 16 造成，正確。兩份對 L1 VLP 疫苗的說明皆正確。"
-   }
-  ],
-  "bad": null
- },
- {
   "pid": "mlt-114-2-mlt6",
   "n": 34,
   "cat": "錯選項理由",
@@ -4845,30 +4821,6 @@
   "bad": null,
   "checked": "2026-12-25",
   "checkedwhy": "只對過官方答案檔與更正檔；教材檢索沒有留下紀錄"
- },
- {
-  "pid": "mlt-104-1-mlt5",
-  "n": 63,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "Hb G-Taichung 在台灣並不屬於最常見之功能性正常變異，故不能納入。",
-  "why": "Hb G-Taichung 就是 Hb Q-Thailand（α74 Asp→His），屬甲型（α 鏈）變異，題目問的是乙型（β 鏈）變異，這才是排除③的理由；Hb J-Meinung（β56 Gly→Asp）與 Hb Kaohsiung（β113 Val→Glu）才是 β 鏈變異。",
-  "exp": "✅ (A) 台灣最常見且功能正常的乙型血色素變異為 Hb J-Meinung 與 Hb Kaohsiung，兩者皆為 β 鏈變異，屬不影響功能的變異。\n❌ (B) Hb G-Taichung（即 Hb Q-Thailand，α74 Asp→His）是 α 鏈變異，屬甲型而非乙型，故不能納入。\n❌ (C) 同上，Hb G-Taichung 為甲型變異，且漏列 Hb J-Meinung。\n❌ (D) 三項全選即多含屬甲型變異的 Hb G-Taichung，故不對。\n📚 出處：血紅素變異與海洋性貧血（台灣常見乙型變異血色素：Hb J-Meinung、Hb Kaohsiung）",
-  "judge": [
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "乙以「不屬最常見」排除 Hb G-Taichung，沒點出它是 α 鏈變異（α74 Asp→His）這個真正理由；但該句是否算事實錯誤沒把握。"
-   },
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "甲以「不屬最常見」排除 Hb G-Taichung，沒點出真正理由是它屬 α 鏈變異（即 Hb Q-Thailand，α74 Asp→His）；其盛行說法是否算錯沒把握。乙正確。"
-   }
-  ],
-  "bad": null
  },
  {
   "pid": "ot-104-1-ot1",
@@ -9364,49 +9316,6 @@
   }
  },
  {
-  "pid": "mlt-113-2-mlt5",
-  "n": 75,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "ALL的TCR與IG基因J region在病人間差異極大（高變異），設計病人特異性探針才具專一性",
-  "why": "J 基因片段是生殖系序列，數目有限且保留性高，常用來設計共用引子或探針；在病人間差異極大、可當作白血病細胞專屬標記的是 V(D)J 重排的接合區（junctional region，CDR3），因核苷酸隨機增減而每個細胞株不同。把 J region 說成高變異會記錯觀念。",
-  "exp": "✅ (B) 能專一辨識某位病人ALL細胞的，是TCR與IG基因V(D)J重排後的接合區（junctional region，CDR3），此區因核苷酸隨機增減而在病人間差異極大，須依各病人的序列設計特異性探針；以病人間保留性高的序列設計探針，無法區分白血病細胞與正常淋巴球，故此敘述不適當。\n❌ (A) 白血病細胞帶有單株性TCR或IG基因重排，可作為MRD標的。\n❌ (C) 以不同比例混合ALL細胞與正常細胞可製作半定量標準曲線。\n❌ (D) 靈敏度可達約1/1000（10⁻³），敘述正確。\n📚 出處：急性淋巴芽球性白血病微量殘存疾病（MRD）：TCR/IG基因重排作為病人特異性標記",
-  "judge": [
-   {
-    "old": "unsure",
-    "new": "ok",
-    "src": "none",
-    "why": "乙沿用題幹的 J region 稱其高變異；若指接合區（junctional region/CDR3）則正確，若指 J 基因片段則其種系序列其實相當保留，用詞有歧義，無法確定算錯。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲稱TCR/IG基因的J region在病人間高變異錯誤；J基因片段是胚系序列、相當保留，病人間差異極大的是V(D)J重排後的接合區（junctional region，CDR3）。"
-   }
-  ],
-  "bad": "上網查證：盲評意見不一，來源又不是仿單／政府／指引／教科書",
-  "web": {
-   "pick": "new",
-   "point": "病人間差異極大的是 V(D)J 接合區（甲），或 J region 本身（乙）",
-   "why": "來源用一組共用的 germline JH 探針與引子，另配一條針對接合區的 ASO 引子，可見有病人專一性的是接合區。乙說 J region 在病人間差異極大，與此不符。",
-   "src": [
-    {
-     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22germline%20JH%20TaqMan%20probes%22&resultType=core&format=json",
-     "type": "paper",
-     "quote": "one allele specific oligonucleotide (ASO) primer complementary to the junctional region",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22germline%20JH%20TaqMan%20probes%22&resultType=core&format=json",
-     "type": "paper",
-     "quote": "by designing three germline JH TaqMan probes to be used in combination with one of six corresponding germline JH primers",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
   "pid": "mlt-113-2-mlt2",
   "n": 74,
   "cat": "數字計算",
@@ -11032,47 +10941,6 @@
   }
  },
  {
-  "pid": "mlt-112-2-mlt2",
-  "n": 43,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "DiGeorge syndrome（22q11 缺失）血小板大小通常正常，主要為 T 細胞缺陷。",
-  "why": "22q11.2 缺失區包含 GP1BB 基因，病人為 GPIbβ 半量不足，血小板偏大、MPV 上升，常被列為大血小板的遺傳性血小板低下症。另外正解句的「micropthlamia 樣」是小眼症（microphthalmia）的誤植，與血小板無關，應為 microthrombocyte。",
-  "exp": "✅ (C) Wiskott-Aldrich syndrome 為 WAS 基因（WASP 蛋白）突變，血小板體積小（microthrombocyte），平均血小板體積（MPV）偏小，伴隨濕疹與免疫缺陷。\n❌ (A) CYCS-related thrombocytopenia 為 cytochrome c 突變造成，血小板大小正常或略大，非偏小。\n❌ (B) Jacobsen syndrome 為 11q 缺失，血小板偏大或減少，MPV 偏大。\n❌ (D) DiGeorge syndrome（22q11 缺失）的缺失區包含 GP1BB 基因，使 GPIb 複合體表現減少，血小板偏大而非偏小；另有 T 細胞缺陷。\n📚 出處：Williams Hematology 遺傳性血小板疾病章節；WAS 血小板型態與 MPV 特徵。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱 DiGeorge syndrome 血小板大小通常正常，錯；22q11 缺失含 GP1BB，血小板偏大。另「micropthlamia 樣」為誤用的眼科名詞，應為 microthrombocyte。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱 DiGeorge syndrome 血小板大小通常正常，錯；22q11 缺失含 GP1BB，血小板偏大。另「micropthlamia 樣」用詞錯誤，應為 microthrombocyte。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "DiGeorge（22q11 缺失）的血小板是偏大還是大小正常",
-   "why": "來源支持甲的 DiGeorge 說法（22q11.2 缺失者平均血小板體積增加），乙說通常正常不符。但兩份都寫 CYCS 相關血小板低下的血小板「正常或略大」，綜述列的是正常或略小，兩份都有錯，所以填 none。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9742133",
-     "type": "paper",
-     "quote": "They also have an increased mean platelet volume"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142591",
-     "type": "paper",
-     "quote": "normal, slightly reduced"
-    }
-   ]
-  }
- },
- {
   "pid": "den-112-2-dent4",
   "n": 40,
   "cat": "正解理由",
@@ -11481,61 +11349,6 @@
    "point": "A. faecalis 是否還原硝酸鹽、是否具尿素酶",
    "why": "查到的來源都記尿素酶陰性，與甲不符；但硝酸鹽還原互相矛盾，BacDive 菌株資料為陰性，一篇 PMC 論文的表格則列為陽性，無法確認乙整段正確。",
    "src": []
-  }
- },
- {
-  "pid": "mlt-112-2-mlt6",
-  "n": 65,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "chitin 為真菌細胞壁成分，抑制其合成的是 echinocandins（如 caspofungin）。／ribosome 為蛋白質合成場所，作用於此的是 flucytosine（干擾核酸）及黴菌抗生素如 griseofulvin 作用於微管",
-  "why": "echinocandins 抑制的是 β-1,3-glucan synthase，不是幾丁質合成；抑制 chitin synthase 的是 nikkomycin 類。flucytosine 干擾 DNA／RNA 合成、griseofulvin 作用於微管，兩者都不以 ribosome 為標的。",
-  "exp": "✅ (A) 說明：Amphotericin B 屬 polyene 類抗真菌藥，與細胞膜上的 ergosterol 結合，形成孔洞使鉀離子等細胞內容物外漏，導致真菌死亡。\n❌ (B) chitin 為真菌細胞壁成分，抑制其合成的是 nikkomycin 類；echinocandins（如 caspofungin）抑制的則是細胞壁 β-1,3-glucan 的合成，兩者皆非 amphotericin B 的作用。\n❌ (C) ribosome 為蛋白質合成場所，aminoglycoside、tetracycline 等抗細菌藥以細菌 ribosome 為標的；ribosome 非 amphotericin B 標的。\n❌ (D) DNA 為 flucytosine 等抗代謝藥作用之核酸標的，amphotericin B 不作用於 DNA。\n📚 出處：臨床微生物學「Antifungal agents：polyene 類作用機轉」；Murray, Medical Microbiology, Antifungal Chemotherapy 章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲(B)說 echinocandins 抑制 chitin 合成，錯，應是抑制 β-1,3-glucan 合成；甲(C)又說作用於 ribosome 的是 flucytosine 及 griseofulvin，也錯，前者干擾核酸合成、後者作用於微管。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙稱 echinocandins 抑制 chitin 合成，錯，應為抑制 β-1,3-glucan 合成；又稱 flucytosine 作用於 ribosome，錯，它干擾核酸合成。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：1",
-  "web": {
-   "pick": "new",
-   "point": "echinocandins 抑制的是 chitin 還是 β-1,3-glucan 合成，以及作用於 ribosome 的是哪些藥",
-   "why": "來源說 nikkomycin Z 抑制 chitin synthase，echinocandins 抑制 1,3-β-D-glucan synthase，aminoglycoside 與 tetracycline 結合細菌 30S 次單元，都與甲相符。乙說抑制 chitin 合成的是 echinocandins，與來源相反。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC90831/",
-     "type": "paper",
-     "quote": "Nikkomycin Z (NZ), a nucleoside-peptide, is a competitive inhibitor of chitin synthase of the fungal cell wall.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3294952/",
-     "type": "paper",
-     "quote": "Glucan synthesis is inhibited by the echinocandins, such as caspofungin",
-     "ok": "ok"
-    },
-    {
-     "url": "https://bio.libretexts.org/Bookshelves/Microbiology/Introduction_to_Microbiology_(Liu_et_al.)/14%3A_Antibiotics/14.04%3A_Inhibitors_of_Protein_Synthesis",
-     "type": "textbook",
-     "quote": "Aminoglycosides are large, highly polar antibacterial drugs that bind to the 30S subunit of bacterial ribosomes",
-     "ok": "ok"
-    },
-    {
-     "url": "https://bio.libretexts.org/Bookshelves/Microbiology/Introduction_to_Microbiology_(Liu_et_al.)/14%3A_Antibiotics/14.04%3A_Inhibitors_of_Protein_Synthesis",
-     "type": "textbook",
-     "quote": "Another class of antibacterial compounds that bind to the 30S subunit is the tetracyclines.",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {
@@ -24017,42 +23830,6 @@
  },
  {
   "pid": "mlt-107-1-mlt5",
-  "n": 23,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "自發性細菌性腹膜炎之診斷以腹膜液嗜中性球計數>500 cells/µL為最重要指標",
-  "why": "500 cells/µL 是選項所說的腹膜液白血球總數；嗜中性球的診斷門檻是≥250 cells/µL，詳解把兩個數值混在一起。",
-  "exp": "✅ (A) 自發性細菌性腹膜炎可由腹膜液白血球計數>500 cells/µL提示，且以嗜中性球為主；若只看嗜中性球絕對數，診斷門檻為≥250 cells/µL，需立即投予抗生素。\n❌ (B) 乳糜狀積水提示淋巴阻塞或乳糜性腹水，與SBP診斷無關。\n❌ (C) 淋巴球比例>50%見於結核性或惡性腹水，非SBP特徵。\n❌ (D) Charcot-Leyden結晶來自嗜酸性球，見於寄生蟲或過敏，與SBP無關。\n📚 出處：臨床鏡檢學體液檢驗章節（腹膜液分析與自發性細菌性腹膜炎診斷）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱嗜中性球>500 cells/µL 為診斷指標；500 是白血球總數的門檻，嗜中性球絕對數門檻為≥250 cells/µL。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把門檻寫成嗜中性球>500 cells/µL；選項的 500 是白血球總數，嗜中性球絕對數的診斷門檻是≥250 cells/µL。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "SBP 的 500 cells/µL 指嗜中性球還是總白血球，嗜中性球門檻是否為 250",
-   "why": "PMC12674708 以嗜中性球 >250 或總白血球 >500 定義 SBP，支持乙。但搜尋摘要顯示 StatPearls 稱嗜中性球 >500 是最準確的預測指標，與甲相近，該頁又打不開無法核對，來源說法不一致。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12674708/",
-     "type": "paper",
-     "quote": "total ascitic white cell count >500 cells/mm3"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-107-1-mlt5",
   "n": 41,
   "cat": "錯選項理由",
   "sev": "輕",
@@ -24235,49 +24012,6 @@
      "type": "guideline",
      "quote": "In 2016, the USPSTF recommended biennial screening mammography for women aged 50 to 74 years",
      "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-107-1-mlt1",
-  "n": 4,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "30度為aVL導的角度，指向左上側。",
-  "why": "aVL導為−30度（同卷第14題詳解也寫−30度），+30度是aVR（−150度）的反方向，標準十二導的正極沒有落在+30度者；且+30度指向左下而非左上。另外第I導的軸是由右手（負極）指向左手（正極），「左手至右手」方向相反。",
-  "exp": "✅ (D) 額平面六軸系統中，aVF導指向正下方，其角度為90度，與第II導（60度）及第III導（120度）共同構成下壁導極群。\n❌ (A) 0度為第I導（右手至左手）的角度，代表水平方向。\n❌ (B) 30度不是任何標準肢導的正極角度（為aVR導−150度的反方向）；aVL導為−30度，指向左上側。\n❌ (C) 60度為第II導的角度，指向左下方向。\n📚 出處：臨床生理學與病理學－心電圖學，額平面六軸參考系統（hexaxial reference system）各導極角度",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "甲稱30度為aVL導的角度，錯；aVL為−30度，+30度是aVR（−150度）的反方向。甲又把第I導寫成左手至右手，正極在左手，方向應為右至左。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說30度為aVL導的角度，錯；aVL為−30度（指向左上），+30度是aVR（−150度）的反方向。乙的第I導方向寫左手至右手也相反，應為右手（負極）至左手（正極）。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "aVL 導的角度是 −30 度還是 30 度，以及第 I 導的方向是右手至左手還是左手至右手",
-   "why": "來源寫 aVL 在 −30°、aVR 在 −150°、aVF 在 +90°，第 I 導由右臂（−）指向左臂（+）。乙把 aVL 寫成 30 度，第 I 導方向也寫反。",
-   "src": [
-    {
-     "url": "https://cvphysiology.com/arrhythmias/a013b",
-     "type": "textbook",
-     "quote": "Lead aVL is at -30° relative to the lead I axis; aVR is at -150° and aVF is at +90°.",
-     "ok": "ok"
-    },
-    {
-     "url": "https://ecg.utah.edu/lesson/1",
-     "type": "school",
-     "quote": "Lead I: RA (-) to LA (+)",
-     "ok": "頁面裡找不到那句"
     }
    ]
   }
@@ -26460,43 +26194,6 @@
      "url": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/2999434",
      "type": "paper",
      "quote": "Heparin did not affect the assay, but EDTA markedly reduced PAPP-A values."
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-105-2-mlt2",
-  "n": 54,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "依修訂版 Sapporo 分類標準（antiphospholipid syndrome 診斷準則），antiphospholipid antibody 陽性須間隔至少 6 週（12 週更嚴謹）再次確認",
-  "why": "間隔至少6週是1999年發表的原始 Sapporo 準則（Wilson et al.）；2006年修訂版（Sydney 準則，Miyakis et al.）已改為至少12週。詳解把6週歸給修訂版，出處也引到規定12週的那篇。",
-  "exp": "✅ (C) 依原始 Sapporo 分類標準（1999 年發表），antiphospholipid antibody 陽性須間隔至少 6 週再次確認，方能符合診斷要求；2006 年修訂版（Sydney 準則）已將間隔延長為至少 12 週，本題選項無 12 週，故選 6 週。\n❌ (A) 2 週時間過短，不符診斷準則之最少間隔。\n❌ (B) 4 週亦不符準則所述之最少間隔。\n❌ (D) 8 週非準則指定之最少週數。\n📚 出處：Wilson et al., International consensus statement on preliminary classification criteria for definite antiphospholipid syndrome（1999，Sapporo criteria，6 週）；Miyakis et al.（2006 修訂版，12 週）。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱修訂版Sapporo標準(Miyakis 2006)為至少6週；6週是1999年原始Sapporo標準，2006修訂版規定至少12週。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱修訂版Sapporo標準（Miyakis 2006）為至少6週，錯；6週是1999年原始Sapporo標準，2006修訂版為至少12週。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：1999、2006",
-  "web": {
-   "pick": "new",
-   "point": "間隔 6 週屬於 1999 年原始 Sapporo 準則還是 2006 年修訂版",
-   "why": "來源寫修訂版要求至少間隔 12 週，原始準則才是 6 週；乙把 6 週寫成修訂版的規定，不符。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2497429",
-     "type": "paper",
-     "quote": "at least 12 weeks apart, as opposed to 6 weeks apart in the original criteria.",
-     "ok": "ok"
     }
    ]
   }
@@ -30009,36 +29706,6 @@
  },
  {
   "pid": "mlt-104-1-mlt5",
-  "n": 19,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "若胸膜液血球比容大於周邊血液 50% 以上，表示為真正血胸（腫瘤或外傷出血），而非穿刺創傷稀釋。",
-  "why": "胸膜液血球比容達周邊血液 50% 以上代表血液直接流入（創傷性血胸）；惡性腫瘤等引起的血性積液混有大量滲出液，血球比容明顯低於周邊血液。把腫瘤歸在 50% 以上，方向相反。",
-  "exp": "✅ (C) 血球比容可比較胸膜液與周邊血液的紅血球容積比；若胸膜液血球比容達周邊血液的 50% 以上、與全血相近，表示血液直接流入胸膜腔（創傷性出血）；惡性腫瘤引起的血性積液因混有大量滲出液，血球比容明顯低於周邊血液。\n❌ (A) 白血球計數無法區分出血來源，且穿刺創傷也會使白血球上升。\n❌ (B) 紅血球計數在兩種情況都可能升高，無法區分。\n❌ (D) 總蛋白質用於區分滲出液與漏出液，非判斷出血來源。\n📚 出處：臨床鏡檢學體液檢查章節（胸膜液血胸與穿刺創傷鑑別）",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把腫瘤與外傷出血都歸為血球比容大於周邊血 50% 的真正血胸；實際上惡性腫瘤的血性積液混有滲出液，血球比容較低，高於 50% 的是創傷出血。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說胸膜液血球比容大於周邊血 50% 代表腫瘤或外傷出血；正確是達 50% 以上為創傷性血胸，惡性腫瘤的血性積液混有滲出液，血球比容明顯較低。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "胸膜液血球比容達周邊血 50% 以上是否也代表腫瘤出血，惡性積液的血球比容是否明顯較低",
-   "why": "來源只支持超過周邊血一半即為血胸。乙所說惡性血性積液血球比容明顯低於周邊血，沒有在開得到的頁面找到直接原文。",
-   "src": []
-  }
- },
- {
-  "pid": "mlt-104-1-mlt5",
   "n": 21,
   "cat": "正解理由",
   "sev": "重",
@@ -32298,47 +31965,6 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1660532/",
      "type": "paper",
      "quote": "To date, no BSS patient has been identified with a mutation of the GPV subunit"
-    }
-   ]
-  }
- },
- {
-  "pid": "mlt-103-1-mlt2",
-  "n": 76,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "雖最常與血小板輸注相關，但亦可發生於輸注紅血球或血漿後",
-  "why": "輸血後紫斑症最常發生在輸注紅血球類血品（或全血）之後，血小板、血漿輸注後也可能發生；原句把最常見的血品說反了。",
-  "exp": "✅ (A) 輸血後紫斑症（PTP）主要因病人產生抗血小板特異抗體（如 anti-HPA-1a），破壞自身及輸入血小板；最常發生於輸注紅血球類血品或全血後，輸注血小板或血漿後亦可發生，故「只發生於輸注血小板類血品」敘述錯誤。\n❌ (B) 典型於輸血後 5～12 天發生血小板減少，敘述正確。\n❌ (C) 病人多有懷孕或輸血史而致敏，敘述正確。\n❌ (D) 多可檢測到抗血小板特異抗體，敘述正確。\n📚 出處：AABB Technical Manual 輸血後紫斑症（PTP）章節。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說 PTP 最常與血小板輸注相關錯；最常發生於輸注紅血球類血品或全血之後，血小板、血漿較少。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱 PTP 最常與血小板輸注相關，錯誤；PTP 最常發生於輸注紅血球類血品或全血之後，血小板或血漿輸注後較少見。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "輸血後紫斑症最常發生於輸注血小板，還是紅血球類血品或全血之後",
-   "why": "打得開的來源只說全血、紅血球、血小板、血漿都可能引發，另有一篇寫血小板輸注後風險最高。寫紅血球占多數的那篇文獻回顧打不開，無法確認原文，來源說法也不一致。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6910090/",
-     "type": "paper",
-     "quote": "PTP has been reported to be induced by whole blood, packed RBCs, platelets and plasma."
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12801395/",
-     "type": "paper",
-     "quote": "highest risk following platelet transfusions"
     }
    ]
   }

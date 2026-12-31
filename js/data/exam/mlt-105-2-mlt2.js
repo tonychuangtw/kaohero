@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "8"
    ],
    "a": 2,
-   "exp": "✅ (C) 依修訂版 Sapporo 分類標準（antiphospholipid syndrome 診斷準則），antiphospholipid antibody 陽性須間隔至少 6 週（12 週更嚴謹）再次確認，方能符合診斷要求。\n❌ (A) 2 週時間過短，不符診斷準則之最少間隔。\n❌ (B) 4 週亦不符準則所述之最少間隔。\n❌ (D) 8 週非準則指定之最少週數。\n📚 出處：Miyakis et al., International consensus statement on APS（Sapporo criteria 修訂版）；antiphospholipid antibody 追蹤間隔。"
+   "exp": "✅ (C) 早期的 Sapporo 分類標準要求抗磷脂抗體陽性後，至少間隔 6 週再驗一次仍為陽性，用來排除感染等造成的短暫陽性。要注意 2006 年修訂後已改為至少 12 週；本題選項沒有 12 週，考的是舊標準。\n❌ (A) 2 週太短，短暫出現的抗體可能還沒消失，不符合標準。\n❌ (B) 4 週仍短於舊標準要求的 6 週。\n❌ (D) 8 週不是標準所定的最短間隔；舊標準是 6 週，新標準是 12 週。\n📚 出處：抗磷脂症候群 Sapporo 分類標準及 2006 年修訂（複驗間隔由 6 週改為 12 週；PMC7451729）"
   },
   {
    "n": 55,

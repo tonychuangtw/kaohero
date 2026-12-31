@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "DiGeorge syndrome"
    ],
    "a": 2,
-   "exp": "✅ (C) Wiskott-Aldrich syndrome 為 WASP 基因突變，血小板呈小球形（micropthlamia 樣），平均血小板體積（MPV）偏小，伴隨濕疹與免疫缺陷。\n❌ (A) CYCS-related thrombocytopenia 為 cytochrome c 突變造成，血小板大小正常或略大，非偏小。\n❌ (B) Jacobsen syndrome 為 11q 缺失，血小板偏大或減少，MPV 偏大。\n❌ (D) DiGeorge syndrome（22q11 缺失）血小板大小通常正常，主要為 T 細胞缺陷。\n📚 出處：Williams Hematology 遺傳性血小板疾病章節；WAS 血小板型態與 MPV 特徵。"
+   "exp": "✅ (C) Wiskott-Aldrich syndrome 由 WAS 基因突變引起，特徵是先天性血小板低下而且血小板體積偏小，常合併濕疹與免疫缺陷。血小板偏小正是它與多數遺傳性血小板低下症不同的地方。\n❌ (A) CYCS-related thrombocytopenia 是 cytochrome c 基因突變，血小板數量減少，但體積偏小不是它的典型特徵。\n❌ (B) Jacobsen syndrome 是第 11 號染色體長臂末端缺失，血小板可見巨大的 α 顆粒，體積正常或偏大。\n❌ (D) DiGeorge syndrome 是 22q11 缺失，缺失範圍包含 GP1BB 基因，血小板傾向偏大。\n📚 出處：GeneReviews「WAS-Related Disorders」（PubMed 20301357）"
   },
   {
    "n": 44,
