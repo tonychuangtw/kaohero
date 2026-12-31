@@ -17211,36 +17211,6 @@
   }
  },
  {
-  "pid": "den-110-1-dent2",
-  "n": 7,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "沿著基底膜排成「一串珍珠」的螢光顆粒是苔癬樣病變的特徵（纖維蛋白原與膠狀體的沉積型態）",
-  "why": "題目問的是間接免疫螢光。Neville 藥物過敏性口炎一節：苔癬樣藥物反應的病人血清中有對基底細胞的循環抗體，間接免疫螢光沿『基底細胞層的細胞膜』呈環狀的 string of pearls 型態。纖維蛋白原沿基底膜沉積與膠狀體是扁平苔癬『直接』免疫螢光的所見，兩者被混為一談。",
-  "exp": "✅ (A) 扁平苔癬樣藥物疹的病人血清中可有對基底細胞的循環抗體，間接免疫螢光染色時沿著「基底細胞層的細胞膜」呈環狀螢光，排起來像「一串珍珠」——這個型態可用來與一般扁平苔癬區別（纖維蛋白原沿基底膜沉積是扁平苔癬「直接」免疫螢光的所見，不要混淆）。\n❌ (B) 固定型藥物疹的免疫螢光沒有這種特殊型態。\n❌ (C) 類天疱瘡樣呈基底膜的「線狀」沉積。\n❌ (D) 天疱瘡樣呈細胞間隙的漁網狀沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.。",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把「一串珍珠」說成纖維蛋白原與膠狀體沿基底膜沉積，那是扁平苔癬直接免疫螢光的所見；正確是間接免疫螢光下，循環抗體沿基底細胞層的細胞膜呈環狀螢光（string of pearls）。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把一串珍珠說成纖維蛋白原與膠狀體沿基底膜沉積，那是扁平苔癬直接免疫螢光的所見；題目問間接免疫螢光，正確是血清中循環抗體沿基底細胞層細胞膜呈環狀螢光，排成一串珍珠。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "一串珍珠是基底膜的纖維蛋白原沉積，還是間接螢光下的基底細胞自體抗體；螢光是否在細胞膜",
-   "why": "PMC綜述指此型態是間接免疫螢光下基底細胞層的細胞質自體抗體，甲寫基底膜纖維蛋白原不符；但乙寫沿細胞膜，查到的來源寫細胞質，也有綜述把此型態歸於一般扁平苔癬，乙的細節無法完全證實。",
-   "src": []
-  }
- },
- {
   "pid": "pt-110-2-pt5",
   "n": 66,
   "cat": "錯選項理由",
@@ -20895,42 +20865,6 @@
      "type": "paper",
      "quote": "Several calcified lymph nodes present as irregular shaped radiopacities below the lower border of the right mandible.",
      "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "den-108-2-dent4",
-  "n": 75,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "大約相當於數天至數十天（約 4 至 42 天）的自然背景輻射／正確。其劑量約為傳統頭部電腦斷層的 51% 至 96%。",
-  "why": "美國背景輻射約每年 3.0～3.6 mSv（每天約 8～10 μSv），52～1,025 μSv 換算約 5 至 100 多天，不是 4 至 42 天（42 是全景片張數）。傳統頭部 CT 約 1,400～2,100 μSv，52/1,400≈4%、1,025/2,100≈49%，所以 51%～96% 是劑量「減少的幅度」，CBCT 劑量約為 CT 的 4%～49%，選項 D 照字面也不精確，不能教成正確。",
-  "exp": "✅ (B) 錯誤在此。以有效劑量 52 至 1,025 μSv、美國每天約 8 至 10 μSv 的自然背景輻射換算，一次錐狀射束斷層大約相當於 5 至 100 多天的背景輻射，不到 200 天。\n❌ (A) 正確。依機型與視野不同，有效劑量約在 52 至 1,025 μSv 之間。\n❌ (C) 正確。相當於 1 至 42 張數位全景片的劑量。\n❌ (D) 51% 至 96% 這組數字是與傳統頭部電腦斷層（約 1,400 至 2,100 μSv）相比「減少的幅度」，實際劑量約為傳統頭部電腦斷層的 4% 至 49%；選項寫成「是…的 51%～96%」字面並不精確，應記成「減少 51%～96%」，本題要選的是背景輻射天數明顯不符的 B。\n📚 出處：White and Pharoah, Oral Radiology，錐狀射束斷層劑量章節",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說 CBCT 約等於 4 至 42 天背景輻射，且劑量為傳統頭部 CT 的 51% 至 96%，錯；52 至 1,025 μSv 約為 5 至 100 多天，51% 至 96% 是相較頭部 CT 減少的幅度。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說 CBCT 劑量約為傳統頭部 CT 的 51% 至 96%，錯；51% 至 96% 是減少的幅度，以 52 至 1025 對 1400 至 2100 μSv 計，實際約為 4% 至 49%。乙的背景輻射 4 至 42 天也與 1025 μSv 上限（約 100 多天）不合。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "CBCT 相當於幾天背景輻射；51%～96% 是「減少的幅度」還是「占頭部 CT 的比例」",
-   "why": "綜述寫 25 至 1025 μSv 約等於 1 至 42 張數位全景片或 3 至 123 天背景輻射，乙的「4 至 42 天」不符、甲較接近。但 51%～96% 究竟是減少幅度還是占比，查不到直接寫到的來源，依規則填 none。",
-   "src": [
-    {
-     "url": "https://www.binasss.sa.cr/bibliotecas/bhm/ene24/31.pdf",
-     "type": "paper",
-     "quote": "These values are roughly equivalent to 1 to 42 digital panoramic radiographs (approximately 24 uSv) or 3 to 123 days’ equivalent per capita natural background radiation"
     }
    ]
   }
@@ -26059,49 +25993,6 @@
  },
  {
   "pid": "den-106-1-dent4",
-  "n": 20,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "需要。未修補或修補後仍有殘餘缺損者屬高風險。",
-  "why": "AHA 2007 年起的高風險名單中，先天性心臟病只列未修補的發紺性者、以人工材料修補後 6 個月內者、修補後在人工材料處或鄰近仍有殘餘缺損者；單純未修補的心室中隔缺損屬非發紺性，不在名單內。它需要預防是 1997 年舊版（中度風險）的建議。正解 C 不受影響，兩版都不需為冠狀動脈繞道術後給藥。",
-  "exp": "✅ (C) 冠狀動脈繞道手術後的病人「不需要」預防性抗生素，因為手術部位不涉及心內膜且無人工瓣膜。\n❌ (A) 需要。未修補的發紺性先天性心臟病是高風險族群。\n❌ (B) 需要。人工瓣膜置換是最明確的適應症。\n❌ (D) 本題視為需要，依據是 1997 年版指引把心室中隔缺損列為中度風險；2007 年版起，單純未修補的非發紺性心室中隔缺損已不在建議名單，修補後在人工材料處仍有殘餘缺損者才屬高風險。\n📚 出處：American Heart Association 感染性心內膜炎預防指引",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱未修補的心室中隔缺損屬高風險，錯；AHA 1997 年版列為中度風險，2007 年版起單純未修補的非發紺性 VSD 不建議預防性投藥，僅修補後於人工材料處或鄰近仍有殘餘缺損者屬高風險。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(D)稱未修補的心室中隔缺損屬高風險，錯；AHA 1997 年版列為中度風險，2007 年版起單純未修補的非發紺性 VSD 已不建議預防性抗生素，修補後在人工材料處仍有殘餘缺損者才屬高風險。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：1997、2007",
-  "web": {
-   "pick": "new",
-   "point": "單純未修補的心室中隔缺損是否仍屬需預防性抗生素的高風險",
-   "why": "1997 年版把未矯正的心室中隔缺損列為中度風險；2007 年版只保留未修補的發紺性等少數先天性心臟病，其餘不再建議，支持甲。乙說未修補者屬高風險，兩版都不符。",
-   "src": [
-    {
-     "url": "https://faculty.washington.edu/alexbert/Shoulder/Infections/JAMA,V277(22)June11,1997_1794-1801.htm",
-     "type": "guideline",
-     "quote": "patent ductus arteriosus, ventricular septal defect, primum atrial septal defect,",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.aafp.org/pubs/afp/issues/2008/0215/p538.html",
-     "type": "guideline",
-     "quote": "Except for the conditions listed, antibiotic prophylaxis is no longer recommended",
-     "ok": "ok"
-    }
-   ]
-  }
- },
- {
-  "pid": "den-106-1-dent4",
   "n": 43,
   "cat": "錯選項理由",
   "sev": "輕",
@@ -26199,159 +26090,6 @@
    "point": "肩台哪一側寬、哪一側窄（甲以圖的左右側描述，乙以近心／舌側、頰側／遠心描述）",
    "why": "爭點只能靠判讀題目附圖，圖上沒有標示頰舌與近遠心方位，也查不到直接描述這張圖的來源。",
    "src": []
-  }
- },
- {
-  "pid": "den-106-1-dent6",
-  "n": 39,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "對風濕性心臟病童必須給予預防性抗生素。",
-  "why": "詳解引用的美國心臟學會指引自 2007 年起（2021 年聲明維持）已把風濕性心臟病等後天性瓣膜病變移出預防性抗生素的適應症，只剩人工瓣膜、曾患感染性心內膜炎、特定先天性心臟病、心臟移植後瓣膜病變。題目依 1997 年舊版分類出題，牙周韌帶內注射也是該版明列需預防的處置，故正解仍是 C，但不能寫成現行必須給。",
-  "exp": "✅ (C) 牙周韌帶內麻醉會把麻醉液與細菌一起推入牙周組織與血流造成菌血症，在 1997 年版美國心臟學會指引中屬於需要預防的處置，風濕性心臟病當時也列為需預防的中度風險族群，本題即依此出題。2007 年起的指引已不再建議單純風濕性心臟病者常規預防，只限人工瓣膜、曾患感染性心內膜炎、特定先天性心臟病與心臟移植後瓣膜病變等高風險者。\n❌ (A) 上橡皮障不侵犯組織。\n❌ (B) 矯正裝置的調整不造成明顯的牙齦出血。\n❌ (D) 拆線一般不列入需要預防的處置。\n📚 出處：American Heart Association 感染性心內膜炎預防指引",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲稱風濕性心臟病童「必須」給預防性抗生素並引 AHA 指引；2007 年起 AHA 已不建議單純風濕性心臟病者常規預防，這是 1997 年版的分類。乙有交代版本差異，正確。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱風濕性心臟病童「必須」給予預防性抗生素，這是1997年版AHA的建議；2007年起單純風濕性心臟病已不建議常規預防，只限人工瓣膜、曾患心內膜炎等高風險者。"
-   }
-  ],
-  "bad": "上網查證：頁面抓不到",
-  "web": {
-   "pick": "new",
-   "point": "風濕性心臟病童做牙周韌帶內麻醉是否現在仍「必須」預防，或只是1997年版指引的建議",
-   "why": "1997年版AHA把後天性瓣膜病變（如風濕性）列中度風險、韌帶內麻醉列為需預防；2007年版改為只限最高風險心臟病況，名單不含風濕性心臟病。甲寫成現行「必須給予」，與2007年版不符。",
-   "src": [
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "Intraligamental anaesthetic injections",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "Dental procedures and antibiotic prophylaxis in patients with a high or moderate risk of IE: AHA guideline (1997)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "Acquired valve disease (e.g. due to rheumatic disease)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "High-risk cardiac conditions requiring antibiotic prophylaxis for IE: guidelines of the BSAC (2006), the AHA (2007)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/preventionofinfectiveendocarditis.pdf",
-     "type": "guideline",
-     "quote": "Infective endocarditis prophylaxis for dental procedures is reasonable only for patients with underlying cardiac conditions associated with the highest risk of adverse outcome from infective endocarditis.",
-     "ok": "頁面抓不到"
-    }
-   ]
-  }
- },
- {
-  "pid": "den-106-1-dent6",
-  "n": 54,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "後天性瓣膜功能不全（如風濕性心臟病造成的瓣膜病變）屬於感染性心內膜炎的風險族群，侵入性牙科處置前應給予預防性抗生素。",
-  "why": "後天性瓣膜功能不全是 1997 年版美國心臟學會指引的中度風險、建議預防；2007 年起的指引已把它移出適應症。四個選項中仍只有 A 曾列為需預防，正解不變，但不能寫成現行應給予。",
-  "exp": "✅ (A) 後天性瓣膜功能不全（如風濕性心臟病造成的瓣膜病變）在 1997 年版美國心臟學會指引中列為感染性心內膜炎的中度風險族群，侵入性牙科處置前建議給予預防性抗生素，本題即依此分類出題。2007 年起的指引已不再建議此類病人常規預防，只限人工瓣膜、曾患感染性心內膜炎、特定先天性心臟病與心臟移植後瓣膜病變等高風險者。\n❌ (B) 心臟節律器不接觸血流，不需預防。\n❌ (C) 冠狀動脈繞道手術後不需預防。\n❌ (D) 心房中膈缺損修補後滿六個月且無殘餘缺損者不需預防。\n📚 出處：American Heart Association 感染性心內膜炎預防指引",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把後天性瓣膜功能不全當成現行應給預防性抗生素的對象；2007 年起 AHA 已不建議此類病人常規預防，只限高風險者，這是 1997 年版的中度風險分類。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱後天性瓣膜功能不全者侵入性處置前應給預防性抗生素，未說明這是1997年版的建議；2007年起AHA已不建議此類病人常規預防，只限高風險者。"
-   }
-  ],
-  "bad": "上網查證：頁面抓不到",
-  "web": {
-   "pick": "new",
-   "point": "後天性瓣膜功能不全是否現在仍應常規預防，或只是1997年版的中度風險分類",
-   "why": "1997年版AHA把後天性瓣膜功能不全列為中度風險並建議預防；2007年版改為只限最高風險心臟病況，名單不含一般後天性瓣膜病變。甲寫成現行「應給予」，與2007年版不符。",
-   "src": [
-    {
-     "url": "https://faculty.washington.edu/alexbert/Shoulder/Infections/JAMA,V277(22)June11,1997_1794-1801.htm",
-     "type": "guideline",
-     "quote": "Acquired valvar dysfunction (eg, due to rheumatic heart disease or collagen vascular disease)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "Classification of patients at risk of IE: AHA guideline (1997)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pdfs.semanticscholar.org/5d7d/ee560226e6f9a219b31186689624a1f74c9d.pdf",
-     "type": "textbook",
-     "quote": "High-risk cardiac conditions requiring antibiotic prophylaxis for IE: guidelines of the BSAC (2006), the AHA (2007)",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/preventionofinfectiveendocarditis.pdf",
-     "type": "guideline",
-     "quote": "Infective endocarditis prophylaxis for dental procedures is reasonable only for patients with underlying cardiac conditions associated with the highest risk of adverse outcome from infective endocarditis.",
-     "ok": "頁面抓不到"
-    }
-   ]
-  }
- },
- {
-  "pid": "den-106-1-dent6",
-  "n": 66,
-  "cat": "正解理由",
-  "sev": "重",
-  "wrong": "該報告的重要發現之一正是「安全有效的預防與治療方法尚未普及、且並非所有口腔疾病都有」，並強調口腔健康的不平等。",
-  "why": "報告的主要發現原文是 Safe and effective measures exist to prevent the most common dental diseases—dental caries and periodontal diseases，即針對齲齒與牙周病已有安全有效的預防方法。詳解加引號的那句不是報告的發現。選項 B 錯在擴大成「所有口腔疾病」與「治療方法」。",
-  "exp": "✅ (B) 錯誤在此。該報告的發現是「對最常見的牙科疾病（齲齒與牙周病），已有安全而有效的『預防』方法」，並不是所有口腔疾病都已有安全有效的「治療」方法；報告同時強調口腔健康的不平等。\n❌ (A) 是發現。口腔疾病本身就會影響個人的健康與生活品質。\n❌ (C) 是發現。吸菸、飲食等生活習慣同時影響全身與口腔健康。\n❌ (D) 是發現。口腔疾病與糖尿病、心血管疾病等全身疾病相關。\n📚 出處：Oral Health in America: A Report of the Surgeon General (2000)",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把報告的主要發現寫成「安全有效的預防與治療方法尚未普及、且並非所有口腔疾病都有」；報告原本的發現是對最常見的牙科疾病（齲齒與牙周病）已有安全有效的預防方法。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把「安全有效的預防與治療方法尚未普及、且並非所有口腔疾病都有」說成報告的主要發現；報告原本的發現是對最常見的牙科疾病（齲齒與牙周病）已有安全有效的預防方法。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "報告關於「安全有效方法」的主要發現原文是什麼",
-   "why": "主要發現寫的是已有安全有效的措施可「預防」最常見的牙科疾病（齲齒與牙周病），與甲相同；乙說發現是「安全有效的預防與治療方法尚未普及、且並非所有口腔疾病都有」，與列出的發現不符。",
-   "src": [
-    {
-     "url": "https://webharvest.gov/peth04/20041015144058/http://www.surgeongeneral.gov/topics/oralhealth/nationalcalltoaction.htm",
-     "type": "gov",
-     "quote": "Safe and effective measures exist to prevent the most common dental diseases",
-     "ok": "頁面裡找不到那句"
-    }
-   ]
   }
  },
  {
@@ -27370,36 +27108,6 @@
      "ok": "ok"
     }
    ]
-  }
- },
- {
-  "pid": "den-105-2-dent6",
-  "n": 54,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "後天性瓣膜功能不全仍屬需預防的族群。",
-  "why": "AHA 1997 年版把後天性瓣膜功能不全列為中度風險、建議預防；2007 年版起只保留最高風險族群（人工瓣膜、曾患感染性心內膜炎、特定先天性心臟病、心臟移植後瓣膜病變），一般後天性瓣膜功能不全已不再建議預防。寫成「仍屬需預防」與現行指引不符。",
-  "exp": "✅ (A) 心室中膈缺損以人工材料修補且已滿六個月、無殘餘分流者，內皮已完全覆蓋，不再需要預防性抗生素。\n❌ (B) 後天性瓣膜功能不全在 AHA 1997 年版指引列為中度風險、建議預防，本題依此版判斷；2007 年版起，一般後天性瓣膜功能不全已不再常規建議預防。\n❌ (C) 人工心瓣膜是最高風險族群，必須預防。\n❌ (D) 未矯正的發紺性先天性心臟病同樣必須預防。\n📚 出處：AHA 感染性心內膜炎預防指引",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說後天性瓣膜功能不全仍屬需預防的族群；這只是 AHA 1997 年版的中度風險分類，2007 年版起一般後天性瓣膜功能不全已不建議常規預防，乙寫明版本差異，正確。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙稱後天性瓣膜功能不全仍屬需預防的族群，未註明版本；這只符合 AHA 1997 年版（中度風險），2007 年版起一般後天性瓣膜功能不全已不建議常規預防。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "後天性瓣膜功能不全是否仍需預防（AHA 1997年版與2007年版的差別）",
-   "why": "查到的內容傾向乙：1997年版列為中度風險，後來的AHA建議不再常規建議風濕性心臟病患者預防。但AHA原文打不開，沒有取得同時寫明2007年版與後天性瓣膜功能不全的可核對原句，故不判。",
-   "src": []
   }
  },
  {
@@ -28558,49 +28266,6 @@
    "point": "下顎第一小臼齒與下顎犬齒的近遠心徑是差異明顯還是相近（約 7.0 mm）",
    "why": "學校講義列的相似特徵確為頰舌徑，不含近遠心徑，這點與乙相符。但查不到直接寫出兩顆牙近遠心徑約 7.0 mm 的原文，這個爭點缺來源。",
    "src": []
-  }
- },
- {
-  "pid": "den-105-1-dent6",
-  "n": 43,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "0.5 ppm 已接近足量，7 歲孩童不需再補充。",
-  "why": "ADA/AAPD 氟化物補充建議表：飲水氟 0.3～0.6 ppm 時，3～6 歲每日 0.25 mg、6～16 歲每日 0.50 mg，超過 0.6 ppm 才不需補充。7 歲、0.5 ppm 的建議量是 0.50 mg，選項錯在劑量，不是不需補充。",
-  "exp": "✅ (D) 飲水含氟達 0.6 ppm 以上時，孩童已從飲水獲得足量氟，不需再補充氟錠，以免造成牙氟斑。\n❌ (A) 0.5 ppm 落在 0.3～0.6 ppm 區間，6 至 16 歲的建議量是每日 0.5 mg，7 歲孩童不是 0.25 mg。\n❌ (B) 未滿 6 個月的嬰兒一律不建議補充氟。\n❌ (C) 0.2 ppm 時 5 歲孩童的建議量是 0.5 mg 而非 0.25 mg。\n📚 出處：ADA/AAPD 氟化物補充建議表",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲(A)說0.5 ppm時7歲孩童不需補充；依ADA/AAPD建議表，0.3～0.6 ppm、6至16歲應每日補充0.5 mg。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說0.5 ppm時7歲孩童不需再補充；依ADA/AAPD建議表，0.3～0.6 ppm時6至16歲應每日補充0.5 mg。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "飲水氟 0.5 ppm 時 7 歲孩童是否仍需補充氟（0.5 mg 或不需補充）",
-   "why": "北卡州衛生部門所載 ADA 劑量表中，0.3 to 0.6 ppm 欄的 6 歲至 16 歲為每日 0.50 mg，與甲相符；乙說不需再補充，與表不符。",
-   "src": [
-    {
-     "url": "https://www.dph.ncdhhs.gov/oral-health/fluoride-supplementation/download",
-     "type": "gov",
-     "quote": "6 to at least 16 years 1.00 mg 0.50 mg 0",
-     "ok": "ok"
-    },
-    {
-     "url": "https://www.dph.ncdhhs.gov/oral-health/fluoride-supplementation/download",
-     "type": "gov",
-     "quote": "0.3 to 0.6 ppm",
-     "ok": "頁面裡找不到那句"
-    }
-   ]
   }
  },
  {
@@ -31145,61 +30810,6 @@
   }
  },
  {
-  "pid": "den-103-2-dent4",
-  "n": 59,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "依 ICRP 1990 年的建議，皮膚的年當量劑量限值是 500 mSv、而眼晶體與整體的相關限值中，題目所指的門檻取 50 mSv 這個單一年度的上限。",
-  "why": "題目問非職業性曝露。ICRP 60（1990）對一般民眾的皮膚年當量劑量限值就是 50 mSv；500 mSv 是職業人員的皮膚限值。原句把職業限值當成答案背景，又把 50 mSv 說成職業人員有效劑量的單一年度上限。",
-  "exp": "✅ (D) 依 ICRP 1990 年的建議，非職業性曝露（一般民眾）的皮膚年當量劑量限值是 50 mSv；職業人員的皮膚限值才是 500 mSv。題目問的是皮膚，故取 50 mSv（一般民眾的全身有效劑量限值則是每年 1 mSv）。\n❌ (A) 2 mSv 是背景輻射的量級。\n❌ (B) 15 mSv 是一般民眾眼晶體的年當量劑量限值，不是皮膚的。\n❌ (C) 30 mSv 不是 ICRP 使用的限值。\n📚 出處：ICRP 1990 建議；White and Pharoah, Oral Radiology",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙把皮膚限值寫成500 mSv，那是職業人員的限值；題目問非職業性曝露，ICRP 1990對一般民眾皮膚的年限值就是50 mSv，乙所說「整體相關限值取50 mSv單一年度上限」的理由錯誤。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲把500 mSv當成皮膚限值而未說明那是職業人員的，又把50 mSv說成眼晶體與整體限值中的單一年度上限；ICRP 60中一般民眾皮膚年當量劑量限值就是50 mSv，職業人員皮膚才是500 mSv。"
-   }
-  ],
-  "bad": "上網查證：頁面裡找不到那句",
-  "web": {
-   "pick": "new",
-   "point": "50 mSv 是否為一般民眾的皮膚年當量劑量限值，500 mSv 是否為職業人員的限值",
-   "why": "ICRP 官方 ICRPaedia 劑量限值表：皮膚職業 500 mSv、公眾 50 mSv，公眾眼晶體 15 mSv、有效劑量 1 mSv，並引述第 60 號（1990）建議的限值仍適用，與甲相符；乙只說皮膚限值是 500 mSv，把 50 mSv 說成單一年度上限，不符。",
-   "src": [
-    {
-     "url": "https://icrpaedia.org/Dose_limits",
-     "type": "guideline",
-     "quote": "50 mSv in a year",
-     "ok": "ok"
-    },
-    {
-     "url": "https://icrpaedia.org/Dose_limits",
-     "type": "guideline",
-     "quote": "500 mSv in a year",
-     "ok": "ok"
-    },
-    {
-     "url": "https://icrpaedia.org/Dose_limits",
-     "type": "guideline",
-     "quote": "15 mSv in a year",
-     "ok": "ok"
-    },
-    {
-     "url": "https://icrpaedia.org/Dose_limits",
-     "type": "guideline",
-     "quote": "1 mSv in a year",
-     "ok": "頁面裡找不到那句"
-    }
-   ]
-  }
- },
- {
   "pid": "nur-104-1-nur2",
   "n": 68,
   "cat": "正解理由",
@@ -32646,49 +32256,6 @@
    "point": "每年喪失 0.5 mm 是不是有配合維護者的速率",
    "why": "只在搜尋摘要看到有定期回診者附連高度大致不變，沒能打開原文確認；也沒找到直接寫未維護者每年約 1 mm 的可靠頁面。",
    "src": []
-  }
- },
- {
-  "pid": "den-103-1-dent4",
-  "n": 42,
-  "cat": "數字計算",
-  "sev": "重",
-  "wrong": "80000 接近正常下限。",
-  "why": "血小板正常值約 150000 至 400000/mm³，80000 明顯低於正常下限，屬血小板低下，只是仍足以應付單純拔牙。",
-  "exp": "✅ (A) 血小板低於 20000/mm³ 時有自發性出血風險，侵入性處置前需輸血小板；50000 以上一般可安全拔牙。\n❌ (B) 50000 已足以應付單純拔牙。\n❌ (C) 60000 更無輸注必要。\n❌ (D) 80000 雖仍低於正常下限（約 150000），但單純拔牙不需輸血小板。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，出血傾向病人的處置",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "core",
-    "why": "乙說80000接近正常下限，錯；血小板正常下限約150000/mm³，80000已是明顯偏低，只是單純拔牙通常不需輸血小板。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲 D 說 80000 接近正常下限，錯；血小板正常下限約 150000/mm³，80000 已明顯偏低，只是單純拔牙不需輸注。"
-   }
-  ],
-  "bad": "上網查證：新數字不在來源原文裡：150000",
-  "web": {
-   "pick": "new",
-   "point": "血小板 80000 算不算接近正常下限",
-   "why": "論文寫血小板低於 150×10⁹/L 即為血小板低下，80000 只有下限的一半左右，乙說接近正常下限不符；同文所引的術前輸注門檻是低於 50×10⁹/L，80000 不在其內。",
-   "src": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456549/",
-     "type": "paper",
-     "quote": "Thrombocytopenia is commonly defined as a PLT count of < 150*109/L",
-     "ok": "ok"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456549/",
-     "type": "paper",
-     "quote": "should be administered before dentoalveolar surgery if patients have a PLT count of < 50*109/L",
-     "ok": "ok"
-    }
-   ]
   }
  },
  {
@@ -35323,36 +34890,6 @@
      "quote": "強制社區治療期間，不得逾六個月。"
     }
    ]
-  }
- },
- {
-  "pid": "den-102-1-dent4",
-  "n": 80,
-  "cat": "錯選項理由",
-  "sev": "重",
-  "wrong": "正確。約為傳統頭部電腦斷層劑量的一半到九成多（依機型差異大）。",
-  "why": "51%～96% 是 CBCT 比傳統頭部 CT「減少」的比例，不是占 CT 劑量的比例。用數字可驗算：CBCT 52～1025 μSv，對傳統頭部 CT 約 1400～2100 μSv，1025/2100 約 49%（減少 51%），52/1400 約 4%（減少 96%）。照現有寫法會誤以為 CBCT 劑量接近傳統 CT。",
-  "exp": "✅ (C) 錯誤在此。一次錐狀束電腦斷層的劑量約相當於美國地區 5 至 103 天的天然背景輻射，不是 200 天。\n❌ (A) 正確。依機型與照野不同，劑量約在 52 至 1025 微西弗之間。\n❌ (B) 正確。約相當於 4 至 77 張數位環口攝影。\n❌ (D) 51%~96% 這組數字指的是比傳統頭部電腦斷層（約 1400 至 2100 微西弗）「減少」的幅度，也就是實際劑量約只有傳統的 4% 至 49%；選項的文字寫得不精確，要記的是錐狀束電腦斷層劑量明顯較低。\n📚 出處：White and Pharoah, Oral Radiology，錐狀束電腦斷層章節",
-  "judge": [
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "甲說 CBCT 劑量約為傳統頭部 CT 的一半到九成多；51%~96% 是減少的幅度，以 52-1025 對 1400-2100 微西弗計，實際約為 4%~49%。背景輻射換算約 5 至 103 天。"
-   },
-   {
-    "old": "err",
-    "new": "ok",
-    "src": "lit",
-    "why": "乙說錐狀束電腦斷層劑量約為傳統頭部 CT 的一半到九成多；51%~96% 是減少的幅度，以 52~1025 對 1400~2100 μSv 計，實際約為 4%~49%。"
-   }
-  ],
-  "bad": "上網查證：查不到直接寫到的來源",
-  "web": {
-   "pick": "none",
-   "point": "CBCT 劑量相當於幾天背景輻射（5 至 103 天），以及 51%~96% 是占傳統頭部 CT 的比例還是減少的幅度",
-   "why": "查不到直接寫出 5 至 103 天、51%~96%、1400 至 2100 微西弗這幾組數字的可靠來源，無法逐一確認。",
-   "src": []
   }
  },
  {

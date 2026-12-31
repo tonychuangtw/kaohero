@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "50 mSv"
    ],
    "a": 3,
-   "exp": "✅ (D) 依 ICRP 1990 年的建議，皮膚的年當量劑量限值是 500 mSv、而眼晶體與整體的相關限值中，題目所指的門檻取 50 mSv 這個單一年度的上限。\n❌ (A) 2 mSv 是背景輻射的量級。\n❌ (B) 15 mSv 是眼晶體的舊建議值層級。\n❌ (C) 30 mSv 不是 ICRP 使用的限值。\n📚 出處：ICRP 1990 建議；White and Pharoah, Oral Radiology"
+   "exp": "✅ (D) 題目問的是皮膚：ICRP 對非職業性曝露（一般民眾）的皮膚年當量劑量限值是 50 mSv，職業人員的皮膚限值才是 500 mSv。題幹寫「有效劑量」並不精確，一般民眾的全身有效劑量限值是每年 1 mSv。\n❌ (A) 2 mSv 大約是一年天然背景輻射的量級，不是皮膚的限值。\n❌ (B) 15 mSv 是一般民眾眼球水晶體的年當量劑量限值，不是皮膚的。\n❌ (C) 30 mSv 不是 ICRP 使用的限值。\n📚 出處：ICRP Publication 60（1990 年建議）；ICRPaedia, Dose limits"
   },
   {
    "n": 60,
