@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "salvation",
     "similarity"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) diversity 是「多元、多樣性」。spotlight 是「突顯、使受注目」，受詞應是值得展現的正面特色，the excellence and diversity of the country（國家的卓越與多元）最通順。\n❌ (B) depletion 是「耗盡、枯竭」，屬負面詞，不能與 excellence 並列作為要宣揚的特色。\n❌ (C) salvation 是「拯救、救贖」，多用於宗教或解救危難，不是用活動來展現的國家特色。\n❌ (D) similarity 是「相似」，通常要有比較的對象（similarity between A and B / to B），句中沒有比較對象。\n📚 出處：《Oxford Advanced Learner's Dictionary》diversity 詞條"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "suppressing",
     "binding"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) promising 是「有希望的、前景看好的」。前半句肯定雙方共同的成果，後半句展望合作的新篇章，a promising new chapter 語氣一致。\n❌ (A) depressing 是「令人沮喪的」，與前面肯定成就的語氣相反。\n❌ (C) suppressing 是「壓制的」，由動詞 suppress 而來，不能合理修飾合作的新篇章。\n❌ (D) binding 是「有約束力的」，常修飾 agreement、contract 等；協議可以有約束力，但「篇章」是比喻合作的新階段，不用 binding 形容。\n📚 出處：《Oxford Advanced Learner's Dictionary》promising 詞條"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "Authorization",
     "Naturalization"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Naturalization 是「歸化」，指非本國公民依法定程序取得該國國籍，與題目的定義完全相符。\n❌ (A) Neutralization 是「中和、使中立或失效」，字形與 naturalization 相近，但與國籍無關。\n❌ (B) Realization 是「領悟」或「實現」，不是法律程序的名稱。\n❌ (C) Authorization 是「授權、批准」，範圍很廣，例如授權居留或工作，但並不等於取得國籍。\n📚 出處：《Oxford Advanced Learner's Dictionary》naturalization、naturalize 詞條"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "take account of",
     "take for granted"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) take advantage of 是「善用、把握」。句中 opportunities 與 avoid vicious impacts 對照：一方面把握機會，一方面避開惡劣的衝擊，搭配正確。\n❌ (A) take out of 需要「把某物從某處取出」的結構（take A out of B），直接接 opportunities 語意不通。\n❌ (C) take account of 是「考慮到、把……納入考量」。單說規劃時要考量機會雖然說得通，但與 avoid impacts 並列的應是積極的行動，「把握機會」才能形成趨利避害的對照。\n❌ (D) take for granted 是「視為理所當然」，與主動規劃、因應氣候變遷的語意相反。\n📚 出處：《Oxford Advanced Learner's Dictionary》advantage 詞條（片語 take advantage of）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "renewable",
     "dispensable"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) renewable 是「可再生的」。句中說這些低碳能源可減少化石燃料的使用，並以汙水廢熱為例，renewable energy sources（再生能源）是固定且合乎文意的搭配。\n❌ (A) toxic 是「有毒的」，與低碳、減少化石燃料的正面目的不符。\n❌ (B) chronic 是「慢性的、長期的」，多形容疾病或問題，不修飾能源。\n❌ (D) dispensable 是「可有可無的、非必要的」，與系統要靠這些能源取代化石燃料的意思矛盾。\n📚 出處：《Oxford Advanced Learner's Dictionary》renewable 詞條"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "humid",
     "humble"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) humanitarian 是「人道的」。句中提到保障人權，並以關懷、愛心和耐心對待被收容者，humanitarian care（人道關懷）最符合文意。\n❌ (A) humiliating 是「羞辱人的」，與保障人權直接牴觸。\n❌ (C) humid 是「潮濕的」，形容天氣或空氣，只是字形相近。\n❌ (D) humble 是「謙遜的、卑微的」，形容人的態度或出身；此處要說的是基於人道的照顧，不是謙卑的照顧。\n📚 出處：《Oxford Advanced Learner's Dictionary》humanitarian 詞條"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "liquidate",
     "plummet"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) plummet 是「驟降、急速下跌」。前面說精通第二語言相當困難，因此超過某個年齡後，達到流利程度的機會大幅下降，語意連貫；plummet 又是不及物動詞，可以直接放在句尾。\n❌ (A) procure 是「取得、採購」，通常需要受詞，chances 也不會「取得」東西。\n❌ (B) protract 是「延長、拖延」，為及物動詞，用於時間或過程，不用來說機會的增減。\n❌ (C) liquidate 是「清算、變賣資產」，屬商業與財務用語，與機會高低無關。\n📚 出處：《Oxford Advanced Learner's Dictionary》plummet 詞條"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['dip-109-1-dipa018'] = {
     "put up with",
     "catch up with"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) cut back on 是「減少（攝取、使用）」，後面直接接要減少的東西。句意為少喝含糖汽水，體重才不會增加太多。\n❌ (B) cut down to 是「減少到……」，後面要接減少後的數量或程度；若要表示減少某物，應該用 cut down on，介系詞不同。\n❌ (C) put up with 是「忍受」，忍受含糖汽水與控制體重的目的不合。\n❌ (D) catch up with 是「趕上、追上」，受詞多為人或進度，與汽水搭配不通。\n📚 出處：《Oxford Advanced Learner's Dictionary》cut 詞條（片語動詞 cut back (on)、cut down (on)）"
   },
   {
    "n": 9,
