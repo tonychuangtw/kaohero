@@ -29,6 +29,13 @@ g, m = ib.report(res(indexed=12, unknown=18), D(2027, 1, 13)); t('達標就不�
 g, m = ib.report(res(unknown=30), D(2027, 1, 12)); t('判定日前不分流', '先補' not in m)
 t('分類', [ib.classify(*a)[0] for a in (('PASS', 'Submitted and indexed'), ('NEUTRAL', 'URL is unknown to Google'), ('NEUTRAL', 'Crawled - currently not indexed', 'x'), ('NEUTRAL', 'Discovered - currently not indexed'), ('', ''))] == ['indexed', 'unknown', 'crawled', 'other', 'error'])
 S = json.load(open(os.path.join(R, 'index-sample.json'))); t('抽樣固定 30 頁、全是藥師卷頁', len(set(S)) == 30 and all('/exam/pha-' in u for u in S))
-t('手動送審固定 14 頁，不跟抽樣重複', len(set(ib.MANUAL)) == 14 and not set(ib.MANUAL) & set(S))
-g = ib.manual_line({u: ('indexed' if i < 3 else 'unknown', 'x') for i, u in enumerate(ib.MANUAL)}); t('手動送審另計、扣掉本來就收的首頁、不歸功 H1', '其餘 13 頁有 2 頁開始被收' in g and '不算 H1 成效' in g)
-g = ib.manual_line({u: ('indexed' if u == ib.B else 'unknown', 'x') for u in ib.MANUAL}); t('只有首頁被收 → 其餘還沒開始', '其餘 13 頁還沒開始被收' in g)
+t('手動送審固定 16 頁，不跟抽樣重複', len(set(ib.MANUAL)) == 16 and set(ib.ANSWERS) <= set(ib.MANUAL) and not set(ib.MANUAL) & set(S))
+g = ib.manual_line({u: ('indexed' if i < 3 else 'unknown', 'x') for i, u in enumerate(ib.MANUAL)}); t('手動送審另計、扣掉本來就收的首頁、不歸功 H1', '其餘 15 頁有 2 頁開始被收' in g and '不算 H1 成效' in g)
+g = ib.manual_line({u: ('indexed' if u == ib.B else 'unknown', 'x') for u in ib.MANUAL}); t('只有首頁被收 → 其餘還沒開始', '其餘 15 頁還沒開始被收' in g)
+
+extra = {u: ('crawled', 'x', A) for u in ib.ANSWERS[2:]}
+_, m = ib.report({**res(unknown=21), **at(A, 9)}, D(2027, 1, 13), extra)
+t('醫檢、物治的檢索不算藥師門檻', '內容或信任' not in m)
+_, m = ib.report({**res(unknown=21), **at(A, 9)}, D(2027, 1, 13), {**at(A, 1, pre='m'), ib.ANSWERS[2]: ('indexed', 'x', A)})
+t('醫檢已收錄不掩蓋藥師零收錄', '內容或信任' in m)
+t('手送藥師維持 13 頁', len(ib.pharma_manual(dict.fromkeys(ib.MANUAL))) == 13)

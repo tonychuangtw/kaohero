@@ -18,10 +18,10 @@ OUT = os.path.join(HERE, 'index-baseline.json')
 SAMPLE = os.path.join(HERE, 'index-sample.json')
 # 考後答案頁（H4）另外列，不混入上面 30 頁的判定
 ANSWERS = [f'https://kaohero.com/answer/{x}/' for x in ('pha-115-2', 'pha-116-1', 'mlt-116-1', 'pt-116-1')]   # 後兩頁 12/29 才放行（#EBI3）
-# 線在 Search Console 按過「要求建立索引」的 14 頁（12/20 按 5 頁、12/24 按 9 頁），另外列。
-# 這組是人工送審的，被收只能說「開始被收」，不能算 H1 瘦身的成效；兩個答案頁兩邊都會出現（2026-12-26 夜檢）
+# 線在 Search Console 按過「要求建立索引」的 16 頁（12/20 按 5 頁、12/24 按 9 頁、12/31 按 2 頁），另外列。
+# 這組是人工送審的，被收只能說「開始被收」，不能算 H1 瘦身的成效；四個答案頁兩邊都會出現（2026-12-26 夜檢）
 B = 'https://kaohero.com/'
-MANUAL = [B, B + 'exam/pharm/', B + 'mock/pharm/', *ANSWERS[:2]] + [B + f'exam/pha-115-2-ph{n}/' for n in (1, 2, 3, 4, 6)] + [B + f'exam/pha-115-1-ph{n}/' for n in (1, 2, 3, 4)]
+MANUAL = [B, B + 'exam/pharm/', B + 'mock/pharm/', *ANSWERS] + [B + f'exam/pha-115-2-ph{n}/' for n in (1, 2, 3, 4, 6)] + [B + f'exam/pha-115-1-ph{n}/' for n in (1, 2, 3, 4)]
 START, JUDGE = datetime.date(2026, 12, 16), datetime.date(2027, 1, 13)
 H1 = '2026-12-16T16:00:00'   # lastCrawlTime 是 UTC；12/16 當天上線，從台北 12/17 00:00 起才算「看過瘦身後的站」
 
@@ -74,6 +74,11 @@ def sitemap_line(tok):
     except Exception as e: return f'sitemap 讀取時間查不到（{type(e).__name__}）。'
 
 
+def pharma_manual(res):
+    """手送的藥師頁，排除首頁、醫檢和物治。"""
+    return {u: v for u, v in res.items() if u != B and u not in ANSWERS[2:]}
+
+
 def seen(res):
     """H1 之後爬過、仍沒收的頁"""
     return {u for u, v in res.items() if v[0] == 'crawled' and len(v) > 2 and v[2] >= H1}
@@ -101,7 +106,8 @@ def report(res, today, man=None):
     elif n['indexed'] >= 10: m += '已達「4 週收錄 ≥ 10 頁」的有效標準，可以談下一步（放回更多考試的頁）。'
     elif n['indexed'] == 0: m += '滿 4 週仍是 0 頁 → 照企劃停下回報，不再擴大，等你決定要不要換方向。'
     else: m += '滿 4 週但不到 10 頁，照企劃先不擴大，等你決定。'
-    if today >= JUDGE and n['indexed'] < 10: m += branch(n, len(res), seen(res) | (seen(man or {}) if not any(v[0] == 'indexed' for u, v in (man or {}).items() if u != B) else set()))
+    man = pharma_manual(man or {})
+    if today >= JUDGE and n['indexed'] < 10: m += branch(n, len(res), seen(res) | (seen(man) if not any(v[0] == 'indexed' for v in man.values()) else set()))
     return True, m
 
 
@@ -115,7 +121,7 @@ def answer_line(res):
 
 def manual_line(res):
     n = sum(1 for v in res.values() if v[0] == 'indexed'); e = sum(1 for v in res.values() if v[0] == 'error'); home = res.get(B, ('',))[0] == 'indexed'
-    pharma = [v for u,v in res.items() if u != B and u not in ANSWERS[2:]]
+    pharma = pharma_manual(res).values()
     indexed = sum(v[0] == 'indexed' for v in pharma)
     visited = sum(v[0] in ('indexed','crawled') or bool(len(v) > 2 and v[2]) for v in pharma)
     detail = f'藥師手送 {len(pharma)} 頁，來過 {visited} 頁、收錄 {indexed} 頁。'
@@ -150,7 +156,7 @@ def main():
         all_ = [x for x in json.load(open(OUT)) if x['day'] != str(today)]
         all_.append({'day': str(today), 'checked': len(res), 'indexed': sum(1 for v in res.values() if v[0] == 'indexed'),
                      'pages': {u: v[1] for u, v in res.items()}, 'answers': {u: v[0] for u, v in ans.items()}, 'manual': {u: v[0] for u, v in man.items()},
-                     'crawled_at': {u: v[2] for u, v in {**res, **man}.items() if v[2]}, 'after_h1': len(seen(res) | seen(man))})
+                     'crawled_at': {u: v[2] for u, v in {**res, **man}.items() if v[2]}, 'after_h1': len(seen(res) | seen(pharma_manual(man)))})
         json.dump(all_, open(OUT, 'w'), ensure_ascii=False, indent=1)
     print('MSG:' + msg)
     sys.exit(0 if good else 1)
