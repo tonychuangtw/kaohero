@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
     "軸向修磨（axial reduction）不足會造成義齒過度成型（overcontoured）"
    ],
    "a": 3,
-   "exp": "✅ (D) 軸面磨得不夠，剩下的空間就容納不下應有的材料厚度，技師只能把牙冠外形往外堆——結果就是過度成型的牙冠，造成菌斑堆積與牙齦發炎。\n❌ (A) 修磨過度傾斜的牙面正是取得空間與平行度的常用手段。\n❌ (B) 對瓷材支持最好的是「肩台」邊緣——寬平的底面能承受垂直力；深弧形邊緣的支持力較差。\n❌ (C) 改良式肩台指的是在肩台外緣再加上一道斜面，內角圓潤的是圓角肩台。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Tooth preparation and finish lines）。"
+   "exp": "✅ (D) 軸面磨得不夠，剩下的空間容納不下應有的材料厚度，技師只能把牙冠外形往外堆，結果就是過度成型的牙冠，容易堆積菌斑、造成牙齦發炎。\n❌ (A) 修磨過度傾斜的牙面正是取得空間與平行度的常用手段。\n❌ (B) 對瓷材支持最好的是「肩台」邊緣，寬平的底面能承受垂直力；深弧形邊緣的支持力較差。\n❌ (C) 改良式肩台只是把內線角修成小圓角，底面仍是平的；大半徑的圓弧內角是深弧形邊緣的樣子。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics（Tooth preparation and finish lines）"
   },
   {
    "n": 47,

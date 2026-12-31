@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
     "分類上屬於膨下位型（infrabulge type）"
    ],
    "a": 3,
-   "exp": "✅ (D) I 型槓從前庭往上、由牙齦方接觸到支柱牙外形高隆線「以下」的倒凹——這種由下往上進入的固位臂，分類上就屬於膨下位型（羅奇型）。\n❌ (A) 鈎靠在 RPI 設計中放在「近心」而非遠心，這是它的關鍵。\n❌ (B) P 指的是遠心鄰接板（proximal plate），不是舌側板。\n❌ (C) I 型槓的尖端應位於牙齦緣與齒嵴之間、離牙齦緣至少 3 mm。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（RPI system）。"
+   "exp": "✅ (D) I 型槓從前庭往上、由牙齦方接觸到支柱牙外形高隆線「以下」的倒凹，這種由下往上進入的固位臂，分類上就屬於膨下位型（羅奇型）。\n❌ (A) 鈎靠在 RPI 設計中放在「近心」而非遠心，這是它的關鍵。\n❌ (B) P 指的是遠心鄰接板（proximal plate），不是舌側板。\n❌ (C) I 型槓的尖端接觸在支柱牙頰面近牙齦側的倒凹內，不是以距牙齦緣 0.5 mm 來定位；槓臂沿黏膜走的那一段則要離牙齦緣至少 3 mm。\n📚 出處：McCracken's Removable Partial Prosthodontics（RPI system）"
   },
   {
    "n": 24,
