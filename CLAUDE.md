@@ -556,8 +556,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - 待上架的卷有幾題引的法條修過：`node tools/release-next.js --law [pid…]`（週一摘要也會列，只提示不擋上架）
 - **被擋的組會跳過、放後面的**（12/28；法條未核、抽驗沒過都算），照舊通知；`check.json` 讀不到仍全部停
 - **存疑題查不到出處的結案方式**（12/29）：刪掉查不到出處的那句，留站得住的理由；刪了不成五行詳解就撤下 `q.exp` 改寫勘誤（`note`）。不留「別重查」的存疑題在站上掛警語
-- **勘誤待看**：上架後與未來 7 天要上的卷，`node tools/note-targets.js --week --list` 列出，能寫的用 hand-fix，不能寫的 `node tools/note-pass.js --why`（沒查證過就寫明沒查證）；daily-release 通知有待看題數就當天清
-- **`hand-fix.py` 每題要帶 `ev`（src、quote）**：寫入前會重抓網址比原句，對不上就不寫；PDF 兩欄排版的原句用「…」分段。PubMed 網頁 curl 只回 cookie 提示，要用 eutils efetch；goldbook.iupac.org 抓不到，用 web.archive.org 版
+- **勘誤待看**：上架後與未來 7 天要上的卷，`node tools/note-targets.js --week --list` 列出，能寫的用 hand-fix，查證過、確定不能寫的 `node tools/note-pass.js --why`；缺原文沒查證的加 `--unverified`（仍算待看，下次還會列出來）；daily-release 通知有待看題數就當天清
+- **`hand-fix.py` 每題要帶 `ev`（src、quote）**：寫入前會重抓網址比原句，對不上就不寫；每筆 `ev` 再標 `level`：直接／算式／間接，只有間接支持的要在題目那層加 `doubt`（現文照抄 12 字以上，站上掛輕級警語）；`open` 只能用在已在存疑清單的題（`--dry` 查不出來，正式寫入才整批還原）。母法修了，施行細則與相關辦法的沿革也要查。PDF 兩欄排版的原句用「…」分段。PubMed 網頁 curl 只回 cookie 提示，要用 eutils efetch；goldbook.iupac.org 抓不到，用 web.archive.org 版
 - **衝刺卷**改了跑 `node test/smoke-sprint.mjs`（作答、重整接續、結算、分享，三種 Duo 尺寸截圖）
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
 - **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法。**12/15 起只比正文、標題與描述**：以前比整份 HTML，改個腳本版本號就把數千頁 lastmod 刷成當天（Google 會認定 lastmod 不可信）；現在版型或腳本改了照樣重寫檔，但「最後更新」與 sitemap lastmod 沿用舊日期
@@ -582,7 +582,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 ## 其他
 
 - **上架前抽驗**：先 `python3 tools/cite-check.py <卷…>`（0 token，列條號不存在、條文對不上的題），再 `exp-review.py check pre`；12/27 第 125 份 40 題錯 4 題，都是條號或期間寫錯
-- **改 sync.js 或送分流程**後跑 `node test/smoke-login.mjs`；考試頁的考期、科目、及格率在 `tools/exam-facts.json`；`test/release-test.sh` 約 4 分鐘，放背景跑
+- **改 sync.js 或送分流程**後跑 `node test/smoke-login.mjs`；考試頁的考期、科目、及格率在 `tools/exam-facts.json`；`test/release-test.sh` 預設一次一份、約 6～10 分鐘，放背景跑，期間不跑 test.js、不開瀏覽器；印「有程式被記憶體上限砍掉」＝那輪不算數要重跑（1/1 被砍的那輪照樣印「全部通過」；自測 `bash test/release-oom-test.sh`）
 - **寫案子頁的數字先對 log 或題庫**：12/27 憑印象寫了「沒有漏放」「勘誤都在待上架卷」，兩句都不對。待確認條目的前 60 字一改，`#代號` 就會變
 
 - **整卷作答／付費方案頁**：改 `viewPaper`、`render()`、`pay.js` 後跑 `node test/smoke-paper.mjs`（約 10 秒，可跟 smoke.mjs 同時跑）。裝置牆的目錄要寫絕對路徑，寫「.」會整面白、卻顯示 0 項溢出

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 if [ -z "${RT_PART:-}" ]; then export TMPDIR=/var/tmp; fi
-# release-test.sh — daily-release.sh 的失敗情境測試（分 4 份，同時跑幾份看記憶體；期間不要另外跑 test.js 或開瀏覽器；改那支腳本後跑）
+# release-test.sh — daily-release.sh 的失敗情境測試（分 4 份，預設一次一份；期間不要另外跑 test.js 或開瀏覽器；改那支腳本後跑）
+# 記憶體真的夠才放寬：KH_RELEASE_JOBS=2（仍受下面算出的上限限制）。有程式被記憶體上限砍掉就算失敗，自測 bash test/release-oom-test.sh
 # 只重跑某幾份：bash test/release-test.sh 4（修好一項後先跑那份；提交前四份都要過）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
 # ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
@@ -17,15 +18,21 @@ if [ -z "${RT_PART:-}" ]; then
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
   J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}
   # 本線自己也有 4 GB 上限（mem-guard），整台有空也不能超過：2026-12-31 開 4 份又同時跑 test.js，被砍 5 個程式；01/01 開 2 份又被砍，一份改抓 1.7 GB
-  CG=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup); while [ "$CG" != /sys/fs/cgroup ] && [ "$CG" != / ]; do
-    M=$(cat "$CG/memory.max" 2>/dev/null); [[ $M =~ ^[0-9]+$ ]] && { K=$(awk -v m="$M" '/^anon /{j=int(((m-$2)/1073741824-1)/1.7); print (j<1?1:j)}' "$CG/memory.stat"); (( ${K:-1} < J )) && J=${K:-1}; }
-    CG=$(dirname "$CG"); done; echo "同時跑 $J 份"
-  if [[ ${KH_RELEASE_JOBS:-} =~ ^[1-4]$ ]] && (( KH_RELEASE_JOBS < J )); then J=$KH_RELEASE_JOBS; fi
+  LIM=; CG=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup); while [ "$CG" != /sys/fs/cgroup ] && [ "$CG" != / ]; do
+    M=$(cat "$CG/memory.max" 2>/dev/null); [[ $M =~ ^[0-9]+$ ]] && { LIM=${LIM:-$CG}; K=$(awk -v m="$M" '/^anon /{j=int(((m-$2)/1073741824-1)/1.7); print (j<1?1:j)}' "$CG/memory.stat"); (( ${K:-1} < J )) && J=${K:-1}; }
+    CG=$(dirname "$CG"); done
+  W=${KH_RELEASE_JOBS:-1}; [[ $W =~ ^[1-4]$ ]] || W=1; (( W < J )) && J=$W; echo "同時跑 $J 份"
+  # 被砍要看得出來（2027-01-01）：那天 06:03 那輪兩支 test.js 被記憶體上限砍掉，剛好是「測試不過就不上架」的情境，照樣印 ✓、全部通過
+  ooms() { [ -n "$LIM" ] && awk '/^oom_kill /{print $2}' "$LIM/memory.events" 2>/dev/null || echo 0; }
+  [ -n "$LIM" ] || echo "（這裡沒有記憶體上限，只看離開碼 137）"; K0=$(ooms)
   PS=${*:-1 2 3 4}; P=(); for i in $PS; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P[i]=$!; done
-  X=0; for i in $PS; do wait "${P[i]}" || X=1; cat "$O/$i"; done
+  X=0; for i in $PS; do wait "${P[i]}"; R=$?; [ $R = 0 ] || X=1; cat "$O/$i"; [ $R != 137 ] || echo "🔴 第 $i 份離開碼 137：被強制停掉，這份沒測完"; done
+  K1=$(ooms); (( ${K1:-0} <= ${K0:-0} )) || { X=1; echo "🔴 有程式被記憶體上限砍掉（$((K1-K0)) 個，$LIM），這輪不算數：關掉別的程式後一次一份重跑"; }
   [ $X = 0 ] && echo 全部通過 || echo 有失敗
   exit $X
 fi
+# 自測用（release-oom-test.sh）：不跑情境，只造出「這一份被砍」「裡面的程式被砍、自己照樣回 0」
+case ${RT_FAKE:-} in 137) kill -9 $$ ;; eat) python3 -c 'b=bytearray(600<<20); b[::4096]=b"x"*len(b[::4096])'; echo "✓ 假情境（裡面的程式離開碼 $?）"; exit 0 ;; ok) echo "✓ 假情境"; exit 0 ;; esac
 part() { [ "$RT_PART" = "$1" ]; }
 [[ ${TMPDIR:-} == /var/tmp/kaohero-release.* ]] || exit 1
 W=$(mktemp -d "$TMPDIR/part.XXXXXXXX") || exit 1
