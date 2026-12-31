@@ -39,7 +39,7 @@ if os.path.exists(S + '/stop_after_' + kind): open(S + '/stop', 'w').close(); os
 print(json.dumps({'total_cost_usd': 1, 'usage': {'output_tokens': 1}, 'modelUsage': {mdl: {'outputTokens': 1}}}))
 '''
 open(T + '/fake', 'w').write(FAKE); os.chmod(T + '/fake', 0o755); os.makedirs(T + '/st')
-env = {**os.environ, 'EXP_CLAUDE_BIN': T + '/fake', 'REVIEW_STATE': T + '/st', 'REVIEW_LOG': T + '/log', 'REVIEW_STOP': T + '/stop', 'FAKE_DIR': T}
+env = {**os.environ, 'EXP_CLAUDE_BIN': T + '/fake', 'REVIEW_STATE': T + '/st', 'REVIEW_LOG': T + '/log', 'REVIEW_STOP': T + '/stop', 'FAKE_DIR': T, 'REVIEW_GUARD': '90|2026-12-24 17:40|2026-12-25 04:00'}
 def go(*a, **e): return subprocess.run([sys.executable, ROOT + '/tools/exp-review.py', *a], env={**env, **e}, capture_output=True, text=True)
 calls = lambda: open(T + '/calls').read().split() if os.path.exists(T + '/calls') else []
 touch = lambda f: open(T + '/' + f, 'w').close()
@@ -81,7 +81,7 @@ go('blank', '--match', '^' + bl[0]['pid'] + '$'); hit = [(x['p']['pid'], x['p'][
 ok(not {(x['pid'], x['n']) for x in bl} & set(hit), '被擋的題不能自動重送'); os.remove(T + '/st/blocked.json')
 subprocess.run(['rm', '-rf', T + '/st/verify'])
 # 5. 判準、抽驗、週額度分段
-os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW_LOG', 'REVIEW_STOP')}); sp = importlib.util.spec_from_file_location('er', ROOT + '/tools/exp-review.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW_LOG', 'REVIEW_STOP', 'REVIEW_GUARD')}); sp = importlib.util.spec_from_file_location('er', ROOT + '/tools/exp-review.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
 f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 'err', 'new': 'ok', 'src': s}] * 2}
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')

@@ -34,7 +34,8 @@ LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.env
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
 WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40; MINPICK = 20   # 抽驗一份抽 40 題、不滿 40 全看；改動不到 20 題就併進下一份
-CAP, FROM, RESET = 90, datetime.datetime(2026, 12, 24, 17, 40), datetime.datetime(2026, 12, 25, 4, 0)   # 週額度：到 90% 收工、換週後不做（Tony 12/24 TG 5728），規則在 spent()
+CAP, FROM, RESET = 95, datetime.datetime(2026, 12, 31, 21, 40), datetime.datetime(2027, 1, 1, 4, 0)   # 週額度：到 95% 收工（留給各線對話，98% 會全線暫停）、換週後不做（Tony 12/31 TG 2707「把用量拿來快開發」），規則在 spent()
+if 'REVIEW_GUARD' in os.environ: CAP, FROM, RESET = (lambda g: (int(g[0]), *(datetime.datetime.strptime(x, '%Y-%m-%d %H:%M') for x in g[1:])))(os.environ['REVIEW_GUARD'].split('|'))   # 給測試用：固定的上限與日期，正式的改了測試不用跟著改
 KINDS = ('law', 'dispute', 'basis', 'damaged', 'defer'); BLANK_CHECK, BLANK_PICK = 300, 20   # 空白題每寫 300 題分層抽 20 題
 lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ; MARKS = os.environ.get('REVIEW_MARKS')   # 後兩個給測試用
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)

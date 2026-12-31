@@ -13,7 +13,7 @@ GO=$HOME/.claude/exp-review.go; touch "$GO"   # 有這個檔而批次沒在跑�
 for s in first pha blank jan law rest held; do
   if [ $s = first ]; then p=$(paste -sd, tools/review-first.txt 2>/dev/null); [ -n "$p" ] || continue; set -- "review --pids $p" "verify --pids $p"
   elif [ $s = blank ]; then set -- "blank --match ."; else set -- "review --stage $s" "verify --stage $s"; fi
-  n=6; [ $s = first ] && n=${EXP_REVIEW_PAR:-10}     # first 開 10 條（Tony 12/30 TG 2669「開多線燒快一點」），其餘照舊 6 條
+  n=6; [ $s = first ] && n=${EXP_REVIEW_PAR:-6}     # 6 條（Tony 12/31 TG 2707；codex 當班要 10 條就帶 EXP_REVIEW_PAR=10）
   for a in "$@"; do python3 tools/exp-review.py $a --par $n --max $n --push 30 --apply; rc=$?; [ $rc = 0 ] || break; done
   [ $rc = 3 ] && { rm -f "$GO"; $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎、連續失敗或週額度到上限），看 ~/.claude/exp-review.log 最後幾行。紀錄寫「收工：週額度…」的 ⛔ 不要續跑，照 PROGRESS 回報 Tony、等他說新的上限；其他原因處理完才照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
   [ $rc != 0 ] && exit $rc
