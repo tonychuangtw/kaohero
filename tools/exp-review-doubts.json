@@ -56712,5 +56712,122 @@
    "why": "搜尋摘要多寫成地板面積／（A√H），傾向甲。但可收的學校講義頁面連不上，無法確認原文，其餘多為題庫、論壇或部落格，不能採用。",
    "src": []
   }
+ },
+ {
+  "pid": "pt-113-1-pt6",
+  "n": 65,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "階級 II 的兒童已能察覺周遭環境並有反應，但主動性還不足",
+  "why": "手查只找到間接依據：https://cdn-links.lww.com/permalink/jnpt/a/jnpt_37_1_2012_12_14_fritz_272_sdc2.pdf",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-114-1-pt6",
+  "n": 67,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "第二級的兒童已能察覺環境並有反應，但注意力與認知還沒完全恢復",
+  "why": "手查只找到間接依據：https://cdn-links.lww.com/permalink/jnpt/a/jnpt_37_1_2012_12_14_fritz_272_sdc2.pdf",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-108-1-pt6",
+  "n": 78,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "在選項中屬功能最好的第 II 級",
+  "why": "手查只找到間接依據：https://cdn-links.lww.com/permalink/jnpt/a/jnpt_37_1_2012_12_14_fritz_272_sdc2.pdf",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-108-2-pt5",
+  "n": 35,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "普羅茲曼測試是把肱骨頭往前下方推，看它會不會往前移位",
+  "why": "手查只找到間接依據：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8527323&retmode=xml",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-111-1-pt3",
+  "n": 37,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "頸屈肌無力時，患者用力抬頭容易連它一起收縮",
+  "why": "手查只找到間接依據：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11743344&retmode=xml",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-111-2-pt1",
+  "n": 48,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "棘下肌讓肱骨外轉，帶動尺骨相對於固定的橈骨轉動，結果就是前臂旋前",
+  "why": "手查只找到間接依據：https://ouhsc.edu/bserdac/dthompso/web/namics/elbow.htm",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-102-2-pt5",
+  "n": 64,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "跟骨骨折移位時附著點跟著上移，患側肌腱摸起來會比健側鬆",
+  "why": "手查只找到間接依據：https://pmc.ncbi.nlm.nih.gov/articles/PMC6232012/",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-112-1-pt4",
+  "n": 43,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "也不必在膝伸直時大幅彎腰，最適合他",
+  "why": "手查只找到間接依據：https://www.uhn.ca/TorontoRehab/Spinal-Cord-Rehab/Spinal-Cord-Essentials/Documents/Mobility/SCE2-Ma4-Floor-To-Chair-Tran",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-107-1-pt5",
+  "n": 11,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "可和單側的結果比較，用來區分腰部或薦髂關節問題",
+  "why": "手查只找到間接依據：https://www.carepatron.com/files/straight-leg-raise-test.pdf",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-109-2-pt5",
+  "n": 20,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "雙側抬腿時骨盆會跟著轉動，應先考慮薦髂關節或腰薦部位的問題",
+  "why": "手查只找到間接依據：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13760027&retmode=xml",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-114-2-pt3",
+  "n": 67,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "要用肩關節外轉加前臂旋後，讓手肘伸直並被動鎖住",
+  "why": "手查只找到間接依據：https://pva.org/wp-content/uploads/2021/09/CPG_Outcomes_07.20.pdf",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "pt-105-2-pt4",
+  "n": 77,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "這套分級只分三級，沒有第四級",
+  "why": "手查只找到間接依據：https://en.wikipedia.org/wiki/Nerve_injury_classification",
+  "hand": "2027-01-01"
+ },
+ {
+  "pid": "cus-102-1-cusc018",
+  "n": 6,
+  "cat": "事實",
+  "sev": "輕",
+  "wrong": "海軍早期編號把臺灣劃為第三區，臺灣沿岸海圖的圖號多以 03 開頭",
+  "why": "手查只找到間接依據：https://navy.mnd.gov.tw/Files/Policy/03_%E6%B5%B7%E5%9C%96%E6%87%89%E7%94%A8.pdf",
+  "hand": "2027-01-01"
  }
 ]
