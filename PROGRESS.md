@@ -10,6 +10,11 @@ UPDATED: 2027-01-01 04:40（台北，04:03 換週停下：第一段 306 份、13
 
 12/31 上架測試在 brain 以 KH_RELEASE_JOBS=2 跑完 38 項全過。runner 的兩次測試中斷，/var/tmp/kaohero-release.4udJab7k 和 /var/tmp/kaohero-release.ijGLyYHL 約 22 GB，清除遭自動核准拒絕，已告知 Tony，未刪。
 
+【美學評分】主線派工 0101-0456-zy（Tony TG 6041）：首頁＋作答頁＋詳解頁一次一起拍、一起改。準備好了（brief、檢查腳本在 ~/.cache/kaohero/work/aes/，原版檢查全過、試拍沒有個資）。
+- 順序：今天的「【每晚檢視 01/01】」處理完 → 背景跑 `bash ~/.cache/kaohero/work/aes/run.sh > ~/.cache/kaohero/work/aes/run.log 2>&1`（斷了跑同一行會接著做；開跑後在這裡註明「已開跑」）。01/01 09:00 還沒收到檢視就先開跑。
+- 出圖後：自己先點過每版 → 附圖傳本線頻道（07:10 以後）→ 案子頁 kaohero-site 登記待確認 → `~/TelegramClaude/claude-shared/tools/dispatch/receipt 0101-0456-zy 進度 --eta MM/DD "…"`。
+- ⛔ Tony 選了才 `iterate.py pick --line kaohero --name site <代號> --note "…" --apply`；套用後 `node tools/asset-hash.js --write`、改色要同步 css/paper.css 與 tools/static-shell.js、跑 test.js／smoke／smoke-paper／smoke-login／clarity-mask／clarity-leak，再上線、補維護記錄、receipt 回覆。
+
 【共用網域保護】2026-12-30 Tony #2DF4 A：K12、英檢、劍橋課堂版、數學複習平常走 Tailscale，斷線時自動切到 api.kaohero.com。不得在 Cloudflare 限制路徑、加登入檢查或封鎖其他網站來源，也不得停用或改名。任何變更前先聯絡主線。詳見 claude-shared/tools/two-roads/README.md。
 
 
