@@ -4495,3 +4495,4 @@
 {"mode": "hand", "pid": "hand", "at": "2026-12-30 09:37", "n": 11, "changed": ["jud-112-1-juda005#9", "jud-111-1-juda005#6", "jud-111-1-juda005#8", "jud-111-1-juda005#24", "jud-109-1-juda005#1", "jud-109-1-juda005#5", "jud-108-1-juda005#14", "jud-112-1-judc005#28", "jud-113-1-judb012#27", "jud-112-1-judb012#48"], "note": ["fir-105-1-h002#22"], "kept": [], "drop": [], "open": [], "what": "司法、消防卷補回查得到條文的題"}
 {"mode": "review", "pid": "rad-107-1-rad3", "at": "2026-12-30 09:56", "n": 80, "changed": [], "doubt": 0, "cats": {}, "by": "codex", "usd": 0, "min": 1.5}
 {"mode": "review", "pid": "rad-107-1-rad1", "at": "2026-12-30 09:56", "n": 77, "changed": [], "doubt": 1, "cats": {}, "by": "codex", "usd": 0, "min": 1.6}
+{"mode": "hand", "pid": "hand", "at": "2026-12-31 08:31", "n": 2, "changed": ["pol-114-1-c009#16"], "note": ["pol-107-1-c010#7"], "kept": [], "drop": [], "open": [], "what": "道交條例第35條第6、15項已施行，更新強制採血程序與結果用途"}
