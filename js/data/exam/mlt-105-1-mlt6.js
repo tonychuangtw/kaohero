@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
     "耐20% bile salts"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Bilophila wadsworthia 具耐 20% bile salts 的特性（bile-resistant），而 Fusobacterium mortiferum 不耐膽鹽，故「耐 20% bile salts」無法區分兩菌，須改用其他試驗。\n❌ (A) catalase：F. mortiferum 通常 catalase 陰性，B. wadsworthia 為 catalase 陽性（弱），可區分。\n❌ (B) 產生 butyric acid：Fusobacterium 主要代謝產物為 butyric acid，Bilophila 為 acetate 等，可區分。\n❌ (C) Nitrate reduction：B. wadsworthia 可還原硝酸鹽，F. mortiferum 陰性，可區分。\n📚 出處：臨床微生物學厭氧菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 節。"
+   "exp": "✅ (D) 兩種菌都能在含 20% 膽汁的培養基生長：F. mortiferum 是梭桿菌中耐膽汁的菌種，B. wadsworthia 的生長還會受膽汁促進。兩者結果相同，所以不適合用來區分。\n❌ (A) B. wadsworthia 的觸酶（catalase）呈強陽性，梭桿菌為陰性，可以區分。\n❌ (B) 梭桿菌代謝的主要產物是丁酸（butyric acid），B. wadsworthia 則不以丁酸為主要產物，可以區分。\n❌ (C) B. wadsworthia 能還原硝酸鹽，F. mortiferum 不能，可以區分。\n📚 出處：梭桿菌的膽汁與七葉苷反應（PubMed 3930563）；Bilophila wadsworthia 綜論（PubMed 16887567）"
   },
   {
    "n": 43,

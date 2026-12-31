@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
     "Tween 80水解試驗"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：thiophene-2-carboxylic acid hydrazide（TCH）生長抑制試驗可區別 M. tuberculosis（TCH 抗性）與 M. bovis（TCH 敏感，生長受抑制）。\n❌ (A) Urease 試驗兩者皆為陽性，無鑑別力。\n❌ (C) MacConkey agar 兩者皆不生長，無區別。\n❌ (D) Tween 80 水解試驗 M. tuberculosis 與 M. bovis 皆為水解，無鑑別力。\n📚 出處：臨床微生物學「分枝桿菌鑑別試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycobacterium 章節。"
+   "exp": "✅ (B) thiophene-2-carboxylic acid hydrazide（TCH，又稱 T2H）會抑制 M. bovis 生長，M. tuberculosis 則通常有抗性、仍能生長，所以可以區別兩者。\n❌ (A) 兩者的尿素酶試驗都是陽性，無法區別。\n❌ (C) 去除結晶紫的 MacConkey agar 主要用來辨認快速生長的 M. fortuitum 群；結核菌與牛型結核菌都不生長。\n❌ (D) Tween 80 水解試驗主要用來區分非結核分枝桿菌，例如 M. kansasii 為陽性；M. tuberculosis 與 M. bovis 一般都是陰性，分不開。\n📚 出處：以 TCH 等選擇性抑制劑鑑別結核菌群的研究（PubMed 2511320）；臨床微生物學教科書「分枝桿菌」章"
   },
   {
    "n": 20,

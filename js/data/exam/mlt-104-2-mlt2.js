@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "Bel"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人紅血球與 anti-A、anti-B、anti-A,B 皆不凝集，血清卻與 A1、B、O 血球皆凝集，表示紅血球缺乏 H 抗原前驅物，血清含 anti-H（抗 O 血球），符合 Para-Bombay 表現型。\n❌ (B) B3 血球仍會與 anti-B 呈弱凝集，血清不凝集 B 血球。\n❌ (C) Bm 血球與 anti-A,B 會呈弱陽性，血清亦不凝集 B 血球。\n❌ (D) Bel 血球與 anti-B 及 anti-A,B 均陰性，但血清不含抗自身 ABO 之外的反應素，不會凝集 B 及 O 血球。\n📚 出處：AABB Technical Manual ABO 亞型與 Para-Bombay 表現型章節。"
+   "exp": "✅ (A) Para-Bombay 的紅血球 H 抗原缺乏或極弱，A、B 抗原沒有 H 可以接上，因此與 anti-A、anti-B、anti-A,B 都可能不凝集，看起來像 O 型；血清則有 anti-A、anti-B，也可能有較弱的抗 H 抗體，所以與 O 型血球出現 ＋/－，三項結果都相符。\n❌ (B) B3 的紅血球與 anti-B、anti-A,B 會出現混合視野凝集，不會全部陰性；血清也不應與 B 型血球強烈反應。\n❌ (C) Bm 的紅血球與 anti-B 通常不凝集，但血清中沒有 anti-B，不會與 B 型血球出現 3＋。\n❌ (D) Bel 的紅血球要靠吸附沖出試驗才測得到 B 抗原；血清雖然有時帶有弱的 anti-B，但不會因此與 O 型血球反應。\n📚 出處：Para-Bombay 表現型與 FUT1 基因變異（PubMed 36241527）；血庫學教科書「ABO 亞型與 H 抗原」章"
   },
   {
    "n": 67,
