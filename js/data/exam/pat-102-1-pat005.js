@@ -128,7 +128,14 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
     "An invention that involves national defense secrets or any other secrets pertaining to national security might be granted.",
     "The term of a design patent shall not exceed a period of twelve years from the filing date of the application."
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方答案是 (A)：專利權自公告之日起給予，不是從申請日開始，所以 A 錯。\n命題當時設計專利權是 12 年，(D) 是對的。108 年 11 月 1 日起改為自申請日起算 15 年，(D) 現在也錯了。\n現行規定下 (A)、(D) 都不正確，設計專利期限請記 15 年。",
+   "ref": [
+    "專利法 52",
+    "專利法 135"
+   ],
+   "checked": "2026-12-31",
+   "basis": "法規"
   },
   {
    "n": 9,
