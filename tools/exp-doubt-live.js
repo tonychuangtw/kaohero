@@ -17,7 +17,8 @@ const load = root => { try { return JSON.parse(fs.readFileSync(path.join(root, '
 function pick(root, getq) {
   const out = { 重: {}, 輕: {} };
   for (const x of load(root)) {
-    const s = bothErr(x) ? x.sev : oneErr(x) ? '輕' : ''; if (!out[s]) continue;
+    const s = x.hand ? '輕' : bothErr(x) ? x.sev : oneErr(x) ? '輕' : '';   // hand＝手查只找到間接依據，警語留著（hand-fix.py）
+    if (!out[s]) continue;
     const q = getq(x.pid, x.n); if (!q || q.void || !still(x, q)) continue;
     const t = out[s]; (t[x.pid] = t[x.pid] || new Set()).add(x.n);
   }

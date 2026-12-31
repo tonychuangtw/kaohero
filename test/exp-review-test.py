@@ -149,7 +149,10 @@ fz = lambda t, src='': m.fresh(t, src); ok(fz('Schairer 等人 2007 年研究寫
 ok(fz('研究顯示約低 10 dB', '題目寫 10 dB') == ([], []) and fz('正常。\n📚 出處：某研究第 12 章') == ([], []) and fz('研究在 1998 年發表') == ([], []), '題目已有、出處行、年份不抓')
 ok(fz('水溫 11 度以上。研究方向一致。') == (['11'], []), '不在研究句的新數字只附給審題確認，不退回')
 m.mkcheck([['review', P]]); m.mkcheck([['review', 'pha-115-2-ph2']]); ok('（補一句）' in open(m.jload(m.CHECK)['list'][0]['file']).read() and '抽驗' in m.hold(), '兩份沒簽要擋')
-m.check(['ok', '1', 'x'])
+it1 = m.jload(m.CHECK)['list'][0]['items']; json.dump([{'q': q, 'src': '算式', 'quote': '10 mg × 2 = 20 mg'} for q in it1], open(T + '/ev1.json', 'w'))
+try: m.check(['ok', '1', '看過了']); ok(False, '批次的抽驗單沒附證據也簽得過')
+except SystemExit: pass
+m.check(['ok', '1', T + '/ev1.json', 'x'])
 n0 = len(m.jload(m.CHECK)['list']); hs = [f'pha-115-2-ph1#{i}' for i in range(1, 42)]; ok(m.handadd(hs[:39]) == 39 and m.handadd(hs[:39]) == 39 and len(m.jload(m.CHECK)['list']) == n0, '手改不滿 40 題不開單、同題不重複算')
 ok(m.handadd(hs[39:]) == 0, '滿 40 題要開單'); c = m.jload(m.CHECK); ok(c['hand'] == [] and c['list'][-1]['items'] == hs and '===== pha-115-2-ph1#41 詳解' in open(c['list'][-1]['file']).read(), '手改抽驗單要全部列出')
 hid = c['list'][-1]['id']; m.check(['more', str(hid)]); ok(len(m.jload(m.CHECK)['list']) == len(c['list']), '手改單不能加抽')
@@ -213,6 +216,16 @@ def mk(old, new):
 dz = lambda sev, cat='事實': [{'pid': P2, 'n': 1, 'cat': cat, 'sev': sev, 'judge': [{'old': 'err'}, {'old': 'err'}]}]
 ok(mk(dz('輕'), []) == (True, True) and mk([], dz('重')) == (True, True) and mk(dz('重'), dz('輕')) == (True, True), '只動輕級、或重降成輕，標示與靜態頁也要重產並提交')
 ok(mk([{'pid': P2, 'n': 1, 'cat': '正解存疑'}], []) == (True, True) and mk(dz('輕'), dz('輕')) == (False, False), '官方答案存疑變了要重產；沒變不重產')
+# 複查 0 改動的卷也要在寫完紀錄後重產索引與靜態頁（卷首「尚未複查」才會拿掉），跟紀錄一起提交；產頁失敗整批還原
+def rv0(fail=''):
+    seq = []; json.dump(sk0, open(SK, 'w')); json.dump([], open(R + '/' + m.DOUBTS, 'w')); open(R + '/' + m.HIST, 'w').close()
+    def fake(*a, **k): seq.append(a + (os.path.getsize(m.HIST),)); return subprocess.CompletedProcess(a, 1 if a[1] == fail else 0, '[]' if 'exp-review-dump' in a[1] else '', '')
+    real, m.run = m.run, fake; os.chdir(R)
+    try: return m._apply('review', [{'pid': P2, 'title': 't', 'at': 'x', 'n': 1, 'use': {'cost': 0, 'sec': 0}, 'findings': []}]), seq
+    finally: m.run = real; os.chdir(cwd)
+r, sq = rv0(); nd = [a for a in sq if a[1] in ('tools/build-index.js', 'tools/build-pages.js')]
+ok(r and [a[1] for a in nd] == ['tools/build-index.js', 'tools/build-pages.js'] and all(a[-1] > 0 for a in nd) and P2 in nd[1] and any('exam/' + P2 in a and 'sitemap.xml' in a for a in sq if a[:2] == ('bash', 'tools/gadd.sh')), f'0 改動的卷要重產並一起提交：{nd}')
+r, sq = rv0('tools/build-pages.js'); ok(r == [] and any(a[:2] == ('git', 'checkout') and 'exam/' + P2 in a and m.HIST in a for a in sq) and not any(a[:2] == ('git', 'commit') for a in sq), '產頁失敗要連紀錄一起還原')
 def rd(tries, *outs):
     o = list(outs); real, m.run = m.run, lambda *a, **k: subprocess.CompletedProcess(a, 0, o.pop(0), '')
     try: return m.ready(tries, 0), len(o)

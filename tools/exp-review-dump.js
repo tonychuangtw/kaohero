@@ -2,7 +2,8 @@
 /* exp-review-dump.js — 給 exp-review.py 用：把題目整理成 JSON（題目文字不含正解與詳解，分開放，複查才能先盲解）。
    node tools/exp-review-dump.js <pid>                 整卷有詳解的題
    node tools/exp-review-dump.js --items <items.json>  指定題 [{pid,n}]（空白題用；附上當初的跳過理由）
-   node tools/exp-review-dump.js --blank [pid 正規式]   列出待上架卷的空白題 [{pid,n,kind}]，照上架順序；題目毀損（damaged）的不列 */
+   node tools/exp-review-dump.js --blank [pid 正規式]   列出待上架卷的空白題 [{pid,n,kind}]，照上架順序；題目毀損（damaged）的不列，
+                                                      暫不上架（hold）的卷也不列，要就在最後加 --hold */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), L = 'ABCD', X = path.join(ROOT, 'js/data/exam');
 const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
@@ -11,8 +12,8 @@ let skips = {}; try { skips = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/
 const skip = (pid, n) => (skips[pid] || []).find(s => s.n === n);
 const a = process.argv.slice(2);
 if (a[0] === '--blank') {
-  const re = new RegExp(a[1] || '.'), rq = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
-  const pids = [...rq.queue, ...rq.preparing].flatMap(g => g.pids || g.papers || g), out = [];
+  const re = new RegExp((a[1] || '.').replace(/^--hold$/, '.')), rq = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
+  const pids = [...rq.queue, ...rq.preparing.filter(g => !g.hold || a.includes('--hold'))].flatMap(g => g.pids || g.papers || g), out = [];
   for (const pid of pids) if (re.test(pid)) for (const q of load(pid).qs) {
     if (q.exp || q.note || q.void || q.alt) continue;
     const kind = (skip(pid, q.n) || {}).kind || 'none';

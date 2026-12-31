@@ -8,6 +8,9 @@
          [{pid,n,open:"查了什麼、為什麼還不能定"}]    查過、找不到可靠出處：存疑清單留著、標上查證日
 exp／note／ok 每題都要帶出處（2026-12-28 夜檢：手改在抽驗又被改，寫入前先驗）：
   "ev":{"src":"民法 188","quote":"那條的原句"}   法條自動比原文；src 附網址就去抓那頁比原句；算式、書就照寫。
+  ev 還要寫 "level"（2027-01-01 夜檢：第 193、199 份約 20 題拿間接的句子撤了警語）：
+    直接＝原句就寫到詳解那句話；算式＝題目自己算得出來；間接＝要推一步才接得上 → 刪掉那句改標直接，
+    或加 "doubt":"詳解現文裡還沒有直接依據的那句（照抄 12 字以上）"，站上會掛輕級警語，不會撤掉。
   網頁擋程式抓不到、但自己看過的，加 "seen":"怎麼看到的"。改詳解的條號另外過 cite-check，A 類有疑就不寫（確定沒錯加 "citeok":"原因"）。
 一次做完：驗出處 → 拿提交鎖 → 寫題庫 → 從存疑清單與重判名單移出 → 記 exp-review-log.jsonl → 重產索引與靜態頁 → 測試 → 提交、推送。
 任一步失敗就全部還原。手改累計滿 40 題會自動開一份抽驗單（exp-review.py check），以前手改完全沒有人抽驗。"""
@@ -20,11 +23,18 @@ P = json.load(open(A[0], encoding='utf-8')); K = [(p['pid'], p['n']) for p in P]
 kinds = lambda p: [k for k in ('exp', 'note', 'drop', 'ok', 'open') if p.get(k)]
 bad = [p for p in P if len(kinds(p)) != 1]
 if bad or len(set(K)) != len(K): sys.exit(f'每題只能有 exp／note／drop／ok／open 其中一種，而且不能重複：{bad[:3]}')
+nz = lambda s: re.sub(r'\s', '', s or '')
+def hung(p):
+    """間接依據的題：doubt 那句真的在（改寫後的）詳解裡才算，警語要比對得到"""
+    t = p.get('exp') or (m.nowexp([p['pid']]).get((p['pid'], p['n'])) if p.get('ok') else ''); d = nz(p.get('doubt'))
+    return len(d) >= 12 and d in nz(t)
 def proof():
     """寫入前驗出處原句，回問題清單；過了把證據存起來，抽驗時可以直接對"""
     W = [p for p in P if kinds(p)[0] in ('exp', 'note', 'ok')]; q = lambda p: f'{p["pid"]}#{p["n"]}'
+    lv = [f'{q(p)} ev 沒寫 level（直接／算式／間接）' for p in W if (p.get('ev') or {}).get('level') not in ('直接', '算式', '間接')]
+    lv += [f'{q(p)} 只有間接依據：刪掉那句改標直接，或加 "doubt"（現文照抄 12 字以上）掛輕級警語' for p in W if (p.get('ev') or {}).get('level') == '間接' and not hung(p)]
     E = [{'q': q(p), **(p.get('ev') or {})} for p in W]; f = os.path.expanduser('~/.cache/kaohero/work/hand-ev.json'); m.jsave(f, E)
-    bad = m.evidence({'items': [q(p) for p in W]}, f)
+    bad = lv + m.evidence({'items': [q(p) for p in W]}, f)
     for p, e in zip(W, E):
         u = re.search(r'https?://[^\s，。；）)]+', e.get('src') or '')
         if u and not (p.get('ev') or {}).get('seen'):
@@ -70,7 +80,9 @@ wr = sorted({p['pid'] for k in ('exp', 'note', 'drop', 'ok') for p in G[k]}); li
 own = ['exam/explanations', 'exam/pharm/disputed'] + [f'js/data/exam/{p}.js' for p in wr] + [f'exam/{p}' for p in live] + ['js/data', 'sitemap.xml', 'tools/exp-skips.json', 'tools/exp-rejudge.json', 'index.html', 'llms.txt']
 bad = proof()
 if bad: sys.exit(f'🔴 沒寫：{len(bad)} 處出處或條號不過\n' + '\n'.join(bad))
-for p in P: p.pop('ev', None); p.pop('citeok', None)
+hang = [{'pid': p['pid'], 'n': p['n'], 'cat': '事實', 'sev': '輕', 'wrong': p['doubt'], 'why': f'手查只找到間接依據：{p["ev"]["src"][:120]}', 'hand': m.now('%Y-%m-%d')} for p in P if (p.get('ev') or {}).get('level') == '間接']
+for p in P:
+    for k in ('ev', 'citeok', 'doubt'): p.pop(k, None)
 with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
     fcntl.flock(lk, fcntl.LOCK_EX)
     dirty = sh('git', 'status', '--porcelain', '--', *[o for o in own if os.path.exists(o)], m.DOUBTS, m.HIST).stdout
@@ -86,7 +98,7 @@ with open(os.path.expanduser('~/.cache/kaohero-exp-commit.lock'), 'w') as lk:
             if (x['pid'], x['n']) in op: x['checked'] = day; x['checkedwhy'] = op[x['pid'], x['n']]
         miss = [k for k in op if k not in have]
         if miss: raise RuntimeError(f'open 的題不在存疑清單：{miss[:5]}')
-        m.jsave(m.DOUBTS, d)
+        m.jsave(m.DOUBTS, d + hang)
         q = lambda k: [f'{p["pid"]}#{p["n"]}' for p in G[k]]
         with open(m.HIST, 'a', encoding='utf-8') as h: h.write(json.dumps({'mode': 'hand', 'pid': 'hand', 'at': m.now('%Y-%m-%d %H:%M'), 'n': len(P), 'changed': q('exp'), 'note': q('note'), 'kept': q('ok'), 'drop': q('drop'), 'open': q('open'), 'what': A[1]}, ensure_ascii=False) + '\n')
         sh('python3', 'tools/answer-doubt.py', '--write')

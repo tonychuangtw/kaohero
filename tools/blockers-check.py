@@ -6,11 +6,13 @@
 用法：python3 tools/blockers-check.py   （純腳本 0 token；不一致離開碼 1，印出要補或要刪的條目）
 --summary 只比 explanations、kaohero-site 兩頁的總數（exp-review 批次每次報進度時跑，不符只在訊息裡提一句）"""
 import datetime, json, os, re, subprocess, sys
+import batch_now
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
 if not os.path.exists(os.path.join(PLANS, 'build.py')):
     print(f'（跳過：找不到 {PLANS}/build.py）'); sys.exit(0)
 ONLY = '--summary' in sys.argv
+NA_MAX, PG_MAX = 1500, 40000   # 交接檔太長，重啟後讀不到重點
 out = None if ONLY else subprocess.run([sys.executable, 'build.py', '--asks-json'], cwd=PLANS, capture_output=True, text=True, timeout=300)
 if out and out.returncode:
     print('build.py --asks-json 失敗：' + out.stderr[-300:]); sys.exit(1)
@@ -62,7 +64,7 @@ if not ONLY and (switch('review.stop') or (not switch('review.go') and '詳解�
             head = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read().split('\n## 維護記錄')[0]
         except OSError:
             continue
-        for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續|已復工|已重開)', head):
+        for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續|已復工|已重開|開 ?\d+ ?條)|解除暫停[^。\n]{0,10}總複查', head):
             bad = True
             print(f'❌ 案子頁 {page} 寫總複查還在跑，但複查已停：「{x.group(0)}」→ 改成停在哪、剩幾份')
 # 反過來：總複查的開關開著，頁上卻還寫暫停（12/29 夜檢：復工一天，data-quality、kaohero-site 還寫「暫停、Tony 說再做才接」）
@@ -75,6 +77,21 @@ if not ONLY and switch('review.go') and not switch('review.stop'):
         for x in re.finditer(r'總複查[^\n]{0,60}?(再做才接|暫停中|先暫停|12/24 暫停)', head):
             bad = True
             print(f'❌ 案子頁 {page} 寫總複查暫停，但它的開關開著（~/.claude/exp-review.go）：「{x.group(0)}」→ 改成現況')
+# 四頁的現況句由 plan-sync.py 依批次有沒有在跑產生（2027-01-01 夜檢：04:03 停了、四頁還寫「開 6 條」，這支卻報 ✅）
+if not ONLY:
+    bn = batch_now.line()
+    for page in ('explanations', 'kaohero-site', 'daily-update', 'data-quality'):
+        try: pg = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read()
+        except OSError: continue
+        if f'<!-- batch-now -->{bn}<!-- /batch-now -->' not in pg:
+            bad = True; print(f'❌ 案子頁 {page} 的批次現況不是現值 → python3 tools/plan-sync.py；現值：{bn}')
+    hd = txt.split('\n## ')[0]
+    for x in re.finditer(r'等 ?Tony ?(?:回|選|決定)[^。；\n]{0,80}', hd):   # 只在頻道問過、/waiting 看不到的
+        near = hd[max(0, x.start() - 80):x.end()]
+        if not re.search(r'#[A-Z2-7]{4,5}\b', near): bad = True; print(f'❌ PROGRESS 表頭寫等 Tony，卻沒有 #代號：「{x.group(0)[:50]}」→ 寫進案子頁「待確認（等 Tony）」，把代號補在旁邊')
+    na = re.search(r'^NEXT_ACTION:(.*)$', txt, re.M)
+    if na and len(na.group(1)) > NA_MAX: bad = True; print(f'❌ NEXT_ACTION {len(na.group(1)):,} 字，超過 {NA_MAX:,} → 做完的刪掉，只留下一步')
+    if len(txt) > PG_MAX: bad = True; print(f'❌ PROGRESS.md {len(txt):,} 字，超過 {PG_MAX:,} → 已結束的段落移到 docs/progress-archive.md')
 # 交接檔表頭：提到的計時器要真的存在、排定的日期不能已經過了（2026-12-25 夜檢：不存在的 stop1225 寫成「留著當保險」、做完的上架還列著）
 if not ONLY:
     head = txt.split('\n## ')[0]

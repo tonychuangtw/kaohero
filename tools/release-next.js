@@ -174,6 +174,8 @@ if (args.includes('--summary')) {
     high.slice(0, 5).map(x => `${x.pid}（${x.k}／${x.total}）`).join('、') + '。');
   console.log(workLeft());
   const lw = lawHits(upcoming(perDay * 7, true).flatMap(g => g.pids)), top = lw.filter(x => x.hit);
+  const all = lawHits(Q.queue.flatMap(g => g.pids)).filter(x => x.hit);
+  console.log(`整個佇列內文提到修法處、還沒核對的剩 ${all.length} 題（擋著 ${held.filter(x => x.law).length} 組）。`);
   if (lw.length) console.log(`這週要放的卷有 ${lw.length} 題引的法條修過、還沒查，內文真的提到改動處的 ${top.length} 題` +
     (top.length ? '：' + top.slice(0, 10).map(x => `${x.pid} 第 ${x.n} 題（${x.law}${x.after ? '，考後才修' : ''}）`).join('、') + (top.length > 10 ? '…' : '') : '') + '。');
   process.exit(0);

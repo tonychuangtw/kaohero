@@ -6,7 +6,7 @@
      --only-live  只挑已上架的卷（2026-12-11 夜檢：待上架的題混在一起，看不出站上還缺多少）
      --week  只挑已上架＋未來 7 天要上架的卷（daily-release 每天報這個數，2026-12-28 夜檢）
      --all   連「看過判定不寫勘誤」的題（note-pass.js 記的 nonote）也挑；預設跳過
-     --count 只印數量：待看、看過沒寫
+     --count 只印數量：待看（其中缺原文未查，note-pass --unverified 記的，排在同卷後面）、看過沒寫
 
    挑的是 exp-skips.json 裡還沒有詳解也沒有勘誤的題，只排除缺圖、轉檔毀損（damaged）與延後（defer）。
    以前用關鍵字挑，6,700 多題只挑得到 1,100 題（2026-12-08 改排除法）。法規類（law）排最前面。
@@ -52,7 +52,8 @@ for (const pid of Object.keys(skips).sort()) {
     const q = p.qs.find(q => q.n === h.n);
     if (!q || q.exp || q.note) return;
     rows.push({ kind: kindOf(h), pid, n: h.n, title: p.title, subj: p.subjName, roc: p.roc,
-                q: q.q, o: q.o, ans: LAB[q.a], why: h.reason });
+                q: q.q, o: q.o, ans: LAB[q.a], unv: !!h.unverified,
+                why: h.reason + (h.unverified ? `【缺原文未查：${h.unverified.why}】` : '') });
   });
 }
 const rank = {};
@@ -60,9 +61,9 @@ if (args.includes('--live')) {
   const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8'));
   require('./release-order').sort([...R.queue]).concat(R.preparing || []).forEach((g, i) => g.pids.forEach(p => { rank[p] = i + 1; }));
 }
-rows.sort((a, b) => (rank[a.pid] || 0) - (rank[b.pid] || 0) || KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
+rows.sort((a, b) => (rank[a.pid] || 0) - (rank[b.pid] || 0) || a.unv - b.unv || KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
 if (args.includes('--count')) {
-  console.log(`勘誤候選：待看 ${rows.length} 題、看過判定不寫 ${passed} 題${ONLYLIVE ? '（只算已上架）' : ''}`);
+  console.log(`勘誤候選：待看 ${rows.length} 題（其中缺原文未查 ${rows.filter(r => r.unv).length}）、看過判定不寫 ${passed} 題${ONLYLIVE ? '（只算已上架）' : ''}`);
   process.exit(0);
 }
 const skip = parseInt(opt('--skip', '0'), 10), limit = parseInt(opt('--limit', '0'), 10);

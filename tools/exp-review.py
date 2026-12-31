@@ -3,7 +3,7 @@
 
   python3 tools/exp-review.py review --stage pha|jan|law|rest|held [--par 6 --max 10] [--push 30] [--limit N] [--apply]   近年的先
       pha＝藥師；jan＝1 月要考的（醫事各科、初等考）；law＝三成以上的題引條號；rest＝其餘；held＝待上架
-  python3 tools/exp-review.py check                    抽驗清單；check ok N "備註"、check bad N "pid#n …"（bad 會停下整批）
+  python3 tools/exp-review.py check                    抽驗清單；check ok N 證據.json "備註"（每題一筆 q／src／quote，2027-01-01 起每種單都要）、check bad N "pid#n …"（bad 會停下整批）
   python3 tools/exp-review.py check pre                每週日：未來 7 天要上架的卷抽 40 題，逐題附出處與原句才能簽；錯 2 題以上再 check pre more N "錯的題號"
   python3 tools/exp-review.py review --pids a,b,c      指定卷
   python3 tools/exp-review.py blank  --match '.' [--par 3] [--limit N 批] [--apply]
@@ -523,7 +523,7 @@ def webnum(x, src, block):
 def marked():
     """站上會掛警語的存疑題（條件同 tools/exp-doubt-live.js）：重級、輕級兩次盲評都判錯的，加上官方答案存疑的。
     帶種類，重降成輕也算有變（2026-12-27 夜檢：以前只看重級，輕級與正解存疑變了站上標示沒跟上）"""
-    return {(x['pid'], x['n'], k) for x in jload(DOUBTS, []) for k in ([x['sev']] if x.get('sev') in ('重', '輕') and [j.get('old') for j in x.get('judge') or []] == ['err', 'err'] else []) + (['正解存疑'] if x.get('cat') == '正解存疑' else [])}
+    return {(x['pid'], x['n'], k) for x in jload(DOUBTS, []) for k in (['輕'] if x.get('hand') else [x['sev']] if x.get('sev') in ('重', '輕') and [j.get('old') for j in x.get('judge') or []] == ['err', 'err'] else []) + (['正解存疑'] if x.get('cat') == '正解存疑' else [])}
 def doubts(pids):
     """這幾卷可以送查證的存疑：至少一次盲評說舊的錯、題庫還是舊的、沒查過。"""
     seen = {(x['pid'], x['n']) for f in os.listdir(ST + '/verify') if f.endswith('.json') for x in (jload(f'{ST}/verify/{f}') or {}).get('rows', [])}; o = []
@@ -694,9 +694,12 @@ def _apply(mode, recs):
                                 'cats': collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take']),
                                 'by': '、'.join(rec['use'].get('models') or {}), 'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
         paths = [DOUBTS, HIST, *(own if pids or sks else [])]
-        mv = sorted({'exam/' + p for p, *_ in marked() ^ hv0 if os.path.isdir('exam/' + p)})
-        if marked() != hv0:   # 存疑變了，站上的警語（noexp.js 的 dbt／adbt／dlt）與靜態頁跟著重產（2026-12-25 夜檢）
+        # 複查完的卷（改 0 題的也算）首頁那行「尚未複查」要跟著拿掉：紀錄寫完才產索引與靜態頁（2027-01-01 夜檢）
+        rv = sorted({r['pid'] for r in recs if os.path.isdir('exam/' + r['pid'])}) if mode == 'review' else []
+        mv = sorted({'exam/' + p for p, *_ in marked() ^ hv0 if os.path.isdir('exam/' + p)} | {'exam/' + p for p in rv})
+        if rv or marked() != hv0:   # 存疑變了，站上的警語（noexp.js 的 dbt／adbt／dlt）與靜態頁跟著重產（2026-12-25 夜檢）
             r = run('node', 'tools/build-index.js', '--write')
+            if rv and not r.returncode: r = run('node', 'tools/build-pages.js', '--only', ','.join(rv), '--write')
             if r.returncode:   # 清單改了、標示沒跟上會變成兩邊不一致，整批還原、下次再套（2026-12-26 夜檢）
                 run('git', 'checkout', '--', DOUBTS, HIST, *GEN, *mv); back('存疑標示重產：' + r.stdout + r.stderr); return []
             paths += [*GEN, *mv]
@@ -747,8 +750,8 @@ def mkcheck(pool, seen=(), k=EVERY):
                    + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
     p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); open(p, 'w', encoding='utf-8').write('\n'.join(out))
     c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': [f'{m}/{k}' for m, k in pool], 'changed': all_, 'items': its, 'file': p}); jsave(CHECK, c); log(f'抽驗第 {i} 份：{all_} 題抽 {len(xs)} → {p}')
-    if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review 抽驗第 {i} 份】讀 {p}，逐題對原文；全對或錯 1 題（改好它）→ python3 tools/exp-review.py check ok {i} "備註"；錯 2 題以上 → check bad {i} "pid#n …"（會停下整批，再收緊做法、那 40 份整批重核）。有 2 份沒簽批次就不開新卷。')
-PROOF = (['hand'], ['pre'])   # 簽 ok 要逐題附證據的單
+    if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review 抽驗第 {i} 份】讀 {p}，逐題對原文；一題記一筆 {{"q":"pid#n","src":"出處","quote":"那裡的原句或算式"}} 存成 json；全對或錯 1 題（改好它）→ python3 tools/exp-review.py check ok {i} <那個 json> "備註"；錯 2 題以上 → check bad {i} "pid#n …"（會停下整批，再收緊做法、那 40 份整批重核）。有 2 份沒簽批次就不開新卷。')
+PROOF = (['hand'], ['pre'])   # 全部列出來的單，沒有可以加抽的
 def handadd(items):
     """手改（tools/hand-fix.py）的題也要有人抽驗：累計滿 40 題就開一份，全部看。回還沒開單的題數。"""
     c = jload(CHECK) or {'list': []}; h = c.get('hand', []); h += [x for x in items if x not in h]; c['hand'] = [] if len(h) >= EVERY else h; jsave(CHECK, c)
@@ -834,10 +837,10 @@ def check(a):
         x = next(x for x in c['list'] if x['id'] == int(a[1]))
         if x['papers'] in PROOF: return print('這種單本來就全部列出，已全看，沒有可以加抽的')
         return mkcheck([p.split('/', 1) for p in x['papers']], set(x['items']), 20)
-    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check more N（加抽 20 題）｜check ok|bad N "備註"｜check pre（每週抽上架前 40 題）｜手改、上架前的單：check ok N 證據.json "備註"')
+    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check more N（加抽 20 題）｜check ok N 證據.json "備註"｜check bad N "備註"｜check pre（每週抽上架前 40 題）')
     x = next(x for x in c['list'] if x['id'] == int(a[1]))
-    if x['papers'] in PROOF and a[0] == 'ok':
-        if not a[2].endswith('.json'): sys.exit('這種單要附證據：check ok N 證據.json "備註"，每題一筆 {"q":"pid#n","src":"出處","quote":"原句或算式"}')
+    if a[0] == 'ok':   # 哪一種單都要附（2027-01-01 夜檢：空白題的單以前照內容判讀就能簽，對外卻寫每題都附原句）
+        if not a[2].endswith('.json'): sys.exit('要附證據：check ok N 證據.json "備註"，每題一筆 {"q":"pid#n","src":"出處","quote":"原句或算式"}')
         bad = evidence(x, a[2])
         if bad: sys.exit(f'還不能簽，{len(bad)} 題證據不齊：' + '；'.join(bad[:10]))
         jsave(f'{ST}/check/{x["id"]:03d}.evidence.json', jload(a[2])); a = [*a[:2], f'證據 {len(x["items"])} 題', *a[3:]]

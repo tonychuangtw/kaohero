@@ -37,7 +37,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'js/data/exam')).filter(f => f.en
    看過沒寫＝note-pass.js 記的 nonote（2026-12-11 夜檢） */
 const { kindOf } = require('./skip-kind');
 const NK = ['law', 'dispute', 'basis'];
-const noteStat = { live: { 待看: 0, 看過沒寫: 0 }, held: { 待看: 0, 看過沒寫: 0 } };
+const noteStat = { live: { 待看: 0, 看過沒寫: 0, 未查: 0 }, held: { 待看: 0, 看過沒寫: 0, 未查: 0 } };
 const byExam = {};
 for (const pid of Object.keys(skips)) {
   if (!fs.existsSync(path.join(ROOT, 'js/data/exam', pid + '.js'))) continue;
@@ -48,11 +48,13 @@ for (const pid of Object.keys(skips)) {
     const q = p.qs.find(q => q.n === s.n);
     if (!q || q.exp || q.note) continue;
     noteStat[g][s.nonote ? '看過沒寫' : '待看']++;
+    if (s.unverified) noteStat[g]['未查']++;   // 缺原文、還沒查證的：算在待看裡，另外數
     if (!s.nonote) { byExam[ex] = byExam[ex] || { live: 0, held: 0 }; byExam[ex][g]++; }
   }
 }
 S.live['勘誤待看'] = noteStat.live['待看']; S.live['勘誤看過沒寫'] = noteStat.live['看過沒寫'];
 S.held['勘誤待看'] = noteStat.held['待看']; S.held['勘誤看過沒寫'] = noteStat.held['看過沒寫'];
+S.live['勘誤缺原文'] = noteStat.live['未查']; S.held['勘誤缺原文'] = noteStat.held['未查'];
 let rev = 0; for (const p in window.APP_NOEXP.lawrev || {}) rev += Object.keys(window.APP_NOEXP.lawrev[p]).length;
 S.live['待複核'] = rev;
 /* 存疑＝判詳解有錯、錯句還在，站上都有警語：重＝重級且兩次盲評都判錯；輕＝輕級，加上重級只有一次判錯的（2026-12-28 夜檢） */
@@ -105,7 +107,7 @@ if (process.argv.includes('--status-line')) {   // 案子頁 explanations、data
   process.exit(0);
 }
 if (process.argv.includes('--json')) { console.log(JSON.stringify(S)); process.exit(0); }
-const row = (n, t) => `${n}：${t['卷'].toLocaleString()} 卷 ${t['題'].toLocaleString()} 題；已寫詳解 ${t['已寫'].toLocaleString()}、勘誤 ${t['勘誤']}（待看 ${t['勘誤待看'].toLocaleString()}、看過沒寫 ${t['勘誤看過沒寫']}）、跳過 ${t['跳過'].toLocaleString()}、送分或多答案 ${t['送分或多答案']}、待寫 ${t['待寫'].toLocaleString()} 題（${t['待寫卷']} 卷）`;
+const row = (n, t) => `${n}：${t['卷'].toLocaleString()} 卷 ${t['題'].toLocaleString()} 題；已寫詳解 ${t['已寫'].toLocaleString()}、勘誤 ${t['勘誤']}（待看 ${t['勘誤待看'].toLocaleString()}，其中缺原文未查 ${t['勘誤缺原文'] || 0}；看過沒寫 ${t['勘誤看過沒寫']}）、跳過 ${t['跳過'].toLocaleString()}、送分或多答案 ${t['送分或多答案']}、待寫 ${t['待寫'].toLocaleString()} 題（${t['待寫卷']} 卷）`;
 console.log(row('已上架', S.live) + `；詳解待複核 ${rev} 題；詳解存疑（站上都有警語）重 ${S.live['存疑重']}、輕 ${S.live['存疑輕']} 題（其中 ${S.live['重一次判錯']} 題是重級但只有一次判錯，優先手查）`);
 console.log(row('待上架', S.held));
 if (process.argv.includes('--notes')) {

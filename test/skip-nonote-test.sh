@@ -16,5 +16,11 @@ node tools/exp-skip-drop.js --reason-match . --write >/dev/null 2>&1   # 放回
 node -e 'process.exit(require("./tools/exp-skips.json")["zz-1"]?1:0)' || { echo "✗ 沒放回"; bad=1; }
 node tools/exp-skip-add.js zz-1 s.json >/dev/null 2>&1      # 再被跳過
 node -e 'const a=require("./tools/exp-skips.json")["zz-1"];const e=a.find(s=>s.n==1);process.exit(e.nonote&&e.nonote.why=="查不到"?0:1)' || { echo "✗ 放回又跳過後 nonote 沒接回"; bad=1; }
-[ $bad = 0 ] && echo "✓ nonote 保留 2 種情境通過"
+# 沒查證過的不能記成「看過不寫」（2027-01-01 夜檢：104 題自註沒查證，待看數卻歸零）；--unverified 仍算待看
+cp "$R"/tools/{note-pass.js,note-targets.js} "$T/tools/"; for f in exp-rejudge.js release-order.js exam-dates.json; do [ -f "$R/tools/$f" ] && cp "$R/tools/$f" "$T/tools/"; done
+node tools/note-pass.js --why "手邊沒有原文、沒有查證過" 'zz-1#2' >/dev/null 2>&1; rc=$?
+node -e 'process.exit(require("./tools/exp-skips.json")["zz-1"].find(s=>s.n==2).nonote?1:0)' && [ $rc -ne 0 ] || { echo "✗ 沒查證過也記成看過不寫"; bad=1; }
+node tools/note-pass.js --unverified --why "手邊沒有原文" 'zz-1#2' >/dev/null 2>&1
+node -e 'const e=require("./tools/exp-skips.json")["zz-1"].find(s=>s.n==2);process.exit(e.unverified&&!e.nonote?0:1)' || { echo "✗ --unverified 沒記上或變成 nonote"; bad=1; }
+[ $bad = 0 ] && echo "✓ nonote 保留 2 種、未查證 2 種情境通過"
 exit $bad

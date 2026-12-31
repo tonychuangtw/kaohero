@@ -16,9 +16,9 @@ if [ -z "${RT_PART:-}" ]; then
   O=$(mktemp -d /var/tmp/kaohero-release.XXXXXXXX) || exit 1; trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
   J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}
-  # 本線自己也有 4 GB 上限（mem-guard），整台有空也不能超過：2026-12-31 開 4 份又同時跑 test.js，被砍 5 個程式
+  # 本線自己也有 4 GB 上限（mem-guard），整台有空也不能超過：2026-12-31 開 4 份又同時跑 test.js，被砍 5 個程式；01/01 開 2 份又被砍，一份改抓 1.7 GB
   CG=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup); while [ "$CG" != /sys/fs/cgroup ] && [ "$CG" != / ]; do
-    M=$(cat "$CG/memory.max" 2>/dev/null); [[ $M =~ ^[0-9]+$ ]] && { K=$(awk -v m="$M" '/^anon /{j=int(((m-$2)/1073741824-0.5)/1.3); print (j<1?1:j)}' "$CG/memory.stat"); (( ${K:-1} < J )) && J=${K:-1}; }
+    M=$(cat "$CG/memory.max" 2>/dev/null); [[ $M =~ ^[0-9]+$ ]] && { K=$(awk -v m="$M" '/^anon /{j=int(((m-$2)/1073741824-1)/1.7); print (j<1?1:j)}' "$CG/memory.stat"); (( ${K:-1} < J )) && J=${K:-1}; }
     CG=$(dirname "$CG"); done; echo "同時跑 $J 份"
   if [[ ${KH_RELEASE_JOBS:-} =~ ^[1-4]$ ]] && (( KH_RELEASE_JOBS < J )); then J=$KH_RELEASE_JOBS; fi
   PS=${*:-1 2 3 4}; P=(); for i in $PS; do while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 2; done; TMPDIR="$O" RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P[i]=$!; done
@@ -116,6 +116,8 @@ fs.writeFileSync(p,"window.APP_EXAM_PAPERS=window.APP_EXAM_PAPERS||{};window.APP
 Q.preparing=g;fs.writeFileSync(f,JSON.stringify(Q,null,1));fs.writeFileSync(process.argv[1],g.map(x=>x.name).join("|"))' "$W/pr.txt"
 node tools/release-next.js --promote-ready > /dev/null
 check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
+reset; node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));Q.preparing=[Q.queue.pop(),{...Q.queue.pop(),hold:"測試"}];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n");fs.writeFileSync(process.argv[1],Q.preparing.map(x=>x.name).join("|"))' "$W/pr2.txt"; git commit -qam prep; git push -q
+run; check "每日上架先把寫完的準備組移進佇列、帶 hold 的不動" 'clean && node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr2.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==b&&!Q.preparing.some(g=>g.name==a)?0:1)"'
 # 修法未核順延：叫本線、同一組連 2 天改 🔴、放行後清記號（2026-12-21 夜檢 12/20）。release-next 換成假的回「修法未核」
 reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1,skipped:[]}))' > tools/release-next.js
 : > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'

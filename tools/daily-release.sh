@@ -91,11 +91,16 @@ prepare() {
 release() {
   local st queued name left note="" err ok i p bad n nq blank law rem paths up nt
   PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt)
+  # 準備區裡詳解已經寫完、沒有 hold 的組先移進佇列（2027-01-01 夜檢：以前只有 worker 會叫，手補完的組一直留在準備區）
+  if [ $DRY = 0 ] && paths=$(node tools/release-next.js --promote-ready 2>> "$LOG") && [ -n "$paths" ] && ! git diff --quiet -- tools/release-queue.json; then
+    log "詳解寫完、移進佇列：$paths"
+    git add tools/release-queue.json && git commit -q -m "待上架：$paths 詳解寫完，移進佇列" -- tools/release-queue.json >> "$LOG" 2>&1 || log "移進佇列那筆沒提交成功"
+  fi
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
   if [ "$queued" = 0 ]; then
     if [ ! -f "$CACHE/kaohero-release-empty" ]; then
-      say "📦 每日小更新：待上架區空了，今天沒有新卷可放。照 12/08 決定不擴新類科，之後只追新考期（考選部出新考期會另外通知）、補跳過的題。"
+      say "📦 每日小更新：待上架區空了，今天沒有新卷可放。之後考選部出新考期會另外通知；要再收新的考試，跟我說考哪一種。"
       [ $DRY = 1 ] || touch "$CACHE/kaohero-release-empty"
     fi
     log "queue 空"; return 0
@@ -215,10 +220,10 @@ $icon 這幾組先跳過$([ "$hd" -ge 2 ] && echo "（第 $hd 天）")：$HELD�
 ⚠️ 案子頁的數字沒更新成功，本線會補。"; }
     say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。${up:+$up。}https://kaohero.com/exam/$note"
   fi
-  # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
+  # 剩 7 組只提醒（收新的考試種類等 Tony 說，不自動派工）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then
     log "待上架剩 $rem 組"
-    say "📦 每日小更新：待上架區剩 $rem 組，約 $(( (rem + 1) / 2 )) 天放完。照 12/08 決定不擴新類科；要補收再跟我說。"
+    say "📦 每日小更新：待上架區剩 $rem 組，約 $(( (rem + 1) / 2 )) 天放完。準備區的組詳解寫完會自動補進來；要再收新的考試，跟我說考哪一種。"
   fi
   [ -z "$bad" ]
 }
