@@ -22,7 +22,7 @@ KWS = {k: v for k, v in json.load(open(os.path.join(ROOT, 'tools/moex-kw.json'),
        if v and not k.startswith('_')}
 KW = re.compile('|'.join('(?:%s)' % v for v in KWS.values()))
 ESSAY = re.compile('|'.join(KWS[k] for k in ('gao', 'loc', 'pol')))   # 申論題庫有收的三種
-SKIP = re.compile(r'第二試|升官等|升資')
+SKIP = re.compile(r'第二試')
 
 def downloadable(code):
     """試題和答案都抓得到才算公布了。清單會先列出考試，檔案晚幾天才放。測驗題科目才有答案檔，先挑最可能是測驗題的試。"""

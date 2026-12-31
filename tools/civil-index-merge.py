@@ -40,7 +40,7 @@ def main():
             keys = [k for k in keys if k in src['subjects']]
             if not keys: continue
             # 類科名可能帶「離島・」「一般警察・」這類前綴，分群表裡存的是前綴後面那個名字
-            by.setdefault(where.get(tn.rsplit('・', 1)[-1], '其他類科'), []).append(
+            by.setdefault(where.get(tn) or where.get(tn.rsplit('・', 1)[-1], '其他類科'), []).append(
                 {'id': '%s%d-%s' % (exam_id, lvl, re.sub(r'\s+', '', tn)),
                  'name': tn, 'subjects': sorted(keys)})
         order = list(groups) + ['其他類科']
@@ -59,7 +59,7 @@ def main():
         len(src['subjects']), len(stages),
         sum(len(t['tracks']) for s in stages for t in s.get('groups', []))))
     miss = sorted({tn.rsplit("・", 1)[-1] for lvl in src["tracks"]
-                   for tn in src['tracks'][lvl]} - set(where))
+                   for tn in src['tracks'][lvl] if tn not in where} - set(where))
     if miss: print('⚠ 沒分群（會落到「其他類科」）：', '、'.join(miss))
 
 

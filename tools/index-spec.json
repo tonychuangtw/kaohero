@@ -8935,6 +8935,671 @@
        ]
       }
      ]
+    },
+    {
+     "id": "ups",
+     "name": "升官等／升資考試",
+     "icon": "📈",
+     "live": true,
+     "note": "公務、關務、警察人員升官等考試，與鐵路、公路、港務、郵政人員升資考試；現職人員報考，收測驗題",
+     "stages": [
+      {
+       "no": 1,
+       "name": "簡任升官等",
+       "note": "公務／關務人員簡任升官等，考中華民國憲法與英文",
+       "subjects": [
+        "upsa001"
+       ],
+       "groups": [
+        {
+         "name": "關務人員升官等",
+         "tracks": [
+          {
+           "id": "ups1-關務・各類科",
+           "name": "關務・各類科",
+           "subjects": [
+            "upsa001"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "ups1-公務・各類科",
+           "name": "公務・各類科",
+           "subjects": [
+            "upsa001"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "name": "薦任、警正升官等／員級晉高員級",
+       "note": "公務、關務薦任與警正升官等；交通事業員級晉高員級升資",
+       "subjects": [
+        "upsb001",
+        "upsb002",
+        "upsb003",
+        "upsb004",
+        "upsb005",
+        "upsb006",
+        "upsb007",
+        "upsb008",
+        "upsb009",
+        "upsb010",
+        "upsb011",
+        "upsb012",
+        "upsb013",
+        "upsb014",
+        "upsb015",
+        "upsb016",
+        "upsb017",
+        "upsb018",
+        "upsb019",
+        "upsb020"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "ups2-公務・一般民政",
+           "name": "公務・一般民政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・一般行政",
+           "name": "公務・一般行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・人事行政",
+           "name": "公務・人事行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・僑務行政",
+           "name": "公務・僑務行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb006"
+           ]
+          },
+          {
+           "id": "ups2-公務・原住民族行政",
+           "name": "公務・原住民族行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・商業行政",
+           "name": "公務・商業行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb006",
+            "upsb013"
+           ]
+          },
+          {
+           "id": "ups2-公務・戶政",
+           "name": "公務・戶政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・消費者保護",
+           "name": "公務・消費者保護",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb013"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "ups2-公務・審計",
+           "name": "公務・審計",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb010",
+            "upsb012"
+           ]
+          },
+          {
+           "id": "ups2-公務・會計",
+           "name": "公務・會計",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb005",
+            "upsb009",
+            "upsb010",
+            "upsb011"
+           ]
+          },
+          {
+           "id": "ups2-公務・財稅行政",
+           "name": "公務・財稅行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb005",
+            "upsb006",
+            "upsb007",
+            "upsb008"
+           ]
+          },
+          {
+           "id": "ups2-公務・農業行政",
+           "name": "公務・農業行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "法律與政風",
+         "tracks": [
+          {
+           "id": "ups2-公務・司法行政",
+           "name": "公務・司法行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・安全保防",
+           "name": "公務・安全保防",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・廉政",
+           "name": "公務・廉政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003"
+           ]
+          },
+          {
+           "id": "ups2-公務・智慧財產行政",
+           "name": "公務・智慧財產行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb013"
+           ]
+          },
+          {
+           "id": "ups2-公務・法制",
+           "name": "公務・法制",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb013"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "ups2-公務・勞工行政",
+           "name": "公務・勞工行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・教育行政",
+           "name": "公務・教育行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・社會工作",
+           "name": "公務・社會工作",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-公務・社會行政",
+           "name": "公務・社會行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "ups2-公務・交通行政",
+           "name": "公務・交通行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "警察行政與管理",
+         "tracks": [
+          {
+           "id": "ups2-公務・警察行政",
+           "name": "公務・警察行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "消防與水上警察",
+         "tracks": [
+          {
+           "id": "ups2-公務・海巡行政",
+           "name": "公務・海巡行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "外事與國境警察",
+         "tracks": [
+          {
+           "id": "ups2-公務・移民行政",
+           "name": "公務・移民行政",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "外交與國際經貿",
+         "tracks": [
+          {
+           "id": "ups2-公務・外交事務",
+           "name": "公務・外交事務",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb003",
+            "upsb004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "關務人員升官等",
+         "tracks": [
+          {
+           "id": "ups2-關務・其他類科",
+           "name": "關務・其他類科",
+           "subjects": [
+            "upsb001",
+            "upsb014",
+            "upsb015"
+           ]
+          },
+          {
+           "id": "ups2-關務・關務類",
+           "name": "關務・關務類",
+           "subjects": [
+            "upsb001",
+            "upsb004",
+            "upsb014",
+            "upsb015"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "警察人員升官等",
+         "tracks": [
+          {
+           "id": "ups2-警察・海岸巡防人員",
+           "name": "警察・海岸巡防人員",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb019"
+           ]
+          },
+          {
+           "id": "ups2-警察・消防人員",
+           "name": "警察・消防人員",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb018"
+           ]
+          },
+          {
+           "id": "ups2-警察・行政警察人員",
+           "name": "警察・行政警察人員",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb017"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通事業升資",
+         "tracks": [
+          {
+           "id": "ups2-公路・技術類",
+           "name": "公路・技術類",
+           "subjects": [
+            "upsb001",
+            "upsb002"
+           ]
+          },
+          {
+           "id": "ups2-公路・業務類",
+           "name": "公路・業務類",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004",
+            "upsb013",
+            "upsb016",
+            "upsb020"
+           ]
+          },
+          {
+           "id": "ups2-港務・技術類",
+           "name": "港務・技術類",
+           "subjects": [
+            "upsb001",
+            "upsb002"
+           ]
+          },
+          {
+           "id": "ups2-港務・業務類",
+           "name": "港務・業務類",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb004"
+           ]
+          },
+          {
+           "id": "ups2-郵政・技術類",
+           "name": "郵政・技術類",
+           "subjects": [
+            "upsb001",
+            "upsb002"
+           ]
+          },
+          {
+           "id": "ups2-郵政・業務類",
+           "name": "郵政・業務類",
+           "subjects": [
+            "upsb001",
+            "upsb002",
+            "upsb016"
+           ]
+          },
+          {
+           "id": "ups2-鐵路・各類科",
+           "name": "鐵路・各類科",
+           "subjects": [
+            "upsb001",
+            "upsb002"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "ups2-公務・其他類科",
+           "name": "公務・其他類科",
+           "subjects": [
+            "upsb001",
+            "upsb002"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "name": "佐級晉員級",
+       "note": "鐵路、公路、港務、郵政佐級晉員級升資",
+       "subjects": [
+        "upsc001",
+        "upsc002",
+        "upsc003",
+        "upsc004",
+        "upsc005",
+        "upsc006",
+        "upsc007"
+       ],
+       "groups": [
+        {
+         "name": "交通事業升資",
+         "tracks": [
+          {
+           "id": "ups3-公路・技術類",
+           "name": "公路・技術類",
+           "subjects": [
+            "upsc001",
+            "upsc002"
+           ]
+          },
+          {
+           "id": "ups3-公路・業務類",
+           "name": "公路・業務類",
+           "subjects": [
+            "upsc001",
+            "upsc002",
+            "upsc005"
+           ]
+          },
+          {
+           "id": "ups3-港務・技術類",
+           "name": "港務・技術類",
+           "subjects": [
+            "upsc001",
+            "upsc002"
+           ]
+          },
+          {
+           "id": "ups3-港務・業務類",
+           "name": "港務・業務類",
+           "subjects": [
+            "upsc001",
+            "upsc002",
+            "upsc005"
+           ]
+          },
+          {
+           "id": "ups3-郵政・技術類",
+           "name": "郵政・技術類",
+           "subjects": [
+            "upsc001",
+            "upsc002",
+            "upsc004"
+           ]
+          },
+          {
+           "id": "ups3-郵政・業務類",
+           "name": "郵政・業務類",
+           "subjects": [
+            "upsc001",
+            "upsc002",
+            "upsc003",
+            "upsc004"
+           ]
+          },
+          {
+           "id": "ups3-鐵路・各類科",
+           "name": "鐵路・各類科",
+           "subjects": [
+            "upsc006",
+            "upsc007"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 4,
+       "name": "士級晉佐級",
+       "note": "鐵路、公路、港務、郵政士級晉佐級升資",
+       "subjects": [
+        "upsd001",
+        "upsd002",
+        "upsd003",
+        "upsd004",
+        "upsd005"
+       ],
+       "groups": [
+        {
+         "name": "交通事業升資",
+         "tracks": [
+          {
+           "id": "ups4-公路・技術類",
+           "name": "公路・技術類",
+           "subjects": [
+            "upsd001",
+            "upsd004"
+           ]
+          },
+          {
+           "id": "ups4-公路・業務類",
+           "name": "公路・業務類",
+           "subjects": [
+            "upsd001",
+            "upsd004",
+            "upsd005"
+           ]
+          },
+          {
+           "id": "ups4-港務・技術類",
+           "name": "港務・技術類",
+           "subjects": [
+            "upsd001",
+            "upsd004"
+           ]
+          },
+          {
+           "id": "ups4-港務・業務類",
+           "name": "港務・業務類",
+           "subjects": [
+            "upsd001",
+            "upsd004"
+           ]
+          },
+          {
+           "id": "ups4-郵政・技術類",
+           "name": "郵政・技術類",
+           "subjects": [
+            "upsd001",
+            "upsd002"
+           ]
+          },
+          {
+           "id": "ups4-郵政・業務類",
+           "name": "郵政・業務類",
+           "subjects": [
+            "upsd001",
+            "upsd002",
+            "upsd003"
+           ]
+          },
+          {
+           "id": "ups4-鐵路・各類科",
+           "name": "鐵路・各類科",
+           "subjects": [
+            "upsd001",
+            "upsd004"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -13842,6 +14507,171 @@
    "name": "經濟學大意",
    "note": "",
    "stage": 3
+  },
+  "upsa001": {
+   "name": "中華民國憲法與英文",
+   "note": "",
+   "stage": 1
+  },
+  "upsb001": {
+   "name": "國文",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 2
+  },
+  "upsb002": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、法學緒論、英文）",
+   "stage": 2
+  },
+  "upsb003": {
+   "name": "行政學",
+   "note": "",
+   "stage": 2
+  },
+  "upsb004": {
+   "name": "行政法",
+   "note": "",
+   "stage": 2
+  },
+  "upsb005": {
+   "name": "財政學",
+   "note": "",
+   "stage": 2
+  },
+  "upsb006": {
+   "name": "經濟學",
+   "note": "",
+   "stage": 2
+  },
+  "upsb007": {
+   "name": "稅務法規",
+   "note": "",
+   "stage": 2
+  },
+  "upsb008": {
+   "name": "會計學",
+   "note": "",
+   "stage": 2
+  },
+  "upsb009": {
+   "name": "中級會計學",
+   "note": "",
+   "stage": 2
+  },
+  "upsb010": {
+   "name": "政府會計",
+   "note": "",
+   "stage": 2
+  },
+  "upsb011": {
+   "name": "會計審計法規",
+   "note": "會計審計法規（包括預算法、會計法、決算法與審計法）",
+   "stage": 2
+  },
+  "upsb012": {
+   "name": "審計學",
+   "note": "審計學(包括政府審計占50%)",
+   "stage": 2
+  },
+  "upsb013": {
+   "name": "民法",
+   "note": "",
+   "stage": 2
+  },
+  "upsb014": {
+   "name": "關務英文",
+   "note": "",
+   "stage": 2
+  },
+  "upsb015": {
+   "name": "法學知識",
+   "note": "法學知識(包括中華民國憲法、法學緒論)",
+   "stage": 2
+  },
+  "upsb016": {
+   "name": "民法（升資考試）",
+   "note": "",
+   "stage": 2
+  },
+  "upsb017": {
+   "name": "警察法規",
+   "note": "警察法規(包括警察法、行政執行法、社會秩序維護法、槍砲彈藥刀械管制條例、集會遊行法、警械使用條例、警察職權行使法)",
+   "stage": 2
+  },
+  "upsb018": {
+   "name": "刑事法與消防法規",
+   "note": "刑事法與消防法規（包括刑法、刑事訴訟法、消防法、災害防救法）",
+   "stage": 2
+  },
+  "upsb019": {
+   "name": "海巡法規",
+   "note": "海巡法規（包括海岸巡防法、國家安全法、海關緝私條例、中華民國領海及鄰接區法、懲治走私條例、海洋污染防治法、臺灣地區與大陸地區人民關係條例）",
+   "stage": 2
+  },
+  "upsb020": {
+   "name": "行政法（升資考試）",
+   "note": "",
+   "stage": 2
+  },
+  "upsc001": {
+   "name": "國文",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 3
+  },
+  "upsc002": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、法學緒論、英文）",
+   "stage": 3
+  },
+  "upsc003": {
+   "name": "民法概要",
+   "note": "",
+   "stage": 3
+  },
+  "upsc004": {
+   "name": "郵政法規概要",
+   "note": "郵政法規概要（包括郵政法、郵政儲金匯兌法、簡易人壽保險法及郵件處理規則）",
+   "stage": 3
+  },
+  "upsc005": {
+   "name": "行政法概要",
+   "note": "",
+   "stage": 3
+  },
+  "upsc006": {
+   "name": "國文（鐵路升資）",
+   "note": "",
+   "stage": 3
+  },
+  "upsc007": {
+   "name": "法學知識與英文（鐵路升資）",
+   "note": "",
+   "stage": 3
+  },
+  "upsd001": {
+   "name": "國文",
+   "note": "國文(包括公文格式用語)",
+   "stage": 4
+  },
+  "upsd002": {
+   "name": "世界地理大意",
+   "note": "",
+   "stage": 4
+  },
+  "upsd003": {
+   "name": "郵政法規大意",
+   "note": "郵政法規大意（包括郵政法、郵政儲金匯兌法、簡易人壽保險法及郵件處理規則）",
+   "stage": 4
+  },
+  "upsd004": {
+   "name": "中華民國憲法大意",
+   "note": "",
+   "stage": 4
+  },
+  "upsd005": {
+   "name": "行政法大意",
+   "note": "",
+   "stage": 4
   }
  }
 }
