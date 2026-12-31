@@ -152,7 +152,12 @@ window.APP_EXAM_PAPERS['cpa-110-1-cpa007'] = {
     "$1,093,000",
     "$1,143,000"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方答案是 (A) 1,083,000 元：99 萬（扣 1% 折扣）＋1.5 萬＋6 萬＋2 萬－測試產出的淨售價 2,000 元。\nIAS 16 修正自 2022 年起，測試期間產出的售價不能再從設備成本扣掉，要列入當期損益。\n依現行準則，成本是 1,085,000 元，也就是 (B)。",
+   "ref": [],
+   "checked": "2026-12-31",
+   "basis": "指引",
+   "src": "IAS 16 修正「Proceeds before Intended Use」說明，菲律賓專業規範委員會公布版 https://www.prc.gov.ph/sites/default/files/FRSC-PIC%20Pronouncements/Amendment%20to%20PAS%2016_Preface.pdf"
   },
   {
    "n": 11,
