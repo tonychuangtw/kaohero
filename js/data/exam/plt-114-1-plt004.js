@@ -672,7 +672,12 @@ window.APP_EXAM_PAPERS['plt-114-1-plt004'] = {
     "土壤具有塑性，受外力影響會變形，停止施力時即停止變形且可維持已被改變之形狀",
     "土壤的構造呈片狀、層狀或板狀構造者，塑性較弱"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但題幹問的是「土壤構造（soil structure）」，(A) 的敘述也不成立。\n土壤構造是指土粒聚集、排列成團粒、塊狀、片狀等形態；(A) 說的「抵抗外力之破裂或變形之性質」是土壤結持度（soil consistence）的定義。(B) 依水分含量區分、(C) 的塑性，講的也都是結持度。\n題幹用語與選項內容對不上，照字面會有不只一個錯誤敘述。考生請把兩個名詞分清楚：構造看排列形態，結持度看受力反應。",
+   "ref": [],
+   "checked": "2026-12-31",
+   "basis": "教科書",
+   "src": "《The Nature and Properties of Soils》（Brady & Weil）Soil Architecture and Physical Properties 章"
   },
   {
    "n": 48,

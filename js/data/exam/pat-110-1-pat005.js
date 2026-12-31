@@ -152,7 +152,14 @@ window.APP_EXAM_PAPERS['pat-110-1-pat005'] = {
     "The term of a utility model patent will not expire until the end of twelve years after the patent application was made.",
     "The utility model patent may be claimed on a specific technical process."
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但 (B) 同樣正確，本題有兩個正確選項。\n(A) 與專利法第 32 條相符：同一人就相同創作於同日分別申請發明及新型，應於申請時分別聲明。\n(B) 說違反公序良俗者不得准予新型專利，專利法的新型專利章也有同樣規定；英文 may not be granted 就是「不得准予」。\n考生請記：(C) 錯在新型專利權期限不是 12 年，(D) 錯在新型不保護製程方法；(A)、(B) 的內容都要當成正確觀念記住。",
+   "ref": [
+    "專利法 32"
+   ],
+   "checked": "2026-12-31",
+   "basis": "法規",
+   "src": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=J0070007"
   },
   {
    "n": 11,

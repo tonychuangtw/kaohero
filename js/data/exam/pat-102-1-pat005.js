@@ -162,7 +162,12 @@ window.APP_EXAM_PAPERS['pat-102-1-pat005'] = {
     "Enablement requires a person of “outstanding skill in the art” of the invention can make and use the invention without “undue experimentation”.",
     "The information contained in the disclosure of an application must be sufficient to inform those skilled in the relevant art how to both make and use the claimed invention."
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)，但 (A) 同樣是不正確的敘述。\n(C) 錯在 outstanding skill：可據以實現要件（enablement）的判斷基準是該技術領域的一般技術人員，不是技術特別傑出的人。\n(A) 說申請人必須向審查人員提交可運作的樣品，也不對：這個要件看的是說明書的揭露，是否足以讓該領域的人不經過度實驗就能製造及使用，並不要求一律提交實物樣品。\n題目問何者不正確，(A)、(C) 都符合。考生請記：看揭露內容，以一般技術人員為準。",
+   "ref": [],
+   "checked": "2026-12-31",
+   "basis": "指引",
+   "src": "https://www.uspto.gov/web/offices/pac/mpep/s2164.html"
   },
   {
    "n": 11,
