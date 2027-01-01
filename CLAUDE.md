@@ -290,6 +290,7 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - **裁出來的圖帶到下一題**：題組共用圖會被裁進上一題，要切掉並掛到後面幾題
 - **畫底線、公式、結構式**在文字層看不到：整題裁圖掛 `q.fig`，文字保留；選項本身是圖才用 `needfig`
 - **重裁同名圖，線上還是舊圖**：R2 補傳只比檔名。先拿 `~/.cache/kaohero-deploy.lock`，從 `~/.cache/kaohero-r2.list` 刪掉那幾個檔名，再 `CF_WAIT=1 bash tools/cf-deploy.sh --force`
+  - ⚠ 邊緣與瀏覽器都快取一年、本線沒有清快取的權限：已上線的圖重裁後**改用新檔名**（同時改 `q.fig`），同名重傳只適合還沒人看過的圖。量快取要真的下載（`curl -s -o /dev/null -D -`），`curl -I` 永遠回 DYNAMIC、不準（2027-01-01）
 - **一次加幾千張圖，部署會晚很久**：圖一張一張傳，全部傳完才部署網頁（`cf-deploy.log` 久沒新行，先看 `wc -l ~/.cache/kaohero-r2.list` 有沒有在增加）
 - **改題庫要拿 `~/.cache/kaohero-exp-commit.lock`**，測過就提交。放著不提交，worker 測試失敗時會 `git checkout` 把那卷退回舊版（12/07 放射線器材學 112 年第二次）
 - 醫師 PDF 在 `~/exam-pdfs/doc`，考選部的類科名帶「高考_」前綴
