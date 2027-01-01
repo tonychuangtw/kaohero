@@ -60,6 +60,8 @@ printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --excl
 mkdir "$W/site"
 # 壞題與新考試抽驗兩個關卡先歸零，只在第 4 份自己造（正式佇列前面剛好有壞題時，其他情境會跟著變）
 node -e 'const fs=require("fs"),f="tools/exp-skips.json",S=JSON.parse(fs.readFileSync(f));for(const k in S)S[k].forEach(s=>{if(s.kind==="damaged")s.kind="defer"});fs.writeFileSync(f,JSON.stringify(S,null,1)+"\n")'; node -e 'const fs=require("fs"),f="tools/release-gate.json",G=JSON.parse(fs.readFileSync(f));for(const k in G)G[k]=0;fs.writeFileSync(f,JSON.stringify(G)+"\n")'   # 歸零不刪：刪掉 test.js 會說沒設
+# 準備區剛好有寫完的組時，每日上架一開始會先移進佇列並提交，「有沒有動到 HEAD」那些情境就全部誤報（2027-01-01 補完大地工程 11 組，18 項 ✗）：先移好再當基準
+node tools/release-next.js --promote-ready > /dev/null
 # 版型、樣式改了還沒提交時，副本裡的舊靜態頁要先全量重產，否則 test.js 每種情境都擋（2026-12-27）
 node tools/build-index.js --write >/dev/null; node tools/build-pages.js --write >/dev/null; node tools/build-essay-pages.js --write >/dev/null
 git add -A; git commit -q -m base; git push -q
@@ -123,8 +125,8 @@ fs.writeFileSync(p,"window.APP_EXAM_PAPERS=window.APP_EXAM_PAPERS||{};window.APP
 Q.preparing=g;fs.writeFileSync(f,JSON.stringify(Q,null,1));fs.writeFileSync(process.argv[1],g.map(x=>x.name).join("|"))' "$W/pr.txt"
 node tools/release-next.js --promote-ready > /dev/null
 check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
-reset; node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));Q.preparing=[Q.queue.pop(),{...Q.queue.pop(),hold:"測試"}];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n");fs.writeFileSync(process.argv[1],Q.preparing.map(x=>x.name).join("|"))' "$W/pr2.txt"; git commit -qam prep; git push -q
-run; check "每日上架先把寫完的準備組移進佇列、帶 hold 的不動" 'clean && node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr2.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==b&&!Q.preparing.some(g=>g.name==a)?0:1)"'
+reset; node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));const t=[Q.queue.pop(),{...Q.queue.pop(),hold:"測試"}];Q.preparing=[...t,...(Q.preparing||[])];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n");fs.writeFileSync(process.argv[1],t.map(x=>x.name).join("|"))' "$W/pr2.txt"; git commit -qam prep; git push -q
+run; check "每日上架先把寫完的準備組移進佇列、帶 hold 的不動" 'clean && node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr2.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.some(g=>g.name==b)&&Q.queue.some(g=>g.name==a)&&!Q.preparing.some(g=>g.name==a)?0:1)"'
 # 修法未核順延：叫本線、同一組連 2 天改 🔴、放行後清記號（2026-12-21 夜檢 12/20）。release-next 換成假的回「修法未核」
 reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1,skipped:[]}))' > tools/release-next.js
 : > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'
