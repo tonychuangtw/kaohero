@@ -94,8 +94,12 @@ const RULES = [
 ];
 function lint(p) {
   const out = [];
-  p.qs.forEach(q => {
+  p.qs.forEach((q, i) => {
     if (!Array.isArray(q.o)) return;
+    // 題幹裡換行後的「4 期，利率…」被當成第 4 題：題幹＝上一題題幹的尾巴，真的那題不見了（2027-01-02 dip-114-1-dipa009#4）
+    const pv = ns((p.qs[i - 1] || {}).q), me = ns(q.q);
+    if (me.length >= 10 && pv.length > me.length && pv.endsWith(me) && ns((p.qs[i - 1].o || [])[0]) === ns(q.o[0]))
+      out.push({ k: '題號抓錯', n: q.n, how: '題幹是上一題的尾巴、這題真正的內容不見了 → 對原卷重抄題幹與選項（set-img2t.js 的「=」「%」）', q });
     RULES.forEach(([k, f, how]) => { if (!(q.needfig && k === '選項相同') && f(q, p.id + '#' + q.n)) out.push({ k, n: q.n, how: typeof how === 'function' ? how(q) : how, q }); });
   });
   return out;
