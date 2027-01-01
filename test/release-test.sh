@@ -13,7 +13,8 @@ SRC=$(cd "$(dirname "$0")/.." && pwd)
 if [ -z "${RT_PART:-}" ]; then
   LK="$HOME/.cache/kaohero/work/release-test.lock"
   mkdir -p "$(dirname "$LK")" || exit 1
-  exec 9> "$LK" || exit 1; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
+  exec 9>> "$LK" || exit 1; flock -n 9 || { echo "🔴 $(head -1 "$LK" | grep . || echo 另一套大測試) 在跑（$LK），這次不跑：等它跑完再來"; exit 1; }
+  { echo release-test; cat /proc/self/cgroup; } > "$LK"; export KH_BIGTEST=1   # exp-review-test.py 搶同一把鎖；test.js 看內容決定要不要擋
   O=$(mktemp -d /var/tmp/kaohero-release.XXXXXXXX) || exit 1; trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
   # 一份尖峰約 1.3 GB。同時開幾份看現在可用記憶體（留 4 GB 給別條線）：2026-12-30 固定開 4 份，加上詳解 worker 把 brain 擠到剩 8%
   J=$(awk '/^MemAvailable/{j=int(($2/1048576-4)/1.3); print (j<1?1:(j>4?4:j))}' /proc/meminfo); J=${J:-1}

@@ -53,8 +53,19 @@ def run(*a, **k): return subprocess.run(a, capture_output=True, text=True, stdin
 def njson(*a, **k):
     """跑一支輸出 JSON 的程式。離開碼不是 0 或沒有輸出就報錯停下：以前寫成 stdout or '[]'，記憶體不夠被系統停掉也會當成空清單繼續做（12/31 主線指出）。"""
     r = run(*a, **k)
-    if r.returncode or not r.stdout.strip(): raise RuntimeError(f'{" ".join(map(str, a))[:80]} 沒跑成（離開碼 {r.returncode}{"，被系統停掉，多半是記憶體不夠" if r.returncode in (-9, 137) else ""}）：{r.stderr.strip()[-200:]}')
+    if r.returncode or not r.stdout.strip(): raise RuntimeError(nofin(a, r.returncode, r.stderr))
     return json.loads(r.stdout)
+def nofin(a, rc, err): return f'{" ".join(map(str, a))[:80]} 沒跑成（離開碼 {rc}{"，被系統停掉，多半是記憶體不夠" if rc in (-9, 137) else ""}）：{err.strip()[-200:]}'
+def nlines(*a):
+    """同 njson，但輸出一行一筆、邊讀邊用，不整包放進記憶體。離開碼不是 0、一行都沒有、或有半行，讀到最後一樣報錯；前面讀到的不能先拿去用。"""
+    with tempfile.TemporaryFile('w+', encoding='utf-8', errors='replace') as e, subprocess.Popen(a, stdout=subprocess.PIPE, stderr=e, stdin=subprocess.DEVNULL, text=True, encoding='utf-8') as p:
+        n = bad = 0
+        for l in p.stdout:
+            try: o = json.loads(l)
+            except ValueError: bad = 1; break
+            n += 1; yield o
+        p.stdout.close(); rc = p.wait(); e.seek(0)
+        if rc or bad or not n: raise RuntimeError(nofin(a, rc, e.read() or ('輸出有半行' if bad else '沒有輸出')))
 def changed(*p):
     """這些檔有沒有還沒 commit 的改動。git 沒跑成也當成有，不冒險往下寫。"""
     r = run('git', 'status', '--porcelain', *p); return bool(r.returncode or r.stdout.strip())
@@ -267,7 +278,7 @@ def rare(pairs):
         L = _law()[1]
         if 'c' not in _JD:
             c, st = collections.Counter(), set()
-            for q, x in njson('node', '-e', NDUMP): st.update(rnames(q)); c.update(rnames(x))
+            for q, x in nlines('node', '--max-old-space-size=200', '-e', NDUMP): st.update(rnames(q)); c.update(rnames(x))
             _JD.update(c=c, st=st)
     c, st = _JD['c'], _JD['st']; out = []
     for x in NOTREAL: c[x] = 0
@@ -277,7 +288,11 @@ def rare(pairs):
             if x in L or x in st or c[x] > 5 or x in q or x in [o[0] for o in out]: continue
             out.append((x, (difflib.get_close_matches(x, ok, 1, .6) or [None])[0]))
     return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
-NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
+# 一份一份讀、讀完就放掉、一行印一題：全部留在記憶體要 1,257 MB，複查測試兩組一起跑就撞本線 4 GB 上限（1/2 05:44 被停）；改完約 290 MB
+NDUMP = r"""const fs=require('fs'),d=process.cwd()+'/js/data/exam/';let b='';
+for(const f of fs.readdirSync(d)){global.window={};require(d+f);delete require.cache[require.resolve(d+f)];module.children.length=0;
+for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp)){b+=JSON.stringify([q.q+'\n'+q.o.join('\n'),q.exp])+'\n';if(b.length>1<<20){fs.writeSync(1,b);b=''}}}
+fs.writeSync(1,b)"""
 def ref(pairs, pid=''): return hbook(pairs) + prules(pairs) + juds(pairs) + rare(pairs) + laws(pairs, fix=fixlaws(pid))
 def remote(eng, p, T, sub, outs, tpl, web):
     """送到 runner 給 codex／gemini 答（tools/exp-ask-remote.py）。回 (各檔內容, 錯誤訊息, 用量)。題目的圖和詳解檔一起打包過去，路徑換成那邊的。"""

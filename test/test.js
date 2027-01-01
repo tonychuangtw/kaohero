@@ -2,6 +2,14 @@ process.env.TMPDIR = '/var/tmp';
 /* 資料完整性測試：node test/test.js */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
+// 同一條線正在跑大測試（release-test.sh、exp-review-test.py）就不疊上去，會撞 4 GB 上限。它們自己叫的帶 KH_BIGTEST；
+// 排程（上架、worker）在別的記憶體格子，不擋（2027-01-02）
+if (!process.env.KH_BIGTEST) try {
+  const LK = process.env.KH_BIGLOCK || process.env.HOME + '/.cache/kaohero/work/release-test.lock', [who, ...cg] = fs.readFileSync(LK, 'utf8').split('\n');
+  if (who && cg.join('\n') === fs.readFileSync('/proc/self/cgroup', 'utf8') && require('child_process').spawnSync('flock', ['-n', LK, 'true']).status === 1) {
+    console.log(`🔴 ${who} 正在跑，test.js 先不跑（疊在一起會超過記憶體上限）：等它跑完再來`); process.exit(75);
+  }
+} catch (e) { if (e.code !== 'ENOENT') throw e; }
 const { lint } = require('./lint.js');
 global.window = {};
 require(path.join(ROOT, 'js/data/exams.js'));

@@ -1,7 +1,16 @@
 #!/usr/bin/env python3
 """exp-review.py 的測試：假模型、暫存的狀態目錄，不動題庫（不帶 --apply）、不花額度。python3 test/exp-review-test.py（約 5 秒）"""
-import importlib.util, json, os, stat, subprocess, sys, tempfile
+import fcntl, importlib.util, json, os, stat, subprocess, sys, tempfile
 os.environ['TMPDIR'] = '/var/tmp'
+# 兩套大測試疊在一起會撞本線 4 GB 上限（連三天），所以搶同一把鎖：release-test.sh 在跑就等它跑完。
+# KH_BIGTEST 讓自己叫起來的 test.js 認得出來、不擋。鎖檔內容是誰拿著、在哪個記憶體格子（test.js 會看）
+def biglock():
+    f = open(os.environ.get('KH_BIGLOCK') or os.path.expanduser('~/.cache/kaohero/work/release-test.lock'), 'a+')
+    try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        f.seek(0); print(f'⏳ {(f.readline().strip() or "另一套大測試")} 在跑，等它跑完再開始', flush=True); fcntl.flock(f, fcntl.LOCK_EX)
+    f.truncate(0); f.write('exp-review-test\n' + open('/proc/self/cgroup').read()); f.flush(); os.environ['KH_BIGTEST'] = '1'; return f
+_big = biglock()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); _tmp = tempfile.TemporaryDirectory(prefix='exp-review-test-', dir='/var/tmp'); T = _tmp.name; n = 0
 def ok(c, m):
     global n; n += 1
@@ -133,7 +142,12 @@ def raises(fn):
 run0, jd0, log0 = m.run, dict(m._JD), m.log; CP = subprocess.CompletedProcess
 for rc_, so in ((-9, ''), (137, '[["半'), (1, '[]'), (0, '')):
     m._JD.pop('c', None); m.run = lambda *a, **k: CP(a, rc_, so, 'x')
-    ok(all('沒跑成' in raises(f) for f in (lambda: m.rare([('q', 'e')]), lambda: m.nowexp({P}), lambda: m.njson('node'))), f'離開碼 {rc_}、輸出 {so!r} 要報錯'); ok('c' not in m._JD, '沒讀到的名稱表不能留著用')
+    ok(all('沒跑成' in raises(f) for f in (lambda: m.nowexp({P}), lambda: m.njson('node'))), f'離開碼 {rc_}、輸出 {so!r} 要報錯')
+# 全站名稱表改成一行一題邊讀邊用（1/2）：讀到一半被停掉、只有半行、一行都沒有，一樣要報錯，讀到的那部分不能留著用
+nd0, one = m.NDUMP, "process.stdout.write(JSON.stringify(['甲','乙'])+'\\n');"
+for js, why in ((one + "setTimeout(()=>process.kill(process.pid,'SIGKILL'),50)", '記憶體不夠'), (one + 'process.exitCode=1', '離開碼 1'), (one + "process.stdout.write('[\"半')", '半行'), ('', '沒有輸出')):
+    m._JD.pop('c', None); m.NDUMP = js; e_ = raises(lambda: m.rare([('q', 'e')])); ok('沒跑成' in e_ and why in e_ and 'c' not in m._JD, f'名稱表沒讀完要報錯（{why}）：{e_}')
+m.NDUMP = one; m._JD.pop('c', None); ok(m.rare([('q', 'e')]) == '' and 'c' in m._JD, '讀完才存名稱表'); m._JD.pop('c', None); m.NDUMP = nd0
 ok('記憶體不夠' in raises(lambda: m.njson('node') if not setattr(m, 'run', lambda *a, **k: CP(a, -9, '', '')) else 0), '被停掉要寫明原因'); ok(m.dirty(), 'git 沒跑成要當成有改動')
 # 詳解寫進檔案之後才讀不到：要還原、不提交；兩份以上會拆開再試，不往外丟例外
 def fake_run(*a, **k):
