@@ -11,7 +11,7 @@ UPDATED: 2027-01-01 08:20（台北，夜檢 12/31 做完、抽驗第 207 份簽�
 12/31 上架測試在 brain 以 KH_RELEASE_JOBS=2 跑完 38 項全過。runner 的兩次測試中斷，/var/tmp/kaohero-release.4udJab7k 和 /var/tmp/kaohero-release.ijGLyYHL 約 22 GB，清除遭自動核准拒絕，已告知 Tony，未刪。
 
 【美學評分】主線派工 0101-0456-zy（Tony TG 6041）：首頁＋作答頁＋詳解頁一次一起拍、一起改。準備好了（brief、檢查腳本在 ~/.cache/kaohero/work/aes/，原版檢查全過、試拍沒有個資）。
-- 已開跑（01/01 08:20，前面排 5 個、一個約 50 分，估下午 1–2 點輪到）。指令 `bash ~/.cache/kaohero/work/aes/run.sh > ~/.cache/kaohero/work/aes/run.log 2>&1`，斷了跑同一行會接著做。
+- 已開跑（01/01 08:20，前面排 6 個、一個約 60 分，估下午 2 點多輪到）。指令 `bash ~/.cache/kaohero/work/aes/run.sh > ~/.cache/kaohero/work/aes/run.log 2>&1`，斷了跑同一行會接著做。
 - 出圖後：自己先點過每版 → 附圖傳本線頻道（07:10 以後）→ 案子頁 kaohero-site 登記待確認 → `~/TelegramClaude/claude-shared/tools/dispatch/receipt 0101-0456-zy 進度 --eta MM/DD "…"`。
 - ⛔ Tony 選了才 `iterate.py pick --line kaohero --name site <代號> --note "…" --apply`；套用後 `node tools/asset-hash.js --write`、改色要同步 css/paper.css 與 tools/static-shell.js、跑 test.js／smoke／smoke-paper／smoke-login／clarity-mask／clarity-leak，再上線、補維護記錄、receipt 回覆。
 

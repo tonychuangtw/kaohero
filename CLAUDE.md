@@ -582,7 +582,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 ## 其他
 
 - **上架前抽驗**：先 `python3 tools/cite-check.py <卷…>`（0 token，列條號不存在、條文對不上的題），再 `exp-review.py check pre`；12/27 第 125 份 40 題錯 4 題，都是條號或期間寫錯
-- **改 sync.js 或送分流程**後跑 `node test/smoke-login.mjs`；考試頁的考期、科目、及格率在 `tools/exam-facts.json`；`test/release-test.sh` 預設一次一份、約 6～10 分鐘，放背景跑，期間不跑 test.js、不開瀏覽器；印「有程式被記憶體上限砍掉」＝那輪不算數要重跑（1/1 被砍的那輪照樣印「全部通過」；自測 `bash test/release-oom-test.sh`）
+- **改 sync.js 或送分流程**後跑 `node test/smoke-login.mjs`；考試頁的考期、科目、及格率在 `tools/exam-facts.json`；`test/release-test.sh` 預設一次一份、四份約 15 分鐘，放背景跑，期間不跑 test.js、不開瀏覽器；印「有程式被記憶體上限砍掉」＝那輪不算數要重跑（1/1 被砍的那輪照樣印「全部通過」；自測 `bash test/release-oom-test.sh`）
 - **寫案子頁的數字先對 log 或題庫**：12/27 憑印象寫了「沒有漏放」「勘誤都在待上架卷」，兩句都不對。待確認條目的前 60 字一改，`#代號` 就會變
 
 - **整卷作答／付費方案頁**：改 `viewPaper`、`render()`、`pay.js` 後跑 `node test/smoke-paper.mjs`（約 10 秒，可跟 smoke.mjs 同時跑）。裝置牆的目錄要寫絕對路徑，寫「.」會整面白、卻顯示 0 項溢出
