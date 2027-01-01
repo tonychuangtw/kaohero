@@ -546,6 +546,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - log「沒寫齊：success… safeguards flagged this message」（獸醫病原、毒物類的卷會遇到）＝模型安全過濾誤擋；處理照上一條
   週額度分段只擋「開新的一卷」，規則在 `cap()`；log「不開新卷：週額度 N%，上限 M%」是在等，不是當掉
   - ⚠ 停檔、額度、逾時讓盲評沒做完的卷只留 `<卷>.part`，下次補盲評。12/22 第一版直接存成做完，20 題沒人評過就進了存疑清單（症狀：log「報 5 取 0」整排、盲評全是 none）
+- **依舊法出題標籤**（2027-01-01 #B57H）：`tools/old-law.js` 看詳解 ✅ 行或勘誤自動判斷（考後修過法、照現行規定答案會不同），build-index 寫進 `noexp.js` 的 `oldlaw`，作答頁與靜態頁題幹上方顯示。判錯的題加進 `tools/old-law.json` 的 yes／no，再跑 build-index（會自動重產那幾卷），不要改詳解去湊
 - **詳解待複核標示**（12/09 #3A）：build-index 把「法條修正已施行（state on）、詳解內文提到改動處（hit）、已上架、不在 `tools/law-checked.json`」的題寫進 `noexp.js` 的 `lawrev`，作答頁與靜態頁顯示「⚠ 這題引用的法條已修正…詳解待複核」；憲法訴訟法 30 排除。改寫或核對後 `python3 tools/law-review.py --ok 'pid#n' … [--fixed]` 再跑 build-index 就消失。逐批核對：`python3 tools/law-review.py --year 113`（或 `--week`、pid）讀題與新舊條文
 - 上架順序在 `tools/release-order.js`：整組複查過的 → 下次考期近的（`tools/exam-dates.json`，考選部公布新計畫表就補）→ 年度新的（12/27 Tony #TDF4）。別支腳本要用順序就叫它，不自己排。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則會擋住每天上架
 - 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 9 種成功／失敗情境），改 moex-watch／corr-watch 後跑 `python3 test/moex-test.py`。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
