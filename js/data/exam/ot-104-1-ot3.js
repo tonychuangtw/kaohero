@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "type": "single",
    "q": "針對不同區域（zone） 之伸指肌腱（extensor tendon） 損傷，會造成不同型態之臨床表徵及需對應之治療策略，下列敘述何者正確？",
    "o": [
-    "傷及 zone V 及 VI ， 是指伸指肌腱中心枝（central slip of extensor tendon） 因撕裂或斷裂呈現出 Boutonniere 變形",
+    "傷及 zone V 及 VI，是指伸指肌腱中心枝（central slip of extensor tendon） 因撕裂或斷裂呈現出 Boutonniere 變形",
     "傷及 zone III 及 IV 會導致手指近端指間關節屈曲及遠端關節過度伸展之不平衡手指姿勢",
     "傷及 zone I 及 II 會因伸指肌腱終端枝斷裂，無法抗衡屈肌力量而產生變形，建議用副木將手指遠端關節固定於一完全屈曲的姿勢",
     "伸指肌腱之 zone V、VI 及 VII 並不會造成黏連（adhesion） 之情形，因此在手部復健照顧上僅需用副木固定於適當姿勢即可"

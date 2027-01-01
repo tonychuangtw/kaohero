@@ -171,7 +171,7 @@ c = m.jload(m.CHECK); hs2 = [x0] + [f'pha-115-2-ph3#{i}' for i in range(1, 40)];
 ok(f'===== {x0} 撤回勘誤' in tx and q0[1][0]['reason'][:20] in tx, '撤回勘誤的題要寫明並附理由'); m.jsave(m.CHECK, c)
 m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單')
 # 上架前每週抽 40 題（12/27 夜檢）：優先抽寫到數字與條文的、不重抽、要附證據、加抽時那幾組先不放、bad 不叫停批次
-sv = (m.jload(m.CHECK), m.upcoming); m.upcoming = lambda *a, **k: {**{f'pha-115-2-ph1#{i}': ('甲', '✅ (A) 依民法第 1 條') for i in range(1, 51)}, **{f'pha-115-2-ph2#{i}': ('甲', '✅ (A) 沒有\n📚 出處：某書第 3 版') for i in range(1, 60)}, 'pha-113-1-ph1#1': ('丙', '沒有'), 'zz-1-a#1': ('乙', '沒有')}
+sv = (m.jload(m.CHECK), m.upcoming, m.gated); m.gated = lambda d: []; m.upcoming = lambda *a, **k: {**{f'pha-115-2-ph1#{i}': ('甲', '✅ (A) 依民法第 1 條') for i in range(1, 51)}, **{f'pha-115-2-ph2#{i}': ('甲', '✅ (A) 沒有\n📚 出處：某書第 3 版') for i in range(1, 60)}, 'pha-113-1-ph1#1': ('丙', '沒有'), 'zz-1-a#1': ('乙', '沒有')}
 rn = lambda p: os.path.exists(m.CHECK) and json.loads(m.run('node', '-e', 'const s=require("fs").readFileSync("tools/release-next.js","utf8");const i=s.indexOf("function unsigned"),f=s.slice(i,s.indexOf("\\n}",i)+2);const fs=require("fs"),path=require("path");console.log(JSON.stringify(eval("("+f+")")(JSON.parse(process.argv[1]))))', json.dumps(p)).stdout)
 m.check(['pre']); w = m.jload(m.CHECK)['list'][-1]; ok(w['papers'] == ['pre'] and len(w['items']) == 40 and not any('ph2' in q for q in w['items']), '上架前抽驗只抽寫到條文、數字的（出處行的版次不算）')
 ok(rn(['pha-115-2-ph1']) == [], '第一張單沒簽不擋上架')
@@ -179,6 +179,14 @@ try: m.check(['ok', str(w['id']), '看過了']); ok(False, '上架前的單沒�
 except SystemExit: pass
 m.check(['pre', 'more', str(w['id']), w['items'][0]]); w2 = m.jload(m.CHECK)['list'][-1]; ok(w2['of'] == w['id'] and not set(w2['items']) & set(w['items']) and 'zz-1-a' not in w2['hold'] and rn(['pha-115-2-ph1', 'pha-113-1-ph1', 'zz-1-a']) == ['pha-115-2-ph1', 'pha-113-1-ph1'], '加抽：不重抽、扣住同一種考試的所有年度、不扣別種')
 put([{'q': q, 'src': '算式', 'quote': '10 mg × 2 = 20 mg'} for q in w2['items']]); m.check(['ok', str(w2['id']), ev, 'x']); ok(rn(['pha-115-2-ph1', 'pha-113-1-ph1']) == [], '加抽的單簽完就放行')
+# 新考試關卡（2027-01-02）：沒過關卡、整卷複查過的也要抽；照上架順序、一次一張；抽滿就換下一種
+m.gated = sv[2]; gs = [(k, v) for k, v, _ in m.gated(set())]; ok(gs and all(v > 0 for _, v in gs) and not m.gated.__doc__ is None, '待抽清單空的'); g0 = m.gated
+Q1, Q2 = [[f'{p}#{i}' for p in ps for i in range(1, 11)] for ps in (['pha-115-2-ph1', 'pha-115-2-ph2', 'pha-115-2-ph3', 'pha-115-2-ph4', 'pha-115-2-ph5'], ['pha-114-2-ph1', 'pha-114-2-ph2', 'pha-114-2-ph3', 'pha-114-2-ph4', 'pha-114-2-ph5'])]
+m.gated = lambda done: [(k, 40 - len(set(Q) & done), {q: '✅ (A) 依民法第 1 條' for q in Q}) for k, Q in (('pha-115', Q1), ('pha', Q2)) if len(set(Q) & done) < 40]
+m.jsave(m.CHECK, {'list': []}); m.check(['pre']); w = m.jload(m.CHECK)['list'][-1]; ok(w['gate'] == 'pha-115' and w['year'] == 'pha-115-' and len(w['items']) == 40 and set(w['items']) <= set(Q1), '照順序先開第一種')
+m.check(['pre']); ok(sum(1 for x in m.jload(m.CHECK)['list'] if x.get('gate')) == 1, '沒簽完不開下一種')
+put([{'q': q, 'src': '算式', 'quote': '10 mg × 2 = 20 mg'} for q in w['items']]); m.check(['ok', str(w['id']), ev, 'x']); m.check(['pre']); w = m.jload(m.CHECK)['list'][-1]; ok(w['gate'] == 'pha' and 'year' not in w and set(w['items']) <= set(Q2), '簽完換下一種')
+m.gated = g0
 m.jsave(m.CHECK, sv[0]); m.upcoming = sv[1]
 xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
 c = m.collections.Counter((x[2]['waskind'], x[2]['way']) for x in m.strat(xs)); ok(len(c) == 4 and min(c.values()) >= 2 and 18 <= sum(c.values()) <= 26, f'空白題抽驗要分層：{c}')

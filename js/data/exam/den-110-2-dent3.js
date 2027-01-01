@@ -888,8 +888,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
    "o": [
     "P.g. 與 T. denticola 產生 proteases分解免疫球蛋白分子和補體蛋白",
     "A.a. 產生leukotoxin 毒殺 PMNs",
-    "P.g.釋出一因子來促進 PMNs 移至感染位點、 、",
-    "由P.g. Pi. A.a.與Capnocytophga 等產生的toxins 會影響造纖維細胞"
+    "P.g.釋出一因子來促進 PMNs 移至感染位點",
+    "由P.g.、Pi.、A.a.與Capnocytophga 等產生的toxins 會影響造纖維細胞"
    ],
    "a": 2,
    "exp": "✅ (C) 牙齦卟啉單胞菌釋出的牙齦蛋白酶會分解介白素-8 等趨化因子，把嗜中性白血球「擋在外面」——它抑制而非促進白血球往感染處移動，這種局部麻痺趨化的能力正是它的關鍵毒力機制，所以這句寫反了。\n❌ (A) 敘述正確：它與齒垢密螺旋體的蛋白酶可分解免疫球蛋白與補體。\n❌ (B) 敘述正確：伴放線放線桿菌的白血球毒素直接殺死嗜中性白血球。\n❌ (D) 敘述正確：這些菌產生的毒素會影響造纖維細胞的功能。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.。"

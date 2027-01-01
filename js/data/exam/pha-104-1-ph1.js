@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關 Cromolyn之藥理作用 敘述 ， 下列何者正確？",
+   "q": "有關 Cromolyn 之藥理作用敘述，下列何者正確？",
    "o": [
     "主要是抑制肥大細胞之活化",
     "直接使平滑肌鬆弛",

@@ -852,8 +852,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
    "q": "根據Socransky等學者1998研究，在牙齦下牙菌斑中微生物的組合中，下列細菌何者屬於Red complex species？",
    "o": [
     "P. intermedia、P. nigrescens 與 E. codens",
-    "F. nucleatum、P. micros 與",
-    "gingivalisC.P. gingivalis 、T. forsythia 與 T. denticola",
+    "F. nucleatum、P. micros 與 C. gingivalis",
+    "P. gingivalis、T. forsythia 與 T. denticola",
     "C. gingivalis、C. rectus 與 P. intermedia"
    ],
    "a": 2,

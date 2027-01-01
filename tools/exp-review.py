@@ -779,8 +779,21 @@ def upcoming(days=7, per=2, ex=None):
     selector = ['tools/release-order.js'] if ex else ['tools/release-next.js', '--ready-groups']
     q = njson('node', *selector, str(days * per))
     own = {p: g['name'] for g in q for p in g['pids'] if (not ex or p.split('-')[0] in ex) and not os.path.exists(f'{ST}/review/{p}.json')}
+    return {q: (own[q.split('#')[0]], e) for q, e in exps(list(own)).items()}
+def exps(pids):
     js = 'const L=require("./tools/bank-lib.js"),o=[];for(const p of JSON.parse(require("fs").readFileSync(0))){const b=L.get(p).b;for(const n in b)if(b[n].exp)o.push([p,+n,b[n].exp])}console.log(JSON.stringify(o))'
-    return {f'{p}#{n}': (own[p], e) for p, n, e in njson('node', '-e', js, input=json.dumps(list(own)))}
+    return {f'{p}#{n}': e for p, n, e in njson('node', '-e', js, input=json.dumps(pids))}
+def gated(done):
+    """照上架順序，逐一給出關卡還沒抽滿的考試：(鍵, 還差幾題, {pid#n: 詳解})。鍵＝考試或考試-年度。"""
+    G = jload('tools/release-gate.json', {}); by = {}
+    for g in njson('node', 'tools/release-order.js'):
+        for p in g['pids']:
+            e, y = p.split('-')[:2]
+            for k in (e, f'{e}-{y}'):
+                if k in G: by.setdefault(k, []).append(p)
+    for k, ps in by.items():
+        need = G[k] - sum(q.startswith(k + '-') for q in done)
+        if need > 0: yield k, need, exps(ps)
 RISK = re.compile(r'第\s*[\d-]+\s*條|指引|準則|規範|要點|公約|\d')
 def pre(a):
     """check pre：抽 40 題，優先抽寫到法條、數字、規範的（錯最多的三種）。check pre 題號.json：指定題。
@@ -798,19 +811,15 @@ def pre(a):
             return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs)))), hold=sorted(pids), of=int(a[1]))
         return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs)))), hold=sorted({q.split('#')[0] for q in U if q.split('-')[0] in ex}), of=int(a[1])) if xs else print('這幾種考試沒有還沒抽到的題')
     if a: return sheet('pre', jload(a[0]))
-    # 關務按年度分單；每年度抽滿 40 題，未簽的原單不重開。
-    years = sorted({q.split('-')[1] for q in U if q.startswith('cus-')}, reverse=True)
-    if years:
-        for year in years:
-            prefix = 'cus-' + year + '-'
-            if any(x.get('year') == prefix for x in c['list']): continue
-            pool = [q for q in U if q.startswith(prefix) and q not in seen]
-            risk = [q for q in pool if RISK.search(U[q][1].split('📚')[0])]
-            pick = random.sample(risk, min(EVERY, len(risk)))
-            rest = sorted(set(pool) - set(pick))
-            pick += random.sample(rest, min(EVERY - len(pick), len(rest)))
-            if pick: sheet('pre', sorted(pick), year=prefix)
-        return
+    # 新收的考試（release-gate.json）要先抽滿題數才放行：照上架順序一次開一張，關務按年度、其餘整種考試一起抽；整卷複查過的也要抽
+    # （2027-01-02：112 年關務整組複查過，而且沒過關卡的組不在「準備好」清單，原本兩頭都抽不到、關卡永遠過不了）。上一張還沒簽就不開下一張。
+    if any(x.get('gate') and x['status'] == 'open' for x in c['list']): print('新考試抽驗還有一張沒簽，簽完再開下一張')
+    else:
+        done = {q for x in c['list'] if x['papers'] == ['pre'] and x['status'] == 'ok' for q in x['items']}
+        for key, need, E in gated(done):
+            pool = [q for q in E if q not in seen]; risk = [q for q in pool if RISK.search(E[q].split('📚')[0])]
+            pick = random.sample(risk, min(need, len(risk))); rest = sorted(set(pool) - set(pick)); pick += random.sample(rest, min(need - len(pick), len(rest)))
+            if pick: return sheet('pre', sorted(pick), gate=key, **({'year': key + '-'} if '-' in key else {}))
     xs = [q for q, (_, e) in U.items() if q not in seen and RISK.search('\n'.join(l for l in e.split('\n') if not l.startswith('📚')))]
     return sheet('pre', sorted(random.sample(xs, min(EVERY, len(xs))))) if xs else print('未來 7 天沒有要抽的')
 def evidence(x, f):

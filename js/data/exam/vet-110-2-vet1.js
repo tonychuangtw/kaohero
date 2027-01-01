@@ -232,8 +232,8 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "type": "single",
    "q": "下列何者與豬多發性漿膜炎發生有關？",
    "o": [
-    "Pasteurella multocida、Mycoplasma hyopneumoniae、",
-    "Glaesserella parasuis（昔稱Haemophilus parasuis） Actinobacillus pleuropneumoniae",
+    "Pasteurella multocida、Mycoplasma hyopneumoniae",
+    "Glaesserella parasuis（昔稱Haemophilus parasuis）、Actinobacillus pleuropneumoniae",
     "Glaesserella parasuis（昔稱Haemophilus parasuis）、Mycoplasma hyorhinis",
     "Pasteurella multocida、Actinobacillus suis"
    ],

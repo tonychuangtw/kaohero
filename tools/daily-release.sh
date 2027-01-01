@@ -94,7 +94,14 @@ release() {
   # 準備區裡詳解已經寫完、沒有 hold 的組先移進佇列（2027-01-01 夜檢：以前只有 worker 會叫，手補完的組一直留在準備區）
   if [ $DRY = 0 ] && paths=$(node tools/release-next.js --promote-ready 2>> "$LOG") && [ -n "$paths" ] && ! git diff --quiet -- tools/release-queue.json; then
     log "詳解寫完、移進佇列：$paths"
-    git add tools/release-queue.json && git commit -q -m "待上架：$paths 詳解寫完，移進佇列" -- tools/release-queue.json >> "$LOG" 2>&1 || log "移進佇列那筆沒提交成功"
+    # 沒提交成功就還原，不留未提交的佇列檔；提交了就馬上推，當天沒放任何一組也不會只留在本機（2027-01-02 夜檢）
+    if git add tools/release-queue.json && git commit -q -m "待上架：$paths 詳解寫完，移進佇列" -- tools/release-queue.json >> "$LOG" 2>&1; then
+      git push -q >> "$LOG" 2>&1 || { git pull -q --rebase --autostash >> "$LOG" 2>&1 || git rebase --abort 2>/dev/null; git push -q >> "$LOG" 2>&1; } \
+        || say "🔴 每日小更新：$paths 已移進佇列，但推不上 GitHub，先留在本機；本線會查。"
+    else
+      git reset -q -- tools/release-queue.json; git checkout -q -- tools/release-queue.json
+      say "🔴 每日小更新：$paths 詳解寫完要移進佇列，提交失敗，已還原；本線會查。"
+    fi
   fi
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")

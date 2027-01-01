@@ -1380,8 +1380,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "下列有關骨肉瘤（osteosarcoma）的描述何者錯誤？",
    "o": [
     "大多數的low-grade osteosarcoma因第12對染色體之12q13-q15 amplification，致使MYC蛋白過度表現",
-    "原發性骨肉瘤（primary osteosarcoma）好發於10～20歲青少年 ，",
-    "李–佛美尼症候群（Li-Fraumeni syndrome）患者，因帶有germ-line TP53 gene mutations 故罹患骨肉瘤的發生率較一般人為高",
+    "原發性骨肉瘤（primary osteosarcoma）好發於10～20歲青少年",
+    "李–佛美尼症候群（Li-Fraumeni syndrome）患者，因帶有germ-line TP53 gene mutations，故罹患骨肉瘤的發生率較一般人為高",
     "骨肉瘤之病理診斷主要依據是在切片上確切觀察到惡性細胞能產生類骨組織（osteoid）"
    ],
    "a": 0,

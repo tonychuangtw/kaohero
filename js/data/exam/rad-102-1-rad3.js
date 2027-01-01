@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "產生中子的方法是利用低能100－300 keV的氘（deuteron）去撞擊氚靶（tritium target）， ，下列敘述何者錯誤？",
+   "q": "產生中子的方法是利用低能100－300 keV的氘（deuteron）去撞擊氚靶（tritium target），²₁H＋³₁H→⁴₂He＋¹₀n＋17.6 MeV，下列敘述何者錯誤？",
    "o": [
     "中子獲得能量大於氦原子核",
     "兩個粒子所獲得能量幾乎是單一能量",

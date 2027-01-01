@@ -127,6 +127,14 @@ node tools/release-next.js --promote-ready > /dev/null
 check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
 reset; node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));const t=[Q.queue.pop(),{...Q.queue.pop(),hold:"測試"}];Q.preparing=[...t,...(Q.preparing||[])];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n");fs.writeFileSync(process.argv[1],t.map(x=>x.name).join("|"))' "$W/pr2.txt"; git commit -qam prep; git push -q
 run; check "每日上架先把寫完的準備組移進佇列、帶 hold 的不動" 'clean && node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr2.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.some(g=>g.name==b)&&Q.queue.some(g=>g.name==a)&&!Q.preparing.some(g=>g.name==a)?0:1)"'
+# 移佇列那筆：當天沒放任何一組也要推上去；提交失敗要還原並通知（2027-01-02 夜檢）
+chk() { printf '{"list":[%s],"pool":[]}' "$1" > "$REVIEW_STATE/check.json"; }
+prep() { reset; node -e 'const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f));Q.preparing=[Q.queue.pop(),...(Q.preparing||[])];Q.queue=[];fs.writeFileSync(f,JSON.stringify(Q,null,1)+"\n")'; git commit -qam prep; git push -q; : > "$W/tg.txt"; H=$(git rev-parse HEAD); }
+prep; printf '#!/bin/bash\nexit 1\n' > .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit; run; rm -f .git/hooks/pre-commit
+check "移佇列提交失敗：還原、通知 🔴" 'said "🔴.*移進佇列，提交失敗" && clean && [ "$(git rev-parse HEAD)" = "$H" ]'
+prep; chk '{"id":1,"status":"open","papers":["pre"],"items":[],"hold":["x"]}'; rm "$REVIEW_STATE/check.json"; run
+check "移佇列後當天沒放：那筆已推上去" 'clean && [ "$(git rev-parse HEAD)" != "$H" ] && [ "$(git rev-parse HEAD)" = "$(git -C "$W/origin.git" rev-parse HEAD)" ] && git log -1 --format=%s | grep -q 移進佇列'
+chk ''
 # 修法未核順延：叫本線、同一組連 2 天改 🔴、放行後清記號（2026-12-21 夜檢 12/20）。release-next 換成假的回「修法未核」
 reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1,skipped:[]}))' > tools/release-next.js
 : > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'
@@ -144,7 +152,6 @@ rm "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-p
 run; check "抽驗紀錄不見：🔴 停放、叫本線" 'said "🔴.*讀不到詳解抽驗紀錄" && grep -q "check.json" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 # 壞題沒修、新考試沒抽驗也不放（2026-12-29 夜檢）
 why() { node -pe 'const x=JSON.parse(process.argv[1]);[x.ready,x.damaged,x.sample].join("/")' "$(node tools/release-next.js)"; }
-chk() { printf '{"list":[%s],"pool":[]}' "$1" > "$REVIEW_STATE/check.json"; }
 chk ''; EX=${P0%%-*}; node -e 'const fs=require("fs"),f="tools/release-gate.json",G=JSON.parse(fs.readFileSync(f));G[process.argv[1]]=2;fs.writeFileSync(f,JSON.stringify(G)+"\n")' "$EX"
 check "新考試沒抽驗：差 2 題不能放" '[ "$(why)" = false/0/2 ]'
 chk "{\"id\":1,\"status\":\"ok\",\"papers\":[\"hand\"],\"items\":[\"$P0#1\",\"$P0#2\"]},{\"id\":2,\"status\":\"open\",\"papers\":[\"pre\"],\"items\":[\"$P0#3\"]},{\"id\":3,\"status\":\"ok\",\"papers\":[\"pre\"],\"items\":[\"$P0#4\",\"$P0#4\"]}"

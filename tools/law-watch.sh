@@ -10,7 +10,7 @@ CO=$'\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>'
 python3 test/law-test.py >> "$LOG" 2>&1 && node test/law-test.js >> "$LOG" 2>&1 || fail "判斷規則的測試沒過（test/law-test.py、law-test.js）"
 exec 9>"$HOME/.cache/kaohero-exp-commit.lock"; flock -w 3600 9 || fail "等不到題庫的鎖"
 git diff --quiet -- js/data/exam || fail "題庫有沒提交的改動，先處理再重跑"
-(cd "$PLANS" && git pull -q --rebase) || fail "案子頁的 repo 拉不下來"
+(cd "$PLANS" && git pull -q --rebase --autostash) || fail "案子頁的 repo 拉不下來"
 python3 tools/law-watch.py --ref >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam; fail "補勘誤依據失敗"; }
 OUT=$(python3 tools/law-watch.py 2>> "$LOG") || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json; fail "法規比對失敗"; }
 log "$OUT"
