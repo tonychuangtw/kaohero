@@ -159,6 +159,8 @@ if (!process.env.KH_NOHOLD) {
   const live = new Set(fs.readdirSync(path.join(ROOT, 'js/data/exam')).map(f => f.replace(/\.js$/, '')).filter(p => !hs.has(p)).map(ex));
   const gate = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-gate.json'), 'utf8'));
   const miss = [...new Set(held.map(ex))].filter(e => !live.has(e) && !(e in gate));
+  const yr = [...new Set(held.map(p => p.split('-').slice(0, 2).join('-')))].filter(k => Object.keys(gate).some(g => g.startsWith(k.split('-')[0] + '-')) && !(k in gate));
+  ok(yr.length === 0, `分年設抽驗的考試，待上架的每一年都有設（缺 ${yr.join('、') || '無'}；2027-01-02 夜檢：關務只設 113 年，112 年起沒抽就會放）`);
   ok(miss.length === 0, `新考試都有設抽驗題數（缺 ${miss.join('、') || '無'}；在 tools/release-gate.json 加一筆，例 "ins": 40）`);
 }
 
@@ -559,6 +561,15 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
       if (m) bad.push(path.relative(ROOT, f) + '「' + m[0] + '」'); });
   });
   ok(!bad.length, '靜態頁年份起訖同年（' + bad.length + ' 頁，改 build-pages.js 的 yr() 後全量重產）：' + bad.slice(0, 5).join('、'));
+}
+
+// 手改進度表：考期 21 天內的考科連輕級一起排（2027-01-02 夜檢：1/16 考科輕級 371 題沒排進去）
+{
+  const plan = t => require('child_process').execFileSync('node', [path.join(ROOT, 'tools/exp-stats.js'), '--plan'], { encoding: 'utf8', env: { ...process.env, HAND_TODAY: t } }).split('\n').filter(l => /考期 \d/.test(l));
+  const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/exam-dates.json'), 'utf8')).dates, all = Object.values(D).flat().sort();
+  const t = all.find(d => d >= '2027-01-16'), back = n => new Date(Date.parse(t) - n * 864e5).toISOString().slice(0, 10), on = l => l.includes(`考期 ${+t.slice(5, 7)}/${+t.slice(8)}`);
+  const a = plan(back(21)).filter(on), b = plan(back(22)).filter(on);
+  ok(a.every(l => /、輕 \d+/.test(l)) && b.every(l => !/、輕 \d+/.test(l)), '手改進度表：考期剩 21 天的考科連輕級一起排，22 天的只排重級');
 }
 
 // PROGRESS 的 VALIDATION 不准寫死題數／卷數（會跟 exp-stats、案子頁變成三套數字；2026-12-19 夜檢 data-quality）

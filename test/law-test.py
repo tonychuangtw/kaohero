@@ -12,6 +12,9 @@ bad = 0
 def eq(name, got, want):
     global bad
     if got != want: bad += 1; print('✗', name, got, '應為', want)
+src = open(os.path.join(T, 'law-review.py'), encoding='utf-8').read(); ns = {}; exec('import re\n' + src[src.index('STOCK ='):src.index('def main')], ns)   # law-review 記帳擋套話（2027-01-02 夜檢）
+for w, want in (('對 性別平等工作法 15 現行條文核過，已照新法改寫或補修法提示', False), ('逐題對過新舊條文，詳解在現行法下仍成立', False), ('15 條產檢假 5 日改 7 日，(B) 改寫', True), ('91 條已刪審判長許可錄音，(A) 改寫', True)):
+    eq('套話 ' + w[:12], len(ns['gist'](w)) >= 7, want)
 eq('簡稱', c('依刑法第 18 條'), ['中華民國刑法 18'])
 eq('同法沿用', c('民法第 12 條、同法第 1223 條'), ['民法 12', '民法 1223'])
 eq('區間', c('民法第 25～28 條'), ['民法 25', '民法 26', '民法 27', '民法 28'])

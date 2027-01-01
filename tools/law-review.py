@@ -36,6 +36,8 @@ def diff(old, new):
         if i2 > i1: out.append('  舊：' + ''.join(a[i1:i2]))
         if j2 > j1: out.append('  新：' + ''.join(b[j1:j2]))
     return out or ['  （只有標點或空白不同）']
+STOCK = re.compile(r'（[^（）]*不在影響清單[^（）]*）|現行條文|逐題|核過|核對|對過|看過|已?照新法|改寫|或?補?修法提示|新舊|條文|詳解|答案|在?現行法下|仍然?|成立|不受影響|與本題(考點)?無關|[一-龥]{1,20}(法|條例|辦法|規則|細則|標準)|第|條|\d+(-\d+)?|[\s，。、：；（）()/對]')
+def gist(t): return STOCK.sub('', t)
 def main():
     a = sys.argv[1:]
     if a[:1] == ['--ok']:
@@ -49,6 +51,8 @@ def main():
         if bad: sys.exit('題號格式要是 pid#n（例 cus-112-1-cusb006#30），這些不是：' + '、'.join(x[:40] for x in bad))
         # 12/10 夜檢抽查：舊的 166 筆只有套用句，抽 20 題錯 2 題（法院組織法 90→91 錄音錄影）。以後每筆都要寫條文要點
         if len(o.why) < 8: sys.exit('--why 必填：寫這題對到的條文要點（例：「91 條已刪審判長許可錄音，(A) 改寫」），至少 8 個字')
+        # 2027-01-02 夜檢：165 筆寫「○○法 15 現行條文核過，已照新法改寫或補修法提示」，看不出對了什麼。拿掉套話、法規名、條號後要還有內容
+        if len(gist(o.why)) < 7: sys.exit('--why 只有套話，要寫條文改了什麼、這題哪裡受影響（例：「15 條產檢假 5 日改 7 日，(B) 改寫」）')
         if o.fixed:
             same = [k for k in o.keys if not changed(k)]
             if same: sys.exit('--fixed 只給這兩天真的改了詳解或勘誤的題；這些沒改（改記 ok 就不要帶 --fixed）：' + '、'.join(same))

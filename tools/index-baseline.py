@@ -5,8 +5,8 @@
       python3 tools/index-baseline.py --watch    每週追蹤（index-watch.sh 用）：存檔並在最後印「MSG:」開頭的回報文字
       python3 tools/index-baseline.py URL…       只查這幾頁（例：首頁）
 抽樣固定為 tools/index-sample.json 的 30 頁藥師卷頁（跟 12/16 基準同一批），不含首頁——首頁本來就有收，混進去會把 0 頁報成 1 頁。
-判定（推廣企劃第 10 節第 3 題）：H1 12/16 上線滿 4 週＝2027-01-13 起才判，收錄 ≥ 10 頁有效，0 頁停下回報。
-沒達標時分流（branch）：H1 之後 Google 爬過 10 頁以上、一頁都沒收＝內容或信任問題，交 Tony 決定（2026-12-28 夜檢 seo 1）；否則沒來過的過半先補連結。
+判定（推廣企劃第 10 節第 3 題）：H1 12/16 上線滿 4 週＝2027-01-13 起才判，收錄 ≥ 10 頁有效，0 頁停下回報，1～9 頁再看 4 週到 2/10（2027-01-02 夜檢）。
+0 頁時分流（branch）：H1 之後 Google 爬過 10 頁以上、一頁都沒收＝內容或信任問題，交 Tony 決定（2026-12-28 夜檢 seo 1）；否則沒來過的過半先補連結。
 任何一頁查詢失敗（重試 2 次後）＝這次量測失敗：只告警、不存檔、不判定。配額每天 2,000 次。測試：python3 test/index-watch-test.py
 """
 import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -105,9 +105,9 @@ def report(res, today, man=None):
     if today < JUDGE: m += '還在觀察期，1/13 起才判定。'
     elif n['indexed'] >= 10: m += '已達「4 週收錄 ≥ 10 頁」的有效標準，可以談下一步（放回更多考試的頁）。'
     elif n['indexed'] == 0: m += '滿 4 週仍是 0 頁 → 照企劃停下回報，不再擴大，等你決定要不要換方向。'
-    else: m += '滿 4 週但不到 10 頁，照企劃先不擴大，等你決定。'
+    else: m += '滿 4 週、不到 10 頁，再看 4 週（到 2/10），這段期間先不擴大。'
     man = pharma_manual(man or {})
-    if today >= JUDGE and n['indexed'] < 10: m += branch(n, len(res), seen(res) | (seen(man) if not any(v[0] == 'indexed' for v in man.values()) else set()))
+    if today >= JUDGE and n['indexed'] == 0: m += branch(n, len(res), seen(res) | (seen(man) if not any(v[0] == 'indexed' for v in man.values()) else set()))
     return True, m
 
 

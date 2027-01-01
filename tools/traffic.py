@@ -55,6 +55,11 @@ for p, x in sorted(one.items()):
     if len(w) >= 6 and len({d for d, _ in w}) >= 3:
         for d, v in x: tab.setdefault(d, set()).add(v)
         print(f'（重開分頁：{p}，7 天 {len(w)} 個代號、{len({d for d, _ in w})} 天，已扣）')
+def utmlike(k):
+    """帶 utm 進來、但除了 utm 那筆就只有一頁、電腦、沒有來源＝像爬蟲。bot／tab 只抓「當天只有一筆」的，utm 會多記一筆事件，抓不到"""
+    h = [x for x in per_v[k] if not (x[1] or '').startswith('utm:')]
+    return k[1] in bot.get(k[0], ()) or k[1] in tab.get(k[0], ()) or (len(h) <= 1 and all(not x[1] and not x[2] and not x[3] for x in h))
+GHOST = ('/exam/law-108-1-law1b',)   # 報表有人從 Google 進來、但 Search Console 說 Google 不認得這頁（2027-01-02 夜檢）；再遇到別頁就加在這裡
 by = {}
 for d, v, p, e, ref, m in rows:
     x = by.setdefault(d, [set(), 0, set(), Counter()]); x[0].add(v); x[1] += 0 if e else 1
@@ -70,18 +75,25 @@ rows = [r for r in rows if r[0] >= since]   # 底下的入口、來源、事件�
 if win: print(f"7 天平均（{win[0]}～{win[-1]}，{len(win)} 天，沒人來的日子算 0）：每日訪客 {sum(len(by.get(d, [()])[0]) for d in win) / len(win):.1f}、藥師每日訪客 {sum(len(pha.get(d, ())) for d in win) / len(win):.1f}")
 if win:
     b = lambda d: bot.get(d, set()) | tab.get(d, set())
-    # 只作敏感度分析。保留原扣法，另外列出電腦單頁、Google 來源、無互動的申論頁訪客。
+    # 只作敏感度分析，原扣法與門檻不動：另外列出電腦單頁、Google 來源、無互動的申論頁與 GHOST 頁訪客，以及帶 utm 的單頁訪客（2027-01-02 夜檢補後兩類）。
     suspect = {(d, v) for (d, v), h in per_v.items() if d in win and len(h) == 1
-               for p, e, ref, m in h if not e and not m and p.startswith('/essay/')
+               for p, e, ref, m in h if not e and not m and (p.startswith('/essay/') or p.rstrip('/') in GHOST)
                and re.fullmatch(r'(?:www\.)?google\.(?:com|com\.tw|com\.hk|co\.jp)', ref or '', re.I)}
     clean = {(d,v) for d in win if d in by for v in by[d][0] - b(d)}
     pharm = {(d,v) for d,v in clean if v in pha.get(d, ())}
-    print(f"  Google 來源、電腦只看一頁申論且無互動：{len(clean & suspect)} 人次（未認定為爬蟲）")
+    ut = {k for k in clean if any((x[1] or '').startswith('utm:') for x in per_v[k]) and utmlike(k)}
+    print(f"  有疑義但沒認定為爬蟲：Google 來源、電腦只看一頁申論或 {'、'.join(GHOST)} 且無互動 {len(clean & suspect)} 人次；帶 utm、電腦只看一頁 {len(ut)} 人次")
+    suspect |= ut
     for visitors, limit, label in [(clean,50,'全站'),(pharm,3,'藥師')]:
         high, low = len(visitors), len(visitors - suspect)
         cut = limit * len(win)
         result = '達標' if low >= cut else '無法判定' if high >= cut else '未達標'
         print(f'  {label}扣掉疑似爬蟲與重開分頁後日均：含上述訪客 {high/len(win):.1f}、不含 {low/len(win):.1f}，門檻 {limit}，{result}（推廣與金流同用）')
+    def chan(k):
+        h = per_v[k]; u = [x[1][4:] for x in h if (x[1] or '').startswith('utm:')]; r = next((x[2] for x in h if x[2]), '')
+        return 'Anki 牌組' if k[1] in anki.get(k[0], ()) else 'utm ' + u[0] if u else 'Google' if 'google.' in r else r or '直接／沒有來源'
+    print('  藥師逐日（已扣疑似爬蟲與重開分頁；括號是不含有疑義的）：' + '、'.join(f"{int(d[5:7])}/{int(d[8:])} {sum(k[0] == d for k in pharm)}（{sum(k[0] == d for k in pharm - suspect)}）" for d in win))
+    print('  藥師各管道人次：' + ('、'.join(f'{k} {n_}' for k, n_ in Counter(chan(k) for k in pharm).most_common()) or '無'))
 land = {}
 for d, v, p, e, ref, m in rows:
     if not e: land.setdefault((d, v), p)
@@ -105,10 +117,6 @@ spr = lambda f: len({(r[0], r[1]) for r in rows if f(r)})
 print(f"藥師衝刺卷：進頁訪客 {spr(lambda r: SPRINT.search(r[2] or ''))}、做完 50 題 {spr(lambda r: r[3] == 'sprint_done')}（2027/01/22 前不到 20 人做完就不擴到別科，#YORZ）")
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
 print('事件（次數，不是人數）：'); print(top(Counter(r[3] for r in rows if r[3])))
-def utmlike(k):
-    """帶 utm 進來、但除了 utm 那筆就只有一頁、電腦、沒有來源＝像爬蟲。bot／tab 只抓「當天只有一筆」的，utm 會多記一筆事件，抓不到"""
-    h = [x for x in per_v[k] if not (x[1] or '').startswith('utm:')]
-    return k[1] in bot.get(k[0], ()) or k[1] in tab.get(k[0], ()) or (len(h) <= 1 and all(not x[1] and not x[2] and not x[3] for x in h))
 utm = {}   # 12/28 夜檢 promotion 7：事件次數不是人數，同一人重新整理會重複記，改用（日期, 訪客代號）去重
 for r in rows:
     if (r[3] or '').startswith('utm:'): utm.setdefault(r[3][4:], set()).add((r[0], r[1]))

@@ -121,5 +121,7 @@ if live:   # 部署上線後由 cf-deploy.sh 通知搜尋引擎（2026-12-28 夜
     with open(q, 'a') as fh: fh.writelines(f'{c} /exam/{p}/\n' for p in live)
 n = m.handadd([f'{p["pid"]}#{p["n"]}' for k in ('exp', 'note', 'ok', 'drop') for p in G[k]])   # 查過沒錯、撤回勘誤的也要抽驗（2026-12-27 夜檢）
 print(f'已提交：{cnt}；手改待抽驗累計 {n} 題（滿 {m.EVERY} 題自動開單）')
+r = sh('python3', 'tools/plan-sync.py', die=False)   # 案子頁的存疑數、原因表跟著換（2027-01-02 夜檢：手改後頁上還是舊數字）
+print('案子頁數字已更新（本機 plans 要 git pull）' if r.returncode == 0 else f'⚠ 案子頁數字沒更新成功，手動跑 python3 tools/plan-sync.py：{(r.stderr or r.stdout)[-200:]}')
 late = sh('node', 'tools/exp-stats.js', '--late', die=False).stdout.strip()
 if late: print('⚠ ' + late + '（回報時要寫進去）')

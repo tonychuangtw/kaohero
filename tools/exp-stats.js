@@ -72,14 +72,15 @@ const DBY = {}; for (const s of ['重', '輕']) for (const p in dq[s]) { const k
 S.live['存疑分科'] = DBY;
 const fmt = n => n.toLocaleString('en-US');
 if (process.argv.includes('--plan') || process.argv.includes('--late')) {
-  /* 順序＝考期近的先；同一天照存疑題數少的先清。初等考連輕級一起清（12/28 夜檢：抽 20 題 14 題真有錯、考期最近），其他考科只算重級＋重級一次判錯 */
+  /* 順序＝考期近的先；同一天照存疑題數少的先清。考期在 21 天內的考科連輕級一起清（輕級抽 20 題有 14 題真錯；12/28 只有初等考，2027-01-02 夜檢改成照考期），其他只算重級＋重級一次判錯 */
   const DAY = 864e5, PER = +process.env.HAND_PER || 20, D = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/exam-dates.json'), 'utf8')).dates;
   const today = process.env.HAND_TODAY || new Date(Date.now() + 288e5).toISOString().slice(0, 10), md = d => +d.slice(5, 7) + '/' + +d.slice(8);
   const next = k => (D[k] || []).find(d => d >= today) || '';
   const on = DL.once(ROOT, (p, n) => live.has(p) && window.APP_EXAM_PAPERS[p] ? window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n) : null);
   const T = {}, add = (o, k) => { for (const p in o) { const e = p.split('-')[0]; (T[e] = T[e] || { 重: 0, 輕: 0, 一次: 0 })[k] += o[p].length === undefined ? o[p].size : o[p].length; } };
   add(dq['重'], '重'); add(dq['輕'], '輕'); add(on, '一次');
-  const rows = Object.entries(T).map(([e, v]) => ({ e, d: next(e), ...v, left: v.重 + (e === 'chu' ? v.輕 : v.一次) })).filter(r => r.left)
+  const near = d => !!d && Date.parse(d) - Date.parse(today) <= 21 * DAY;
+  const rows = Object.entries(T).map(([e, v]) => ({ e, d: next(e), all: near(next(e)), ...v, left: v.重 + (near(next(e)) ? v.輕 : v.一次) })).filter(r => r.left)
     .sort((a, b) => (a.d || '9').localeCompare(b.d || '9') || a.left - b.left);
   const before = Math.max(0, (Date.parse('2027-01-03') - Date.parse(today)) / DAY - 1);
   const later = +process.env.HAND_PER || 30;
@@ -89,7 +90,7 @@ if (process.argv.includes('--plan') || process.argv.includes('--late')) {
     sum += r.left;
     r.end = new Date(Date.parse(today) + (Math.min(before, Math.ceil(sum / PER)) + Math.ceil(Math.max(0, sum - before * PER) / later)) * DAY).toISOString().slice(0, 10);   // 明天起算，每天 PER 題
     r.late = !!r.d && Date.parse(r.end) > Date.parse(r.d) - 3 * DAY;
-    out.push(`${r.late ? '⚠ ' : ''}${r.e} 剩 ${r.left} 題（重 ${r.重}${r.e === 'chu' ? `、輕 ${r.輕}` : r.一次 ? `、一次判錯 ${r.一次}` : ''}），照${pace} ${md(r.end)} 清完，${r.d ? '考期 ' + md(r.d) : '考期未定'}`);
+    out.push(`${r.late ? '⚠ ' : ''}${r.e} 剩 ${r.left} 題（重 ${r.重}${r.all ? `、輕 ${r.輕}` : r.一次 ? `、一次判錯 ${r.一次}` : ''}），照${pace} ${md(r.end)} 清完，${r.d ? '考期 ' + md(r.d) : '考期未定'}`);
   }
   const late = out.filter(s => s.startsWith('⚠'));
   if (process.argv.includes('--plan')) console.log(out.join('\n') || '沒有要手改的題');

@@ -15,6 +15,8 @@ g, m = ib.report(res(indexed=12, crawled=18), D(2027, 1, 17)); t('滿 4 週 ≥ 
 g, m = ib.report(res(indexed=12, crawled=18), D(2027, 1, 10)); t('1/10 還不判定（就算已達標）', g and '有效標準' not in m and '1/13' in m)
 g, m = ib.report(res(indexed=12, crawled=17, error=1), D(2027, 1, 17)); t('有一頁查詢失敗 → 量測失敗，不判定、不當 0 頁', not g and '量測失敗' in m and '有效' not in m and '停下' not in m)
 g, m = ib.report(res(indexed=3, crawled=27), D(2027, 1, 13)); t('1/13 當天開始判定', g and '不到 10 頁' in m)
+for k in (1, 9):
+    g, m = ib.report(res(indexed=k, unknown=30 - k), D(2027, 1, 13)); t(f'收 {k} 頁 → 只說再看到 2/10，不叫人決定、不叫人補連結', g and '2/10' in m and '決定' not in m and '連結' not in m)
 g, m = ib.report(res(unknown=21, crawled=9), D(2027, 1, 13)); t('沒達標、沒來過過半 → 先補連結', '先補站內連結' in m and '要不要改版' not in m)
 g, m = ib.report(res(unknown=9, crawled=21), D(2027, 1, 13)); t('沒達標、來過沒收居多 → 問要不要改內容', '要不要改版等你決定' in m and '先補站內連結' not in m)
 A, Z = '2026-12-20T01:00:00Z', '2026-12-10T01:00:00Z'

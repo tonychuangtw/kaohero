@@ -55,7 +55,9 @@ function doubtTable() {
   };
   const m = DL.pick(ROOT, getq), sev = {}, why = {}, ex = {}, add = (o, k, s) => { (o[k] = o[k] || { 重: 0, 輕: 0 })[s]++; };
   for (const s in m) for (const p in m[s]) for (const n of m[s][p]) { sev[p + '#' + n] = s; add(ex, exam[p], s); }
-  for (const x of DL.load(ROOT)) { const k = x.pid + '#' + x.n; if (sev[k] && (DL.bothErr(x) || DL.oneErr(x))) { add(why, x.cat || '其他', sev[k]); delete sev[k]; } }
+  for (const x of DL.load(ROOT)) { const k = x.pid + '#' + x.n; if (sev[k] && (x.hand || DL.bothErr(x) || DL.oneErr(x))) { add(why, x.cat || '其他', sev[k]); delete sev[k]; } }
+  const sum = o => Object.values(o).reduce((a, v) => a + v.重 + v.輕, 0);
+  if (sum(why) !== sum(ex)) throw new Error(`原因合計 ${sum(why)} 跟考試合計 ${sum(ex)} 對不上，漏算：${Object.keys(sev).slice(0, 5).join(' ')}`);   // 2027-01-02 夜檢：漏掉手查留下的「事實」類
   const t = (h, o) => [`| ${h} | 重 | 輕 | 合計 |`, '|---|---:|---:|---:|', ...Object.entries(o).sort((a, b) => b[1].重 + b[1].輕 - a[1].重 - a[1].輕).map(([k, v]) => `| ${k} | ${v.重} | ${v.輕} | ${v.重 + v.輕} |`)].join('\n');
   return `${day}：重 ${DL.count(m.重)} 題、輕 ${DL.count(m.輕)} 題（只算已上架）\n\n${t('原因', why)}\n\n${t('考試', ex)}`;
 }
