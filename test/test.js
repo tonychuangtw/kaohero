@@ -375,6 +375,24 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   }
 }
 
+// 依舊法出題：判斷規則的小案例＋noexp.js 的 oldlaw＝靜態頁的標籤數（2027-01-01 #B57H）
+{
+  const { auto } = require(path.join(ROOT, 'tools/old-law.js'));
+  [[true, 'loc-1-1-a#1', '✅ (A) 命題當時規定罰鍰二千元；現行第 74 條之 1 改為一萬元以上。'],
+    [false, 'loc-1-1-a#1', '✅ (A) 命題當時規定二千元；現行第 74 條改列第 75 條，內容相同。'],
+    [false, 'loc-1-1-a#1', '✅ (A) 依民法第 184 條。\n❌ (B) 命題當時規定二千元，現行第 3 條改為一萬元。'],
+    [false, 'nur-1-1-a#1', '✅ (A) 命題當時的標準是 140，現行改為 130。']]
+    .forEach(([w, k, t]) => ok(auto(k, { exp: t }) === w, `依舊法出題判斷錯了（應為 ${w}）：${t.slice(0, 40)}。修：tools/old-law.js`));
+  const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/old-law.json'), 'utf8')), both = man.yes.filter(k => man.no.includes(k));
+  ok(!both.length, `tools/old-law.json 同一題又在 yes 又在 no：${both.slice(0, 5).join(' ')}`);
+  global.window.APP_NOEXP = undefined; require(path.join(ROOT, 'js/data/noexp.js')); delete require.cache[require.resolve(path.join(ROOT, 'js/data/noexp.js'))];
+  const want = (window.APP_NOEXP || {}).oldlaw || {}, bad = [];
+  const r = require('child_process').spawnSync('grep', ['-rc', '--include=index.html', 'class="kold"', 'exam'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  const got = {}; (r.stdout || '').split('\n').forEach(l => { const m = l.match(/^exam\/([^/]+)\/index\.html:(\d+)$/); if (m) got[m[1]] = +m[2]; });
+  EXAMS.forEach(e => { if (e.id in got && got[e.id] !== (want[e.id] || []).length) bad.push(e.id + ' 應 ' + (want[e.id] || []).length + ' 頁上 ' + got[e.id]); });
+  ok(Object.keys(want).length > 0 && !bad.length, `依舊法出題的標籤跟靜態頁對不上 ${bad.length} 卷（${bad.slice(0, 6).join('、')}）。修：node tools/build-pages.js --write --only <卷>`);
+}
+
 // 詳解待複核的對帳：noexp.js 的 lawrev 題數＝靜態頁裡 kexp-law 的數量，逐卷比（2026-12-13 夜檢 seo）
 {
   global.window.APP_NOEXP = undefined;

@@ -321,6 +321,10 @@ img{max-width:100%}
   border:1px dashed var(--line);background:rgba(127,127,127,.09)}
 .fb-note .x-l{margin:0;font-size:calc(14px * var(--fs,1));line-height:1.8}
 .fb-note .x-l+.x-l{margin-top:6px}
+/* 依舊法出題的標籤（題幹上方） */
+p.kold.kold{margin:0 0 8px;font-size:calc(13px * var(--fs,1));line-height:1.7;color:var(--dim)}
+.kold b{display:inline-block;margin-right:8px;padding:0 8px;border:1px solid var(--brand);border-radius:6px;color:var(--brand);font-weight:700;white-space:nowrap}
+.kold[hidden]{display:none}
 .fb-law:empty{display:none}
 .fb-law{white-space:normal;margin-top:8px;padding:8px 12px;border-radius:10px;border:1px dashed var(--line);background:rgba(127,127,127,.09)}
 .fb-fold{white-space:normal;margin-top:10px}

@@ -1035,6 +1035,14 @@
     return d;
   }
 
+  // 依舊法出題的標籤，放在題幹上方（build-index 依 tools/old-law.js 產生 APP_NOEXP.oldlaw，2027-01-01）；noexp.js 載到才填
+  function oldTag(c, q, pid) {
+    var ol = el('p', 'kold'); ol.hidden = true; c.appendChild(ol);
+    loadNoexp(function () {
+      if ((((window.APP_NOEXP || {}).oldlaw || {})[pid] || []).indexOf(q.n) < 0) return;
+      ol.appendChild(el('b', null, T('依舊法出題'))); ol.appendChild(document.createTextNode(T('考後已修法，現行規定看解說'))); ol.hidden = false;
+    });
+  }
   // 短文、前面的題目、題幹：作答頁與成績頁的展開列共用
   function stemPart(c, q, pid, openPrev) {
     // 題組短文（閱讀測驗、克漏字）：每一題都自帶一份，單看一題也讀得懂
@@ -1046,6 +1054,7 @@
     }
     var pv = prevBox(q, pid, openPrev);
     if (pv) c.appendChild(pv);
+    oldTag(c, q, pid);
     c.appendChild(el('div', 'stem', q.q));
   }
   // 對錯、詳解、警語那一塊：作答頁與成績頁的展開列共用；picked 是 null＝沒作答
@@ -1945,6 +1954,7 @@
     }
     var pv = prevBox(q, m.pid, true);
     if (pv) c.appendChild(pv);
+    oldTag(c, q, m.pid);
     c.appendChild(el('div', 'stem', q.q));
     if (q.fig) {
       var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';

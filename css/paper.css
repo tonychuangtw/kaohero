@@ -125,6 +125,9 @@ h3{font-size:calc(16.5px * var(--fs,1));font-weight:800;margin:20px 0 4px}
 .kexp p{margin:0 0 6px}
 .kexp p:last-child{margin-bottom:0}
 .ktag{font-size:calc(12px * var(--fs,1));font-weight:800;color:var(--good);letter-spacing:.04em}
+/* 依舊法出題的標籤（題幹上方） */
+p.kold.kold{margin:0 0 8px;font-size:calc(13px * var(--fs,1));line-height:1.7;color:var(--dim)}
+.kold b{display:inline-block;margin-right:8px;padding:0 8px;border:1px solid var(--brand);border-radius:6px;color:var(--brand);font-weight:700;white-space:nowrap}
 .kexp-law{margin:8px 0 0;font-size:calc(13px * var(--fs,1));color:var(--dim)}
 .kexp-fold summary{cursor:pointer;padding:6px 0;font-size:calc(13.5px * var(--fs,1));color:var(--dim)}
 .kexp-lock{margin:10px 0 0;font-size:calc(14px * var(--fs,1));color:var(--dim)}

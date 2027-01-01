@@ -87,6 +87,7 @@ function qHtml(q, paperLabel, idx) {
   const parts = [];
   parts.push('<li class="kq" id="q' + q.n + '">');
   if (q.psgHead) parts.push('<div class="kpsg">' + esc(q.psg) + '</div>');
+  if (((window.APP_NOEXP.oldlaw || {})[q.pid] || []).includes(q.n)) parts.push('<p class="kold"><b>依舊法出題</b>考後已修法，現行規定看解說</p>');   // tools/old-law.js
   parts.push('<p class="kqt"><span class="kn">' + q.n + '</span>' + esc(q.q).replace(/\n/g, '<br>') + '</p>');
   if (q.fig) parts.push('<p class="kfig"><img src="' + esc(figSrc(q.fig)) + '" alt="' +
     esc(paperLabel + ' 第 ' + q.n + ' 題附圖') + '" loading="lazy"></p>');

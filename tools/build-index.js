@@ -111,12 +111,19 @@ sk.lawrev = {};
   sk.msg = D.MSG;
 }
 
+// 依舊法出題（2027-01-01 Tony #B57H A）：考完後法條改過、答案照當時規定的題，題目旁掛標籤；判斷在 tools/old-law.js
+sk.oldlaw = {};
+{
+  const old = require('./old-law');
+  exams.forEach(e => { const l = papers[e.id].qs.filter(q => old(e.id, q)).map(q => q.n); if (l.length) sk.oldlaw[e.id] = l; });
+}
+
 if (process.argv.includes('--write')) {
   // 待複核標示改了的卷，靜態頁跟著重產（12/11 noexp 變了靜態頁沒跟上，test.js 現在會擋）
   let old = {}, oldRv = {};
   try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/exams.js'), 'utf8'))(w); w.APP_EXAMS.forEach(e => { oldRv[e.id] = e.rv; }); } catch (e) {}
   try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); old = w.APP_NOEXP || {}; } catch (e) {}
-  const marks = ['lawrev', 'dbt', 'adbt', 'dlt'], sig = (o, p) => JSON.stringify(marks.map(k => [(o[k] || {})[p] || 0, k !== 'lawrev' && (o[k] || {})[p] ? (o.msg || {})[k] || 0 : 0]));   // 措辭改了也算有變
+  const marks = ['lawrev', 'dbt', 'adbt', 'dlt', 'oldlaw'], sig = (o, p) => JSON.stringify(marks.map(k => [(o[k] || {})[p] || 0, k !== 'lawrev' && (o[k] || {})[p] ? (o.msg || {})[k] || 0 : 0]));   // 措辭改了也算有變
   const rvDiff = p => p in oldRv && oldRv[p] !== RV[p];   // 複查日期變了，靜態頁卷首也要跟著改
   const revChanged = [...new Set([].concat(...marks.map(k => Object.keys(old[k] || {}).concat(Object.keys(sk[k]))), Object.keys(oldRv).filter(rvDiff)))]
     .filter(p => (sig(old, p) !== sig(sk, p) || rvDiff(p)) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
