@@ -10,7 +10,7 @@ UPDATED: 2027-01-01 15:50（台北，「依舊法出題」標籤已上線；夜�
 
 12/31 上架測試在 brain 以 KH_RELEASE_JOBS=2 跑完 38 項全過。runner 的兩次測試中斷，/var/tmp/kaohero-release.4udJab7k 和 /var/tmp/kaohero-release.ijGLyYHL 約 22 GB，清除遭自動核准拒絕，已告知 Tony，未刪。
 
-【美學評分】主線派工 0101-0456-zy（Tony TG 6041）：首頁＋作答頁＋詳解頁一次一起拍、一起改。準備好了（brief、檢查腳本在 ~/.cache/kaohero/work/aes/，原版檢查全過、試拍沒有個資）。
+【美學評分】主線派工 0101-0456-zy（Tony TG 6041）：首頁＋作答頁＋詳解頁一次一起拍、一起改。準備好了（brief、檢查腳本在 ~/.cache/kaohero/work/aes/，原版檢查全過、試拍沒有個資）。 ⚠ 方案是拿改「依舊法出題」標籤之前的 app.js／v2.css 做的：套用前先把標籤（app.js 的 oldTag、css 的 .kold）合併進去，不然會被蓋掉。1/1 檢查腳本的基準已改成開跑時的原版（原本拿正式 repo 比，中途改站就誤判，A 版因此被記成沒過；A、B 兩版補測都過，B 少了「已上線」「建置中」「卷 · 」三處文字要補）。
 - 已開跑（01/01 08:20，15:00 依主線派工換成會拍 iPhone Duo 四種姿勢的新版重跑，排第一個）。指令 `bash ~/.cache/kaohero/work/aes/run.sh > ~/.cache/kaohero/work/aes/run.log 2>&1`，斷了跑同一行會接著做。
 - 出圖後：自己先點過每版 → 附圖傳本線頻道（07:10 以後）→ 案子頁 kaohero-site 登記待確認 → `~/TelegramClaude/claude-shared/tools/dispatch/receipt 0101-0456-zy 進度 --eta MM/DD "…"`。
 - ⛔ Tony 選了才 `iterate.py pick --line kaohero --name site <代號> --note "…" --apply`；套用後 `node tools/asset-hash.js --write`、改色要同步 css/paper.css 與 tools/static-shell.js、跑 test.js／smoke／smoke-paper／smoke-login／clarity-mask／clarity-leak，再上線、補維護記錄、receipt 回覆。
