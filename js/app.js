@@ -78,7 +78,36 @@
   load();
 
   /* ============ 小工具 ============ */
-  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
+  /* 全站圖示（2027-01-01）：文案裡的 emoji 原字留在 DOM（textContent、翻譯 key、diagnose／export 都不受影響），
+     只是各自包一層 span.gi，由 css 的 .gi-* 換成同一套細線 SVG。要加新圖示：這裡補一筆、v2.css 補一個 .gi-*。 */
+  var ICON = { '✅': 'ok', '❌': 'no', '📚': 'src', '⭕': 'ring', '⚠': 'warn', '✍': 'pen', '🆓': 'free', '🎯': 'target',
+    '📄': 'doc', '⏱': 'clock', '⏳': 'clock', '📝': 'note', '📘': 'book', '📕': 'book', '📁': 'folder', '♾': 'loop',
+    '🤝': 'people', '🏆': 'cup', '🟢': 'dot', '🔴': 'dot-no', '🚩': 'flag', '☕': 'cafe', '✉': 'mail', '🛠': 'tool',
+    '🎫': 'ticket', '🧾': 'bill', '🩺': 'med', '⚖': 'law', '🏛': 'gov', '🍎': 'edu', '🧳': 'bag', '🏠': 'home', '🧯': 'fire' };
+  var ICON_RE = new RegExp('((?:' + Object.keys(ICON).join('|') + ')\\uFE0F?)');
+  function rich(n, text) {
+    String(text).split(ICON_RE).forEach(function (s, i) {
+      if (i % 2) {
+        var g = document.createElement('span');
+        g.className = 'gi gi-' + ICON[s.replace('\uFE0F', '')]; g.textContent = s; n.appendChild(g);
+      } else if (s) n.appendChild(document.createTextNode(s));
+    });
+    return n;
+  }
+  function el(t, c, x) {
+    var n = document.createElement(t); if (c) n.className = c;
+    if (x != null) { if (t !== 'option' && ICON_RE.test(x)) rich(n, x); else n.textContent = x; }
+    return n;
+  }
+  /* 詳解的一行：行首的 ✅❌📚 變成左側標籤，內文包成一塊，折行時才會對齊內文而不是跑回標籤底下 */
+  function expLine(t, c, line) {
+    var m = /^(✅|❌|📚)/.exec(line);
+    if (!m) return el(t, c, line);
+    var n = el(t, c + ' tl');
+    n.appendChild(el('span', 'tg tg-' + ICON[m[1]], m[1]));
+    n.appendChild(el('span', 'tl-x', line.slice(m[1].length)));
+    return n;
+  }
   function frag() { return document.createDocumentFragment(); }
   function pct(a, b) { return b ? Math.round(a * 1000 / b) / 10 : 0; }
   function totals() {
@@ -119,13 +148,31 @@
     var n = el(hash ? 'a' : 'div', 'card' + (dim ? ' soon' : ''));
     if (hash) { n.href = hash; n.setAttribute('data-nav', ''); }
     var row = el('div', 'row');
-    row.appendChild(el('span', 'ico', icon));
+    row.appendChild(icon.nodeType ? icon : el('span', 'ico', icon));
     var box = el('div');
     var h3 = el('h3', null, title);
     if (badge) { var b = el('span', 'badge' + (badge === T('已上線') ? ' b' : ''), badge); h3.appendChild(b); }
     box.appendChild(h3); row.appendChild(box); n.appendChild(row);
     n.appendChild(el('p', null, desc));
     return n;
+  }
+  /* 考試卡的科別徽章：一到兩個字，由 css 的 attr(data-ab) 畫出來；exams.js 的 emoji 原字留著、只是不顯示。
+     沒列到的新考試自動取名稱第一個字。 */
+  var EXAM_AB = { doctor: '醫', dentist: '牙', cm: '中醫', pharm: '藥', nurse: '護', mlt: '檢', pt: '物治', ot: '職治',
+    nut: '營', rad: '放', rt: '呼', vet: '獸', mid: '助產', opt: '光', slp: '語', aud: '聽', dtt: '牙技', psy: '心', phs: '公衛',
+    lawyer: '法', gao: '高普', local: '地方', chu: '初', pol: '警', imm: '移', vtr: '退', nsi: '國安', jud: '司', cus: '關',
+    teacher: '教', tour: '導', sw: '社', rea: '房', acc: '帳', fire: '消' };
+  function examCard(x) {
+    var n = EXAMS.filter(function (e) { return e.exam === x.id; });
+    var ic = el('span', 'ico ab'), raw = document.createElement('span');
+    ic.setAttribute('data-ab', EXAM_AB[x.id] || x.name.charAt(0));
+    raw.className = 'raw'; raw.textContent = x.icon; ic.appendChild(raw);
+    var c = card(ic, x.name, x.live && n.length
+        ? (n.length + T(' 卷 · ') + n.reduce(function (a, b) { return a + b.n; }, 0).toLocaleString() + unitQ())
+        : x.note,
+      x.live ? '#/exam/' + x.id : null, x.live ? T('已上線') : T('建置中'), !x.live);
+    c.className += ' ex';
+    return c;
   }
   // 沒給動作也沒給網址＝純資訊列：不畫 ›、不能按（2026-12-30 錄影看到有人點假箭頭）
   function item(icon, title, sub, onClick, hash) {
@@ -377,7 +424,7 @@
     /* 考科切換：同一個版位換題，不把頁面拉長一倍 */
     var tabs = el('div', 'demo-tabs'), srcLine = el('p', 'lead demo-src'), vsWrap = el('div');
     function renderDemo(D) {
-      srcLine.textContent = '📄 ' + D.src;
+      srcLine.textContent = ''; rich(srcLine, '📄 ' + D.src);
       vsWrap.innerHTML = '';
       var vs = el('div', 'vs');
 
@@ -410,10 +457,10 @@
         body.appendChild(d);
       });
       var exp = el('div', 'exp');
-      D.exp.forEach(function (line, i) {      // ✅ 那一行放大、加粗，錯選項維持原級
-        exp.appendChild(el('p', i === 0 ? 'exp-l exp-ok' : 'exp-l', line));
+      D.exp.forEach(function (line, i) {      // ✅ 那一行加粗，錯選項維持原級
+        exp.appendChild(expLine('p', i === 0 ? 'exp-l exp-ok' : 'exp-l', line));
       });
-      exp.appendChild(el('span', 'src', D.srcline));
+      exp.appendChild(expLine('span', 'src', D.srcline));
       body.appendChild(exp);
       body.appendChild(el('p', 'note', T('每一題的詳解都是這個規格：✅ 正解理由 ／ ❌ 三個錯誤選項各錯在哪 ／ 📚 可查證的出處。')));
       demo.appendChild(body); ours.appendChild(demo); vs.appendChild(ours);
@@ -436,17 +483,18 @@
     /* ---- 考試分類 ---- */
     var s2 = el('section', 'sec');
     s2.appendChild(sectionHead(T('選擇考試類別'), T('全部類別 →'), '#/exams'));
-    var g = el('div', 'cards m-stagger');
-    CATS.forEach(function (c) {
-      c.exams.forEach(function (x) {
-        var n = EXAMS.filter(function (e) { return e.exam === x.id; });
-        g.appendChild(mreveal(card(x.icon, x.name, x.live && n.length
-            ? (n.length + T(' 卷 · ') + n.reduce(function (a, b) { return a + b.n; }, 0).toLocaleString() + unitQ())
-            : x.note,
-          x.live ? '#/exam/' + x.id : null, x.live ? T('已上線') : T('建置中'), !x.live)));
-      });
+    // 依領域分組：考試多的領域（醫事、公職）先排、各佔整列；只有一兩種考試的領域接著並排，不留大片空白
+    var cats = el('div', 'cats');
+    function bigCat(c) { return c.exams.length > 3; }
+    CATS.filter(bigCat).concat(CATS.filter(function (c) { return !bigCat(c); })).forEach(function (c) {
+      var box = el('div', 'cat' + (bigCat(c) ? ' cat-big' + (c.exams.length % 4 === 1 && c.exams.length % 3 === 0 ? ' cat-by3' : '') : c.exams.length > 1 ? ' cat-two' : ''));
+      box.appendChild(el('p', 'cat-h', c.name));
+      var g = el('div', 'cards exs m-stagger');
+      c.exams.forEach(function (x) { g.appendChild(mreveal(examCard(x))); });
+      box.appendChild(g); cats.appendChild(box);
     });
-    s2.appendChild(g); main.appendChild(s2);
+    // 找自己的考試是第一次來的人最先要做的事：整區放到主視覺正下方，特色與詳解比較接在後面
+    s2.appendChild(cats); main.insertBefore(s2, s0);
 
     /* ---- 我的練習狀況 ---- */
     var t = totals();
@@ -536,14 +584,8 @@
     CATS.forEach(function (c) {
       var s = el('section', 'sec');
       s.appendChild(sectionHead(c.icon + T('　') + c.name));
-      var g = el('div', 'cards');
-      c.exams.forEach(function (x) {
-        var n = EXAMS.filter(function (e) { return e.exam === x.id; });
-        g.appendChild(card(x.icon, x.name, x.live && n.length
-            ? (n.length + T(' 卷 · ') + n.reduce(function (a, b) { return a + b.n; }, 0).toLocaleString() + unitQ())
-            : x.note,
-          x.live ? '#/exam/' + x.id : null, x.live ? T('已上線') : T('建置中'), !x.live));
-      });
+      var g = el('div', 'cards exs');
+      c.exams.forEach(function (x) { g.appendChild(examCard(x)); });
       s.appendChild(g); main.appendChild(s);
     });
   }
@@ -1077,7 +1119,7 @@
         var cls = 'x-l';
         if (line.indexOf('✅') === 0) cls += ' x-ok';
         else if (line.indexOf('📚') === 0) cls += ' x-src';
-        xw.appendChild(el('p', cls, line));
+        xw.appendChild(expLine('p', cls, line));
       });
       // 多答案給分的題，詳解會把另一個給分的選項標 ❌，不講明考生會以為站上自相矛盾
       if (q.alt && q.alt.length && !q.void) xw.appendChild(el('p', 'x-l x-src', T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
@@ -1174,14 +1216,19 @@
     saveDraft();
     var m = curMeta();
 
-    var bar = el('div', 'prog'); var i2 = el('i'); i2.style.width = (quiz.i / quiz.qs.length * 100) + '%';
-    bar.appendChild(i2); main.appendChild(bar);
+    /* 刷題工作台（2027-01-01）：.qz-side＝進度條、題號卷別、上一題／跳過／結束；.qz-main＝題目、選項、詳解。
+       寬版左右兩欄、左欄黏住；窄版 css 把 .qz-side 攤平（display:contents），進度在上、按鈕在題目下面。 */
+    var wz = el('div', 'qz'), side = el('div', 'qz-side'), head = el('div', 'qz-top');
+    side.appendChild(head); wz.appendChild(side); main.appendChild(wz);
 
-    var c = el('div', 'panel'); c.style.padding = '16px';
+    var bar = el('div', 'prog'); var i2 = el('i'); i2.style.width = (quiz.i / quiz.qs.length * 100) + '%';
+    bar.appendChild(i2); head.appendChild(bar);
+
+    var c = el('div', 'panel qz-main');
     var meta = el('div', 'qmeta');
     meta.appendChild(el('span', null, (T('第 ') + (quiz.i + 1) + ' / ' + quiz.qs.length + unitQ())));
     meta.appendChild(el('span', null, quiz.mode === 'paper' ? quiz.title + ' · ' + origQ(q.n) : m.title));
-    c.appendChild(meta);
+    head.appendChild(meta);
     // 整卷作答的第一題：這一卷沒複查過要先講（2026-12-27 Tony #TDF4 A；e.rv 由 build-index 產）
     var pe = quiz.mode === 'paper' && quiz.i === 0 && examOf(m.pid);
     if (pe && pe.exp && !pe.rv) {
@@ -1197,7 +1244,7 @@
     } else if (q.needfig) {
       c.appendChild(el('div', 'warnbox', T('⚠ 這一題的選項在原始試卷上是圖片，本站尚未補上圖檔，暫時無法作答。')));
       c.appendChild(btn(T('跳過這一題'), 'w', function () { vt(function () { quiz.i++; render(); }); }));
-      main.appendChild(c); return;
+      wz.appendChild(c); return;
     }
 
     var picked = quiz.ans[quiz.i], pickedBtn = null, fb = null;
@@ -1219,27 +1266,29 @@
       c.appendChild(fb);
       // 題目回報入口（2026-09-08）：使用者指出錯誤 → 後台收件匣 → 修正後標修訂日期。
       // 「這裡有問題會修，而且查得到」才是護城河，不是詳解的字數。
+      var foot = el('div', 'qz-foot');
       if (window.KHReport) {
         var rw = el('div', 'rp-wrap');
         rw.appendChild(window.KHReport.link(m.pid || quiz.pid || '', q.n));
-        c.appendChild(rw);
+        foot.appendChild(rw);
       }
-      c.appendChild(btn(quiz.i + 1 < quiz.qs.length ? T('下一題 →') : T('看結果'), 'w',
+      foot.appendChild(btn(quiz.i + 1 < quiz.qs.length ? T('下一題 →') : T('看結果'), 'w qz-next',
         function () { vt(function () { quiz.i++; render(); }); }));
+      c.appendChild(foot);
     }
-    main.appendChild(c);
+    wz.appendChild(c);
     // 作答回饋只在「剛按下去」那一次播；重新整理或回上一頁看到的已作答題不再晃
     if (pickedBtn && justAnswered === quiz.i && window.Motion) {
       justAnswered = -1;
       window.Motion.feedback(pickedBtn, isRight(q, picked));
       if (fb) window.Motion.feedback(fb, isRight(q, picked));
     }
-    var row = el('div', 'btnrow'); row.style.marginTop = '12px';
+    var row = el('div', 'btnrow');
     // 不會的題可以先跳過，不必亂猜（猜錯會進錯題本）
     if (quiz.i > 0) row.appendChild(btn(T('← 上一題'), 'o', function () { vt(function () { quiz.i--; render(); }); }));
     if (picked == null) row.appendChild(btn(T('跳過這一題'), 'o', function () { vt(function () { quiz.i++; render(); }); }));
-    row.appendChild(btn(T('結束並看成績'), 'o', function () { quiz.done = true; render(); }));
-    main.appendChild(row);
+    row.appendChild(btn(T('結束並看成績'), 'o end', function () { quiz.done = true; render(); }));
+    side.appendChild(row);
   }
 
   // 判對的唯一入口：送分題（void）全部算對；考選部公布「答Ａ、Ｂ 均給分」的題，alt 裡的也算對

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>考英雄｜國考考古題免費線上模擬考與逐題詳解</title>
 <meta name="description" content="國考考古題免費線上模擬考：高普考、地方特考、醫事人員、律師一試、教檢與導遊領隊共 26 萬題，附考選部標準答案與逐題詳解，答完立即看解答。">
-<meta name="theme-color" content="#2f5bd7">
+<meta name="theme-color" content="#0d1117">
 <meta property="og:title" content="考英雄｜國考考古題免費線上模擬考與逐題詳解">
 <meta property="og:description" content="26 萬題歷屆國考考古題線上模擬考，附標準答案與逐題詳解，題目與詳解免費。">
 <meta property="og:type" content="website">
@@ -39,8 +39,8 @@
 ]}
 ]}
 </script>
-<link rel="stylesheet" href="css/motion.css?v=4d4dfd0700">
-<link rel="stylesheet" href="css/v2.css?v=00253af4cd">
+<link rel="stylesheet" href="css/motion.css?v=3c17e1089e">
+<link rel="stylesheet" href="css/v2.css?v=a50b286d03">
 </head>
 <body>
 <script>/* 先決定頁別與動效開關再第一次繪製：首頁深色配色、hero 只在首頁顯示、m-in 從第一格就開始進場 */
@@ -171,7 +171,7 @@ if(o.lang==='en')r.setAttribute('lang','en');}catch(e){}})(document.documentElem
     </div>
     <div>
       <h4>支持與聯絡</h4>
-      <a href="#/sponsor" data-nav>☕ 贊助我們</a>
+      <a href="#/sponsor" data-nav><span class="gi gi-cafe">☕</span> 贊助我們</a>
       <a href="#/support" data-nav>客服中心</a>
       <a href="#/about" data-nav>使用說明與版本紀錄</a>
       <a href="#/plans" data-nav>付費方案</a>
@@ -187,7 +187,7 @@ if(o.lang==='en')r.setAttribute('lang','en');}catch(e){}})(document.documentElem
      單層的話請求會搶在首次繪製前發出，Lighthouse 就把 LCP 算成依賴這些腳本（實測 8 次中 4 次 LCP 4 s）。
      兩層 rAF 仍會偶發搶先（首格可能沒有「內容繪製」），所以支援 PerformanceObserver 的瀏覽器改成
      「收到 first-contentful-paint 才載」，不支援的才退回兩層 rAF；背景分頁不繪製，另有 1.5 秒保底。 -->
-<script>(function(){var L=['js/config.js?v=69abbcec62','js/i18n.js?v=48fddc1efd','js/prev.js?v=7c6c4f10a3','js/data/exams.js?v=dc8dd1b39a','js/versions.js?v=335b821eec','js/dialog.js?v=6c7d6954fc','js/report.js?v=c5751c4ec8','js/admin.js?v=3670ebe64e','js/pay.js?v=862babd141','js/diagnose.js?v=d2f8a66008','js/rank.js?v=c15f62e764','js/export.js?v=d506a277a7','js/motion.js?v=4a97cdb4a9','js/app.js?v=d183687107','js/sync.js?v=d432d79764','js/hit.js?v=8cc903ccc1','js/clarity.js?v=ba5ed9b0ba'],done=0;
+<script>(function(){var L=['js/config.js?v=69abbcec62','js/i18n.js?v=48fddc1efd','js/prev.js?v=7c6c4f10a3','js/data/exams.js?v=dc8dd1b39a','js/versions.js?v=335b821eec','js/dialog.js?v=6c7d6954fc','js/report.js?v=c5751c4ec8','js/admin.js?v=3670ebe64e','js/pay.js?v=862babd141','js/diagnose.js?v=d2f8a66008','js/rank.js?v=c15f62e764','js/export.js?v=d506a277a7','js/motion.js?v=4a97cdb4a9','js/app.js?v=8dbe127e27','js/sync.js?v=d432d79764','js/hit.js?v=8cc903ccc1','js/clarity.js?v=ba5ed9b0ba'],done=0;
 function go(){if(done++)return;L.forEach(function(s){var e=document.createElement('script');e.src=s;e.async=false;document.body.appendChild(e);});}
 var po=0;try{new PerformanceObserver(function(l,o){if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(go,0);}}).observe({type:'paint',buffered:true});po=1;}catch(e){}
 if(!po&&window.requestAnimationFrame)requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(go,0);});});setTimeout(go,1500);})();</script>
